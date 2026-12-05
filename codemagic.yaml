@@ -6,6 +6,8 @@ workflows:
     environment:
       flutter: stable
     scripts:
+      - name: Unpack code bundles
+        script: python3 unpack.py
       - name: Generate platform folders
         script: flutter create --org com.smo --project-name deutsch_lernen .
       - name: Get packages

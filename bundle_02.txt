@@ -1,0 +1,1029 @@
+=== FILE: pubspec.yaml ===
+name: deutsch_lernen
+description: German learning app A1-B1
+publish_to: 'none'
+version: 0.2.0+2
+
+environment:
+  sdk: ^3.3.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content/a1/
+
+=== FILE: lib/core/l10n/app_strings.dart ===
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../settings/settings_provider.dart';
+import 'app_strings_p2.dart';
+
+typedef _T = Map<AppLang, String>;
+
+const Map<String, _T> appStringsData = {
+  'appName': {
+    AppLang.darija: 'تعلم الألمانية',
+    AppLang.arabic: 'تعلّم الألمانية',
+    AppLang.french: 'Apprendre l’allemand',
+    AppLang.german: 'Deutsch lernen',
+  },
+  'chooseLang': {
+    AppLang.darija: 'اختار لغة التطبيق',
+    AppLang.arabic: 'اختر لغة التطبيق',
+    AppLang.french: 'Choisissez la langue de l’application',
+    AppLang.german: 'Wähle die Sprache der App',
+  },
+  'onb2Title': {
+    AppLang.darija: 'من A1 حتى B1',
+    AppLang.arabic: 'من A1 إلى B1',
+    AppLang.french: 'De A1 à B1',
+    AppLang.german: 'Von A1 bis B1',
+  },
+  'onb2Body': {
+    AppLang.darija: 'دروس منظمة، مفردات، قصص وتمارين بالتدريج.',
+    AppLang.arabic: 'دروس منظمة ومفردات وقصص وتمارين بشكل تدريجي.',
+    AppLang.french: 'Leçons structurées, vocabulaire, histoires et exercices progressifs.',
+    AppLang.german: 'Strukturierte Lektionen, Wortschatz, Geschichten und Übungen.',
+  },
+  'onb3Title': {
+    AppLang.darija: 'تعلم بلا أنترنت',
+    AppLang.arabic: 'تعلّم بدون إنترنت',
+    AppLang.french: 'Apprenez hors ligne',
+    AppLang.german: 'Lernen ohne Internet',
+  },
+  'onb3Body': {
+    AppLang.darija: 'الدروس والتمارين كتخدم بلا أنترنت، وتقدمك كيتسجل فالتليفون.',
+    AppLang.arabic: 'الدروس والتمارين تعمل دون إنترنت، ويُحفظ تقدمك على جهازك.',
+    AppLang.french: 'Les leçons et exercices fonctionnent hors ligne et votre progression est enregistrée.',
+    AppLang.german: 'Lektionen und Übungen funktionieren offline, dein Fortschritt wird gespeichert.',
+  },
+  'next': {
+    AppLang.darija: 'التالي',
+    AppLang.arabic: 'التالي',
+    AppLang.french: 'Suivant',
+    AppLang.german: 'Weiter',
+  },
+  'start': {
+    AppLang.darija: 'بدا',
+    AppLang.arabic: 'ابدأ',
+    AppLang.french: 'Commencer',
+    AppLang.german: 'Starten',
+  },
+  'home': {
+    AppLang.darija: 'الرئيسية',
+    AppLang.arabic: 'الرئيسية',
+    AppLang.french: 'Accueil',
+    AppLang.german: 'Startseite',
+  },
+  'homeSoon': {
+    AppLang.darija: 'لوحة التحكم غادي تجي فالمرحلة 2.',
+    AppLang.arabic: 'لوحة التحكم ستأتي في المرحلة 2.',
+    AppLang.french: 'Le tableau de bord arrive à la phase 2.',
+    AppLang.german: 'Das Dashboard kommt in Phase 2.',
+  },
+  'settings': {
+    AppLang.darija: 'الإعدادات',
+    AppLang.arabic: 'الإعدادات',
+    AppLang.french: 'Paramètres',
+    AppLang.german: 'Einstellungen',
+  },
+  'language': {
+    AppLang.darija: 'اللغة',
+    AppLang.arabic: 'اللغة',
+    AppLang.french: 'Langue',
+    AppLang.german: 'Sprache',
+  },
+  'theme': {
+    AppLang.darija: 'المظهر',
+    AppLang.arabic: 'المظهر',
+    AppLang.french: 'Thème',
+    AppLang.german: 'Design',
+  },
+  'themeSystem': {
+    AppLang.darija: 'تلقائي',
+    AppLang.arabic: 'تلقائي',
+    AppLang.french: 'Auto',
+    AppLang.german: 'Automatisch',
+  },
+  'themeLight': {
+    AppLang.darija: 'فاتح',
+    AppLang.arabic: 'فاتح',
+    AppLang.french: 'Clair',
+    AppLang.german: 'Hell',
+  },
+  'themeDark': {
+    AppLang.darija: 'غامق',
+    AppLang.arabic: 'داكن',
+    AppLang.french: 'Sombre',
+    AppLang.german: 'Dunkel',
+  },
+};
+
+class S {
+  final AppLang lang;
+  const S(this.lang);
+
+  String t(String key) =>
+      appStringsData[key]?[lang] ?? appStringsPhase2[key]?[lang] ?? key;
+}
+
+final stringsProvider = Provider<S>((ref) {
+  return S(ref.watch(settingsProvider).lang);
+});
+
+=== FILE: lib/core/l10n/app_strings_p2.dart ===
+import '../settings/settings_provider.dart';
+
+const Map<String, Map<AppLang, String>> appStringsPhase2 = {
+  'currentLevel': {
+    AppLang.darija: 'المستوى الحالي',
+    AppLang.arabic: 'المستوى الحالي',
+    AppLang.french: 'Niveau actuel',
+    AppLang.german: 'Aktuelles Niveau',
+  },
+  'streak': {
+    AppLang.darija: 'أيام متتالية',
+    AppLang.arabic: 'أيام متتالية',
+    AppLang.french: 'Jours d’affilée',
+    AppLang.german: 'Tage in Folge',
+  },
+  'dailyGoal': {
+    AppLang.darija: 'هدف اليوم: درس واحد',
+    AppLang.arabic: 'هدف اليوم: درس واحد',
+    AppLang.french: 'Objectif du jour : 1 leçon',
+    AppLang.german: 'Tagesziel: 1 Lektion',
+  },
+  'goalDone': {
+    AppLang.darija: 'الهدف د اليوم تحقق ✅',
+    AppLang.arabic: 'تحقق هدف اليوم ✅',
+    AppLang.french: 'Objectif du jour atteint ✅',
+    AppLang.german: 'Tagesziel erreicht ✅',
+  },
+  'completedLessons': {
+    AppLang.darija: 'الدروس المكتملة',
+    AppLang.arabic: 'الدروس المكتملة',
+    AppLang.french: 'Leçons terminées',
+    AppLang.german: 'Abgeschlossene Lektionen',
+  },
+  'nextLesson': {
+    AppLang.darija: 'الدرس الجاي',
+    AppLang.arabic: 'الدرس التالي',
+    AppLang.french: 'Prochaine leçon',
+    AppLang.german: 'Nächste Lektion',
+  },
+  'recent': {
+    AppLang.darija: 'آخر الدروس',
+    AppLang.arabic: 'آخر الدروس',
+    AppLang.french: 'Leçons récentes',
+    AppLang.german: 'Zuletzt gelernt',
+  },
+  'noRecent': {
+    AppLang.darija: 'باقي ما كملتي حتى درس.',
+    AppLang.arabic: 'لم تُكمل أي درس بعد.',
+    AppLang.french: 'Aucune leçon terminée pour l’instant.',
+    AppLang.german: 'Noch keine Lektion abgeschlossen.',
+  },
+  'allDone': {
+    AppLang.darija: 'كملتي جميع الدروس الحالية 🎉 غادي نزيدو أخرين.',
+    AppLang.arabic: 'أكملت جميع الدروس الحالية 🎉 سنضيف المزيد.',
+    AppLang.french: 'Vous avez terminé toutes les leçons actuelles 🎉 D’autres arrivent.',
+    AppLang.german: 'Alle aktuellen Lektionen abgeschlossen 🎉 Weitere folgen.',
+  },
+  'pathA1': {
+    AppLang.darija: 'مسار A1',
+    AppLang.arabic: 'مسار A1',
+    AppLang.french: 'Parcours A1',
+    AppLang.german: 'Pfad A1',
+  },
+  'markDone': {
+    AppLang.darija: 'كملت هاد الدرس',
+    AppLang.arabic: 'أنهيت هذا الدرس',
+    AppLang.french: 'J’ai terminé cette leçon',
+    AppLang.german: 'Lektion abschließen',
+  },
+  'lessonDone': {
+    AppLang.darija: 'الدرس مكتمل ✅',
+    AppLang.arabic: 'الدرس مكتمل ✅',
+    AppLang.french: 'Leçon terminée ✅',
+    AppLang.german: 'Lektion abgeschlossen ✅',
+  },
+  'examples': {
+    AppLang.darija: 'أمثلة',
+    AppLang.arabic: 'أمثلة',
+    AppLang.french: 'Exemples',
+    AppLang.german: 'Beispiele',
+  },
+};
+
+=== FILE: lib/data/models/lesson.dart ===
+String pickLang(Map<String, String> m, String lang) =>
+    m[lang] ?? m['german'] ?? '';
+
+Map<String, String> _strMap(dynamic v) => (v as Map)
+    .map((k, val) => MapEntry(k as String, val as String));
+
+class Example {
+  final String de;
+  final String ar;
+  final String fr;
+
+  const Example({required this.de, required this.ar, required this.fr});
+
+  factory Example.fromJson(Map<String, dynamic> j) => Example(
+        de: j['de'] as String,
+        ar: j['ar'] as String,
+        fr: j['fr'] as String,
+      );
+}
+
+class LessonPoint {
+  final Map<String, String> text;
+  final List<Example> examples;
+
+  const LessonPoint({required this.text, required this.examples});
+
+  factory LessonPoint.fromJson(Map<String, dynamic> j) => LessonPoint(
+        text: _strMap(j['text']),
+        examples: (j['examples'] as List<dynamic>)
+            .map((e) => Example.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+}
+
+class Lesson {
+  final String id;
+  final String level;
+  final Map<String, String> title;
+  final Map<String, String> summary;
+  final List<LessonPoint> points;
+
+  const Lesson({
+    required this.id,
+    required this.level,
+    required this.title,
+    required this.summary,
+    required this.points,
+  });
+
+  factory Lesson.fromJson(Map<String, dynamic> j) => Lesson(
+        id: j['id'] as String,
+        level: j['level'] as String,
+        title: _strMap(j['title']),
+        summary: _strMap(j['summary']),
+        points: (j['points'] as List<dynamic>)
+            .map((e) => LessonPoint.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+}
+
+=== FILE: lib/data/content_repository.dart ===
+import 'dart:convert';
+import 'package:flutter/services.dart' show rootBundle;
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'models/lesson.dart';
+
+Future<List<Lesson>> loadLessons() async {
+  final raw = await rootBundle.loadString('assets/content/a1/lessons.json');
+  final list = json.decode(raw) as List<dynamic>;
+  return list
+      .map((e) => Lesson.fromJson(e as Map<String, dynamic>))
+      .toList();
+}
+
+final lessonsProvider =
+    FutureProvider<List<Lesson>>((ref) => loadLessons());
+
+=== FILE: lib/data/progress/progress_provider.dart ===
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/settings/settings_provider.dart';
+
+String dayKey(DateTime d) {
+  final m = d.month.toString().padLeft(2, '0');
+  final day = d.day.toString().padLeft(2, '0');
+  return '${d.year}-$m-$day';
+}
+
+class Progress {
+  final Set<String> completed;
+  final List<String> recent;
+  final int streak;
+  final String? lastDate;
+  final int todayCount;
+
+  const Progress({
+    this.completed = const {},
+    this.recent = const [],
+    this.streak = 0,
+    this.lastDate,
+    this.todayCount = 0,
+  });
+
+  int currentStreak(DateTime now) {
+    if (lastDate == null) return 0;
+    final today = dayKey(now);
+    final yesterday = dayKey(DateTime(now.year, now.month, now.day - 1));
+    return (lastDate == today || lastDate == yesterday) ? streak : 0;
+  }
+
+  int todayDone(DateTime now) => lastDate == dayKey(now) ? todayCount : 0;
+}
+
+Progress markCompleted(Progress p, String lessonId, DateTime now) {
+  if (p.completed.contains(lessonId)) return p;
+
+  final today = dayKey(now);
+  final yesterday = dayKey(DateTime(now.year, now.month, now.day - 1));
+
+  int streak;
+  int count;
+  if (p.lastDate == today) {
+    streak = p.streak == 0 ? 1 : p.streak;
+    count = p.todayCount + 1;
+  } else if (p.lastDate == yesterday) {
+    streak = p.streak + 1;
+    count = 1;
+  } else {
+    streak = 1;
+    count = 1;
+  }
+
+  final recent =
+      [lessonId, ...p.recent.where((e) => e != lessonId)].take(5).toList();
+
+  return Progress(
+    completed: {...p.completed, lessonId},
+    recent: recent,
+    streak: streak,
+    lastDate: today,
+    todayCount: count,
+  );
+}
+
+class ProgressNotifier extends Notifier<Progress> {
+  @override
+  Progress build() {
+    final p = ref.read(sharedPrefsProvider);
+    return Progress(
+      completed: (p.getStringList('done_lessons') ?? <String>[]).toSet(),
+      recent: p.getStringList('recent_lessons') ?? <String>[],
+      streak: p.getInt('streak') ?? 0,
+      lastDate: p.getString('last_date'),
+      todayCount: p.getInt('today_count') ?? 0,
+    );
+  }
+
+  Future<void> complete(String lessonId) async {
+    final n = markCompleted(state, lessonId, DateTime.now());
+    state = n;
+    final p = ref.read(sharedPrefsProvider);
+    await p.setStringList('done_lessons', n.completed.toList());
+    await p.setStringList('recent_lessons', n.recent);
+    await p.setInt('streak', n.streak);
+    await p.setInt('today_count', n.todayCount);
+    if (n.lastDate != null) {
+      await p.setString('last_date', n.lastDate!);
+    }
+  }
+}
+
+final progressProvider =
+    NotifierProvider<ProgressNotifier, Progress>(ProgressNotifier.new);
+
+=== FILE: lib/features/course/lesson_list_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/content_repository.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/progress_provider.dart';
+import '../grammar/lesson_screen.dart';
+
+class LessonListScreen extends ConsumerWidget {
+  const LessonListScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final completed = ref.watch(progressProvider).completed;
+    final lessons = ref.watch(lessonsProvider);
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    final arrow = rtl ? Icons.chevron_left : Icons.chevron_right;
+
+    return Scaffold(
+      appBar: AppBar(title: Text(s.t('pathA1'))),
+      body: lessons.when(
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, _) => Center(child: Text('$e')),
+        data: (list) => ListView.builder(
+          padding: const EdgeInsets.all(16),
+          itemCount: list.length,
+          itemBuilder: (context, i) {
+            final l = list[i];
+            final done = completed.contains(l.id);
+            return Card(
+              child: ListTile(
+                leading: CircleAvatar(
+                  child: done ? const Icon(Icons.check) : Text('${i + 1}'),
+                ),
+                title: Text(pickLang(l.title, lang)),
+                subtitle: Text(pickLang(l.summary, lang)),
+                trailing: Icon(arrow),
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => LessonScreen(lesson: l),
+                  ),
+                ),
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
+
+=== FILE: lib/features/grammar/lesson_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/progress_provider.dart';
+
+class LessonScreen extends ConsumerWidget {
+  final Lesson lesson;
+  const LessonScreen({super.key, required this.lesson});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final done = ref.watch(progressProvider).completed.contains(lesson.id);
+    final theme = Theme.of(context);
+
+    return Scaffold(
+      appBar: AppBar(title: Text(pickLang(lesson.title, lang))),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: [
+          Text(pickLang(lesson.summary, lang),
+              style: theme.textTheme.titleMedium),
+          const SizedBox(height: 16),
+          for (final point in lesson.points) ...[
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(16),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(pickLang(point.text, lang),
+                        style: theme.textTheme.bodyLarge),
+                    const SizedBox(height: 12),
+                    Text(
+                      s.t('examples'),
+                      style: theme.textTheme.titleSmall
+                          ?.copyWith(fontWeight: FontWeight.bold),
+                    ),
+                    const SizedBox(height: 8),
+                    for (final ex in point.examples) _ExampleTile(ex: ex),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: 12),
+          ],
+          const SizedBox(height: 8),
+          FilledButton(
+            onPressed: done
+                ? null
+                : () async {
+                    await ref
+                        .read(progressProvider.notifier)
+                        .complete(lesson.id);
+                    if (context.mounted) Navigator.of(context).pop();
+                  },
+            child: Text(s.t(done ? 'lessonDone' : 'markDone')),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _ExampleTile extends StatelessWidget {
+  final Example ex;
+  const _ExampleTile({required this.ex});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 6),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Align(
+            alignment: Alignment.centerLeft,
+            child: Text(
+              ex.de,
+              textDirection: TextDirection.ltr,
+              style: t.textTheme.titleMedium?.copyWith(
+                fontWeight: FontWeight.bold,
+                color: t.colorScheme.primary,
+              ),
+            ),
+          ),
+          Align(
+            alignment: Alignment.centerRight,
+            child: Text(ex.ar, textDirection: TextDirection.rtl),
+          ),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: Text(
+              ex.fr,
+              textDirection: TextDirection.ltr,
+              style: TextStyle(color: t.colorScheme.onSurfaceVariant),
+            ),
+          ),
+          const Divider(),
+        ],
+      ),
+    );
+  }
+}
+
+=== FILE: lib/features/home/home_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/content_repository.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/progress_provider.dart';
+import '../course/lesson_list_screen.dart';
+import '../grammar/lesson_screen.dart';
+import '../settings/settings_screen.dart';
+
+class HomeScreen extends ConsumerWidget {
+  const HomeScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final progress = ref.watch(progressProvider);
+    final lessons = ref.watch(lessonsProvider);
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(s.t('appName')),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.settings),
+            tooltip: s.t('settings'),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const SettingsScreen()),
+            ),
+          ),
+        ],
+      ),
+      body: lessons.when(
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, _) => Center(child: Text('$e')),
+        data: (list) => _Dashboard(
+          s: s,
+          lang: lang,
+          progress: progress,
+          lessons: list,
+        ),
+      ),
+    );
+  }
+}
+
+class _Dashboard extends StatelessWidget {
+  final S s;
+  final String lang;
+  final Progress progress;
+  final List<Lesson> lessons;
+
+  const _Dashboard({
+    required this.s,
+    required this.lang,
+    required this.progress,
+    required this.lessons,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final now = DateTime.now();
+    final theme = Theme.of(context);
+    final total = lessons.length;
+    final done =
+        lessons.where((l) => progress.completed.contains(l.id)).length;
+    final ratio = total == 0 ? 0.0 : done / total;
+    final pending =
+        lessons.where((l) => !progress.completed.contains(l.id)).toList();
+    final next = pending.isEmpty ? null : pending.first;
+
+    final recent = <Lesson>[];
+    for (final id in progress.recent) {
+      for (final l in lessons) {
+        if (l.id == id) recent.add(l);
+      }
+    }
+
+    final goalReached = progress.todayDone(now) >= 1;
+    final streak = progress.currentStreak(now);
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    final arrow = rtl ? Icons.chevron_left : Icons.chevron_right;
+
+    void open(Lesson l) {
+      Navigator.of(context).push(
+        MaterialPageRoute(builder: (_) => LessonScreen(lesson: l)),
+      );
+    }
+
+    return ListView(
+      padding: const EdgeInsets.all(16),
+      children: [
+        Card(
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text('${s.t('currentLevel')}: A1',
+                    style: theme.textTheme.titleLarge),
+                const SizedBox(height: 12),
+                LinearProgressIndicator(
+                  value: ratio,
+                  minHeight: 10,
+                  borderRadius: BorderRadius.circular(8),
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  '${s.t('completedLessons')}: $done / $total  •  ${(ratio * 100).round()}%',
+                ),
+              ],
+            ),
+          ),
+        ),
+        const SizedBox(height: 8),
+        IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Expanded(
+                child: Card(
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(Icons.local_fire_department,
+                            size: 32, color: theme.colorScheme.secondary),
+                        Text('$streak',
+                            style: theme.textTheme.headlineMedium),
+                        Text(s.t('streak'), textAlign: TextAlign.center),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+              Expanded(
+                child: Card(
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(
+                          goalReached ? Icons.check_circle : Icons.flag,
+                          size: 32,
+                          color: theme.colorScheme.primary,
+                        ),
+                        const SizedBox(height: 8),
+                        Text(
+                          s.t(goalReached ? 'goalDone' : 'dailyGoal'),
+                          textAlign: TextAlign.center,
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 16),
+        Text(s.t('nextLesson'), style: theme.textTheme.titleMedium),
+        const SizedBox(height: 8),
+        if (next != null)
+          Card(
+            child: ListTile(
+              title: Text(pickLang(next.title, lang)),
+              subtitle: Text(pickLang(next.summary, lang)),
+              trailing: Icon(arrow),
+              onTap: () => open(next),
+            ),
+          )
+        else
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Text(s.t('allDone')),
+            ),
+          ),
+        const SizedBox(height: 8),
+        OutlinedButton.icon(
+          onPressed: () => Navigator.of(context).push(
+            MaterialPageRoute(builder: (_) => const LessonListScreen()),
+          ),
+          icon: const Icon(Icons.route),
+          label: Text(s.t('pathA1')),
+        ),
+        const SizedBox(height: 16),
+        Text(s.t('recent'), style: theme.textTheme.titleMedium),
+        const SizedBox(height: 8),
+        if (recent.isEmpty)
+          Text(s.t('noRecent'))
+        else
+          for (final l in recent)
+            Card(
+              child: ListTile(
+                leading: const Icon(Icons.check_circle),
+                title: Text(pickLang(l.title, lang)),
+                trailing: Icon(arrow),
+                onTap: () => open(l),
+              ),
+            ),
+      ],
+    );
+  }
+}
+
+=== FILE: assets/content/a1/lessons.json ===
+[
+  {
+    "id": "a1_01",
+    "level": "A1",
+    "title": {
+      "darija": "السلامات",
+      "arabic": "التحيات",
+      "french": "Les salutations",
+      "german": "Begrüßungen"
+    },
+    "summary": {
+      "darija": "كيفاش تسلم وتودّع بالألمانية.",
+      "arabic": "كيف تحيّي وتودّع بالألمانية.",
+      "french": "Comment saluer et dire au revoir en allemand.",
+      "german": "So begrüßt und verabschiedet man sich."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "كنقولو Hallo فالسلام العادي. فالصباح Guten Morgen، فالنهار Guten Tag، وفالعشية Guten Abend.",
+          "arabic": "نقول Hallo للتحية العادية. وفي الصباح Guten Morgen، وخلال النهار Guten Tag، وفي المساء Guten Abend.",
+          "french": "On dit Hallo pour un salut simple. Le matin : Guten Morgen, dans la journée : Guten Tag, le soir : Guten Abend.",
+          "german": "Normal sagt man Hallo. Morgens: Guten Morgen, tagsüber: Guten Tag, abends: Guten Abend."
+        },
+        "examples": [
+          { "de": "Hallo!", "ar": "مرحباً!", "fr": "Salut !" },
+          { "de": "Guten Morgen!", "ar": "صباح الخير!", "fr": "Bonjour (le matin) !" },
+          { "de": "Guten Tag!", "ar": "نهارك سعيد!", "fr": "Bonjour !" },
+          { "de": "Guten Abend!", "ar": "مساء الخير!", "fr": "Bonsoir !" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "للوداع: Tschüss مع الأصحاب، Auf Wiedersehen فالمواقف الرسمية، وGute Nacht قبل النعاس.",
+          "arabic": "للوداع: Tschüss بين الأصدقاء، وAuf Wiedersehen في المواقف الرسمية، وGute Nacht قبل النوم.",
+          "french": "Pour dire au revoir : Tschüss entre amis, Auf Wiedersehen en situation formelle, Gute Nacht avant de dormir.",
+          "german": "Zum Abschied: Tschüss unter Freunden, Auf Wiedersehen formell, Gute Nacht vor dem Schlafen."
+        },
+        "examples": [
+          { "de": "Tschüss!", "ar": "بسلامة!", "fr": "Salut ! (au revoir)" },
+          { "de": "Auf Wiedersehen!", "ar": "إلى اللقاء!", "fr": "Au revoir !" },
+          { "de": "Gute Nacht!", "ar": "تصبح على خير!", "fr": "Bonne nuit !" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "باش تسقسي على الحال: Wie geht’s? مع الأصحاب، وWie geht es Ihnen? فالمواقف الرسمية. الجواب: Gut, danke.",
+          "arabic": "للسؤال عن الحال: Wie geht’s? بين الأصدقاء، وWie geht es Ihnen? في المواقف الرسمية. والجواب: Gut, danke.",
+          "french": "Pour demander comment ça va : Wie geht’s ? entre amis, Wie geht es Ihnen ? en situation formelle. Réponse : Gut, danke.",
+          "german": "Nach dem Befinden fragt man: Wie geht’s? (informell), Wie geht es Ihnen? (formell). Antwort: Gut, danke."
+        },
+        "examples": [
+          { "de": "Wie geht’s?", "ar": "كيف الحال؟", "fr": "Comment ça va ?" },
+          { "de": "Gut, danke. Und dir?", "ar": "بخير، شكراً. وأنت؟", "fr": "Bien, merci. Et toi ?" },
+          { "de": "Wie geht es Ihnen?", "ar": "كيف حالكم؟", "fr": "Comment allez-vous ?" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_02",
+    "level": "A1",
+    "title": {
+      "darija": "الضمائر الشخصية",
+      "arabic": "الضمائر الشخصية",
+      "french": "Les pronoms personnels",
+      "german": "Personalpronomen"
+    },
+    "summary": {
+      "darija": "أنا، نتا، هو، هي... بالألمانية.",
+      "arabic": "أنا، أنت، هو، هي... بالألمانية.",
+      "french": "Je, tu, il, elle... en allemand.",
+      "german": "ich, du, er, sie ... im Deutschen."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "ich = أنا، du = نتا/نتي (مع الأصحاب)، er = هو، sie = هي، es = ضمير للأشياء (it).",
+          "arabic": "ich = أنا، du = أنتَ/أنتِ (بين الأصدقاء)، er = هو، sie = هي، es = ضمير للأشياء (it).",
+          "french": "ich = je, du = tu, er = il, sie = elle, es = il/elle pour une chose (neutre).",
+          "german": "Singular: ich, du, er, sie, es."
+        },
+        "examples": [
+          { "de": "Ich lerne Deutsch.", "ar": "أنا أتعلم الألمانية.", "fr": "J’apprends l’allemand." },
+          { "de": "Du lernst Deutsch.", "ar": "أنت تتعلم الألمانية.", "fr": "Tu apprends l’allemand." },
+          { "de": "Er arbeitet.", "ar": "هو يعمل.", "fr": "Il travaille." },
+          { "de": "Sie arbeitet.", "ar": "هي تعمل.", "fr": "Elle travaille." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "wir = حنا، ihr = نتوما (مع الأصحاب)، sie = هوما، Sie (بحرف S كبير) = صيغة رسمية.",
+          "arabic": "wir = نحن، ihr = أنتم (بين الأصدقاء)، sie = هم/هنّ، Sie (بحرف كبير) = أنت/أنتم بشكل رسمي.",
+          "french": "wir = nous, ihr = vous (entre amis), sie = ils/elles, Sie (majuscule) = vous de politesse.",
+          "german": "Plural: wir, ihr, sie. Höflich: Sie (groß geschrieben)."
+        },
+        "examples": [
+          { "de": "Wir lernen Deutsch.", "ar": "نحن نتعلم الألمانية.", "fr": "Nous apprenons l’allemand." },
+          { "de": "Ihr lernt Deutsch.", "ar": "أنتم تتعلمون الألمانية.", "fr": "Vous apprenez l’allemand." },
+          { "de": "Sie lernen Deutsch.", "ar": "هم يتعلمون الألمانية.", "fr": "Ils apprennent l’allemand." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "du مع الأصحاب والعائلة والدراري. Sie مع الناس اللي ما كتعرفهمش وفالخدمة. إلا شكيتي، استعمل Sie.",
+          "arabic": "نستعمل du مع الأصدقاء والعائلة والأطفال، وSie مع الغرباء وفي العمل. وعند الشك استعمل Sie.",
+          "french": "du pour les amis, la famille et les enfants ; Sie pour les inconnus et le travail. En cas de doute : Sie.",
+          "german": "du: Freunde, Familie, Kinder. Sie: Fremde und formelle Situationen. Im Zweifel: Sie."
+        },
+        "examples": [
+          { "de": "Wie heißt du?", "ar": "ما اسمك؟", "fr": "Comment tu t’appelles ?" },
+          { "de": "Wie heißen Sie?", "ar": "ما اسمكم؟", "fr": "Comment vous appelez-vous ?" },
+          { "de": "Woher kommst du?", "ar": "من أين أنت؟", "fr": "D’où viens-tu ?" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_03",
+    "level": "A1",
+    "title": {
+      "darija": "الفعل sein (كون)",
+      "arabic": "الفعل sein (يكون)",
+      "french": "Le verbe sein (être)",
+      "german": "Das Verb sein"
+    },
+    "summary": {
+      "darija": "أهم فعل فالألمانية: ich bin, du bist...",
+      "arabic": "أهم فعل في الألمانية: ich bin, du bist...",
+      "french": "Le verbe le plus important : ich bin, du bist...",
+      "german": "Das wichtigste Verb: ich bin, du bist ..."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "sein فعل غير منتظم، خاصك تحفظو: ich bin، du bist، er/sie/es ist، wir sind، ihr seid، sie/Sie sind.",
+          "arabic": "sein فعل شاذ، يجب حفظه: ich bin، du bist، er/sie/es ist، wir sind، ihr seid، sie/Sie sind.",
+          "french": "sein est irrégulier, à apprendre par cœur : ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+          "german": "sein ist unregelmäßig: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind."
+        },
+        "examples": [
+          { "de": "Ich bin Student.", "ar": "أنا طالب.", "fr": "Je suis étudiant." },
+          { "de": "Du bist nett.", "ar": "أنت لطيف.", "fr": "Tu es gentil." },
+          { "de": "Er ist Arzt.", "ar": "هو طبيب.", "fr": "Il est médecin." },
+          { "de": "Wir sind Freunde.", "ar": "نحن أصدقاء.", "fr": "Nous sommes amis." },
+          { "de": "Ihr seid müde.", "ar": "أنتم متعبون.", "fr": "Vous êtes fatigués." },
+          { "de": "Sie sind aus Marokko.", "ar": "هم من المغرب.", "fr": "Ils sont du Maroc." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "باش تسقسي منين الواحد: Woher kommst du؟ الجواب: Ich komme aus Marokko، ولا Ich bin aus Marokko.",
+          "arabic": "للسؤال عن الأصل: Woher kommst du؟ والجواب: Ich komme aus Marokko أو Ich bin aus Marokko.",
+          "french": "Pour l’origine : Woher kommst du ? Réponse : Ich komme aus Marokko ou Ich bin aus Marokko.",
+          "german": "Herkunft: Woher kommst du? Antwort: Ich komme aus Marokko oder Ich bin aus Marokko."
+        },
+        "examples": [
+          { "de": "Ich komme aus Marokko.", "ar": "أنا من المغرب.", "fr": "Je viens du Maroc." },
+          { "de": "Ich bin aus Casablanca.", "ar": "أنا من الدار البيضاء.", "fr": "Je suis de Casablanca." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "فالأسئلة اللي جوابها نعم/لا، الفعل كيجي الأول: Bist du müde؟ فالجملة العادية الفعل كيكون فالمكان التاني.",
+          "arabic": "في أسئلة نعم/لا يأتي الفعل أولاً: Bist du müde؟ وفي الجملة الخبرية يكون الفعل في الموضع الثاني.",
+          "french": "Dans une question oui/non, le verbe vient en premier : Bist du müde ? Dans une phrase simple, il est en deuxième position.",
+          "german": "Ja/Nein-Frage: Verb an Position 1. Aussagesatz: Verb an Position 2."
+        },
+        "examples": [
+          { "de": "Bist du müde?", "ar": "هل أنت متعب؟", "fr": "Es-tu fatigué ?" },
+          { "de": "Ja, ich bin müde.", "ar": "نعم، أنا متعب.", "fr": "Oui, je suis fatigué." },
+          { "de": "Nein, ich bin fit.", "ar": "لا، أنا نشيط.", "fr": "Non, je suis en forme." },
+          { "de": "Ist er Lehrer?", "ar": "هل هو معلم؟", "fr": "Est-il enseignant ?" }
+        ]
+      }
+    ]
+  }
+]
+
+=== FILE: test/phase2_test.dart ===
+import 'dart:convert';
+import 'dart:io';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:deutsch_lernen/core/l10n/app_strings_p2.dart';
+import 'package:deutsch_lernen/core/settings/settings_provider.dart';
+import 'package:deutsch_lernen/data/models/lesson.dart';
+import 'package:deutsch_lernen/data/progress/progress_provider.dart';
+
+const _langs = ['darija', 'arabic', 'french', 'german'];
+
+bool _ok(Map<String, String> m, String k) => m[k]?.trim().isNotEmpty ?? false;
+
+void main() {
+  test('نصوص المرحلة 2 موجودة بالـ 4 لغات', () {
+    appStringsPhase2.forEach((key, tr) {
+      for (final lang in AppLang.values) {
+        expect(tr[lang]?.trim().isNotEmpty ?? false, true,
+            reason: 'ناقصة: $key / ${lang.name}');
+      }
+    });
+  });
+
+  test('كل الدروس عندها نصوص بالـ 4 لغات وأمثلة', () {
+    final raw = File('assets/content/a1/lessons.json').readAsStringSync();
+    final lessons = (json.decode(raw) as List<dynamic>)
+        .map((e) => Lesson.fromJson(e as Map<String, dynamic>))
+        .toList();
+    expect(lessons.isNotEmpty, true);
+    for (final l in lessons) {
+      for (final lang in _langs) {
+        expect(_ok(l.title, lang), true, reason: '${l.id} title $lang');
+        expect(_ok(l.summary, lang), true, reason: '${l.id} summary $lang');
+      }
+      expect(l.points.isNotEmpty, true, reason: '${l.id} points');
+      for (final pt in l.points) {
+        expect(pt.examples.isNotEmpty, true, reason: '${l.id} examples');
+        for (final lang in _langs) {
+          expect(_ok(pt.text, lang), true, reason: '${l.id} text $lang');
+        }
+      }
+    }
+  });
+
+  test('أول درس كيبدا streak = 1', () {
+    final p = markCompleted(const Progress(), 'a1_01', DateTime(2026, 12, 5));
+    expect(p.streak, 1);
+    expect(p.completed.length, 1);
+    expect(p.todayCount, 1);
+  });
+
+  test('نهار مورا نهار كيزيد streak', () {
+    var p = markCompleted(const Progress(), 'a1_01', DateTime(2026, 12, 5));
+    p = markCompleted(p, 'a1_02', DateTime(2026, 12, 6));
+    expect(p.streak, 2);
+    expect(p.currentStreak(DateTime(2026, 12, 6)), 2);
+  });
+
+  test('إلا فاتت نهار streak كيرجع 0', () {
+    final p = markCompleted(const Progress(), 'a1_01', DateTime(2026, 12, 5));
+    expect(p.currentStreak(DateTime(2026, 12, 8)), 0);
+  });
+
+  test('نفس الدرس ما كيتحسبش جوج مرات', () {
+    var p = markCompleted(const Progress(), 'a1_01', DateTime(2026, 12, 5));
+    p = markCompleted(p, 'a1_01', DateTime(2026, 12, 5));
+    expect(p.todayCount, 1);
+    expect(p.completed.length, 1);
+  });
+}
