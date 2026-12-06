@@ -1,6 +1,6 @@
 workflows:
   android-apk:
-    name: Android APK
+    name: Android APK (test)
     instance_type: mac_mini_m2
     max_build_duration: 30
     environment:
@@ -19,6 +19,34 @@ workflows:
       - name: Test
         script: flutter test
       - name: Build APK
-        script: flutter build apk --release
+        script: flutter build apk --release --build-number=$BUILD_NUMBER
+    artifacts:
+      - build/app/outputs/flutter-apk/*.apk
+
+  android-signed:
+    name: Android APK (stable key)
+    instance_type: mac_mini_m2
+    max_build_duration: 30
+    environment:
+      android_signing:
+        - deutsch_keystore
+      flutter: stable
+    scripts:
+      - name: Unpack code bundles
+        script: python3 unpack.py
+      - name: Generate platform folders
+        script: flutter create --org com.smo --project-name deutsch_lernen .
+      - name: Patch Android manifest for text-to-speech
+        script: python3 patch_manifest.py
+      - name: Set up release signing
+        script: python3 patch_signing.py
+      - name: Get packages
+        script: flutter pub get
+      - name: Analyze
+        script: flutter analyze || true
+      - name: Test
+        script: flutter test
+      - name: Build signed APK
+        script: flutter build apk --release --build-number=$BUILD_NUMBER
     artifacts:
       - build/app/outputs/flutter-apk/*.apk

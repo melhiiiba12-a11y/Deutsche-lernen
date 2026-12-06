@@ -1,0 +1,1749 @@
+=== FILE: pubspec.yaml ===
+name: deutsch_lernen
+description: German learning app A1-B1
+publish_to: 'none'
+version: 0.5.0+5
+
+environment:
+  sdk: ^3.3.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  shared_preferences: ^2.2.3
+  flutter_tts: ^4.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content/a1/
+    - assets/content/reading/
+    - assets/content/exercises/
+
+=== FILE: lib/core/l10n/app_strings_p3.dart ===
+import '../settings/settings_provider.dart';
+import 'app_strings.dart';
+
+const Map<String, Map<AppLang, String>> appStringsPhase3 = {
+  'tileLessons': {
+    AppLang.darija: 'الدروس',
+    AppLang.arabic: 'الدروس',
+    AppLang.french: 'Leçons',
+    AppLang.german: 'Lektionen',
+  },
+  'tileGrammar': {
+    AppLang.darija: 'القواعد',
+    AppLang.arabic: 'القواعد',
+    AppLang.french: 'Grammaire',
+    AppLang.german: 'Grammatik',
+  },
+  'tileTexts': {
+    AppLang.darija: 'النصوص',
+    AppLang.arabic: 'النصوص',
+    AppLang.french: 'Textes',
+    AppLang.german: 'Texte',
+  },
+  'tileExercises': {
+    AppLang.darija: 'التمارين',
+    AppLang.arabic: 'التمارين',
+    AppLang.french: 'Exercices',
+    AppLang.german: 'Übungen',
+  },
+  'unitTexts': {
+    AppLang.darija: 'نصوص',
+    AppLang.arabic: 'نصوص',
+    AppLang.french: 'textes',
+    AppLang.german: 'Texte',
+  },
+  'unitSets': {
+    AppLang.darija: 'مجموعات',
+    AppLang.arabic: 'مجموعات',
+    AppLang.french: 'séries',
+    AppLang.german: 'Serien',
+  },
+  'translation': {
+    AppLang.darija: 'الترجمة',
+    AppLang.arabic: 'الترجمة',
+    AppLang.french: 'Traduction',
+    AppLang.german: 'Übersetzung',
+  },
+  'vocabulary': {
+    AppLang.darija: 'المفردات',
+    AppLang.arabic: 'المفردات',
+    AppLang.french: 'Vocabulaire',
+    AppLang.german: 'Wortschatz',
+  },
+  'listenText': {
+    AppLang.darija: 'سمع النص',
+    AppLang.arabic: 'استمع إلى النص',
+    AppLang.french: 'Écouter le texte',
+    AppLang.german: 'Text anhören',
+  },
+  'testMe': {
+    AppLang.darija: 'اختبر فهمك',
+    AppLang.arabic: 'اختبر فهمك',
+    AppLang.french: 'Testez votre compréhension',
+    AppLang.german: 'Teste dein Verständnis',
+  },
+  'chooseAnswer': {
+    AppLang.darija: 'اختار الجواب الصحيح',
+    AppLang.arabic: 'اختر الإجابة الصحيحة',
+    AppLang.french: 'Choisissez la bonne réponse',
+    AppLang.german: 'Wähle die richtige Antwort',
+  },
+  'correct': {
+    AppLang.darija: 'صحيح! 🎉',
+    AppLang.arabic: 'صحيح! 🎉',
+    AppLang.french: 'Correct ! 🎉',
+    AppLang.german: 'Richtig! 🎉',
+  },
+  'wrong': {
+    AppLang.darija: 'ماشي صحيح',
+    AppLang.arabic: 'إجابة خاطئة',
+    AppLang.french: 'Incorrect',
+    AppLang.german: 'Falsch',
+  },
+  'rightAnswer': {
+    AppLang.darija: 'الجواب الصحيح',
+    AppLang.arabic: 'الإجابة الصحيحة',
+    AppLang.french: 'Bonne réponse',
+    AppLang.german: 'Richtige Antwort',
+  },
+  'finish': {
+    AppLang.darija: 'إنهاء',
+    AppLang.arabic: 'إنهاء',
+    AppLang.french: 'Terminer',
+    AppLang.german: 'Beenden',
+  },
+  'yourScore': {
+    AppLang.darija: 'نتيجتك',
+    AppLang.arabic: 'نتيجتك',
+    AppLang.french: 'Votre score',
+    AppLang.german: 'Dein Ergebnis',
+  },
+  'bestScore': {
+    AppLang.darija: 'أحسن نتيجة',
+    AppLang.arabic: 'أفضل نتيجة',
+    AppLang.french: 'Meilleur score',
+    AppLang.german: 'Beste Punktzahl',
+  },
+  'tryAgain': {
+    AppLang.darija: 'عاود',
+    AppLang.arabic: 'أعد المحاولة',
+    AppLang.french: 'Réessayer',
+    AppLang.german: 'Nochmal',
+  },
+  'back': {
+    AppLang.darija: 'رجوع',
+    AppLang.arabic: 'رجوع',
+    AppLang.french: 'Retour',
+    AppLang.german: 'Zurück',
+  },
+  'question': {
+    AppLang.darija: 'السؤال',
+    AppLang.arabic: 'السؤال',
+    AppLang.french: 'Question',
+    AppLang.german: 'Frage',
+  },
+  'noteText': {
+    AppLang.darija: 'الجواب كاين فالنص، عاود قراه مزيان.',
+    AppLang.arabic: 'الإجابة موجودة في النص، أعد قراءته جيداً.',
+    AppLang.french: 'La réponse est dans le texte, relisez-le bien.',
+    AppLang.german: 'Die Antwort steht im Text. Lies ihn noch einmal.',
+  },
+};
+
+extension S3 on S {
+  String t3(String key) => appStringsPhase3[key]?[lang] ?? t(key);
+}
+
+=== FILE: lib/data/models/lesson.dart ===
+String pickLang(Map<String, String> m, String lang) =>
+    m[lang] ?? m['german'] ?? '';
+
+// دروس الأساسيات (التحيات، النطق، الأرقام، الأسئلة). الباقي كيتحسب قواعد.
+const Set<String> _basicLessonIds = {'a1_01', 'a1_04', 'a1_05', 'a1_09'};
+
+Map<String, String> _strMap(dynamic v) => (v as Map)
+    .map((k, val) => MapEntry(k as String, val as String));
+
+class Example {
+  final String de;
+  final String ar;
+  final String fr;
+
+  const Example({required this.de, required this.ar, required this.fr});
+
+  factory Example.fromJson(Map<String, dynamic> j) => Example(
+        de: j['de'] as String,
+        ar: j['ar'] as String,
+        fr: j['fr'] as String,
+      );
+}
+
+class LessonPoint {
+  final Map<String, String> text;
+  final List<Example> examples;
+
+  const LessonPoint({required this.text, required this.examples});
+
+  factory LessonPoint.fromJson(Map<String, dynamic> j) => LessonPoint(
+        text: _strMap(j['text']),
+        examples: (j['examples'] as List<dynamic>)
+            .map((e) => Example.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      );
+}
+
+class Lesson {
+  final String id;
+  final String level;
+  final String kind;
+  final Map<String, String> title;
+  final Map<String, String> summary;
+  final List<LessonPoint> points;
+
+  const Lesson({
+    required this.id,
+    required this.level,
+    required this.kind,
+    required this.title,
+    required this.summary,
+    required this.points,
+  });
+
+  factory Lesson.fromJson(Map<String, dynamic> j) {
+    final id = j['id'] as String;
+    return Lesson(
+      id: id,
+      level: j['level'] as String,
+      kind: (j['kind'] as String?) ??
+          (_basicLessonIds.contains(id) ? 'lesson' : 'grammar'),
+      title: _strMap(j['title']),
+      summary: _strMap(j['summary']),
+      points: (j['points'] as List<dynamic>)
+          .map((e) => LessonPoint.fromJson(e as Map<String, dynamic>))
+          .toList(),
+    );
+  }
+}
+
+=== FILE: lib/data/models/reading.dart ===
+Map<String, String> _strMap(dynamic v) => (v as Map)
+    .map((k, val) => MapEntry(k as String, val as String));
+
+class QuizQuestion {
+  final String q;
+  final List<String> options;
+  final int answer;
+
+  const QuizQuestion({
+    required this.q,
+    required this.options,
+    required this.answer,
+  });
+
+  factory QuizQuestion.fromJson(Map<String, dynamic> j) => QuizQuestion(
+        q: j['q'] as String,
+        options:
+            (j['o'] as List<dynamic>).map((e) => e as String).toList(),
+        answer: j['a'] as int,
+      );
+}
+
+List<QuizQuestion> _questions(dynamic v) => (v as List<dynamic>)
+    .map((e) => QuizQuestion.fromJson(e as Map<String, dynamic>))
+    .toList();
+
+class VocabItem {
+  final String de;
+  final String ar;
+  final String fr;
+
+  const VocabItem({required this.de, required this.ar, required this.fr});
+
+  factory VocabItem.fromJson(Map<String, dynamic> j) => VocabItem(
+        de: j['de'] as String,
+        ar: j['ar'] as String,
+        fr: j['fr'] as String,
+      );
+}
+
+class ReadingText {
+  final String id;
+  final String level;
+  final Map<String, String> title;
+  final String de;
+  final String ar;
+  final String fr;
+  final List<VocabItem> vocab;
+  final List<QuizQuestion> questions;
+
+  const ReadingText({
+    required this.id,
+    required this.level,
+    required this.title,
+    required this.de,
+    required this.ar,
+    required this.fr,
+    required this.vocab,
+    required this.questions,
+  });
+
+  factory ReadingText.fromJson(Map<String, dynamic> j) => ReadingText(
+        id: j['id'] as String,
+        level: j['level'] as String,
+        title: _strMap(j['title']),
+        de: j['de'] as String,
+        ar: j['ar'] as String,
+        fr: j['fr'] as String,
+        vocab: (j['vocab'] as List<dynamic>)
+            .map((e) => VocabItem.fromJson(e as Map<String, dynamic>))
+            .toList(),
+        questions: _questions(j['questions']),
+      );
+}
+
+class ExerciseSet {
+  final String id;
+  final String level;
+  final Map<String, String> title;
+  final Map<String, String> summary;
+  final Map<String, String> note;
+  final List<QuizQuestion> questions;
+
+  const ExerciseSet({
+    required this.id,
+    required this.level,
+    required this.title,
+    required this.summary,
+    required this.note,
+    required this.questions,
+  });
+
+  factory ExerciseSet.fromJson(Map<String, dynamic> j) => ExerciseSet(
+        id: j['id'] as String,
+        level: j['level'] as String,
+        title: _strMap(j['title']),
+        summary: _strMap(j['summary']),
+        note: _strMap(j['note']),
+        questions: _questions(j['questions']),
+      );
+}
+
+=== FILE: lib/data/content_repository.dart ===
+import 'dart:convert';
+import 'package:flutter/services.dart' show rootBundle;
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'models/lesson.dart';
+import 'models/reading.dart';
+
+// كيقرا: lessons.json ومن بعد lessons_02.json, lessons_03.json ...
+// أي ملف جديد بهاد الأسماء كيتزاد وحدو، بلا ما نبدلو الكود.
+Future<List<Lesson>> loadLessons() async {
+  final all = <Lesson>[];
+  for (var i = 1; i <= 40; i++) {
+    final name = i == 1
+        ? 'lessons.json'
+        : 'lessons_${i.toString().padLeft(2, '0')}.json';
+    String raw;
+    try {
+      raw = await rootBundle.loadString('assets/content/a1/$name');
+    } catch (_) {
+      continue;
+    }
+    final list = json.decode(raw) as List<dynamic>;
+    all.addAll(
+      list.map((e) => Lesson.fromJson(e as Map<String, dynamic>)),
+    );
+  }
+  return all;
+}
+
+Future<List<dynamic>> _loadList(String path) async {
+  final raw = await rootBundle.loadString(path);
+  return json.decode(raw) as List<dynamic>;
+}
+
+final lessonsProvider =
+    FutureProvider<List<Lesson>>((ref) => loadLessons());
+
+final textsProvider = FutureProvider<List<ReadingText>>((ref) async {
+  final list = await _loadList('assets/content/reading/texts.json');
+  return list
+      .map((e) => ReadingText.fromJson(e as Map<String, dynamic>))
+      .toList();
+});
+
+final exercisesProvider = FutureProvider<List<ExerciseSet>>((ref) async {
+  final list = await _loadList('assets/content/exercises/exercises.json');
+  return list
+      .map((e) => ExerciseSet.fromJson(e as Map<String, dynamic>))
+      .toList();
+});
+
+=== FILE: lib/data/progress/quiz_scores.dart ===
+import 'dart:convert';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/settings/settings_provider.dart';
+
+class QuizScoresNotifier extends Notifier<Map<String, int>> {
+  @override
+  Map<String, int> build() {
+    final raw = ref.read(sharedPrefsProvider).getString('quiz_scores');
+    if (raw == null) return {};
+    try {
+      final m = json.decode(raw) as Map<String, dynamic>;
+      return m.map((k, v) => MapEntry(k, v as int));
+    } catch (_) {
+      return {};
+    }
+  }
+
+  Future<void> record(String id, int percent) async {
+    final best = state[id] ?? -1;
+    if (percent <= best) return;
+    state = {...state, id: percent};
+    await ref
+        .read(sharedPrefsProvider)
+        .setString('quiz_scores', json.encode(state));
+  }
+}
+
+final quizScoresProvider =
+    NotifierProvider<QuizScoresNotifier, Map<String, int>>(
+        QuizScoresNotifier.new);
+
+=== FILE: lib/features/audio/slow_toggle.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import 'tts_service.dart';
+
+class SlowToggleButton extends ConsumerWidget {
+  const SlowToggleButton({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final slow = ref.watch(slowProvider);
+    return IconButton(
+      tooltip: s.t(slow ? 'slowOn' : 'slowOff'),
+      isSelected: slow,
+      icon: const Icon(Icons.speed),
+      selectedIcon: const Icon(Icons.slow_motion_video),
+      onPressed: () {
+        ref.read(slowProvider.notifier).toggle();
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(s.t(slow ? 'slowOff' : 'slowOn')),
+            duration: const Duration(seconds: 1),
+          ),
+        );
+      },
+    );
+  }
+}
+
+=== FILE: lib/features/course/lesson_list_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/app_strings_p3.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/content_repository.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/progress_provider.dart';
+import '../grammar/lesson_screen.dart';
+
+class LessonListScreen extends ConsumerWidget {
+  final String kind;
+  final String titleKey;
+
+  const LessonListScreen({
+    super.key,
+    required this.kind,
+    required this.titleKey,
+  });
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final completed = ref.watch(progressProvider).completed;
+    final lessons = ref.watch(lessonsProvider);
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    final arrow = rtl ? Icons.chevron_left : Icons.chevron_right;
+
+    return Scaffold(
+      appBar: AppBar(title: Text(s.t3(titleKey))),
+      body: lessons.when(
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, _) => Center(child: Text('$e')),
+        data: (all) {
+          final list = all.where((l) => l.kind == kind).toList();
+          return ListView.builder(
+            padding: const EdgeInsets.all(16),
+            itemCount: list.length,
+            itemBuilder: (context, i) {
+              final l = list[i];
+              final done = completed.contains(l.id);
+              return Card(
+                child: ListTile(
+                  leading: CircleAvatar(
+                    child:
+                        done ? const Icon(Icons.check) : Text('${i + 1}'),
+                  ),
+                  title: Text(pickLang(l.title, lang)),
+                  subtitle: Text(pickLang(l.summary, lang)),
+                  trailing: Icon(arrow),
+                  onTap: () => Navigator.of(context).push(
+                    MaterialPageRoute(
+                      builder: (_) => LessonScreen(lesson: l),
+                    ),
+                  ),
+                ),
+              );
+            },
+          );
+        },
+      ),
+    );
+  }
+}
+
+=== FILE: lib/features/exercises/quiz_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/app_strings_p3.dart';
+import '../../data/models/reading.dart';
+import '../../data/progress/quiz_scores.dart';
+
+class QuizScreen extends ConsumerStatefulWidget {
+  final String quizId;
+  final String title;
+  final String note;
+  final List<QuizQuestion> questions;
+
+  const QuizScreen({
+    super.key,
+    required this.quizId,
+    required this.title,
+    required this.note,
+    required this.questions,
+  });
+
+  @override
+  ConsumerState<QuizScreen> createState() => _QuizScreenState();
+}
+
+class _QuizScreenState extends ConsumerState<QuizScreen> {
+  int _index = 0;
+  int _score = 0;
+  int? _picked;
+  bool _finished = false;
+
+  QuizQuestion get _q => widget.questions[_index];
+
+  void _pick(int i) {
+    if (_picked != null) return;
+    setState(() {
+      _picked = i;
+      if (i == _q.answer) _score++;
+    });
+  }
+
+  void _next() {
+    if (_index < widget.questions.length - 1) {
+      setState(() {
+        _index++;
+        _picked = null;
+      });
+    } else {
+      final pct = (_score * 100 / widget.questions.length).round();
+      ref.read(quizScoresProvider.notifier).record(widget.quizId, pct);
+      setState(() => _finished = true);
+    }
+  }
+
+  void _restart() {
+    setState(() {
+      _index = 0;
+      _score = 0;
+      _picked = null;
+      _finished = false;
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final s = ref.watch(stringsProvider);
+    final theme = Theme.of(context);
+    final total = widget.questions.length;
+    return Scaffold(
+      appBar: AppBar(title: Text(widget.title)),
+      body: _finished ? _result(s, theme, total) : _question(s, theme, total),
+    );
+  }
+
+  Widget _result(S s, ThemeData theme, int total) {
+    final pct = (_score * 100 / total).round();
+    return Center(
+      child: Padding(
+        padding: const EdgeInsets.all(24),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(Icons.emoji_events,
+                size: 88, color: theme.colorScheme.secondary),
+            const SizedBox(height: 16),
+            Text('${s.t3('yourScore')}: $_score / $total',
+                style: theme.textTheme.headlineSmall),
+            const SizedBox(height: 8),
+            Text('$pct%',
+                style: theme.textTheme.displaySmall
+                    ?.copyWith(color: theme.colorScheme.primary)),
+            const SizedBox(height: 24),
+            FilledButton(
+              onPressed: _restart,
+              child: Text(s.t3('tryAgain')),
+            ),
+            const SizedBox(height: 12),
+            OutlinedButton(
+              onPressed: () => Navigator.of(context).pop(),
+              child: Text(s.t3('back')),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _question(S s, ThemeData theme, int total) {
+    final picked = _picked;
+    final correct = picked == _q.answer;
+    return ListView(
+      padding: const EdgeInsets.all(16),
+      children: [
+        LinearProgressIndicator(
+          value: (_index + (picked != null ? 1 : 0)) / total,
+          minHeight: 8,
+          borderRadius: BorderRadius.circular(8),
+        ),
+        const SizedBox(height: 12),
+        Text('${s.t3('question')} ${_index + 1} / $total',
+            style: theme.textTheme.labelLarge),
+        const SizedBox(height: 4),
+        Text(s.t3('chooseAnswer'), style: theme.textTheme.bodyMedium),
+        const SizedBox(height: 12),
+        Card(
+          child: Padding(
+            padding: const EdgeInsets.all(20),
+            child: Directionality(
+              textDirection: TextDirection.ltr,
+              child: Text(
+                _q.q,
+                style: theme.textTheme.headlineSmall
+                    ?.copyWith(fontWeight: FontWeight.bold),
+              ),
+            ),
+          ),
+        ),
+        const SizedBox(height: 8),
+        for (var i = 0; i < _q.options.length; i++) _option(i, theme),
+        if (picked != null) ...[
+          const SizedBox(height: 8),
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      Icon(
+                        correct ? Icons.check_circle : Icons.cancel,
+                        color: correct
+                            ? const Color(0xFF2E7D32)
+                            : const Color(0xFFC62828),
+                      ),
+                      const SizedBox(width: 8),
+                      Text(
+                        s.t3(correct ? 'correct' : 'wrong'),
+                        style: theme.textTheme.titleMedium
+                            ?.copyWith(fontWeight: FontWeight.bold),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 8),
+                  if (!correct)
+                    Directionality(
+                      textDirection: TextDirection.ltr,
+                      child: Text(
+                        '${s.t3('rightAnswer')}: ${_q.options[_q.answer]}',
+                        style: theme.textTheme.bodyLarge
+                            ?.copyWith(fontWeight: FontWeight.bold),
+                      ),
+                    ),
+                  if (!correct) const SizedBox(height: 8),
+                  Text(widget.note),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 12),
+          FilledButton(
+            onPressed: _next,
+            child: Text(s.t3(_index == total - 1 ? 'finish' : 'next')),
+          ),
+        ],
+      ],
+    );
+  }
+
+  Widget _option(int i, ThemeData theme) {
+    final picked = _picked;
+    Color? bg;
+    IconData? icon;
+    if (picked != null) {
+      if (i == _q.answer) {
+        bg = const Color(0xFF2E7D32).withAlpha(60);
+        icon = Icons.check_circle;
+      } else if (i == picked) {
+        bg = const Color(0xFFC62828).withAlpha(60);
+        icon = Icons.cancel;
+      }
+    }
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 4),
+      child: Card(
+        color: bg,
+        child: ListTile(
+          title: Align(
+            alignment: Alignment.centerLeft,
+            child: Text(
+              _q.options[i],
+              textDirection: TextDirection.ltr,
+              style: theme.textTheme.titleMedium,
+            ),
+          ),
+          trailing: icon != null ? Icon(icon) : null,
+          onTap: picked == null ? () => _pick(i) : null,
+        ),
+      ),
+    );
+  }
+}
+
+=== FILE: lib/features/exercises/exercises_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/app_strings_p3.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/content_repository.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/quiz_scores.dart';
+import 'quiz_screen.dart';
+
+class ExercisesScreen extends ConsumerWidget {
+  const ExercisesScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final sets = ref.watch(exercisesProvider);
+    final scores = ref.watch(quizScoresProvider);
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    final arrow = rtl ? Icons.chevron_left : Icons.chevron_right;
+
+    return Scaffold(
+      appBar: AppBar(title: Text(s.t3('tileExercises'))),
+      body: sets.when(
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, _) => Center(child: Text('$e')),
+        data: (list) => ListView.builder(
+          padding: const EdgeInsets.all(16),
+          itemCount: list.length,
+          itemBuilder: (context, i) {
+            final e = list[i];
+            final best = scores['ex_${e.id}'];
+            return Card(
+              child: ListTile(
+                leading: CircleAvatar(child: Text('${i + 1}')),
+                title: Text(pickLang(e.title, lang)),
+                subtitle: Text(pickLang(e.summary, lang)),
+                trailing: best != null
+                    ? Chip(label: Text('$best%'))
+                    : Icon(arrow),
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => QuizScreen(
+                      quizId: 'ex_${e.id}',
+                      title: pickLang(e.title, lang),
+                      note: pickLang(e.note, lang),
+                      questions: e.questions,
+                    ),
+                  ),
+                ),
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
+
+=== FILE: lib/features/reading/reading_list_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/app_strings_p3.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/content_repository.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/quiz_scores.dart';
+import 'reading_screen.dart';
+
+class ReadingListScreen extends ConsumerWidget {
+  const ReadingListScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final texts = ref.watch(textsProvider);
+    final scores = ref.watch(quizScoresProvider);
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    final arrow = rtl ? Icons.chevron_left : Icons.chevron_right;
+
+    return Scaffold(
+      appBar: AppBar(title: Text(s.t3('tileTexts'))),
+      body: texts.when(
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, _) => Center(child: Text('$e')),
+        data: (list) => ListView.builder(
+          padding: const EdgeInsets.all(16),
+          itemCount: list.length,
+          itemBuilder: (context, i) {
+            final t = list[i];
+            final best = scores['txt_${t.id}'];
+            return Card(
+              child: ListTile(
+                leading: CircleAvatar(child: Text('${i + 1}')),
+                title: Text(pickLang(t.title, lang)),
+                subtitle: Text(
+                  best == null
+                      ? t.level
+                      : '${t.level}  •  ${s.t3('bestScore')}: $best%',
+                ),
+                trailing: Icon(arrow),
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => ReadingScreen(text: t),
+                  ),
+                ),
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
+
+=== FILE: lib/features/reading/reading_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/app_strings_p3.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/models/lesson.dart';
+import '../../data/models/reading.dart';
+import '../audio/slow_toggle.dart';
+import '../audio/speak_button.dart';
+import '../audio/tts_service.dart';
+import '../exercises/quiz_screen.dart';
+
+class ReadingScreen extends ConsumerWidget {
+  final ReadingText text;
+  const ReadingScreen({super.key, required this.text});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final theme = Theme.of(context);
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(pickLang(text.title, lang)),
+        actions: const [SlowToggleButton()],
+      ),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: [
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Directionality(
+                textDirection: TextDirection.ltr,
+                child: Text(
+                  text.de,
+                  style: theme.textTheme.titleMedium?.copyWith(height: 1.7),
+                ),
+              ),
+            ),
+          ),
+          const SizedBox(height: 8),
+          FilledButton.tonalIcon(
+            onPressed: () async {
+              final ok = await ref
+                  .read(ttsProvider)
+                  .speak(text.de, slow: ref.read(slowProvider));
+              if (!ok && context.mounted) {
+                ScaffoldMessenger.of(context).showSnackBar(
+                  SnackBar(content: Text(s.t('noGermanVoice'))),
+                );
+              }
+            },
+            icon: const Icon(Icons.volume_up),
+            label: Text(s.t3('listenText')),
+          ),
+          const SizedBox(height: 12),
+          Card(
+            child: ExpansionTile(
+              title: Text(s.t3('translation')),
+              children: [
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Align(
+                        alignment: Alignment.centerRight,
+                        child: Text(
+                          text.ar,
+                          textDirection: TextDirection.rtl,
+                          style: theme.textTheme.bodyLarge
+                              ?.copyWith(height: 1.7),
+                        ),
+                      ),
+                      const SizedBox(height: 12),
+                      Align(
+                        alignment: Alignment.centerLeft,
+                        child: Text(
+                          text.fr,
+                          textDirection: TextDirection.ltr,
+                          style: theme.textTheme.bodyLarge
+                              ?.copyWith(height: 1.7),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 12),
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    s.t3('vocabulary'),
+                    style: theme.textTheme.titleSmall
+                        ?.copyWith(fontWeight: FontWeight.bold),
+                  ),
+                  const SizedBox(height: 8),
+                  for (final v in text.vocab)
+                    Directionality(
+                      textDirection: TextDirection.ltr,
+                      child: Row(
+                        children: [
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text(
+                                  v.de,
+                                  style: theme.textTheme.titleMedium
+                                      ?.copyWith(
+                                    fontWeight: FontWeight.bold,
+                                    color: theme.colorScheme.primary,
+                                  ),
+                                ),
+                                Text('${v.ar}  •  ${v.fr}'),
+                              ],
+                            ),
+                          ),
+                          SpeakButton(text: v.de),
+                        ],
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 16),
+          FilledButton(
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute(
+                builder: (_) => QuizScreen(
+                  quizId: 'txt_${text.id}',
+                  title: pickLang(text.title, lang),
+                  note: s.t3('noteText'),
+                  questions: text.questions,
+                ),
+              ),
+            ),
+            child: Text(s.t3('testMe')),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+=== FILE: lib/features/home/home_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/app_strings_p3.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/content_repository.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/progress_provider.dart';
+import '../course/lesson_list_screen.dart';
+import '../exercises/exercises_screen.dart';
+import '../grammar/lesson_screen.dart';
+import '../reading/reading_list_screen.dart';
+import '../settings/settings_screen.dart';
+
+class HomeScreen extends ConsumerWidget {
+  const HomeScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final progress = ref.watch(progressProvider);
+    final lessons = ref.watch(lessonsProvider);
+    final textCount = ref.watch(textsProvider).valueOrNull?.length ?? 0;
+    final setCount = ref.watch(exercisesProvider).valueOrNull?.length ?? 0;
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(s.t('appName')),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.settings),
+            tooltip: s.t('settings'),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const SettingsScreen()),
+            ),
+          ),
+        ],
+      ),
+      body: lessons.when(
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, _) => Center(child: Text('$e')),
+        data: (list) => _Dashboard(
+          s: s,
+          lang: lang,
+          progress: progress,
+          lessons: list,
+          textCount: textCount,
+          setCount: setCount,
+        ),
+      ),
+    );
+  }
+}
+
+class _Dashboard extends StatelessWidget {
+  final S s;
+  final String lang;
+  final Progress progress;
+  final List<Lesson> lessons;
+  final int textCount;
+  final int setCount;
+
+  const _Dashboard({
+    required this.s,
+    required this.lang,
+    required this.progress,
+    required this.lessons,
+    required this.textCount,
+    required this.setCount,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final now = DateTime.now();
+    final theme = Theme.of(context);
+    final total = lessons.length;
+    final done =
+        lessons.where((l) => progress.completed.contains(l.id)).length;
+    final ratio = total == 0 ? 0.0 : done / total;
+    final basic = lessons.where((l) => l.kind == 'lesson').toList();
+    final grammar = lessons.where((l) => l.kind == 'grammar').toList();
+    final pending =
+        lessons.where((l) => !progress.completed.contains(l.id)).toList();
+    final next = pending.isEmpty ? null : pending.first;
+
+    int doneIn(List<Lesson> l) =>
+        l.where((x) => progress.completed.contains(x.id)).length;
+
+    final recent = <Lesson>[];
+    for (final id in progress.recent) {
+      for (final l in lessons) {
+        if (l.id == id) recent.add(l);
+      }
+    }
+
+    final goalReached = progress.todayDone(now) >= 1;
+    final streak = progress.currentStreak(now);
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    final arrow = rtl ? Icons.chevron_left : Icons.chevron_right;
+
+    void go(Widget w) {
+      Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
+    }
+
+    return ListView(
+      padding: const EdgeInsets.all(12),
+      children: [
+        Row(
+          children: [
+            Expanded(
+              child: _Tile(
+                icon: Icons.school,
+                color: const Color(0xFFB71C1C),
+                title: s.t3('tileLessons'),
+                subtitle: '${doneIn(basic)} / ${basic.length}',
+                onTap: () => go(const LessonListScreen(
+                    kind: 'lesson', titleKey: 'tileLessons')),
+              ),
+            ),
+            Expanded(
+              child: _Tile(
+                icon: Icons.spellcheck,
+                color: const Color(0xFF1565C0),
+                title: s.t3('tileGrammar'),
+                subtitle: '${doneIn(grammar)} / ${grammar.length}',
+                onTap: () => go(const LessonListScreen(
+                    kind: 'grammar', titleKey: 'tileGrammar')),
+              ),
+            ),
+          ],
+        ),
+        Row(
+          children: [
+            Expanded(
+              child: _Tile(
+                icon: Icons.auto_stories,
+                color: const Color(0xFF2E7D32),
+                title: s.t3('tileTexts'),
+                subtitle: '$textCount ${s.t3('unitTexts')}',
+                onTap: () => go(const ReadingListScreen()),
+              ),
+            ),
+            Expanded(
+              child: _Tile(
+                icon: Icons.quiz,
+                color: const Color(0xFFEF6C00),
+                title: s.t3('tileExercises'),
+                subtitle: '$setCount ${s.t3('unitSets')}',
+                onTap: () => go(const ExercisesScreen()),
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 8),
+        Card(
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text('${s.t('currentLevel')}: A1',
+                    style: theme.textTheme.titleLarge),
+                const SizedBox(height: 12),
+                LinearProgressIndicator(
+                  value: ratio,
+                  minHeight: 10,
+                  borderRadius: BorderRadius.circular(8),
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  '${s.t('completedLessons')}: $done / $total  •  ${(ratio * 100).round()}%',
+                ),
+              ],
+            ),
+          ),
+        ),
+        IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Expanded(
+                child: Card(
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(Icons.local_fire_department,
+                            size: 32, color: theme.colorScheme.secondary),
+                        Text('$streak',
+                            style: theme.textTheme.headlineMedium),
+                        Text(s.t('streak'), textAlign: TextAlign.center),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+              Expanded(
+                child: Card(
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(
+                          goalReached ? Icons.check_circle : Icons.flag,
+                          size: 32,
+                          color: theme.colorScheme.primary,
+                        ),
+                        const SizedBox(height: 8),
+                        Text(
+                          s.t(goalReached ? 'goalDone' : 'dailyGoal'),
+                          textAlign: TextAlign.center,
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 8),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 4),
+          child: Text(s.t('nextLesson'), style: theme.textTheme.titleMedium),
+        ),
+        const SizedBox(height: 4),
+        if (next != null)
+          Card(
+            child: ListTile(
+              title: Text(pickLang(next.title, lang)),
+              subtitle: Text(pickLang(next.summary, lang)),
+              trailing: Icon(arrow),
+              onTap: () => go(LessonScreen(lesson: next)),
+            ),
+          )
+        else
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Text(s.t('allDone')),
+            ),
+          ),
+        const SizedBox(height: 8),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 4),
+          child: Text(s.t('recent'), style: theme.textTheme.titleMedium),
+        ),
+        const SizedBox(height: 4),
+        if (recent.isEmpty)
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 4),
+            child: Text(s.t('noRecent')),
+          )
+        else
+          for (final l in recent)
+            Card(
+              child: ListTile(
+                leading: const Icon(Icons.check_circle),
+                title: Text(pickLang(l.title, lang)),
+                trailing: Icon(arrow),
+                onTap: () => go(LessonScreen(lesson: l)),
+              ),
+            ),
+      ],
+    );
+  }
+}
+
+class _Tile extends StatelessWidget {
+  final IconData icon;
+  final Color color;
+  final String title;
+  final String subtitle;
+  final VoidCallback onTap;
+
+  const _Tile({
+    required this.icon,
+    required this.color,
+    required this.title,
+    required this.subtitle,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Card(
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: onTap,
+        child: SizedBox(
+          height: 140,
+          child: Padding(
+            padding: const EdgeInsets.all(12),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                CircleAvatar(
+                  radius: 26,
+                  backgroundColor: color.withAlpha(40),
+                  child: Icon(icon, color: color, size: 30),
+                ),
+                const SizedBox(height: 10),
+                Text(
+                  title,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.titleMedium
+                      ?.copyWith(fontWeight: FontWeight.bold),
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  subtitle,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.bodySmall,
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+=== FILE: assets/content/reading/texts.json ===
+[
+  {
+    "id": "t01",
+    "level": "A1",
+    "title": {
+      "darija": "أنا علي",
+      "arabic": "أنا علي",
+      "french": "Je suis Ali",
+      "german": "Ich bin Ali"
+    },
+    "de": "Hallo! Ich heiße Ali. Ich komme aus Marokko. Ich wohne in Casablanca. Ich bin zwanzig Jahre alt. Ich bin Student und ich lerne Deutsch. Ich habe einen Bruder und eine Schwester.",
+    "ar": "مرحباً! اسمي علي. أنا من المغرب. أسكن في الدار البيضاء. عمري عشرون سنة. أنا طالب وأتعلم الألمانية. عندي أخ وأخت.",
+    "fr": "Bonjour ! Je m’appelle Ali. Je viens du Maroc. J’habite à Casablanca. J’ai vingt ans. Je suis étudiant et j’apprends l’allemand. J’ai un frère et une sœur.",
+    "vocab": [
+      { "de": "der Student", "ar": "طالب", "fr": "étudiant" },
+      { "de": "lernen", "ar": "يتعلم", "fr": "apprendre" },
+      { "de": "der Bruder", "ar": "أخ", "fr": "frère" },
+      { "de": "die Schwester", "ar": "أخت", "fr": "sœur" }
+    ],
+    "questions": [
+      { "q": "Woher kommt Ali?", "o": ["aus Deutschland", "aus Marokko", "aus Frankreich"], "a": 1 },
+      { "q": "Wie alt ist Ali?", "o": ["zehn", "zwanzig", "zwölf"], "a": 1 },
+      { "q": "Was lernt Ali?", "o": ["Französisch", "Englisch", "Deutsch"], "a": 2 }
+    ]
+  },
+  {
+    "id": "t02",
+    "level": "A1",
+    "title": {
+      "darija": "نهار فحياة ليلى",
+      "arabic": "يوم في حياة ليلى",
+      "french": "Une journée dans la vie de Laila",
+      "german": "Ein Tag im Leben von Laila"
+    },
+    "de": "Laila steht um sechs Uhr auf. Sie trinkt Tee und isst Brot. Um sieben Uhr geht sie zur Arbeit. Sie arbeitet in einem Büro. Am Abend kauft sie ein und kocht. Dann sieht sie fern.",
+    "ar": "تستيقظ ليلى في الساعة السادسة. تشرب الشاي وتأكل الخبز. في الساعة السابعة تذهب إلى العمل. تعمل في مكتب. في المساء تتسوق وتطبخ. ثم تشاهد التلفاز.",
+    "fr": "Laila se lève à six heures. Elle boit du thé et mange du pain. À sept heures, elle va au travail. Elle travaille dans un bureau. Le soir, elle fait les courses et cuisine. Ensuite, elle regarde la télé.",
+    "vocab": [
+      { "de": "aufstehen", "ar": "ينهض", "fr": "se lever" },
+      { "de": "das Brot", "ar": "خبز", "fr": "pain" },
+      { "de": "das Büro", "ar": "مكتب", "fr": "bureau" },
+      { "de": "kochen", "ar": "يطبخ", "fr": "cuisiner" }
+    ],
+    "questions": [
+      { "q": "Wann steht Laila auf?", "o": ["um sechs Uhr", "um sieben Uhr", "um acht Uhr"], "a": 0 },
+      { "q": "Was trinkt Laila?", "o": ["Kaffee", "Tee", "Wasser"], "a": 1 },
+      { "q": "Wo arbeitet Laila?", "o": ["in einer Schule", "in einem Büro", "in einem Haus"], "a": 1 }
+    ]
+  },
+  {
+    "id": "t03",
+    "level": "A1",
+    "title": {
+      "darija": "فالمقهى",
+      "arabic": "في المقهى",
+      "french": "Au café",
+      "german": "Im Café"
+    },
+    "de": "Ahmed und Sara sind im Café. Ahmed möchte einen Kaffee. Sara möchte einen Tee und ein Stück Kuchen. Der Kellner bringt die Getränke. Der Kaffee ist heiß. Sara sagt: Danke!",
+    "ar": "أحمد وسارة في المقهى. يريد أحمد قهوة. وتريد سارة شاياً وقطعة كعك. يحضر النادل المشروبات. القهوة ساخنة. وتقول سارة: شكراً!",
+    "fr": "Ahmed et Sara sont au café. Ahmed voudrait un café. Sara voudrait un thé et un morceau de gâteau. Le serveur apporte les boissons. Le café est chaud. Sara dit : merci !",
+    "vocab": [
+      { "de": "der Kellner", "ar": "نادل", "fr": "serveur" },
+      { "de": "der Kuchen", "ar": "كعك", "fr": "gâteau" },
+      { "de": "heiß", "ar": "ساخن", "fr": "chaud" },
+      { "de": "das Getränk", "ar": "مشروب", "fr": "boisson" }
+    ],
+    "questions": [
+      { "q": "Wer möchte einen Tee?", "o": ["Ahmed", "Sara", "Der Kellner"], "a": 1 },
+      { "q": "Was möchte Ahmed?", "o": ["einen Kaffee", "einen Tee", "einen Kuchen"], "a": 0 },
+      { "q": "Wie ist der Kaffee?", "o": ["kalt", "heiß", "neu"], "a": 1 }
+    ]
+  },
+  {
+    "id": "t04",
+    "level": "A1",
+    "title": {
+      "darija": "عائلتي",
+      "arabic": "عائلتي",
+      "french": "Ma famille",
+      "german": "Meine Familie"
+    },
+    "de": "Das ist meine Familie. Mein Vater heißt Omar. Er ist Lehrer. Meine Mutter heißt Fatima. Sie arbeitet im Krankenhaus. Ich habe zwei Brüder. Wir wohnen in einem Haus in Rabat. Am Wochenende essen wir zusammen.",
+    "ar": "هذه عائلتي. اسم أبي عمر. هو معلم. واسم أمي فاطمة. تعمل في المستشفى. عندي أخوان. نسكن في بيت في الرباط. في عطلة نهاية الأسبوع نأكل معاً.",
+    "fr": "Voici ma famille. Mon père s’appelle Omar. Il est enseignant. Ma mère s’appelle Fatima. Elle travaille à l’hôpital. J’ai deux frères. Nous habitons dans une maison à Rabat. Le week-end, nous mangeons ensemble.",
+    "vocab": [
+      { "de": "die Familie", "ar": "عائلة", "fr": "famille" },
+      { "de": "der Lehrer", "ar": "معلم", "fr": "enseignant" },
+      { "de": "das Krankenhaus", "ar": "مستشفى", "fr": "hôpital" },
+      { "de": "das Wochenende", "ar": "عطلة نهاية الأسبوع", "fr": "week-end" }
+    ],
+    "questions": [
+      { "q": "Wer ist Lehrer?", "o": ["Der Vater", "Die Mutter", "Der Bruder"], "a": 0 },
+      { "q": "Wo arbeitet die Mutter?", "o": ["im Büro", "im Krankenhaus", "in der Schule"], "a": 1 },
+      { "q": "Wo wohnt die Familie?", "o": ["in Casablanca", "in Rabat", "in Berlin"], "a": 1 }
+    ]
+  }
+]
+
+=== FILE: assets/content/exercises/exercises.json ===
+[
+  {
+    "id": "sein",
+    "level": "A1",
+    "title": {
+      "darija": "الفعل sein",
+      "arabic": "الفعل sein",
+      "french": "Le verbe sein",
+      "german": "Das Verb sein"
+    },
+    "summary": {
+      "darija": "6 أسئلة: ich bin, du bist...",
+      "arabic": "6 أسئلة: ich bin, du bist...",
+      "french": "6 questions : ich bin, du bist...",
+      "german": "6 Fragen: ich bin, du bist ..."
+    },
+    "note": {
+      "darija": "تذكير: ich bin، du bist، er/sie/es ist، wir sind، ihr seid، sie/Sie sind.",
+      "arabic": "تذكير: ich bin، du bist، er/sie/es ist، wir sind، ihr seid، sie/Sie sind.",
+      "french": "Rappel : ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+      "german": "Merke: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind."
+    },
+    "questions": [
+      { "q": "Ich ___ Student.", "o": ["bin", "bist", "ist"], "a": 0 },
+      { "q": "Du ___ müde.", "o": ["bin", "bist", "seid"], "a": 1 },
+      { "q": "Er ___ Arzt.", "o": ["ist", "bist", "sind"], "a": 0 },
+      { "q": "Wir ___ Freunde.", "o": ["seid", "sind", "ist"], "a": 1 },
+      { "q": "Ihr ___ nett.", "o": ["sind", "seid", "bist"], "a": 1 },
+      { "q": "___ du aus Marokko?", "o": ["Bist", "Bin", "Ist"], "a": 0 }
+    ]
+  },
+  {
+    "id": "haben",
+    "level": "A1",
+    "title": {
+      "darija": "الفعل haben",
+      "arabic": "الفعل haben",
+      "french": "Le verbe haben",
+      "german": "Das Verb haben"
+    },
+    "summary": {
+      "darija": "6 أسئلة: ich habe, du hast...",
+      "arabic": "6 أسئلة: ich habe, du hast...",
+      "french": "6 questions : ich habe, du hast...",
+      "german": "6 Fragen: ich habe, du hast ..."
+    },
+    "note": {
+      "darija": "تذكير: ich habe، du hast، er/sie/es hat، wir haben، ihr habt، sie/Sie haben.",
+      "arabic": "تذكير: ich habe، du hast، er/sie/es hat، wir haben، ihr habt، sie/Sie haben.",
+      "french": "Rappel : ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+      "german": "Merke: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+    },
+    "questions": [
+      { "q": "Ich ___ Hunger.", "o": ["habe", "hast", "hat"], "a": 0 },
+      { "q": "Du ___ Zeit.", "o": ["habe", "hast", "hat"], "a": 1 },
+      { "q": "Er ___ ein Auto.", "o": ["haben", "habt", "hat"], "a": 2 },
+      { "q": "Wir ___ zwei Kinder.", "o": ["haben", "habt", "hat"], "a": 0 },
+      { "q": "Ihr ___ Glück.", "o": ["haben", "habt", "hast"], "a": 1 },
+      { "q": "___ ihr ein Auto?", "o": ["Habt", "Haben", "Hat"], "a": 0 }
+    ]
+  },
+  {
+    "id": "artikel",
+    "level": "A1",
+    "title": {
+      "darija": "الأدوات der, die, das",
+      "arabic": "الأدوات der, die, das",
+      "french": "Les articles",
+      "german": "Artikel"
+    },
+    "summary": {
+      "darija": "6 أسئلة على der/die/das وein/eine",
+      "arabic": "6 أسئلة على der/die/das وein/eine",
+      "french": "6 questions sur der/die/das et ein/eine",
+      "german": "6 Fragen zu der/die/das und ein/eine"
+    },
+    "note": {
+      "darija": "تذكير: der = مذكر، die = مؤنث وجمع، das = محايد. ein للمذكر والمحايد، eine للمؤنث.",
+      "arabic": "تذكير: der = مذكر، die = مؤنث وجمع، das = محايد. ein للمذكر والمحايد، eine للمؤنث.",
+      "french": "Rappel : der = masculin, die = féminin et pluriel, das = neutre. ein = masculin/neutre, eine = féminin.",
+      "german": "Merke: der = maskulin, die = feminin und Plural, das = neutral. ein = maskulin/neutral, eine = feminin."
+    },
+    "questions": [
+      { "q": "___ Mann ist groß.", "o": ["Der", "Die", "Das"], "a": 0 },
+      { "q": "___ Frau ist nett.", "o": ["Der", "Die", "Das"], "a": 1 },
+      { "q": "___ Kind spielt.", "o": ["Der", "Die", "Das"], "a": 2 },
+      { "q": "Das ist ___ Buch.", "o": ["ein", "eine", "einen"], "a": 0 },
+      { "q": "Das ist ___ Lampe.", "o": ["ein", "eine", "einen"], "a": 1 },
+      { "q": "___ Kinder spielen.", "o": ["Der", "Die", "Das"], "a": 1 }
+    ]
+  },
+  {
+    "id": "praesens",
+    "level": "A1",
+    "title": {
+      "darija": "الأفعال العادية",
+      "arabic": "الأفعال المنتظمة",
+      "french": "Verbes réguliers",
+      "german": "Regelmäßige Verben"
+    },
+    "summary": {
+      "darija": "6 أسئلة على نهايات الأفعال",
+      "arabic": "6 أسئلة على نهايات الأفعال",
+      "french": "6 questions sur les terminaisons",
+      "german": "6 Fragen zu den Endungen"
+    },
+    "note": {
+      "darija": "تذكير: الجذر + e / st / t / en / t / en. وفالجملة العادية الفعل فالمكان التاني.",
+      "arabic": "تذكير: الجذر + e / st / t / en / t / en. وفي الجملة الخبرية يأتي الفعل في الموضع الثاني.",
+      "french": "Rappel : radical + e / st / t / en / t / en. Dans une phrase déclarative, le verbe est en 2e position.",
+      "german": "Merke: Stamm + e / st / t / en / t / en. Im Aussagesatz steht das Verb an Position 2."
+    },
+    "questions": [
+      { "q": "Ich ___ Deutsch. (lernen)", "o": ["lerne", "lernst", "lernt"], "a": 0 },
+      { "q": "Du ___ in Casablanca. (wohnen)", "o": ["wohne", "wohnst", "wohnt"], "a": 1 },
+      { "q": "Er ___ viel. (arbeiten)", "o": ["arbeite", "arbeitet", "arbeitest"], "a": 1 },
+      { "q": "Wir ___ Tee. (trinken)", "o": ["trinke", "trinkt", "trinken"], "a": 2 },
+      { "q": "Ihr ___ Fußball. (spielen)", "o": ["spielen", "spielt", "spielst"], "a": 1 },
+      { "q": "Heute ___ ich Deutsch. (lernen)", "o": ["lerne", "lernst", "lernen"], "a": 0 }
+    ]
+  },
+  {
+    "id": "akkusativ",
+    "level": "A1",
+    "title": {
+      "darija": "المفعول به Akkusativ",
+      "arabic": "حالة Akkusativ",
+      "french": "L’accusatif",
+      "german": "Der Akkusativ"
+    },
+    "summary": {
+      "darija": "6 أسئلة: der ← den، ein ← einen",
+      "arabic": "6 أسئلة: der ← den، ein ← einen",
+      "french": "6 questions : der → den, ein → einen",
+      "german": "6 Fragen: der → den, ein → einen"
+    },
+    "note": {
+      "darija": "تذكير: فقط المذكر كيتبدل: der ← den، ein ← einen. والضمائر: mich، dich، ihn، sie، es، uns، euch.",
+      "arabic": "تذكير: المذكر وحده يتغير: der ← den، ein ← einen. والضمائر: mich، dich، ihn، sie، es، uns، euch.",
+      "french": "Rappel : seul le masculin change : der → den, ein → einen. Pronoms : mich, dich, ihn, sie, es, uns, euch.",
+      "german": "Merke: nur maskulin ändert sich: der → den, ein → einen. Pronomen: mich, dich, ihn, sie, es, uns, euch."
+    },
+    "questions": [
+      { "q": "Ich sehe ___ Mann.", "o": ["der", "den", "dem"], "a": 1 },
+      { "q": "Ich kaufe ___ Tisch.", "o": ["ein", "einen", "eine"], "a": 1 },
+      { "q": "Ich sehe ___ Frau.", "o": ["die", "den", "der"], "a": 0 },
+      { "q": "Er hat ___ Bruder.", "o": ["ein", "einen", "eine"], "a": 1 },
+      { "q": "Siehst du ___?", "o": ["ich", "mich", "mir"], "a": 1 },
+      { "q": "Ich kenne ___.", "o": ["er", "ihn", "ihm"], "a": 1 }
+    ]
+  },
+  {
+    "id": "negation",
+    "level": "A1",
+    "title": {
+      "darija": "النفي nicht وkein",
+      "arabic": "النفي nicht وkein",
+      "french": "La négation",
+      "german": "Verneinung"
+    },
+    "summary": {
+      "darija": "6 أسئلة: kein ولا nicht؟",
+      "arabic": "6 أسئلة: kein أم nicht؟",
+      "french": "6 questions : kein ou nicht ?",
+      "german": "6 Fragen: kein oder nicht?"
+    },
+    "note": {
+      "darija": "تذكير: kein/keine مع الأسماء (ein ولا بلا أداة)، وnicht مع الفعل والصفة والأداة المعرّفة. المذكر بعد haben: keinen.",
+      "arabic": "تذكير: kein/keine مع الأسماء (ein أو بلا أداة)، وnicht مع الفعل والصفة والأداة المعرّفة. والمذكر بعد haben: keinen.",
+      "french": "Rappel : kein/keine avec un nom (ein ou sans article), nicht avec un verbe, un adjectif ou l’article défini. Masculin après haben : keinen.",
+      "german": "Merke: kein/keine bei Nomen (ein oder ohne Artikel), nicht bei Verb, Adjektiv oder bestimmtem Artikel. Maskulin nach haben: keinen."
+    },
+    "questions": [
+      { "q": "Ich habe ___ Auto.", "o": ["kein", "keine", "nicht"], "a": 0 },
+      { "q": "Ich habe ___ Zeit.", "o": ["kein", "keine", "nicht"], "a": 1 },
+      { "q": "Ich bin ___ müde.", "o": ["kein", "keine", "nicht"], "a": 2 },
+      { "q": "Er arbeitet ___.", "o": ["kein", "keine", "nicht"], "a": 2 },
+      { "q": "Ich habe ___ Bruder.", "o": ["keinen", "kein", "keine"], "a": 0 },
+      { "q": "Das ist ___ Problem.", "o": ["nicht", "kein", "keine"], "a": 1 }
+    ]
+  },
+  {
+    "id": "modal",
+    "level": "A1",
+    "title": {
+      "darija": "الأفعال المساعدة",
+      "arabic": "الأفعال المساعدة",
+      "french": "Les verbes modaux",
+      "german": "Modalverben"
+    },
+    "summary": {
+      "darija": "6 أسئلة: können, müssen, wollen, möchten",
+      "arabic": "6 أسئلة: können, müssen, wollen, möchten",
+      "french": "6 questions : können, müssen, wollen, möchten",
+      "german": "6 Fragen: können, müssen, wollen, möchten"
+    },
+    "note": {
+      "darija": "تذكير: ich kann / muss / will / möchte. الفعل المساعد فالمكان التاني، والفعل الآخر فالأخر بصيغة Infinitiv.",
+      "arabic": "تذكير: ich kann / muss / will / möchte. الفعل المساعد في الموضع الثاني، والفعل الآخر في النهاية بصيغة Infinitiv.",
+      "french": "Rappel : ich kann / muss / will / möchte. Le modal est en 2e position, l’autre verbe à l’infinitif en fin de phrase.",
+      "german": "Merke: ich kann / muss / will / möchte. Das Modalverb steht an Position 2, das andere Verb am Ende im Infinitiv."
+    },
+    "questions": [
+      { "q": "Ich ___ Deutsch sprechen.", "o": ["kann", "kannst", "können"], "a": 0 },
+      { "q": "Du ___ lernen.", "o": ["muss", "musst", "müssen"], "a": 1 },
+      { "q": "Er ___ arbeiten.", "o": ["will", "willst", "wollen"], "a": 0 },
+      { "q": "Wir ___ heute kommen.", "o": ["kann", "könnt", "können"], "a": 2 },
+      { "q": "Ich ___ einen Tee.", "o": ["möchte", "möchtest", "möchten"], "a": 0 },
+      { "q": "Ich muss früh ___.", "o": ["aufstehen", "aufstehe", "stehe auf"], "a": 0 }
+    ]
+  }
+]
+
+=== FILE: test/phase5_test.dart ===
+import 'dart:convert';
+import 'dart:io';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:deutsch_lernen/core/l10n/app_strings_p3.dart';
+import 'package:deutsch_lernen/core/settings/settings_provider.dart';
+import 'package:deutsch_lernen/data/models/lesson.dart';
+import 'package:deutsch_lernen/data/models/reading.dart';
+
+const _langs = ['darija', 'arabic', 'french', 'german'];
+
+bool _ok(Map<String, String> m, String k) => m[k]?.trim().isNotEmpty ?? false;
+
+List<dynamic> _read(String path) =>
+    json.decode(File(path).readAsStringSync()) as List<dynamic>;
+
+void _checkQuestions(List<QuizQuestion> qs, String where) {
+  expect(qs.isNotEmpty, true, reason: '$where: no questions');
+  for (final q in qs) {
+    expect(q.q.trim().isNotEmpty, true, reason: '$where: empty question');
+    expect(q.options.length >= 2, true, reason: '$where: ${q.q}');
+    expect(q.answer >= 0 && q.answer < q.options.length, true,
+        reason: '$where: bad answer index in ${q.q}');
+  }
+}
+
+void main() {
+  test('نصوص المرحلة 5 موجودة بالـ 4 لغات', () {
+    appStringsPhase3.forEach((key, tr) {
+      for (final lang in AppLang.values) {
+        expect(tr[lang]?.trim().isNotEmpty ?? false, true,
+            reason: 'ناقصة: $key / ${lang.name}');
+      }
+    });
+  });
+
+  test('كاين دروس وقواعد', () {
+    final dir = Directory('assets/content/a1');
+    final lessons = <Lesson>[];
+    for (final f in dir
+        .listSync()
+        .whereType<File>()
+        .where((f) => f.path.endsWith('.json'))) {
+      for (final e in json.decode(f.readAsStringSync()) as List<dynamic>) {
+        lessons.add(Lesson.fromJson(e as Map<String, dynamic>));
+      }
+    }
+    expect(lessons.where((l) => l.kind == 'lesson').isNotEmpty, true);
+    expect(lessons.where((l) => l.kind == 'grammar').isNotEmpty, true);
+  });
+
+  test('النصوص صحيحة', () {
+    final texts = _read('assets/content/reading/texts.json')
+        .map((e) => ReadingText.fromJson(e as Map<String, dynamic>))
+        .toList();
+    expect(texts.length >= 4, true);
+    final ids = <String>{};
+    for (final t in texts) {
+      expect(ids.add(t.id), true, reason: 'id مكرر ${t.id}');
+      for (final lang in _langs) {
+        expect(_ok(t.title, lang), true, reason: '${t.id} title $lang');
+      }
+      expect(t.de.trim().isNotEmpty, true);
+      expect(t.ar.trim().isNotEmpty, true);
+      expect(t.fr.trim().isNotEmpty, true);
+      expect(t.vocab.isNotEmpty, true, reason: '${t.id} vocab');
+      _checkQuestions(t.questions, t.id);
+    }
+  });
+
+  test('التمارين صحيحة', () {
+    final sets = _read('assets/content/exercises/exercises.json')
+        .map((e) => ExerciseSet.fromJson(e as Map<String, dynamic>))
+        .toList();
+    expect(sets.length >= 7, true);
+    final ids = <String>{};
+    for (final e in sets) {
+      expect(ids.add(e.id), true, reason: 'id مكرر ${e.id}');
+      for (final lang in _langs) {
+        expect(_ok(e.title, lang), true, reason: '${e.id} title $lang');
+        expect(_ok(e.summary, lang), true, reason: '${e.id} summary $lang');
+        expect(_ok(e.note, lang), true, reason: '${e.id} note $lang');
+      }
+      _checkQuestions(e.questions, e.id);
+    }
+  });
+}
