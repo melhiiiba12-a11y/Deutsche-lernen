@@ -10,6 +10,8 @@ workflows:
         script: python3 unpack.py
       - name: Generate platform folders
         script: flutter create --org com.smo --project-name deutsch_lernen .
+      - name: Patch Android manifest for text-to-speech
+        script: python3 patch_manifest.py
       - name: Get packages
         script: flutter pub get
       - name: Analyze

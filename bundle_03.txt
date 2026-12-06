@@ -1,0 +1,870 @@
+=== FILE: pubspec.yaml ===
+name: deutsch_lernen
+description: German learning app A1-B1
+publish_to: 'none'
+version: 0.3.0+3
+
+environment:
+  sdk: ^3.3.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  shared_preferences: ^2.2.3
+  flutter_tts: ^4.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content/a1/
+
+=== FILE: lib/core/l10n/app_strings_p2.dart ===
+import '../settings/settings_provider.dart';
+
+const Map<String, Map<AppLang, String>> appStringsPhase2 = {
+  'currentLevel': {
+    AppLang.darija: 'المستوى الحالي',
+    AppLang.arabic: 'المستوى الحالي',
+    AppLang.french: 'Niveau actuel',
+    AppLang.german: 'Aktuelles Niveau',
+  },
+  'streak': {
+    AppLang.darija: 'أيام متتالية',
+    AppLang.arabic: 'أيام متتالية',
+    AppLang.french: 'Jours d’affilée',
+    AppLang.german: 'Tage in Folge',
+  },
+  'dailyGoal': {
+    AppLang.darija: 'هدف اليوم: درس واحد',
+    AppLang.arabic: 'هدف اليوم: درس واحد',
+    AppLang.french: 'Objectif du jour : 1 leçon',
+    AppLang.german: 'Tagesziel: 1 Lektion',
+  },
+  'goalDone': {
+    AppLang.darija: 'الهدف د اليوم تحقق ✅',
+    AppLang.arabic: 'تحقق هدف اليوم ✅',
+    AppLang.french: 'Objectif du jour atteint ✅',
+    AppLang.german: 'Tagesziel erreicht ✅',
+  },
+  'completedLessons': {
+    AppLang.darija: 'الدروس المكتملة',
+    AppLang.arabic: 'الدروس المكتملة',
+    AppLang.french: 'Leçons terminées',
+    AppLang.german: 'Abgeschlossene Lektionen',
+  },
+  'nextLesson': {
+    AppLang.darija: 'الدرس الجاي',
+    AppLang.arabic: 'الدرس التالي',
+    AppLang.french: 'Prochaine leçon',
+    AppLang.german: 'Nächste Lektion',
+  },
+  'recent': {
+    AppLang.darija: 'آخر الدروس',
+    AppLang.arabic: 'آخر الدروس',
+    AppLang.french: 'Leçons récentes',
+    AppLang.german: 'Zuletzt gelernt',
+  },
+  'noRecent': {
+    AppLang.darija: 'باقي ما كملتي حتى درس.',
+    AppLang.arabic: 'لم تُكمل أي درس بعد.',
+    AppLang.french: 'Aucune leçon terminée pour l’instant.',
+    AppLang.german: 'Noch keine Lektion abgeschlossen.',
+  },
+  'allDone': {
+    AppLang.darija: 'كملتي جميع الدروس الحالية 🎉 غادي نزيدو أخرين.',
+    AppLang.arabic: 'أكملت جميع الدروس الحالية 🎉 سنضيف المزيد.',
+    AppLang.french: 'Vous avez terminé toutes les leçons actuelles 🎉 D’autres arrivent.',
+    AppLang.german: 'Alle aktuellen Lektionen abgeschlossen 🎉 Weitere folgen.',
+  },
+  'pathA1': {
+    AppLang.darija: 'مسار A1',
+    AppLang.arabic: 'مسار A1',
+    AppLang.french: 'Parcours A1',
+    AppLang.german: 'Pfad A1',
+  },
+  'markDone': {
+    AppLang.darija: 'كملت هاد الدرس',
+    AppLang.arabic: 'أنهيت هذا الدرس',
+    AppLang.french: 'J’ai terminé cette leçon',
+    AppLang.german: 'Lektion abschließen',
+  },
+  'lessonDone': {
+    AppLang.darija: 'الدرس مكتمل ✅',
+    AppLang.arabic: 'الدرس مكتمل ✅',
+    AppLang.french: 'Leçon terminée ✅',
+    AppLang.german: 'Lektion abgeschlossen ✅',
+  },
+  'examples': {
+    AppLang.darija: 'أمثلة',
+    AppLang.arabic: 'أمثلة',
+    AppLang.french: 'Exemples',
+    AppLang.german: 'Beispiele',
+  },
+  'listen': {
+    AppLang.darija: 'سمع',
+    AppLang.arabic: 'استمع',
+    AppLang.french: 'Écouter',
+    AppLang.german: 'Anhören',
+  },
+  'slowOn': {
+    AppLang.darija: 'السرعة البطيئة مفعّلة 🐢',
+    AppLang.arabic: 'السرعة البطيئة مفعّلة 🐢',
+    AppLang.french: 'Vitesse lente activée 🐢',
+    AppLang.german: 'Langsames Tempo aktiv 🐢',
+  },
+  'slowOff': {
+    AppLang.darija: 'السرعة العادية',
+    AppLang.arabic: 'السرعة العادية',
+    AppLang.french: 'Vitesse normale',
+    AppLang.german: 'Normales Tempo',
+  },
+  'noGermanVoice': {
+    AppLang.darija: 'ما لقيتش صوت ألماني فالتيليفون. حمّل صوت Deutsch فإعدادات Text-to-speech (Google) وعاود جرب.',
+    AppLang.arabic: 'لم أجد صوتاً ألمانياً على الهاتف. نزّل صوت Deutsch من إعدادات Text-to-speech (Google) وحاول مجدداً.',
+    AppLang.french: 'Aucune voix allemande trouvée. Installez la voix Deutsch dans les réglages Text-to-speech (Google) puis réessayez.',
+    AppLang.german: 'Keine deutsche Stimme gefunden. Installiere „Deutsch“ in den Text-to-Speech-Einstellungen (Google) und versuche es erneut.',
+  },
+};
+
+=== FILE: lib/features/audio/tts_service.dart ===
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_tts/flutter_tts.dart';
+import '../../core/settings/settings_provider.dart';
+
+class TtsService {
+  final FlutterTts _tts = FlutterTts();
+  bool _ready = false;
+  bool _available = false;
+
+  Future<void> _init() async {
+    if (_ready) return;
+    try {
+      final res = await _tts.isLanguageAvailable('de-DE');
+      _available = res == true || res == 1;
+      if (_available) {
+        await _tts.setLanguage('de-DE');
+      }
+    } catch (_) {
+      _available = false;
+    }
+    _ready = true;
+  }
+
+  Future<bool> speak(String text, {required bool slow}) async {
+    try {
+      await _init();
+      if (!_available) return false;
+      await _tts.setSpeechRate(slow ? 0.3 : 0.5);
+      await _tts.stop();
+      await _tts.speak(text);
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  Future<void> stop() async {
+    try {
+      await _tts.stop();
+    } catch (_) {}
+  }
+}
+
+final ttsProvider = Provider<TtsService>((ref) => TtsService());
+
+class SlowNotifier extends Notifier<bool> {
+  @override
+  bool build() => ref.read(sharedPrefsProvider).getBool('tts_slow') ?? false;
+
+  Future<void> toggle() async {
+    state = !state;
+    await ref.read(sharedPrefsProvider).setBool('tts_slow', state);
+  }
+}
+
+final slowProvider = NotifierProvider<SlowNotifier, bool>(SlowNotifier.new);
+
+=== FILE: lib/features/audio/speak_button.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import 'tts_service.dart';
+
+class SpeakButton extends ConsumerWidget {
+  final String text;
+  const SpeakButton({super.key, required this.text});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    return IconButton(
+      icon: const Icon(Icons.volume_up),
+      tooltip: s.t('listen'),
+      color: Theme.of(context).colorScheme.primary,
+      onPressed: () async {
+        final ok = await ref
+            .read(ttsProvider)
+            .speak(text, slow: ref.read(slowProvider));
+        if (!ok && context.mounted) {
+          ScaffoldMessenger.of(context).showSnackBar(
+            SnackBar(content: Text(s.t('noGermanVoice'))),
+          );
+        }
+      },
+    );
+  }
+}
+
+=== FILE: lib/features/grammar/lesson_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/progress_provider.dart';
+import '../audio/speak_button.dart';
+import '../audio/tts_service.dart';
+
+class LessonScreen extends ConsumerWidget {
+  final Lesson lesson;
+  const LessonScreen({super.key, required this.lesson});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final done = ref.watch(progressProvider).completed.contains(lesson.id);
+    final slow = ref.watch(slowProvider);
+    final theme = Theme.of(context);
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(pickLang(lesson.title, lang)),
+        actions: [
+          IconButton(
+            tooltip: s.t(slow ? 'slowOn' : 'slowOff'),
+            isSelected: slow,
+            icon: const Icon(Icons.speed),
+            selectedIcon: const Icon(Icons.slow_motion_video),
+            onPressed: () {
+              ref.read(slowProvider.notifier).toggle();
+              ScaffoldMessenger.of(context).showSnackBar(
+                SnackBar(
+                  content: Text(s.t(slow ? 'slowOff' : 'slowOn')),
+                  duration: const Duration(seconds: 1),
+                ),
+              );
+            },
+          ),
+        ],
+      ),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: [
+          Text(pickLang(lesson.summary, lang),
+              style: theme.textTheme.titleMedium),
+          const SizedBox(height: 16),
+          for (final point in lesson.points) ...[
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(16),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(pickLang(point.text, lang),
+                        style: theme.textTheme.bodyLarge),
+                    const SizedBox(height: 12),
+                    Text(
+                      s.t('examples'),
+                      style: theme.textTheme.titleSmall
+                          ?.copyWith(fontWeight: FontWeight.bold),
+                    ),
+                    const SizedBox(height: 8),
+                    for (final ex in point.examples) _ExampleTile(ex: ex),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: 12),
+          ],
+          const SizedBox(height: 8),
+          FilledButton(
+            onPressed: done
+                ? null
+                : () async {
+                    await ref
+                        .read(progressProvider.notifier)
+                        .complete(lesson.id);
+                    if (context.mounted) Navigator.of(context).pop();
+                  },
+            child: Text(s.t(done ? 'lessonDone' : 'markDone')),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _ExampleTile extends StatelessWidget {
+  final Example ex;
+  const _ExampleTile({required this.ex});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 6),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Directionality(
+            textDirection: TextDirection.ltr,
+            child: Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    ex.de,
+                    style: t.textTheme.titleMedium?.copyWith(
+                      fontWeight: FontWeight.bold,
+                      color: t.colorScheme.primary,
+                    ),
+                  ),
+                ),
+                SpeakButton(text: ex.de),
+              ],
+            ),
+          ),
+          Align(
+            alignment: Alignment.centerRight,
+            child: Text(ex.ar, textDirection: TextDirection.rtl),
+          ),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: Text(
+              ex.fr,
+              textDirection: TextDirection.ltr,
+              style: TextStyle(color: t.colorScheme.onSurfaceVariant),
+            ),
+          ),
+          const Divider(),
+        ],
+      ),
+    );
+  }
+}
+
+=== FILE: lib/data/content_repository.dart ===
+import 'dart:convert';
+import 'package:flutter/services.dart' show rootBundle;
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'models/lesson.dart';
+
+// كيقرا: lessons.json ومن بعد lessons_02.json, lessons_03.json ...
+// أي ملف جديد بهاد الأسماء كيتزاد وحدو، بلا ما نبدلو الكود.
+Future<List<Lesson>> loadLessons() async {
+  final all = <Lesson>[];
+  for (var i = 1; i <= 40; i++) {
+    final name = i == 1
+        ? 'lessons.json'
+        : 'lessons_${i.toString().padLeft(2, '0')}.json';
+    String raw;
+    try {
+      raw = await rootBundle.loadString('assets/content/a1/$name');
+    } catch (_) {
+      continue;
+    }
+    final list = json.decode(raw) as List<dynamic>;
+    all.addAll(
+      list.map((e) => Lesson.fromJson(e as Map<String, dynamic>)),
+    );
+  }
+  return all;
+}
+
+final lessonsProvider =
+    FutureProvider<List<Lesson>>((ref) => loadLessons());
+
+=== FILE: assets/content/a1/lessons_02.json ===
+[
+  {
+    "id": "a1_04",
+    "level": "A1",
+    "title": {
+      "darija": "الحروف والنطق",
+      "arabic": "الحروف والنطق",
+      "french": "L’alphabet et la prononciation",
+      "german": "Alphabet und Aussprache"
+    },
+    "summary": {
+      "darija": "كيفاش كتتقرا الحروف الخاصة: ä ö ü ß.",
+      "arabic": "كيف تُنطق الحروف الخاصة: ä ö ü ß.",
+      "french": "Comment prononcer les lettres spéciales : ä ö ü ß.",
+      "german": "So spricht man ä, ö, ü, ß und Buchstabenkombinationen."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "ä وö وü كيتسميو Umlaute. ä قريبة من e، ö بحال eu فالفرنسية، وü بحال u فالفرنسية. أما ß فكتتقرا ss.",
+          "arabic": "تسمى الحروف ä وö وü أحرف Umlaute. ينطق ä قريباً من e، وö مثل eu في الفرنسية، وü مثل u في الفرنسية. وينطق ß مثل ss.",
+          "french": "ä, ö, ü s’appellent Umlaute. ä ressemble à un e ouvert, ö à eu et ü au u français. ß se prononce ss.",
+          "german": "ä, ö und ü heißen Umlaute. Das ß spricht man wie ss."
+        },
+        "examples": [
+          { "de": "Mädchen", "ar": "فتاة", "fr": "fille" },
+          { "de": "schön", "ar": "جميل", "fr": "beau" },
+          { "de": "Tür", "ar": "باب", "fr": "porte" },
+          { "de": "Straße", "ar": "شارع", "fr": "rue" },
+          { "de": "groß", "ar": "كبير", "fr": "grand" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "sch = ش (Schule). ch بعد a وo وu وau كيتقرا قريب من خ (Buch)، وبعد باقي الحروف كيتقرا ناعم (ich). ei = آي (nein)، ie = ي طويلة (viel)، eu = أوي (heute).",
+          "arabic": "sch = ش (Schule). وch بعد a وo وu وau تنطق قريبة من خ (Buch)، وبعد غيرها تنطق ناعمة (ich). وei = آي (nein)، وie = ي طويلة (viel)، وeu = أوي (heute).",
+          "french": "sch = ch français (Schule). ch après a, o, u, au est guttural (Buch), ailleurs il est doux (ich). ei = aï (nein), ie = i long (viel), eu = oï (heute).",
+          "german": "sch wie in Schule. ch klingt nach a, o, u anders (Buch) als nach i, e (ich). ei = [ai], ie = langes i, eu = [oi]."
+        },
+        "examples": [
+          { "de": "Schule", "ar": "مدرسة", "fr": "école" },
+          { "de": "Buch", "ar": "كتاب", "fr": "livre" },
+          { "de": "ich", "ar": "أنا", "fr": "je" },
+          { "de": "nein", "ar": "لا", "fr": "non" },
+          { "de": "viel", "ar": "كثير", "fr": "beaucoup" },
+          { "de": "heute", "ar": "اليوم", "fr": "aujourd’hui" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "z كتتقرا ts (Zeit)، w كتتقرا v (Wasser)، v غالباً كتتقرا f (Vater)، وs قبل حرف علة كتتقرا z (Sonne). ومهم: كل الأسماء فالألمانية كتبدا بحرف كبير.",
+          "arabic": "z تنطق ts (Zeit)، وw تنطق v (Wasser)، وv غالباً تنطق f (Vater)، وs قبل حرف علة تنطق z (Sonne). ومهم: كل الأسماء في الألمانية تبدأ بحرف كبير.",
+          "french": "z = ts (Zeit), w = v (Wasser), v = f le plus souvent (Vater), s devant voyelle = z (Sonne). Important : tous les noms prennent une majuscule.",
+          "german": "z = [ts], w = [v], v oft [f], s vor Vokal = [z]. Alle Nomen schreibt man groß."
+        },
+        "examples": [
+          { "de": "Zeit", "ar": "وقت", "fr": "temps" },
+          { "de": "Wasser", "ar": "ماء", "fr": "eau" },
+          { "de": "Vater", "ar": "أب", "fr": "père" },
+          { "de": "Sonne", "ar": "شمس", "fr": "soleil" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_05",
+    "level": "A1",
+    "title": {
+      "darija": "الأرقام من 0 حتى 20",
+      "arabic": "الأرقام من 0 إلى 20",
+      "french": "Les nombres de 0 à 20",
+      "german": "Zahlen von 0 bis 20"
+    },
+    "summary": {
+      "darija": "كيفاش تعد بالألمانية.",
+      "arabic": "كيف تعد بالألمانية.",
+      "french": "Comment compter en allemand.",
+      "german": "So zählt man auf Deutsch."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "حفظ الأرقام من 0 حتى 10 مزيان، كتحتاجهم فكل بلاصة.",
+          "arabic": "احفظ الأرقام من 0 إلى 10 جيداً، فستحتاجها دائماً.",
+          "french": "Apprenez bien les nombres de 0 à 10, vous en aurez toujours besoin.",
+          "german": "Lerne die Zahlen von 0 bis 10 gut."
+        },
+        "examples": [
+          { "de": "null", "ar": "صفر", "fr": "zéro" },
+          { "de": "eins, zwei, drei", "ar": "واحد، اثنان، ثلاثة", "fr": "un, deux, trois" },
+          { "de": "vier, fünf, sechs", "ar": "أربعة، خمسة، ستة", "fr": "quatre, cinq, six" },
+          { "de": "sieben, acht, neun, zehn", "ar": "سبعة، ثمانية، تسعة، عشرة", "fr": "sept, huit, neuf, dix" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "من 13 حتى 19 كنزيدو zehn فالأخر: drei + zehn = dreizehn. انتبه: 16 = sechzehn و17 = siebzehn (sechs كتفقد s، وsieben كتفقد en).",
+          "arabic": "من 13 إلى 19 نضيف zehn في النهاية: drei + zehn = dreizehn. انتبه: 16 = sechzehn و17 = siebzehn (تُحذف s من sechs ويُحذف en من sieben).",
+          "french": "De 13 à 19 on ajoute zehn : drei + zehn = dreizehn. Attention : 16 = sechzehn et 17 = siebzehn (sechs perd son s, sieben perd son en).",
+          "german": "13 bis 19: Zahl + zehn. Achtung: sechzehn (nicht sechszehn) und siebzehn (nicht siebenzehn)."
+        },
+        "examples": [
+          { "de": "elf, zwölf", "ar": "أحد عشر، اثنا عشر", "fr": "onze, douze" },
+          { "de": "dreizehn, vierzehn, fünfzehn", "ar": "13، 14، 15", "fr": "treize, quatorze, quinze" },
+          { "de": "sechzehn, siebzehn, achtzehn", "ar": "16، 17، 18", "fr": "seize, dix-sept, dix-huit" },
+          { "de": "neunzehn, zwanzig", "ar": "19، 20", "fr": "dix-neuf, vingt" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "كنستعملو الأرقام فالعمر والثمن.",
+          "arabic": "تُستعمل الأرقام في العمر والأسعار.",
+          "french": "Les nombres servent pour l’âge et les prix.",
+          "german": "Zahlen braucht man für Alter und Preise."
+        },
+        "examples": [
+          { "de": "Wie alt bist du?", "ar": "كم عمرك؟", "fr": "Quel âge as-tu ?" },
+          { "de": "Ich bin zwanzig Jahre alt.", "ar": "عمري عشرون سنة.", "fr": "J’ai vingt ans." },
+          { "de": "Das kostet zehn Euro.", "ar": "هذا يكلف عشرة يورو.", "fr": "Ça coûte dix euros." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_06",
+    "level": "A1",
+    "title": {
+      "darija": "الأدوات: der, die, das",
+      "arabic": "الأدوات: der, die, das",
+      "french": "Les articles : der, die, das",
+      "german": "Artikel: der, die, das"
+    },
+    "summary": {
+      "darija": "الأسماء عندها جنس، وكل اسم خاصك تحفظو مع الأداة.",
+      "arabic": "للأسماء جنس، ويجب حفظ كل اسم مع أداته.",
+      "french": "Les noms ont un genre : apprenez chaque nom avec son article.",
+      "german": "Nomen haben ein Genus: Lerne jedes Nomen mit Artikel."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "الأسماء فالألمانية عندها 3 أجناس: der (مذكر)، die (مؤنث)، das (محايد). فالجمع كاين غير die. حفظ كل اسم مع الأداة ديالو.",
+          "arabic": "للأسماء في الألمانية 3 أجناس: der (مذكر)، die (مؤنث)، das (محايد). وفي الجمع نستعمل die فقط. احفظ كل اسم مع أداته.",
+          "french": "Les noms allemands ont 3 genres : der (masculin), die (féminin), das (neutre). Au pluriel : die. Apprenez chaque nom avec son article.",
+          "german": "Nomen haben drei Genera: der, die, das. Im Plural steht immer die. Lerne jedes Nomen mit Artikel."
+        },
+        "examples": [
+          { "de": "der Mann", "ar": "الرجل", "fr": "l’homme" },
+          { "de": "die Frau", "ar": "المرأة", "fr": "la femme" },
+          { "de": "das Kind", "ar": "الطفل", "fr": "l’enfant" },
+          { "de": "die Kinder", "ar": "الأطفال", "fr": "les enfants" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "ein كتخدم مع المذكر والمحايد، وeine مع المؤنث. فالجمع ما كاينش ein.",
+          "arabic": "نستعمل ein مع المذكر والمحايد، وeine مع المؤنث. وفي الجمع لا توجد أداة نكرة.",
+          "french": "ein pour le masculin et le neutre, eine pour le féminin. Au pluriel, pas d’article indéfini.",
+          "german": "ein bei maskulin und neutral, eine bei feminin. Im Plural gibt es keinen unbestimmten Artikel."
+        },
+        "examples": [
+          { "de": "ein Mann", "ar": "رجل", "fr": "un homme" },
+          { "de": "eine Frau", "ar": "امرأة", "fr": "une femme" },
+          { "de": "ein Kind", "ar": "طفل", "fr": "un enfant" },
+          { "de": "Kinder", "ar": "أطفال", "fr": "des enfants" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "كنستعملو der/die/das ملي كنهضرو على حاجة معروفة، وein/eine ملي كنذكروها لأول مرة.",
+          "arabic": "نستعمل der/die/das للشيء المعروف، وein/eine عند ذكره لأول مرة.",
+          "french": "On utilise der/die/das pour une chose connue, et ein/eine pour la mentionner pour la première fois.",
+          "german": "Bestimmter Artikel: bekannte Sache. Unbestimmter Artikel: neue Sache."
+        },
+        "examples": [
+          { "de": "Das ist ein Buch.", "ar": "هذا كتاب.", "fr": "C’est un livre." },
+          { "de": "Das Buch ist neu.", "ar": "الكتاب جديد.", "fr": "Le livre est neuf." },
+          { "de": "Die Lampe ist groß.", "ar": "المصباح كبير.", "fr": "La lampe est grande." },
+          { "de": "Der Tisch ist klein.", "ar": "الطاولة صغيرة.", "fr": "La table est petite." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_07",
+    "level": "A1",
+    "title": {
+      "darija": "الأفعال العادية فالحاضر",
+      "arabic": "الأفعال المنتظمة في المضارع",
+      "french": "Les verbes réguliers au présent",
+      "german": "Regelmäßige Verben im Präsens"
+    },
+    "summary": {
+      "darija": "كيفاش كنصرفو lernen, wohnen, arbeiten.",
+      "arabic": "كيف نصرّف lernen وwohnen وarbeiten.",
+      "french": "Comment conjuguer lernen, wohnen, arbeiten.",
+      "german": "So konjugiert man lernen, wohnen, arbeiten."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "الفعل العادي = الجذر + النهاية. lernen ← lern + e / st / t / en / t / en.",
+          "arabic": "الفعل المنتظم = الجذر + النهاية. lernen ← lern + e / st / t / en / t / en.",
+          "french": "Un verbe régulier = radical + terminaison. lernen → lern + e / st / t / en / t / en.",
+          "german": "Regelmäßige Verben: Stamm + Endung (-e, -st, -t, -en, -t, -en)."
+        },
+        "examples": [
+          { "de": "Ich lerne Deutsch.", "ar": "أنا أتعلم الألمانية.", "fr": "J’apprends l’allemand." },
+          { "de": "Du lernst schnell.", "ar": "أنت تتعلم بسرعة.", "fr": "Tu apprends vite." },
+          { "de": "Sie lernt Französisch.", "ar": "هي تتعلم الفرنسية.", "fr": "Elle apprend le français." },
+          { "de": "Wir lernen zusammen.", "ar": "نتعلم معاً.", "fr": "Nous apprenons ensemble." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "أفعال كتعاود بزاف: wohnen (سكن)، arbeiten (خدم)، machen (دار)، spielen (لعب)، trinken (شرب). الأفعال اللي الجذر ديالها كيسالي بـ t بحال arbeiten كتزيد e: du arbeitest، er arbeitet.",
+          "arabic": "أفعال شائعة: wohnen (يسكن)، arbeiten (يعمل)، machen (يفعل)، spielen (يلعب)، trinken (يشرب). والأفعال التي ينتهي جذرها بـ t مثل arbeiten تضيف e: du arbeitest، er arbeitet.",
+          "french": "Verbes courants : wohnen (habiter), arbeiten (travailler), machen (faire), spielen (jouer), trinken (boire). Si le radical finit par t, comme arbeiten, on ajoute un e : du arbeitest, er arbeitet.",
+          "german": "Häufige Verben: wohnen, arbeiten, machen, spielen, trinken. Bei Stamm auf -t (arbeiten) kommt ein -e dazu: du arbeitest, er arbeitet."
+        },
+        "examples": [
+          { "de": "Ich wohne in Casablanca.", "ar": "أنا أسكن في الدار البيضاء.", "fr": "J’habite à Casablanca." },
+          { "de": "Du arbeitest viel.", "ar": "أنت تعمل كثيراً.", "fr": "Tu travailles beaucoup." },
+          { "de": "Er arbeitet im Büro.", "ar": "هو يعمل في المكتب.", "fr": "Il travaille au bureau." },
+          { "de": "Wir trinken Tee.", "ar": "نحن نشرب الشاي.", "fr": "Nous buvons du thé." },
+          { "de": "Ihr spielt Fußball.", "ar": "أنتم تلعبون كرة القدم.", "fr": "Vous jouez au football." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الفعل كيكون دايماً فالمكان التاني فالجملة العادية، حتى إلا بدينا بشي كلمة أخرى.",
+          "arabic": "يأتي الفعل دائماً في الموضع الثاني في الجملة الخبرية، حتى لو بدأنا بكلمة أخرى.",
+          "french": "Le verbe est toujours en deuxième position dans une phrase déclarative, même si on commence par autre chose.",
+          "german": "Das Verb steht im Aussagesatz immer an Position 2."
+        },
+        "examples": [
+          { "de": "Ich lerne heute Deutsch.", "ar": "أتعلم الألمانية اليوم.", "fr": "J’apprends l’allemand aujourd’hui." },
+          { "de": "Heute lerne ich Deutsch.", "ar": "اليوم أتعلم الألمانية.", "fr": "Aujourd’hui, j’apprends l’allemand." },
+          { "de": "Morgen arbeite ich.", "ar": "غداً أعمل.", "fr": "Demain, je travaille." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_08",
+    "level": "A1",
+    "title": {
+      "darija": "الفعل haben (عندو)",
+      "arabic": "الفعل haben (يملك)",
+      "french": "Le verbe haben (avoir)",
+      "german": "Das Verb haben"
+    },
+    "summary": {
+      "darija": "ich habe, du hast... وكيفاش كنقولو جوعان وعطشان.",
+      "arabic": "ich habe, du hast... وكيف نقول جائع وعطشان.",
+      "french": "ich habe, du hast... et comment dire j’ai faim, j’ai soif.",
+      "german": "ich habe, du hast ... und Ausdrücke wie Hunger haben."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "haben فعل غير منتظم: ich habe، du hast، er/sie/es hat، wir haben، ihr habt، sie/Sie haben.",
+          "arabic": "haben فعل شاذ: ich habe، du hast، er/sie/es hat، wir haben، ihr habt، sie/Sie haben.",
+          "french": "haben est irrégulier : ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+          "german": "haben ist unregelmäßig: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben."
+        },
+        "examples": [
+          { "de": "Er hat ein Auto.", "ar": "عنده سيارة.", "fr": "Il a une voiture." },
+          { "de": "Du hast Zeit.", "ar": "عندك وقت.", "fr": "Tu as du temps." },
+          { "de": "Wir haben zwei Kinder.", "ar": "عندنا طفلان.", "fr": "Nous avons deux enfants." },
+          { "de": "Ihr habt Glück.", "ar": "عندكم حظ.", "fr": "Vous avez de la chance." },
+          { "de": "Sie haben ein Haus.", "ar": "عندهم بيت.", "fr": "Ils ont une maison." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "فالألمانية كنقولو «عندي جوع»: Ich habe Hunger، Ich habe Durst، Ich habe Angst (خايف)، Ich habe Zeit.",
+          "arabic": "نقول بالألمانية «لدي جوع»: Ich habe Hunger، Ich habe Durst، Ich habe Angst (خائف)، Ich habe Zeit.",
+          "french": "En allemand on dit « j’ai faim » : Ich habe Hunger, Ich habe Durst, Ich habe Angst (j’ai peur), Ich habe Zeit.",
+          "german": "Mit haben: Hunger haben, Durst haben, Angst haben, Zeit haben."
+        },
+        "examples": [
+          { "de": "Ich habe Hunger.", "ar": "أنا جائع.", "fr": "J’ai faim." },
+          { "de": "Ich habe Durst.", "ar": "أنا عطشان.", "fr": "J’ai soif." },
+          { "de": "Hast du Zeit?", "ar": "هل عندك وقت؟", "fr": "As-tu le temps ?" },
+          { "de": "Sie hat Angst.", "ar": "هي خائفة.", "fr": "Elle a peur." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "بعد haben، الاسم المذكر كيتبدل: ein ← einen. المؤنث والمحايد ما كيتبدلوش.",
+          "arabic": "بعد haben يتغير المذكر: ein ← einen. أما المؤنث والمحايد فلا يتغيران.",
+          "french": "Après haben, le masculin change : ein → einen. Le féminin et le neutre ne changent pas.",
+          "german": "Nach haben steht der Akkusativ: maskulin ein → einen."
+        },
+        "examples": [
+          { "de": "Ich habe einen Bruder.", "ar": "عندي أخ.", "fr": "J’ai un frère." },
+          { "de": "Ich habe eine Schwester.", "ar": "عندي أخت.", "fr": "J’ai une sœur." },
+          { "de": "Ich habe ein Kind.", "ar": "عندي طفل.", "fr": "J’ai un enfant." },
+          { "de": "Hast du einen Stift?", "ar": "هل عندك قلم؟", "fr": "As-tu un stylo ?" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_09",
+    "level": "A1",
+    "title": {
+      "darija": "كلمات الاستفهام",
+      "arabic": "أدوات الاستفهام",
+      "french": "Les mots interrogatifs",
+      "german": "W-Fragen"
+    },
+    "summary": {
+      "darija": "wer, was, wo, wann, warum...",
+      "arabic": "wer, was, wo, wann, warum...",
+      "french": "Qui, quoi, où, quand, pourquoi...",
+      "german": "wer, was, wo, wann, warum ..."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "wer = شكون، was = شنو، wo = فين، woher = منين، wohin = لفين، wann = إمتى، wie = كيفاش، warum = علاش.",
+          "arabic": "wer = من، was = ماذا، wo = أين، woher = من أين، wohin = إلى أين، wann = متى، wie = كيف، warum = لماذا.",
+          "french": "wer = qui, was = quoi, wo = où, woher = d’où, wohin = vers où, wann = quand, wie = comment, warum = pourquoi.",
+          "german": "Fragewörter: wer, was, wo, woher, wohin, wann, wie, warum."
+        },
+        "examples": [
+          { "de": "Wer ist das?", "ar": "من هذا؟", "fr": "Qui est-ce ?" },
+          { "de": "Was ist das?", "ar": "ما هذا؟", "fr": "Qu’est-ce que c’est ?" },
+          { "de": "Wo wohnst du?", "ar": "أين تسكن؟", "fr": "Où habites-tu ?" },
+          { "de": "Wann kommst du?", "ar": "متى تأتي؟", "fr": "Quand viens-tu ?" },
+          { "de": "Warum lernst du Deutsch?", "ar": "لماذا تتعلم الألمانية؟", "fr": "Pourquoi apprends-tu l’allemand ?" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "كلمة الاستفهام كتجي الأولى، والفعل التاني، من بعد الفاعل.",
+          "arabic": "تأتي كلمة الاستفهام أولاً، ثم الفعل في الموضع الثاني، ثم الفاعل.",
+          "french": "Le mot interrogatif vient en premier, le verbe en deuxième position, puis le sujet.",
+          "german": "W-Wort an Position 1, Verb an Position 2."
+        },
+        "examples": [
+          { "de": "Wie alt bist du?", "ar": "كم عمرك؟", "fr": "Quel âge as-tu ?" },
+          { "de": "Woher kommen Sie?", "ar": "من أين أنتم؟", "fr": "D’où venez-vous ?" },
+          { "de": "Wohin gehst du?", "ar": "إلى أين تذهب؟", "fr": "Où vas-tu ?" },
+          { "de": "Was machst du?", "ar": "ماذا تفعل؟", "fr": "Que fais-tu ?" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "جاوب بجملة كاملة: Ich heiße ... / Ich wohne in ... / Ich komme aus ...",
+          "arabic": "أجب بجملة كاملة: Ich heiße ... / Ich wohne in ... / Ich komme aus ...",
+          "french": "Répondez par une phrase complète : Ich heiße ... / Ich wohne in ... / Ich komme aus ...",
+          "german": "Antworte mit einem ganzen Satz: Ich heiße ... / Ich wohne in ... / Ich komme aus ..."
+        },
+        "examples": [
+          { "de": "Wie heißt du?", "ar": "ما اسمك؟", "fr": "Comment tu t’appelles ?" },
+          { "de": "Ich heiße Ali.", "ar": "اسمي علي.", "fr": "Je m’appelle Ali." },
+          { "de": "Wo wohnst du?", "ar": "أين تسكن؟", "fr": "Où habites-tu ?" },
+          { "de": "Ich wohne in Rabat.", "ar": "أسكن في الرباط.", "fr": "J’habite à Rabat." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_10",
+    "level": "A1",
+    "title": {
+      "darija": "النفي: nicht و kein",
+      "arabic": "النفي: nicht وkein",
+      "french": "La négation : nicht et kein",
+      "german": "Verneinung: nicht und kein"
+    },
+    "summary": {
+      "darija": "كيفاش كنقولو «لا» و«ما عنديش» بالألمانية.",
+      "arabic": "كيف ننفي الجملة بالألمانية.",
+      "french": "Comment nier une phrase en allemand.",
+      "german": "So verneint man Sätze."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "kein كينفي الأسماء: ein Auto ← kein Auto. المؤنث والجمع: keine. المذكر بعد haben: keinen.",
+          "arabic": "تنفي kein الأسماء: ein Auto ← kein Auto. وللمؤنث والجمع keine، وللمذكر بعد haben keinen.",
+          "french": "kein nie un nom : ein Auto → kein Auto. Féminin et pluriel : keine ; masculin après haben : keinen.",
+          "german": "kein verneint Nomen: ein Auto → kein Auto; feminin und Plural: keine; Akkusativ maskulin: keinen."
+        },
+        "examples": [
+          { "de": "Ich habe kein Auto.", "ar": "ليس لدي سيارة.", "fr": "Je n’ai pas de voiture." },
+          { "de": "Ich habe keine Zeit.", "ar": "ليس لدي وقت.", "fr": "Je n’ai pas le temps." },
+          { "de": "Ich habe keinen Bruder.", "ar": "ليس لدي أخ.", "fr": "Je n’ai pas de frère." },
+          { "de": "Wir haben keine Kinder.", "ar": "ليس لدينا أطفال.", "fr": "Nous n’avons pas d’enfants." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "nicht كينفي الفعل والصفة وباقي الجملة: Ich bin nicht müde. فالعادة كتجي فالأخر ولا قبل الصفة.",
+          "arabic": "تنفي nicht الفعل والصفة وبقية الجملة: Ich bin nicht müde. وتأتي عادةً في آخر الجملة أو قبل الصفة.",
+          "french": "nicht nie le verbe, l’adjectif ou le reste de la phrase. Il se place souvent en fin de phrase ou devant l’adjectif.",
+          "german": "nicht verneint Verben, Adjektive u. a. Es steht oft am Satzende oder vor dem Adjektiv."
+        },
+        "examples": [
+          { "de": "Ich bin nicht müde.", "ar": "لست متعباً.", "fr": "Je ne suis pas fatigué." },
+          { "de": "Er arbeitet nicht.", "ar": "هو لا يعمل.", "fr": "Il ne travaille pas." },
+          { "de": "Das ist nicht gut.", "ar": "هذا ليس جيداً.", "fr": "Ce n’est pas bien." },
+          { "de": "Ich verstehe das nicht.", "ar": "لا أفهم هذا.", "fr": "Je ne comprends pas ça." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "إلا كان الاسم معاه ein ولا بلا أداة كنستعملو kein. وإلا كان معاه der/die/das ولا كان فعل أو صفة كنستعملو nicht.",
+          "arabic": "إذا كان الاسم مع ein أو بلا أداة نستعمل kein. وإذا كان مع der/die/das أو كان فعلاً أو صفة نستعمل nicht.",
+          "french": "Avec ein ou sans article : kein. Avec der/die/das, un verbe ou un adjectif : nicht.",
+          "german": "Nomen mit ein oder ohne Artikel: kein. Mit bestimmtem Artikel, Verb oder Adjektiv: nicht."
+        },
+        "examples": [
+          { "de": "Ist das ein Auto?", "ar": "هل هذه سيارة؟", "fr": "Est-ce une voiture ?" },
+          { "de": "Nein, das ist kein Auto.", "ar": "لا، هذه ليست سيارة.", "fr": "Non, ce n’est pas une voiture." },
+          { "de": "Ist das der Bus?", "ar": "هل هذه هي الحافلة؟", "fr": "Est-ce le bus ?" },
+          { "de": "Nein, das ist nicht der Bus.", "ar": "لا، هذه ليست الحافلة.", "fr": "Non, ce n’est pas le bus." }
+        ]
+      }
+    ]
+  }
+]
+
+=== FILE: test/phase3_test.dart ===
+import 'dart:convert';
+import 'dart:io';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:deutsch_lernen/data/models/lesson.dart';
+
+const _langs = ['darija', 'arabic', 'french', 'german'];
+
+bool _ok(Map<String, String> m, String k) => m[k]?.trim().isNotEmpty ?? false;
+
+void main() {
+  test('كل ملفات الدروس صحيحة وما فيها ids مكررة', () {
+    final dir = Directory('assets/content/a1');
+    final files = dir
+        .listSync()
+        .whereType<File>()
+        .where((f) => f.path.endsWith('.json'))
+        .toList()
+      ..sort((a, b) => a.path.compareTo(b.path));
+    expect(files.length >= 2, true);
+
+    final ids = <String>{};
+    for (final f in files) {
+      final list = json.decode(f.readAsStringSync()) as List<dynamic>;
+      for (final e in list) {
+        final l = Lesson.fromJson(e as Map<String, dynamic>);
+        expect(ids.add(l.id), true, reason: 'id مكرر: ${l.id}');
+        for (final lang in _langs) {
+          expect(_ok(l.title, lang), true, reason: '${l.id} title $lang');
+          expect(_ok(l.summary, lang), true, reason: '${l.id} summary $lang');
+        }
+        expect(l.points.isNotEmpty, true, reason: '${l.id} points');
+        for (final pt in l.points) {
+          expect(pt.examples.isNotEmpty, true, reason: '${l.id} examples');
+          for (final ex in pt.examples) {
+            expect(ex.de.trim().isNotEmpty, true, reason: '${l.id} de');
+            expect(ex.ar.trim().isNotEmpty, true, reason: '${l.id} ar');
+            expect(ex.fr.trim().isNotEmpty, true, reason: '${l.id} fr');
+          }
+          for (final lang in _langs) {
+            expect(_ok(pt.text, lang), true, reason: '${l.id} text $lang');
+          }
+        }
+      }
+    }
+    expect(ids.length >= 10, true);
+  });
+}

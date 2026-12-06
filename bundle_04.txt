@@ -1,0 +1,364 @@
+=== FILE: assets/content/a1/lessons_03.json ===
+[
+  {
+    "id": "a1_11",
+    "level": "A1",
+    "title": {
+      "darija": "الملكية: mein, dein...",
+      "arabic": "أدوات الملكية: mein, dein...",
+      "french": "Les possessifs : mein, dein...",
+      "german": "Possessivartikel"
+    },
+    "summary": {
+      "darija": "ديالي، ديالك، ديالو... بالألمانية.",
+      "arabic": "لي، لك، له... بالألمانية.",
+      "french": "Mon, ton, son... en allemand.",
+      "german": "mein, dein, sein ... im Deutschen."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "mein = ديالي، dein = ديالك، sein = ديالو، ihr = ديالها، unser = ديالنا، euer = ديالكم. كيتبعو الاسم بحال ein/eine: mein Bruder، meine Schwester.",
+          "arabic": "mein = لي، dein = لك، sein = له، ihr = لها، unser = لنا، euer = لكم. وتأخذ نهايات ein/eine: mein Bruder، meine Schwester.",
+          "french": "mein = mon/ma, dein = ton/ta, sein = son/sa (à lui), ihr = son/sa (à elle), unser = notre, euer = votre. Ils suivent ein/eine : mein Bruder, meine Schwester.",
+          "german": "mein, dein, sein, ihr, unser, euer. Sie haben die Endungen von ein/eine: mein Bruder, meine Schwester."
+        },
+        "examples": [
+          { "de": "mein Bruder", "ar": "أخي", "fr": "mon frère" },
+          { "de": "meine Schwester", "ar": "أختي", "fr": "ma sœur" },
+          { "de": "dein Name", "ar": "اسمك", "fr": "ton nom" },
+          { "de": "deine Familie", "ar": "عائلتك", "fr": "ta famille" },
+          { "de": "Das ist mein Haus.", "ar": "هذا بيتي.", "fr": "C’est ma maison." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "sein كيعني ديال راجل ولا شي حاجة، وihr كيعني ديال مرا. كنزيدو e مع المؤنث والجمع: ihre Mutter.",
+          "arabic": "sein تعني «له» وihr تعني «لها». ونضيف e مع المؤنث والجمع: ihre Mutter.",
+          "french": "sein = à lui, ihr = à elle. On ajoute un e au féminin et au pluriel : ihre Mutter.",
+          "german": "sein für er/es, ihr für sie. Feminin und Plural bekommen ein -e: ihre Mutter."
+        },
+        "examples": [
+          { "de": "Das ist Ali. Sein Auto ist neu.", "ar": "هذا علي. سيارته جديدة.", "fr": "C’est Ali. Sa voiture est neuve." },
+          { "de": "Das ist Laila. Ihre Mutter ist Lehrerin.", "ar": "هذه ليلى. والدتها معلمة.", "fr": "C’est Laila. Sa mère est enseignante." },
+          { "de": "Unser Haus ist groß.", "ar": "بيتنا كبير.", "fr": "Notre maison est grande." },
+          { "de": "Wo ist euer Auto?", "ar": "أين سيارتكم؟", "fr": "Où est votre voiture ?" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مع Sie الرسمية كنكتبو Ihr بحرف I كبير: Ihr Name.",
+          "arabic": "مع Sie الرسمية نكتب Ihr بحرف I كبير: Ihr Name.",
+          "french": "Avec le Sie de politesse, on écrit Ihr avec un I majuscule : Ihr Name.",
+          "german": "Bei der Höflichkeitsform schreibt man Ihr groß: Ihr Name."
+        },
+        "examples": [
+          { "de": "Wie ist Ihr Name?", "ar": "ما اسمكم؟", "fr": "Quel est votre nom ?" },
+          { "de": "Wie ist deine Telefonnummer?", "ar": "ما رقم هاتفك؟", "fr": "Quel est ton numéro de téléphone ?" },
+          { "de": "Das ist meine Mutter.", "ar": "هذه أمي.", "fr": "C’est ma mère." },
+          { "de": "Mein Vater arbeitet.", "ar": "أبي يعمل.", "fr": "Mon père travaille." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_12",
+    "level": "A1",
+    "title": {
+      "darija": "الأفعال المساعدة (Modalverben)",
+      "arabic": "الأفعال المساعدة (Modalverben)",
+      "french": "Les verbes modaux",
+      "german": "Modalverben"
+    },
+    "summary": {
+      "darija": "نقدر، خاصني، بغيت: können, müssen, wollen, möchten.",
+      "arabic": "أستطيع، يجب، أريد: können, müssen, wollen, möchten.",
+      "french": "pouvoir, devoir, vouloir : können, müssen, wollen, möchten.",
+      "german": "können, müssen, wollen, möchten."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "können (قدر): ich kann، du kannst، er kann، wir können، ihr könnt، sie können. müssen (خاص): ich muss، du musst، er muss، wir müssen، ihr müsst، sie müssen. wollen (بغى): ich will، du willst، er will، wir wollen، ihr wollt، sie wollen.",
+          "arabic": "können (يستطيع): ich kann، du kannst، er kann، wir können، ihr könnt، sie können. müssen (يجب): ich muss، du musst، er muss، wir müssen، ihr müsst، sie müssen. wollen (يريد): ich will، du willst، er will، wir wollen، ihr wollt، sie wollen.",
+          "french": "können (pouvoir) : ich kann, du kannst, er kann, wir können, ihr könnt, sie können. müssen (devoir) : ich muss, du musst, er muss, wir müssen, ihr müsst, sie müssen. wollen (vouloir) : ich will, du willst, er will, wir wollen, ihr wollt, sie wollen.",
+          "german": "können: ich kann, du kannst, er kann ... müssen: ich muss, du musst ... wollen: ich will, du willst ..."
+        },
+        "examples": [
+          { "de": "Ich kann Deutsch sprechen.", "ar": "أستطيع التحدث بالألمانية.", "fr": "Je sais parler allemand." },
+          { "de": "Du musst lernen.", "ar": "يجب أن تدرس.", "fr": "Tu dois apprendre." },
+          { "de": "Er will arbeiten.", "ar": "هو يريد أن يعمل.", "fr": "Il veut travailler." },
+          { "de": "Wir können heute kommen.", "ar": "نستطيع أن نأتي اليوم.", "fr": "Nous pouvons venir aujourd’hui." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "möchten كتعني «بغيت» بطريقة مؤدبة: ich möchte، du möchtest، er möchte، wir möchten، ihr möchtet، sie möchten. كنستعملوها فالمطعم والمحلات.",
+          "arabic": "möchten تعني «أودّ» بشكل مهذب: ich möchte، du möchtest، er möchte، wir möchten، ihr möchtet، sie möchten. وتُستعمل في المطاعم والمحلات.",
+          "french": "möchten = « je voudrais », forme polie : ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten. Très utile au restaurant et dans les magasins.",
+          "german": "möchten ist höflich: ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten."
+        },
+        "examples": [
+          { "de": "Ich möchte einen Tee.", "ar": "أريد شاياً.", "fr": "Je voudrais un thé." },
+          { "de": "Möchten Sie Kaffee?", "ar": "هل تريدون قهوة؟", "fr": "Voulez-vous du café ?" },
+          { "de": "Ich möchte Deutsch lernen.", "ar": "أريد أن أتعلم الألمانية.", "fr": "Je voudrais apprendre l’allemand." },
+          { "de": "Was möchtest du trinken?", "ar": "ماذا تريد أن تشرب؟", "fr": "Que veux-tu boire ?" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الفعل المساعد كيجي فالمكان التاني، والفعل الآخر كيمشي لآخر الجملة بحالتو الأصلية (Infinitiv).",
+          "arabic": "يأتي الفعل المساعد في الموضع الثاني، ويذهب الفعل الآخر إلى نهاية الجملة بصيغة المصدر (Infinitiv).",
+          "french": "Le verbe modal est en deuxième position, l’autre verbe va à la fin à l’infinitif.",
+          "german": "Das Modalverb steht an Position 2, das zweite Verb steht am Ende im Infinitiv."
+        },
+        "examples": [
+          { "de": "Ich muss heute arbeiten.", "ar": "يجب أن أعمل اليوم.", "fr": "Je dois travailler aujourd’hui." },
+          { "de": "Kannst du mir helfen?", "ar": "هل تستطيع مساعدتي؟", "fr": "Peux-tu m’aider ?" },
+          { "de": "Wir wollen Fußball spielen.", "ar": "نريد أن نلعب كرة القدم.", "fr": "Nous voulons jouer au football." },
+          { "de": "Er kann nicht kommen.", "ar": "هو لا يستطيع أن يأتي.", "fr": "Il ne peut pas venir." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_13",
+    "level": "A1",
+    "title": {
+      "darija": "المفعول به (Akkusativ)",
+      "arabic": "حالة المفعول به (Akkusativ)",
+      "french": "L’accusatif",
+      "german": "Der Akkusativ"
+    },
+    "summary": {
+      "darija": "كيفاش كيتبدل der فـ den.",
+      "arabic": "كيف يتغير der إلى den.",
+      "french": "Comment der devient den.",
+      "german": "So wird aus der: den."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "المفعول به (اللي كيوقع عليه الفعل) كيكون فـ Akkusativ. المذكر وحدو كيتبدل: der ← den، ein ← einen. die وdas وeine ما كيتبدلوش.",
+          "arabic": "يكون المفعول به في حالة Akkusativ. المذكر وحده يتغير: der ← den، ein ← einen. أما die وdas وeine فلا تتغير.",
+          "french": "Le complément d’objet direct est à l’accusatif. Seul le masculin change : der → den, ein → einen. die, das, eine ne changent pas.",
+          "german": "Das direkte Objekt steht im Akkusativ. Nur maskulin ändert sich: der → den, ein → einen."
+        },
+        "examples": [
+          { "de": "Ich sehe den Mann.", "ar": "أرى الرجل.", "fr": "Je vois l’homme." },
+          { "de": "Ich sehe die Frau.", "ar": "أرى المرأة.", "fr": "Je vois la femme." },
+          { "de": "Ich sehe das Kind.", "ar": "أرى الطفل.", "fr": "Je vois l’enfant." },
+          { "de": "Ich kaufe einen Tisch.", "ar": "أشتري طاولة.", "fr": "J’achète une table." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "أفعال كتجيب Akkusativ: haben، kaufen (شرا)، essen (كل)، trinken (شرب)، sehen (شاف)، brauchen (احتاج)، lesen (قرا).",
+          "arabic": "أفعال تأخذ Akkusativ: haben، kaufen (يشتري)، essen (يأكل)، trinken (يشرب)، sehen (يرى)، brauchen (يحتاج)، lesen (يقرأ).",
+          "french": "Verbes avec accusatif : haben, kaufen (acheter), essen (manger), trinken (boire), sehen (voir), brauchen (avoir besoin de), lesen (lire).",
+          "german": "Verben mit Akkusativ: haben, kaufen, essen, trinken, sehen, brauchen, lesen."
+        },
+        "examples": [
+          { "de": "Ich esse einen Apfel.", "ar": "آكل تفاحة.", "fr": "Je mange une pomme." },
+          { "de": "Er trinkt den Tee.", "ar": "هو يشرب الشاي.", "fr": "Il boit le thé." },
+          { "de": "Wir brauchen einen Stift.", "ar": "نحتاج قلماً.", "fr": "Nous avons besoin d’un stylo." },
+          { "de": "Sie liest ein Buch.", "ar": "هي تقرأ كتاباً.", "fr": "Elle lit un livre." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الضمائر كتتبدل فـ Akkusativ: ich ← mich، du ← dich، er ← ihn، sie ← sie، es ← es، wir ← uns، ihr ← euch، sie/Sie ← sie/Sie.",
+          "arabic": "تتغير الضمائر في Akkusativ: ich ← mich، du ← dich، er ← ihn، sie ← sie، es ← es، wir ← uns، ihr ← euch، sie/Sie ← sie/Sie.",
+          "french": "Les pronoms changent à l’accusatif : ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie/Sie → sie/Sie.",
+          "german": "Pronomen im Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie/Sie."
+        },
+        "examples": [
+          { "de": "Ich liebe dich.", "ar": "أحبك.", "fr": "Je t’aime." },
+          { "de": "Siehst du mich?", "ar": "هل تراني؟", "fr": "Me vois-tu ?" },
+          { "de": "Ich kenne ihn.", "ar": "أعرفه.", "fr": "Je le connais." },
+          { "de": "Er braucht uns.", "ar": "هو يحتاجنا.", "fr": "Il a besoin de nous." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_14",
+    "level": "A1",
+    "title": {
+      "darija": "الجمع",
+      "arabic": "صيغ الجمع",
+      "french": "Le pluriel",
+      "german": "Der Plural"
+    },
+    "summary": {
+      "darija": "كيفاش كنجمعو الأسماء بالألمانية.",
+      "arabic": "كيف نجمع الأسماء بالألمانية.",
+      "french": "Comment former le pluriel des noms.",
+      "german": "So bildet man den Plural."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "ما كاينش قاعدة وحدة. كاين نهايات مختلفة: -e، -en، -n، -er، -s. فالجمع الأداة دايماً die. حفظ الجمع مع كل اسم.",
+          "arabic": "لا توجد قاعدة واحدة، بل نهايات مختلفة: -e، -en، -n، -er، -s. وفي الجمع الأداة دائماً die. احفظ الجمع مع كل اسم.",
+          "french": "Il n’y a pas de règle unique : terminaisons -e, -en, -n, -er, -s. Au pluriel l’article est toujours die. Apprenez le pluriel avec chaque nom.",
+          "german": "Es gibt mehrere Endungen: -e, -en, -n, -er, -s. Im Plural steht immer die."
+        },
+        "examples": [
+          { "de": "der Tag → die Tage", "ar": "يوم ← أيام", "fr": "jour → jours" },
+          { "de": "die Frau → die Frauen", "ar": "امرأة ← نساء", "fr": "femme → femmes" },
+          { "de": "die Schwester → die Schwestern", "ar": "أخت ← أخوات", "fr": "sœur → sœurs" },
+          { "de": "das Auto → die Autos", "ar": "سيارة ← سيارات", "fr": "voiture → voitures" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "بزاف د الأسماء كتزيد Umlaut فالجمع: a ← ä، o ← ö، u ← ü.",
+          "arabic": "كثير من الأسماء تأخذ Umlaut في الجمع: a ← ä، o ← ö، u ← ü.",
+          "french": "Beaucoup de noms prennent un tréma au pluriel : a → ä, o → ö, u → ü.",
+          "german": "Viele Nomen bekommen im Plural einen Umlaut: a → ä, o → ö, u → ü."
+        },
+        "examples": [
+          { "de": "der Bruder → die Brüder", "ar": "أخ ← إخوة", "fr": "frère → frères" },
+          { "de": "das Buch → die Bücher", "ar": "كتاب ← كتب", "fr": "livre → livres" },
+          { "de": "der Apfel → die Äpfel", "ar": "تفاحة ← تفاح", "fr": "pomme → pommes" },
+          { "de": "die Mutter → die Mütter", "ar": "أم ← أمهات", "fr": "mère → mères" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مع الجمع الفعل كيتصرف مع الجمع: sind بدل ist، وhaben بدل hat.",
+          "arabic": "مع الجمع يُصرَّف الفعل للجمع: sind بدل ist، وhaben بدل hat.",
+          "french": "Avec un pluriel, le verbe se conjugue au pluriel : sind au lieu de ist, haben au lieu de hat.",
+          "german": "Mit Plural steht das Verb im Plural: sind statt ist, haben statt hat."
+        },
+        "examples": [
+          { "de": "Ich habe zwei Brüder.", "ar": "عندي أخوان.", "fr": "J’ai deux frères." },
+          { "de": "Die Kinder spielen.", "ar": "الأطفال يلعبون.", "fr": "Les enfants jouent." },
+          { "de": "Wir haben viele Bücher.", "ar": "عندنا كتب كثيرة.", "fr": "Nous avons beaucoup de livres." },
+          { "de": "Die Autos sind neu.", "ar": "السيارات جديدة.", "fr": "Les voitures sont neuves." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_15",
+    "level": "A1",
+    "title": {
+      "darija": "الأفعال المنفصلة",
+      "arabic": "الأفعال المنفصلة",
+      "french": "Les verbes séparables",
+      "german": "Trennbare Verben"
+    },
+    "summary": {
+      "darija": "aufstehen, einkaufen, anrufen...",
+      "arabic": "aufstehen, einkaufen, anrufen...",
+      "french": "aufstehen, einkaufen, anrufen...",
+      "german": "aufstehen, einkaufen, anrufen ..."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "فالأفعال المنفصلة، الجزء الأول كيمشي لآخر الجملة: aufstehen ← Ich stehe um 7 Uhr auf.",
+          "arabic": "في الأفعال المنفصلة ينتقل الجزء الأول إلى آخر الجملة: aufstehen ← Ich stehe um 7 Uhr auf.",
+          "french": "Dans un verbe séparable, la particule va à la fin de la phrase : aufstehen → Ich stehe um 7 Uhr auf.",
+          "german": "Bei trennbaren Verben steht die Vorsilbe am Satzende."
+        },
+        "examples": [
+          { "de": "Ich stehe um sieben Uhr auf.", "ar": "أستيقظ في الساعة السابعة.", "fr": "Je me lève à sept heures." },
+          { "de": "Wir kaufen heute ein.", "ar": "نتسوق اليوم.", "fr": "Nous faisons les courses aujourd’hui." },
+          { "de": "Er ruft mich an.", "ar": "هو يتصل بي.", "fr": "Il m’appelle." },
+          { "de": "Der Zug kommt um acht Uhr an.", "ar": "يصل القطار في الساعة الثامنة.", "fr": "Le train arrive à huit heures." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "أفعال مهمة: aufstehen (نوض)، einkaufen (تسوق)، anrufen (اتصل)، ankommen (وصل)، mitkommen (جا معاه)، fernsehen (شاف التلفزة)، aufmachen (حل)، zumachen (سد).",
+          "arabic": "أفعال مهمة: aufstehen (ينهض)، einkaufen (يتسوق)، anrufen (يتصل)، ankommen (يصل)، mitkommen (يأتي معنا)، fernsehen (يشاهد التلفاز)، aufmachen (يفتح)، zumachen (يغلق).",
+          "french": "Verbes importants : aufstehen (se lever), einkaufen (faire les courses), anrufen (appeler), ankommen (arriver), mitkommen (venir avec), fernsehen (regarder la télé), aufmachen (ouvrir), zumachen (fermer).",
+          "german": "Wichtige Verben: aufstehen, einkaufen, anrufen, ankommen, mitkommen, fernsehen, aufmachen, zumachen."
+        },
+        "examples": [
+          { "de": "Ich mache das Fenster auf.", "ar": "أفتح النافذة.", "fr": "J’ouvre la fenêtre." },
+          { "de": "Sie sieht abends fern.", "ar": "هي تشاهد التلفاز مساءً.", "fr": "Elle regarde la télé le soir." },
+          { "de": "Kommst du mit?", "ar": "هل تأتي معنا؟", "fr": "Tu viens avec nous ?" },
+          { "de": "Ich rufe dich morgen an.", "ar": "سأتصل بك غداً.", "fr": "Je t’appellerai demain." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مع الفعل المساعد، الفعل المنفصل كيبقى كامل فآخر الجملة: Ich muss früh aufstehen.",
+          "arabic": "مع الفعل المساعد يبقى الفعل المنفصل كاملاً في آخر الجملة: Ich muss früh aufstehen.",
+          "french": "Avec un verbe modal, le verbe séparable reste entier à la fin : Ich muss früh aufstehen.",
+          "german": "Mit Modalverb bleibt das trennbare Verb ganz am Ende: Ich muss früh aufstehen."
+        },
+        "examples": [
+          { "de": "Ich muss früh aufstehen.", "ar": "يجب أن أستيقظ باكراً.", "fr": "Je dois me lever tôt." },
+          { "de": "Kannst du morgen anrufen?", "ar": "هل تستطيع الاتصال غداً؟", "fr": "Peux-tu appeler demain ?" },
+          { "de": "Wir wollen heute einkaufen.", "ar": "نريد أن نتسوق اليوم.", "fr": "Nous voulons faire les courses aujourd’hui." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_16",
+    "level": "A1",
+    "title": {
+      "darija": "الأمر (Imperativ)",
+      "arabic": "فعل الأمر",
+      "french": "L’impératif",
+      "german": "Imperativ"
+    },
+    "summary": {
+      "darija": "كيفاش كنعطيو الأوامر والطلبات.",
+      "arabic": "كيف نعطي الأوامر والطلبات.",
+      "french": "Comment donner des ordres et des conseils.",
+      "german": "So gibt man Anweisungen und Bitten."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "الأمر مع du: جذر الفعل بلا st: Lern! مع ihr: Lernt! ومع Sie (رسمي): Lernen Sie!",
+          "arabic": "الأمر لـ du: جذر الفعل: Lern! ولـ ihr: Lernt! وللمخاطب الرسمي Sie: Lernen Sie!",
+          "french": "Impératif avec du : le radical : Lern ! Avec ihr : Lernt ! Avec Sie : Lernen Sie !",
+          "german": "du: Stamm (Lern!). ihr: Lernt! Sie: Lernen Sie!"
+        },
+        "examples": [
+          { "de": "Lern Deutsch!", "ar": "تعلّم الألمانية!", "fr": "Apprends l’allemand !" },
+          { "de": "Lernt Deutsch!", "ar": "تعلّموا الألمانية!", "fr": "Apprenez l’allemand !" },
+          { "de": "Lernen Sie Deutsch!", "ar": "تعلّموا الألمانية! (رسمي)", "fr": "Apprenez l’allemand ! (formel)" },
+          { "de": "Komm bitte!", "ar": "تعال من فضلك!", "fr": "Viens, s’il te plaît !" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "أمر غير منتظم: sein ← Sei! Seid! Seien Sie! والأفعال اللي كتبدل e ← i: sprechen ← Sprich!، lesen ← Lies!، nehmen ← Nimm!",
+          "arabic": "أوامر غير منتظمة: sein ← Sei! Seid! Seien Sie! والأفعال التي يتحول فيها e إلى i: sprechen ← Sprich!، lesen ← Lies!، nehmen ← Nimm!",
+          "french": "Impératifs irréguliers : sein → Sei ! Seid ! Seien Sie ! Verbes e → i : sprechen → Sprich !, lesen → Lies !, nehmen → Nimm !",
+          "german": "Unregelmäßig: sein → Sei! Seid! Seien Sie! Verben mit e → i: Sprich! Lies! Nimm!"
+        },
+        "examples": [
+          { "de": "Sei ruhig!", "ar": "كن هادئاً!", "fr": "Sois calme !" },
+          { "de": "Seien Sie bitte pünktlich!", "ar": "رجاءً كونوا في الموعد!", "fr": "Soyez ponctuels, s’il vous plaît !" },
+          { "de": "Sprich langsam!", "ar": "تكلّم ببطء!", "fr": "Parle lentement !" },
+          { "de": "Lies das Buch!", "ar": "اقرأ الكتاب!", "fr": "Lis le livre !" },
+          { "de": "Nimm einen Stuhl!", "ar": "خذ كرسياً!", "fr": "Prends une chaise !" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مع الأفعال المنفصلة، الجزء الثاني كيمشي لآخر الجملة: Steh auf!",
+          "arabic": "مع الأفعال المنفصلة يذهب الجزء الثاني إلى آخر الجملة: Steh auf!",
+          "french": "Avec un verbe séparable, la particule va à la fin : Steh auf !",
+          "german": "Bei trennbaren Verben steht die Vorsilbe am Ende: Steh auf!"
+        },
+        "examples": [
+          { "de": "Steh auf!", "ar": "انهض!", "fr": "Lève-toi !" },
+          { "de": "Mach die Tür zu!", "ar": "أغلق الباب!", "fr": "Ferme la porte !" },
+          { "de": "Ruf mich an!", "ar": "اتصل بي!", "fr": "Appelle-moi !" },
+          { "de": "Hilf mir, bitte!", "ar": "ساعدني من فضلك!", "fr": "Aide-moi, s’il te plaît !" }
+        ]
+      }
+    ]
+  }
+]
