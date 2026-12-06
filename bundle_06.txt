@@ -1,0 +1,1540 @@
+=== FILE: pubspec.yaml ===
+name: deutsch_lernen
+description: German learning app A1-B2
+publish_to: 'none'
+version: 0.6.0+6
+
+environment:
+  sdk: ^3.3.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  shared_preferences: ^2.2.3
+  flutter_tts: ^4.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content/a1/
+    - assets/content/reading/
+    - assets/content/exercises/
+    - assets/content/data/
+
+=== FILE: lib/data/progress/level_provider.dart ===
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/settings/settings_provider.dart';
+
+const List<String> allLevels = ['A1', 'A2', 'B1', 'B2'];
+
+class LevelNotifier extends Notifier<String> {
+  @override
+  String build() {
+    final v = ref.read(sharedPrefsProvider).getString('level');
+    if (v != null && allLevels.contains(v)) return v;
+    return 'A1';
+  }
+
+  Future<void> set(String level) async {
+    state = level;
+    await ref.read(sharedPrefsProvider).setString('level', level);
+  }
+}
+
+final levelProvider =
+    NotifierProvider<LevelNotifier, String>(LevelNotifier.new);
+
+=== FILE: lib/data/content_repository.dart ===
+import 'dart:convert';
+import 'package:flutter/services.dart' show rootBundle;
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'models/lesson.dart';
+import 'models/reading.dart';
+
+// المحتوى كيتقرا من ملفات JSON. أي ملف جديد بهاد الأسماء كيتزاد وحدو:
+//   assets/content/data/lessons_<level>_<nn>.json
+//   assets/content/data/texts_<level>_<nn>.json
+//   assets/content/data/exercises_<level>_<nn>.json
+// (level = a1 / a2 / b1 / b2 ، nn = 01, 02, 03 ...)
+const List<String> _levels = ['a1', 'a2', 'b1', 'b2'];
+
+String _nn(int i) => i.toString().padLeft(2, '0');
+
+Future<List<dynamic>> _tryLoad(String path) async {
+  String raw;
+  try {
+    raw = await rootBundle.loadString(path);
+  } catch (_) {
+    return const [];
+  }
+  return json.decode(raw) as List<dynamic>;
+}
+
+Future<List<T>> _loadAll<T>(
+  List<String> paths,
+  T Function(Map<String, dynamic>) parse,
+) async {
+  final all = <T>[];
+  for (final p in paths) {
+    final list = await _tryLoad(p);
+    for (final e in list) {
+      all.add(parse(e as Map<String, dynamic>));
+    }
+  }
+  return all;
+}
+
+List<String> _dataPaths(String kind, int maxPerLevel) {
+  final out = <String>[];
+  for (final lv in _levels) {
+    for (var i = 1; i <= maxPerLevel; i++) {
+      out.add('assets/content/data/${kind}_${lv}_${_nn(i)}.json');
+    }
+  }
+  return out;
+}
+
+Future<List<Lesson>> loadLessons() {
+  final paths = <String>['assets/content/a1/lessons.json'];
+  for (var i = 2; i <= 9; i++) {
+    paths.add('assets/content/a1/lessons_${_nn(i)}.json');
+  }
+  paths.addAll(_dataPaths('lessons', 30));
+  return _loadAll<Lesson>(paths, Lesson.fromJson);
+}
+
+final lessonsProvider =
+    FutureProvider<List<Lesson>>((ref) => loadLessons());
+
+final textsProvider = FutureProvider<List<ReadingText>>((ref) {
+  final paths = <String>['assets/content/reading/texts.json'];
+  paths.addAll(_dataPaths('texts', 10));
+  return _loadAll<ReadingText>(paths, ReadingText.fromJson);
+});
+
+final exercisesProvider = FutureProvider<List<ExerciseSet>>((ref) {
+  final paths = <String>['assets/content/exercises/exercises.json'];
+  paths.addAll(_dataPaths('exercises', 10));
+  return _loadAll<ExerciseSet>(paths, ExerciseSet.fromJson);
+});
+
+=== FILE: lib/features/course/lesson_list_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/app_strings_p3.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/content_repository.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/level_provider.dart';
+import '../../data/progress/progress_provider.dart';
+import '../grammar/lesson_screen.dart';
+
+class LessonListScreen extends ConsumerWidget {
+  final String kind;
+  final String titleKey;
+
+  const LessonListScreen({
+    super.key,
+    required this.kind,
+    required this.titleKey,
+  });
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final level = ref.watch(levelProvider);
+    final completed = ref.watch(progressProvider).completed;
+    final lessons = ref.watch(lessonsProvider);
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    final arrow = rtl ? Icons.chevron_left : Icons.chevron_right;
+
+    return Scaffold(
+      appBar: AppBar(title: Text('${s.t3(titleKey)} • $level')),
+      body: lessons.when(
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, _) => Center(child: Text('$e')),
+        data: (all) {
+          final list = all
+              .where((l) => l.kind == kind && l.level == level)
+              .toList();
+          return ListView.builder(
+            padding: const EdgeInsets.all(16),
+            itemCount: list.length,
+            itemBuilder: (context, i) {
+              final l = list[i];
+              final done = completed.contains(l.id);
+              return Card(
+                child: ListTile(
+                  leading: CircleAvatar(
+                    child:
+                        done ? const Icon(Icons.check) : Text('${i + 1}'),
+                  ),
+                  title: Text(pickLang(l.title, lang)),
+                  subtitle: Text(pickLang(l.summary, lang)),
+                  trailing: Icon(arrow),
+                  onTap: () => Navigator.of(context).push(
+                    MaterialPageRoute(
+                      builder: (_) => LessonScreen(lesson: l),
+                    ),
+                  ),
+                ),
+              );
+            },
+          );
+        },
+      ),
+    );
+  }
+}
+
+=== FILE: lib/features/reading/reading_list_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/app_strings_p3.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/content_repository.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/level_provider.dart';
+import '../../data/progress/quiz_scores.dart';
+import 'reading_screen.dart';
+
+class ReadingListScreen extends ConsumerWidget {
+  const ReadingListScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final level = ref.watch(levelProvider);
+    final texts = ref.watch(textsProvider);
+    final scores = ref.watch(quizScoresProvider);
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    final arrow = rtl ? Icons.chevron_left : Icons.chevron_right;
+
+    return Scaffold(
+      appBar: AppBar(title: Text('${s.t3('tileTexts')} • $level')),
+      body: texts.when(
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, _) => Center(child: Text('$e')),
+        data: (all) {
+          final list = all.where((t) => t.level == level).toList();
+          return ListView.builder(
+            padding: const EdgeInsets.all(16),
+            itemCount: list.length,
+            itemBuilder: (context, i) {
+              final t = list[i];
+              final best = scores['txt_${t.id}'];
+              return Card(
+                child: ListTile(
+                  leading: CircleAvatar(child: Text('${i + 1}')),
+                  title: Text(pickLang(t.title, lang)),
+                  subtitle: Text(
+                    best == null
+                        ? t.level
+                        : '${t.level}  •  ${s.t3('bestScore')}: $best%',
+                  ),
+                  trailing: Icon(arrow),
+                  onTap: () => Navigator.of(context).push(
+                    MaterialPageRoute(
+                      builder: (_) => ReadingScreen(text: t),
+                    ),
+                  ),
+                ),
+              );
+            },
+          );
+        },
+      ),
+    );
+  }
+}
+
+=== FILE: lib/features/exercises/exercises_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/app_strings_p3.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/content_repository.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/level_provider.dart';
+import '../../data/progress/quiz_scores.dart';
+import 'quiz_screen.dart';
+
+class ExercisesScreen extends ConsumerWidget {
+  const ExercisesScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final level = ref.watch(levelProvider);
+    final sets = ref.watch(exercisesProvider);
+    final scores = ref.watch(quizScoresProvider);
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    final arrow = rtl ? Icons.chevron_left : Icons.chevron_right;
+
+    return Scaffold(
+      appBar: AppBar(title: Text('${s.t3('tileExercises')} • $level')),
+      body: sets.when(
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, _) => Center(child: Text('$e')),
+        data: (all) {
+          final list = all.where((e) => e.level == level).toList();
+          return ListView.builder(
+            padding: const EdgeInsets.all(16),
+            itemCount: list.length,
+            itemBuilder: (context, i) {
+              final e = list[i];
+              final best = scores['ex_${e.id}'];
+              return Card(
+                child: ListTile(
+                  leading: CircleAvatar(child: Text('${i + 1}')),
+                  title: Text(pickLang(e.title, lang)),
+                  subtitle: Text(pickLang(e.summary, lang)),
+                  trailing: best != null
+                      ? Chip(label: Text('$best%'))
+                      : Icon(arrow),
+                  onTap: () => Navigator.of(context).push(
+                    MaterialPageRoute(
+                      builder: (_) => QuizScreen(
+                        quizId: 'ex_${e.id}',
+                        title: pickLang(e.title, lang),
+                        note: pickLang(e.note, lang),
+                        questions: e.questions,
+                      ),
+                    ),
+                  ),
+                ),
+              );
+            },
+          );
+        },
+      ),
+    );
+  }
+}
+
+=== FILE: lib/features/home/home_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/app_strings_p3.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/content_repository.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/level_provider.dart';
+import '../../data/progress/progress_provider.dart';
+import '../course/lesson_list_screen.dart';
+import '../exercises/exercises_screen.dart';
+import '../grammar/lesson_screen.dart';
+import '../reading/reading_list_screen.dart';
+import '../settings/settings_screen.dart';
+
+class HomeScreen extends ConsumerWidget {
+  const HomeScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final level = ref.watch(levelProvider);
+    final progress = ref.watch(progressProvider);
+    final lessons = ref.watch(lessonsProvider);
+    final textCount = (ref.watch(textsProvider).valueOrNull ?? [])
+        .where((t) => t.level == level)
+        .length;
+    final setCount = (ref.watch(exercisesProvider).valueOrNull ?? [])
+        .where((e) => e.level == level)
+        .length;
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(s.t('appName')),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.settings),
+            tooltip: s.t('settings'),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const SettingsScreen()),
+            ),
+          ),
+        ],
+      ),
+      body: lessons.when(
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, _) => Center(child: Text('$e')),
+        data: (list) => _Dashboard(
+          s: s,
+          lang: lang,
+          level: level,
+          progress: progress,
+          lessons: list,
+          textCount: textCount,
+          setCount: setCount,
+          onLevel: (lv) => ref.read(levelProvider.notifier).set(lv),
+        ),
+      ),
+    );
+  }
+}
+
+class _Dashboard extends StatelessWidget {
+  final S s;
+  final String lang;
+  final String level;
+  final Progress progress;
+  final List<Lesson> allLessons;
+  final int textCount;
+  final int setCount;
+  final void Function(String) onLevel;
+
+  _Dashboard({
+    required this.s,
+    required this.lang,
+    required this.level,
+    required this.progress,
+    required List<Lesson> lessons,
+    required this.textCount,
+    required this.setCount,
+    required this.onLevel,
+  }) : allLessons = lessons;
+
+  @override
+  Widget build(BuildContext context) {
+    final now = DateTime.now();
+    final theme = Theme.of(context);
+    final levels = allLevels
+        .where((lv) => allLessons.any((l) => l.level == lv))
+        .toList();
+    final lessons = allLessons.where((l) => l.level == level).toList();
+    final total = lessons.length;
+    final done =
+        lessons.where((l) => progress.completed.contains(l.id)).length;
+    final ratio = total == 0 ? 0.0 : done / total;
+    final basic = lessons.where((l) => l.kind == 'lesson').toList();
+    final grammar = lessons.where((l) => l.kind == 'grammar').toList();
+    final pending =
+        lessons.where((l) => !progress.completed.contains(l.id)).toList();
+    final next = pending.isEmpty ? null : pending.first;
+
+    int doneIn(List<Lesson> l) =>
+        l.where((x) => progress.completed.contains(x.id)).length;
+
+    final recent = <Lesson>[];
+    for (final id in progress.recent) {
+      for (final l in allLessons) {
+        if (l.id == id) recent.add(l);
+      }
+    }
+
+    final goalReached = progress.todayDone(now) >= 1;
+    final streak = progress.currentStreak(now);
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    final arrow = rtl ? Icons.chevron_left : Icons.chevron_right;
+
+    void go(Widget w) {
+      Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
+    }
+
+    return ListView(
+      padding: const EdgeInsets.all(12),
+      children: [
+        if (levels.length > 1)
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 4),
+            child: Wrap(
+              spacing: 8,
+              children: [
+                for (final lv in levels)
+                  ChoiceChip(
+                    label: Text(lv),
+                    selected: lv == level,
+                    onSelected: (_) => onLevel(lv),
+                  ),
+              ],
+            ),
+          ),
+        Row(
+          children: [
+            Expanded(
+              child: _Tile(
+                icon: Icons.school,
+                color: const Color(0xFFB71C1C),
+                title: s.t3('tileLessons'),
+                subtitle: '${doneIn(basic)} / ${basic.length}',
+                onTap: () => go(const LessonListScreen(
+                    kind: 'lesson', titleKey: 'tileLessons')),
+              ),
+            ),
+            Expanded(
+              child: _Tile(
+                icon: Icons.spellcheck,
+                color: const Color(0xFF1565C0),
+                title: s.t3('tileGrammar'),
+                subtitle: '${doneIn(grammar)} / ${grammar.length}',
+                onTap: () => go(const LessonListScreen(
+                    kind: 'grammar', titleKey: 'tileGrammar')),
+              ),
+            ),
+          ],
+        ),
+        Row(
+          children: [
+            Expanded(
+              child: _Tile(
+                icon: Icons.auto_stories,
+                color: const Color(0xFF2E7D32),
+                title: s.t3('tileTexts'),
+                subtitle: '$textCount ${s.t3('unitTexts')}',
+                onTap: () => go(const ReadingListScreen()),
+              ),
+            ),
+            Expanded(
+              child: _Tile(
+                icon: Icons.quiz,
+                color: const Color(0xFFEF6C00),
+                title: s.t3('tileExercises'),
+                subtitle: '$setCount ${s.t3('unitSets')}',
+                onTap: () => go(const ExercisesScreen()),
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 8),
+        Card(
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text('${s.t('currentLevel')}: $level',
+                    style: theme.textTheme.titleLarge),
+                const SizedBox(height: 12),
+                LinearProgressIndicator(
+                  value: ratio,
+                  minHeight: 10,
+                  borderRadius: BorderRadius.circular(8),
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  '${s.t('completedLessons')}: $done / $total  •  ${(ratio * 100).round()}%',
+                ),
+              ],
+            ),
+          ),
+        ),
+        IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Expanded(
+                child: Card(
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(Icons.local_fire_department,
+                            size: 32, color: theme.colorScheme.secondary),
+                        Text('$streak',
+                            style: theme.textTheme.headlineMedium),
+                        Text(s.t('streak'), textAlign: TextAlign.center),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+              Expanded(
+                child: Card(
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(
+                          goalReached ? Icons.check_circle : Icons.flag,
+                          size: 32,
+                          color: theme.colorScheme.primary,
+                        ),
+                        const SizedBox(height: 8),
+                        Text(
+                          s.t(goalReached ? 'goalDone' : 'dailyGoal'),
+                          textAlign: TextAlign.center,
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 8),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 4),
+          child: Text(s.t('nextLesson'), style: theme.textTheme.titleMedium),
+        ),
+        const SizedBox(height: 4),
+        if (next != null)
+          Card(
+            child: ListTile(
+              title: Text(pickLang(next.title, lang)),
+              subtitle: Text(pickLang(next.summary, lang)),
+              trailing: Icon(arrow),
+              onTap: () => go(LessonScreen(lesson: next)),
+            ),
+          )
+        else
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Text(s.t('allDone')),
+            ),
+          ),
+        const SizedBox(height: 8),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 4),
+          child: Text(s.t('recent'), style: theme.textTheme.titleMedium),
+        ),
+        const SizedBox(height: 4),
+        if (recent.isEmpty)
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 4),
+            child: Text(s.t('noRecent')),
+          )
+        else
+          for (final l in recent)
+            Card(
+              child: ListTile(
+                leading: const Icon(Icons.check_circle),
+                title: Text(pickLang(l.title, lang)),
+                trailing: Icon(arrow),
+                onTap: () => go(LessonScreen(lesson: l)),
+              ),
+            ),
+      ],
+    );
+  }
+}
+
+class _Tile extends StatelessWidget {
+  final IconData icon;
+  final Color color;
+  final String title;
+  final String subtitle;
+  final VoidCallback onTap;
+
+  const _Tile({
+    required this.icon,
+    required this.color,
+    required this.title,
+    required this.subtitle,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Card(
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: onTap,
+        child: SizedBox(
+          height: 140,
+          child: Padding(
+            padding: const EdgeInsets.all(12),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                CircleAvatar(
+                  radius: 26,
+                  backgroundColor: color.withAlpha(40),
+                  child: Icon(icon, color: color, size: 30),
+                ),
+                const SizedBox(height: 10),
+                Text(
+                  title,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.titleMedium
+                      ?.copyWith(fontWeight: FontWeight.bold),
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  subtitle,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.bodySmall,
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+=== FILE: assets/content/data/lessons_a1_01.json ===
+[
+  {
+    "id": "a1_17",
+    "level": "A1",
+    "kind": "lesson",
+    "title": {
+      "darija": "الساعة (Uhrzeit)",
+      "arabic": "الوقت والساعة",
+      "french": "L’heure",
+      "german": "Die Uhrzeit"
+    },
+    "summary": {
+      "darija": "كيفاش تسقسي وتجاوب على الساعة.",
+      "arabic": "كيف نسأل عن الساعة ونجيب.",
+      "french": "Comment demander et dire l’heure.",
+      "german": "So fragt und sagt man die Uhrzeit."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "باش تسقسي: Wie spät ist es؟ ولا Wie viel Uhr ist es؟ الجواب: Es ist ... Uhr. للساعة الوحدة كنقولو ein Uhr (بلا s).",
+          "arabic": "للسؤال: Wie spät ist es؟ أو Wie viel Uhr ist es؟ والجواب: Es ist ... Uhr. وللساعة الواحدة نقول ein Uhr (بدون s).",
+          "french": "Pour demander : Wie spät ist es ? ou Wie viel Uhr ist es ? Réponse : Es ist ... Uhr. Pour une heure : ein Uhr (sans s).",
+          "german": "Frage: Wie spät ist es? Antwort: Es ist ... Uhr. Eine Uhr: ein Uhr (ohne s)."
+        },
+        "examples": [
+          { "de": "Wie spät ist es?", "ar": "كم الساعة؟", "fr": "Quelle heure est-il ?" },
+          { "de": "Es ist ein Uhr.", "ar": "الساعة الواحدة.", "fr": "Il est une heure." },
+          { "de": "Es ist drei Uhr.", "ar": "الساعة الثالثة.", "fr": "Il est trois heures." },
+          { "de": "Es ist zehn Uhr.", "ar": "الساعة العاشرة.", "fr": "Il est dix heures." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "nach = و (بعد)، vor = إلا (قبل). Viertel = ربع. انتبه: halb drei = 2:30 (نص ساعة قبل الثالثة)، ماشي 3:30.",
+          "arabic": "nach = بعد، vor = قبل، Viertel = ربع. انتبه: halb drei = 2:30 (نصف ساعة قبل الثالثة)، وليس 3:30.",
+          "french": "nach = après (et), vor = avant (moins), Viertel = quart. Attention : halb drei = 2h30 (une demi-heure avant trois heures), pas 3h30.",
+          "german": "nach, vor, Viertel. Achtung: halb drei = 2:30 (eine halbe Stunde vor drei)."
+        },
+        "examples": [
+          { "de": "Es ist Viertel nach drei.", "ar": "الساعة الثالثة والربع.", "fr": "Il est trois heures et quart." },
+          { "de": "Es ist halb vier.", "ar": "الساعة الثالثة والنصف.", "fr": "Il est trois heures et demie." },
+          { "de": "Es ist Viertel vor fünf.", "ar": "الساعة الخامسة إلا ربع.", "fr": "Il est cinq heures moins le quart." },
+          { "de": "Es ist zehn nach sieben.", "ar": "الساعة السابعة والعشر دقائق.", "fr": "Il est sept heures dix." },
+          { "de": "Es ist fünf vor acht.", "ar": "الساعة الثامنة إلا خمس دقائق.", "fr": "Il est huit heures moins cinq." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "باش تقول «فالساعة» كنستعملو um: Um wie viel Uhr...؟ Um acht Uhr.",
+          "arabic": "لقول «في الساعة» نستعمل um: Um wie viel Uhr ...؟ Um acht Uhr.",
+          "french": "Pour dire « à telle heure », on utilise um : Um wie viel Uhr ... ? Um acht Uhr.",
+          "german": "Für die Uhrzeit benutzt man um: Um wie viel Uhr ...? Um acht Uhr."
+        },
+        "examples": [
+          { "de": "Um wie viel Uhr beginnt der Kurs?", "ar": "في أي ساعة تبدأ الدورة؟", "fr": "À quelle heure commence le cours ?" },
+          { "de": "Der Kurs beginnt um neun Uhr.", "ar": "تبدأ الدورة في التاسعة.", "fr": "Le cours commence à neuf heures." },
+          { "de": "Ich stehe um halb sieben auf.", "ar": "أستيقظ في السادسة والنصف.", "fr": "Je me lève à six heures et demie." },
+          { "de": "Wir essen um zwölf Uhr.", "ar": "نأكل في الثانية عشرة.", "fr": "Nous mangeons à douze heures." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_18",
+    "level": "A1",
+    "kind": "lesson",
+    "title": {
+      "darija": "الأيام والشهور والتاريخ",
+      "arabic": "الأيام والشهور والتاريخ",
+      "french": "Les jours, les mois et la date",
+      "german": "Wochentage, Monate und Datum"
+    },
+    "summary": {
+      "darija": "Montag, Mai, am ersten März...",
+      "arabic": "Montag, Mai, am ersten März...",
+      "french": "Montag, Mai, am ersten März...",
+      "german": "Montag, Mai, am ersten März ..."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "الأيام: Montag (الاثنين)، Dienstag (الثلاثاء)، Mittwoch (الأربعاء)، Donnerstag (الخميس)، Freitag (الجمعة)، Samstag (السبت)، Sonntag (الأحد). «نهار الاثنين» = am Montag.",
+          "arabic": "الأيام: Montag (الاثنين)، Dienstag (الثلاثاء)، Mittwoch (الأربعاء)، Donnerstag (الخميس)، Freitag (الجمعة)، Samstag (السبت)، Sonntag (الأحد). و«يوم الاثنين» = am Montag.",
+          "french": "Les jours : Montag (lundi), Dienstag (mardi), Mittwoch (mercredi), Donnerstag (jeudi), Freitag (vendredi), Samstag (samedi), Sonntag (dimanche). « Lundi » = am Montag.",
+          "german": "Wochentage: Montag bis Sonntag. Mit am: am Montag, am Dienstag."
+        },
+        "examples": [
+          { "de": "Heute ist Montag.", "ar": "اليوم الاثنين.", "fr": "Aujourd’hui, c’est lundi." },
+          { "de": "Am Dienstag arbeite ich.", "ar": "يوم الثلاثاء أعمل.", "fr": "Mardi, je travaille." },
+          { "de": "Am Freitag haben wir frei.", "ar": "يوم الجمعة عندنا عطلة.", "fr": "Vendredi, nous sommes libres." },
+          { "de": "Am Wochenende schlafe ich lange.", "ar": "في عطلة نهاية الأسبوع أنام طويلاً.", "fr": "Le week-end, je dors longtemps." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الشهور: Januar، Februar، März، April، Mai، Juni، Juli، August، September، Oktober، November، Dezember. «فشهر ماي» = im Mai.",
+          "arabic": "الأشهر: Januar، Februar، März، April، Mai، Juni، Juli، August، September، Oktober، November، Dezember. و«في شهر مايو» = im Mai.",
+          "french": "Les mois : Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember. « En mai » = im Mai.",
+          "german": "Monate: Januar bis Dezember. Mit im: im Mai, im Juli."
+        },
+        "examples": [
+          { "de": "Im Januar ist es kalt.", "ar": "في يناير يكون الجو بارداً.", "fr": "En janvier, il fait froid." },
+          { "de": "Im Juli ist es heiß.", "ar": "في يوليو يكون الجو حاراً.", "fr": "En juillet, il fait chaud." },
+          { "de": "Mein Geburtstag ist im Mai.", "ar": "عيد ميلادي في مايو.", "fr": "Mon anniversaire est en mai." },
+          { "de": "Wir fahren im August nach Marokko.", "ar": "نسافر في أغسطس إلى المغرب.", "fr": "Nous allons au Maroc en août." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "للتاريخ كنستعملو الأرقام الترتيبية: 1. erste، 3. dritte، 7. siebte، وباقي حتى 19 = الرقم + te (zweite، vierte، sechste). مع am كنزيدو n: am ersten، am dritten.",
+          "arabic": "للتاريخ نستعمل الأعداد الترتيبية: 1. erste، 3. dritte، 7. siebte، وبقية الأعداد حتى 19 = العدد + te (zweite، vierte، sechste). ومع am نضيف n: am ersten، am dritten.",
+          "french": "Pour la date, on utilise les nombres ordinaux : 1. erste, 3. dritte, 7. siebte, les autres jusqu’à 19 = nombre + te (zweite, vierte, sechste). Avec am on ajoute n : am ersten, am dritten.",
+          "german": "Ordnungszahlen: erste, dritte, siebte; sonst Zahl + te (bis 19). Mit am: am ersten, am dritten."
+        },
+        "examples": [
+          { "de": "Welches Datum ist heute?", "ar": "ما تاريخ اليوم؟", "fr": "Quelle est la date aujourd’hui ?" },
+          { "de": "Heute ist der sechste Dezember.", "ar": "اليوم السادس من ديسمبر.", "fr": "Aujourd’hui, c’est le six décembre." },
+          { "de": "Mein Geburtstag ist am ersten März.", "ar": "عيد ميلادي في الأول من مارس.", "fr": "Mon anniversaire est le premier mars." },
+          { "de": "Der Kurs beginnt am dritten Juli.", "ar": "تبدأ الدورة في الثالث من يوليو.", "fr": "Le cours commence le trois juillet." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_19",
+    "level": "A1",
+    "kind": "grammar",
+    "title": {
+      "darija": "أفعال كتبدل الحرف (e ← i)",
+      "arabic": "أفعال تغيّر حرف العلة",
+      "french": "Verbes à changement de voyelle",
+      "german": "Verben mit Vokalwechsel"
+    },
+    "summary": {
+      "darija": "sprechen ← du sprichst، fahren ← du fährst",
+      "arabic": "sprechen ← du sprichst، fahren ← du fährst",
+      "french": "sprechen → du sprichst, fahren → du fährst",
+      "german": "sprechen → du sprichst, fahren → du fährst"
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "بعض الأفعال كيتبدل فيها e ← i ولا ie مع du ومع er/sie/es فقط: sprechen ← du sprichst، er spricht. lesen ← du liest. essen ← du isst. nehmen ← du nimmst. geben ← du gibst.",
+          "arabic": "بعض الأفعال يتغير فيها e إلى i أو ie مع du ومع er/sie/es فقط: sprechen ← du sprichst، er spricht. lesen ← du liest. essen ← du isst. nehmen ← du nimmst. geben ← du gibst.",
+          "french": "Certains verbes changent e → i ou ie avec du et er/sie/es seulement : sprechen → du sprichst, er spricht. lesen → du liest. essen → du isst. nehmen → du nimmst. geben → du gibst.",
+          "german": "Bei manchen Verben wird e zu i/ie, aber nur bei du und er/sie/es."
+        },
+        "examples": [
+          { "de": "Ich spreche Deutsch, du sprichst Arabisch.", "ar": "أنا أتكلم الألمانية وأنت تتكلم العربية.", "fr": "Je parle allemand, tu parles arabe." },
+          { "de": "Er liest ein Buch.", "ar": "هو يقرأ كتاباً.", "fr": "Il lit un livre." },
+          { "de": "Du isst viel Brot.", "ar": "أنت تأكل خبزاً كثيراً.", "fr": "Tu manges beaucoup de pain." },
+          { "de": "Sie nimmt einen Tee.", "ar": "هي تأخذ شاياً.", "fr": "Elle prend un thé." },
+          { "de": "Er gibt mir das Buch.", "ar": "هو يعطيني الكتاب.", "fr": "Il me donne le livre." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "وأفعال أخرى كيتبدل فيها a ← ä: fahren (سافر/سوق) ← du fährst، er fährt. schlafen (نعس) ← du schläfst. laufen (جرى) ← du läufst.",
+          "arabic": "وأفعال أخرى يتغير فيها a إلى ä: fahren (يسافر/يقود) ← du fährst، er fährt. schlafen (ينام) ← du schläfst. laufen (يركض) ← du läufst.",
+          "french": "D’autres verbes changent a → ä : fahren (aller/conduire) → du fährst, er fährt. schlafen (dormir) → du schläfst. laufen (courir) → du läufst.",
+          "german": "Bei anderen Verben wird a zu ä: fahren, schlafen, laufen."
+        },
+        "examples": [
+          { "de": "Ich fahre nach Rabat.", "ar": "أسافر إلى الرباط.", "fr": "Je vais à Rabat." },
+          { "de": "Du fährst schnell.", "ar": "أنت تسوق بسرعة.", "fr": "Tu conduis vite." },
+          { "de": "Er schläft lange.", "ar": "هو ينام طويلاً.", "fr": "Il dort longtemps." },
+          { "de": "Sie läuft jeden Tag.", "ar": "هي تركض كل يوم.", "fr": "Elle court tous les jours." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مع ich وwir وihr وsie كيبقى الفعل عادي، ما كيتبدل والو.",
+          "arabic": "مع ich وwir وihr وsie يبقى الفعل عادياً بلا تغيير.",
+          "french": "Avec ich, wir, ihr et sie (pluriel), le verbe reste régulier.",
+          "german": "Bei ich, wir, ihr und sie (Plural) bleibt das Verb regelmäßig."
+        },
+        "examples": [
+          { "de": "Wir sprechen Deutsch.", "ar": "نحن نتكلم الألمانية.", "fr": "Nous parlons allemand." },
+          { "de": "Ihr fahrt nach Rabat.", "ar": "أنتم تسافرون إلى الرباط.", "fr": "Vous allez à Rabat." },
+          { "de": "Wir essen zusammen.", "ar": "نأكل معاً.", "fr": "Nous mangeons ensemble." },
+          { "de": "Sie schlafen noch.", "ar": "هم ما زالوا نائمين.", "fr": "Ils dorment encore." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_20",
+    "level": "A1",
+    "kind": "grammar",
+    "title": {
+      "darija": "حالة Dativ",
+      "arabic": "حالة Dativ",
+      "french": "Le datif",
+      "german": "Der Dativ"
+    },
+    "summary": {
+      "darija": "dem، der، mir، dir، mit، bei، zu...",
+      "arabic": "dem، der، mir، dir، mit، bei، zu...",
+      "french": "dem, der, mir, dir, mit, bei, zu...",
+      "german": "dem, der, mir, dir, mit, bei, zu ..."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "Dativ كيكون مع الشخص اللي كنعطيوه ولا كنعاونوه. der/das ← dem، die ← der، الجمع ← den (والاسم كيزيد n). ein ← einem، eine ← einer.",
+          "arabic": "يُستعمل Dativ مع الشخص الذي نعطيه أو نساعده. der/das ← dem، die ← der، والجمع ← den (ويضاف n للاسم). ein ← einem، eine ← einer.",
+          "french": "Le datif sert pour la personne à qui on donne ou qu’on aide. der/das → dem, die → der, pluriel → den (+ n au nom). ein → einem, eine → einer.",
+          "german": "Dativ: dem (m/n), der (f), den + n (Plural); einem, einer."
+        },
+        "examples": [
+          { "de": "Ich gebe dem Mann das Buch.", "ar": "أعطي الرجل الكتاب.", "fr": "Je donne le livre à l’homme." },
+          { "de": "Ich gebe der Frau den Schlüssel.", "ar": "أعطي المرأة المفتاح.", "fr": "Je donne la clé à la femme." },
+          { "de": "Ich gebe dem Kind einen Apfel.", "ar": "أعطي الطفل تفاحة.", "fr": "Je donne une pomme à l’enfant." },
+          { "de": "Ich gebe den Kindern Brot.", "ar": "أعطي الأطفال خبزاً.", "fr": "Je donne du pain aux enfants." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "ضمائر Dativ: ich ← mir، du ← dir، er ← ihm، sie ← ihr، es ← ihm، wir ← uns، ihr ← euch، sie ← ihnen، Sie ← Ihnen.",
+          "arabic": "ضمائر Dativ: ich ← mir، du ← dir، er ← ihm، sie ← ihr، es ← ihm، wir ← uns، ihr ← euch، sie ← ihnen، Sie ← Ihnen.",
+          "french": "Pronoms au datif : ich → mir, du → dir, er → ihm, sie → ihr, es → ihm, wir → uns, ihr → euch, sie → ihnen, Sie → Ihnen.",
+          "german": "Pronomen im Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen."
+        },
+        "examples": [
+          { "de": "Hilfst du mir?", "ar": "هل تساعدني؟", "fr": "Tu m’aides ?" },
+          { "de": "Ich helfe dir.", "ar": "أنا أساعدك.", "fr": "Je t’aide." },
+          { "de": "Das Buch gehört ihm.", "ar": "الكتاب له.", "fr": "Le livre est à lui." },
+          { "de": "Es gefällt mir.", "ar": "يعجبني.", "fr": "Ça me plaît." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "هاد الحروف دايماً كتجيب Dativ: mit (مع)، bei (عند)، von (من)، zu (إلى)، aus (من)، nach (بعد/إلى). zu + dem = zum، zu + der = zur، bei + dem = beim.",
+          "arabic": "هذه الحروف تأخذ Dativ دائماً: mit (مع)، bei (عند)، von (من)، zu (إلى)، aus (من)، nach (بعد/إلى). zu + dem = zum، zu + der = zur، bei + dem = beim.",
+          "french": "Ces prépositions sont toujours suivies du datif : mit (avec), bei (chez), von (de), zu (à), aus (de), nach (après/vers). zu + dem = zum, zu + der = zur, bei + dem = beim.",
+          "german": "Immer mit Dativ: mit, bei, von, zu, aus, nach. zu dem = zum, zu der = zur."
+        },
+        "examples": [
+          { "de": "Ich fahre mit dem Bus.", "ar": "أسافر بالحافلة.", "fr": "Je vais en bus." },
+          { "de": "Ich wohne bei meiner Familie.", "ar": "أسكن عند عائلتي.", "fr": "J’habite chez ma famille." },
+          { "de": "Ich komme aus dem Büro.", "ar": "أتيت من المكتب.", "fr": "Je viens du bureau." },
+          { "de": "Er geht zum Arzt.", "ar": "هو يذهب إلى الطبيب.", "fr": "Il va chez le médecin." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_21",
+    "level": "A1",
+    "kind": "grammar",
+    "title": {
+      "darija": "حروف الجر الأساسية",
+      "arabic": "حروف الجر الأساسية",
+      "french": "Les prépositions de base",
+      "german": "Grundlegende Präpositionen"
+    },
+    "summary": {
+      "darija": "nach، in، aus، zu، auf، für...",
+      "arabic": "nach، in، aus، zu، auf، für...",
+      "french": "nach, in, aus, zu, auf, für...",
+      "german": "nach, in, aus, zu, auf, für ..."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "مع المدن والدول بلا أداة: nach = لـ (الوجهة)، in = فـ (المكان)، aus = من (الأصل).",
+          "arabic": "مع المدن والدول بدون أداة: nach = إلى (الوجهة)، in = في (المكان)، aus = من (الأصل).",
+          "french": "Avec les villes et pays sans article : nach = vers/à (destination), in = à/en (lieu), aus = de (origine).",
+          "german": "Städte und Länder ohne Artikel: nach (Ziel), in (Ort), aus (Herkunft)."
+        },
+        "examples": [
+          { "de": "Ich fahre nach Deutschland.", "ar": "أسافر إلى ألمانيا.", "fr": "Je vais en Allemagne." },
+          { "de": "Ich wohne in Berlin.", "ar": "أسكن في برلين.", "fr": "J’habite à Berlin." },
+          { "de": "Er kommt aus Marokko.", "ar": "هو من المغرب.", "fr": "Il vient du Maroc." },
+          { "de": "Wir fahren nach Casablanca.", "ar": "نسافر إلى الدار البيضاء.", "fr": "Nous allons à Casablanca." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "للسؤال بـ Wo؟ (فين) كنستعملو in وauf مع Dativ: in der Schule، im Büro، auf dem Tisch. وللسؤال بـ Wohin؟ مع الأشخاص والأماكن: zu + Dativ: zur Schule، zum Bahnhof.",
+          "arabic": "للجواب عن Wo؟ (أين) نستعمل in وauf مع Dativ: in der Schule، im Büro، auf dem Tisch. وللجواب عن Wohin؟ نستعمل zu + Dativ: zur Schule، zum Bahnhof.",
+          "french": "Pour répondre à Wo ? (où) : in et auf avec le datif : in der Schule, im Büro, auf dem Tisch. Pour Wohin ? : zu + datif : zur Schule, zum Bahnhof.",
+          "german": "Wo? → in/auf + Dativ (in der Schule, auf dem Tisch). Wohin? → zu + Dativ (zur Schule, zum Bahnhof)."
+        },
+        "examples": [
+          { "de": "Ich bin in der Schule.", "ar": "أنا في المدرسة.", "fr": "Je suis à l’école." },
+          { "de": "Er ist im Büro.", "ar": "هو في المكتب.", "fr": "Il est au bureau." },
+          { "de": "Das Buch liegt auf dem Tisch.", "ar": "الكتاب فوق الطاولة.", "fr": "Le livre est sur la table." },
+          { "de": "Ich gehe zur Schule.", "ar": "أذهب إلى المدرسة.", "fr": "Je vais à l’école." },
+          { "de": "Ich gehe zum Bahnhof.", "ar": "أذهب إلى محطة القطار.", "fr": "Je vais à la gare." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "für وohne وdurch كيجيبو Akkusativ: für = لـ، ohne = بلا. وwarten auf + Akkusativ = تسنى.",
+          "arabic": "حروف für وohne وdurch تأخذ Akkusativ: für = من أجل/لـ، ohne = بدون. وwarten auf + Akkusativ = ينتظر.",
+          "french": "für, ohne et durch sont suivis de l’accusatif : für = pour, ohne = sans. Et warten auf + accusatif = attendre.",
+          "german": "für, ohne, durch + Akkusativ. warten auf + Akkusativ."
+        },
+        "examples": [
+          { "de": "Das Geschenk ist für dich.", "ar": "الهدية لك.", "fr": "Le cadeau est pour toi." },
+          { "de": "Ich warte auf den Bus.", "ar": "أنتظر الحافلة.", "fr": "J’attends le bus." },
+          { "de": "Ohne Zucker, bitte.", "ar": "بدون سكر من فضلك.", "fr": "Sans sucre, s’il vous plaît." },
+          { "de": "Das ist für meinen Bruder.", "ar": "هذا لأخي.", "fr": "C’est pour mon frère." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_22",
+    "level": "A1",
+    "kind": "grammar",
+    "title": {
+      "darija": "أدوات الربط: und, oder, aber, denn",
+      "arabic": "أدوات الربط: und, oder, aber, denn",
+      "french": "Les conjonctions : und, oder, aber, denn",
+      "german": "Konjunktionen: und, oder, aber, denn"
+    },
+    "summary": {
+      "darija": "كيفاش نربطو جوج جمل.",
+      "arabic": "كيف نربط بين جملتين.",
+      "french": "Comment relier deux phrases.",
+      "german": "So verbindet man zwei Sätze."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "und = و، oder = ولا. كنربطو بيهم كلمات ولا جمل.",
+          "arabic": "und = و، oder = أو. نربط بهما كلمات أو جمل.",
+          "french": "und = et, oder = ou. On relie des mots ou des phrases.",
+          "german": "und und oder verbinden Wörter oder Sätze."
+        },
+        "examples": [
+          { "de": "Ich trinke Tee und Kaffee.", "ar": "أشرب الشاي والقهوة.", "fr": "Je bois du thé et du café." },
+          { "de": "Möchtest du Tee oder Kaffee?", "ar": "هل تريد شاياً أم قهوة؟", "fr": "Veux-tu du thé ou du café ?" },
+          { "de": "Ich lerne Deutsch und ich arbeite.", "ar": "أتعلم الألمانية وأعمل.", "fr": "J’apprends l’allemand et je travaille." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "aber = ولكن (تناقض)، denn = حيت (سبب). قبل aber وdenn كنحطو فاصلة.",
+          "arabic": "aber = لكن (تناقض)، denn = لأن (سبب). نضع فاصلة قبل aber وdenn.",
+          "french": "aber = mais (contraste), denn = car (raison). On met une virgule avant aber et denn.",
+          "german": "aber (Gegensatz), denn (Grund). Vor aber und denn steht ein Komma."
+        },
+        "examples": [
+          { "de": "Er ist klein, aber stark.", "ar": "هو صغير لكنه قوي.", "fr": "Il est petit mais fort." },
+          { "de": "Ich bin müde, denn ich arbeite viel.", "ar": "أنا متعب لأنني أعمل كثيراً.", "fr": "Je suis fatigué car je travaille beaucoup." },
+          { "de": "Wir bleiben zu Hause, denn es regnet.", "ar": "نبقى في البيت لأنها تمطر.", "fr": "Nous restons à la maison car il pleut." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مزيان نعرفو: مع und وoder وaber وdenn ترتيب الجملة ما كيتبدلش. الفعل كيبقى فالمكان التاني فكل جملة.",
+          "arabic": "من المهم: مع und وoder وaber وdenn لا يتغير ترتيب الجملة. يبقى الفعل في الموضع الثاني في كل جملة.",
+          "french": "Important : avec und, oder, aber, denn, l’ordre des mots ne change pas. Le verbe reste en 2e position dans chaque phrase.",
+          "german": "Wichtig: Nach und, oder, aber, denn bleibt die Wortstellung gleich. Das Verb steht an Position 2."
+        },
+        "examples": [
+          { "de": "Ich komme heute, aber ich bleibe nicht lange.", "ar": "آتي اليوم لكنني لا أبقى طويلاً.", "fr": "Je viens aujourd’hui, mais je ne reste pas longtemps." },
+          { "de": "Wir essen, und dann sehen wir fern.", "ar": "نأكل ثم نشاهد التلفاز.", "fr": "Nous mangeons, puis nous regardons la télé." },
+          { "de": "Bleibst du hier, oder gehst du nach Hause?", "ar": "هل تبقى هنا أم تذهب إلى البيت؟", "fr": "Tu restes ici ou tu rentres à la maison ?" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1_23",
+    "level": "A1",
+    "kind": "lesson",
+    "title": {
+      "darija": "الألوان والصفات",
+      "arabic": "الألوان والصفات",
+      "french": "Les couleurs et les adjectifs",
+      "german": "Farben und Adjektive"
+    },
+    "summary": {
+      "darija": "rot, blau, groß, klein, heiß, kalt...",
+      "arabic": "rot, blau, groß, klein, heiß, kalt...",
+      "french": "rot, blau, groß, klein, heiß, kalt...",
+      "german": "rot, blau, groß, klein, heiß, kalt ..."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "الألوان: rot (أحمر)، blau (أزرق)، grün (أخضر)، gelb (أصفر)، schwarz (أسود)، weiß (أبيض)، braun (بني)، grau (رمادي). بعد sein الصفة ما كتتبدل.",
+          "arabic": "الألوان: rot (أحمر)، blau (أزرق)، grün (أخضر)، gelb (أصفر)، schwarz (أسود)، weiß (أبيض)، braun (بني)، grau (رمادي). وبعد sein لا تتغير الصفة.",
+          "french": "Les couleurs : rot (rouge), blau (bleu), grün (vert), gelb (jaune), schwarz (noir), weiß (blanc), braun (marron), grau (gris). Après sein, l’adjectif ne change pas.",
+          "german": "Farben: rot, blau, grün, gelb, schwarz, weiß, braun, grau. Nach sein bleibt das Adjektiv gleich."
+        },
+        "examples": [
+          { "de": "Das Auto ist rot.", "ar": "السيارة حمراء.", "fr": "La voiture est rouge." },
+          { "de": "Der Himmel ist blau.", "ar": "السماء زرقاء.", "fr": "Le ciel est bleu." },
+          { "de": "Die Banane ist gelb.", "ar": "الموزة صفراء.", "fr": "La banane est jaune." },
+          { "de": "Der Schnee ist weiß.", "ar": "الثلج أبيض.", "fr": "La neige est blanche." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "صفات وأضدادها: groß ≠ klein، neu ≠ alt، gut ≠ schlecht، schnell ≠ langsam، heiß ≠ kalt، billig ≠ teuer.",
+          "arabic": "صفات وأضدادها: groß ≠ klein، neu ≠ alt، gut ≠ schlecht، schnell ≠ langsam، heiß ≠ kalt، billig ≠ teuer.",
+          "french": "Adjectifs et contraires : groß ≠ klein, neu ≠ alt, gut ≠ schlecht, schnell ≠ langsam, heiß ≠ kalt, billig ≠ teuer.",
+          "german": "Gegensätze: groß – klein, neu – alt, gut – schlecht, schnell – langsam, heiß – kalt, billig – teuer."
+        },
+        "examples": [
+          { "de": "Das Haus ist groß, aber das Auto ist klein.", "ar": "البيت كبير لكن السيارة صغيرة.", "fr": "La maison est grande, mais la voiture est petite." },
+          { "de": "Der Tee ist heiß.", "ar": "الشاي ساخن.", "fr": "Le thé est chaud." },
+          { "de": "Das Buch ist alt.", "ar": "الكتاب قديم.", "fr": "Le livre est vieux." },
+          { "de": "Das ist nicht teuer, das ist billig.", "ar": "هذا ليس غالياً، هذا رخيص.", "fr": "Ce n’est pas cher, c’est bon marché." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "باش نقوّيو الصفة: sehr (بزاف)، zu (بزاف أكثر من اللازم)، ziemlich (شوية بزاف)، ein bisschen (شوية).",
+          "arabic": "لتقوية الصفة: sehr (جداً)، zu (أكثر من اللازم)، ziemlich (إلى حد كبير)، ein bisschen (قليلاً).",
+          "french": "Pour nuancer l’adjectif : sehr (très), zu (trop), ziemlich (assez), ein bisschen (un peu).",
+          "german": "Steigerung: sehr, zu, ziemlich, ein bisschen."
+        },
+        "examples": [
+          { "de": "Der Kaffee ist sehr heiß.", "ar": "القهوة ساخنة جداً.", "fr": "Le café est très chaud." },
+          { "de": "Das ist zu teuer.", "ar": "هذا غالٍ أكثر من اللازم.", "fr": "C’est trop cher." },
+          { "de": "Ich bin ein bisschen müde.", "ar": "أنا متعب قليلاً.", "fr": "Je suis un peu fatigué." },
+          { "de": "Das ist ziemlich gut.", "ar": "هذا جيد إلى حد كبير.", "fr": "C’est assez bien." }
+        ]
+      }
+    ]
+  }
+]
+
+=== FILE: assets/content/data/texts_a1_01.json ===
+[
+  {
+    "id": "t05",
+    "level": "A1",
+    "title": {
+      "darija": "فالسوق",
+      "arabic": "في السوق",
+      "french": "Au marché",
+      "german": "Auf dem Markt"
+    },
+    "de": "Heute ist Samstag. Fatima geht auf den Markt in Rabat. Sie kauft Orangen, Brot und Käse. Die Orangen kosten zehn Dirham. Das Brot ist frisch. Fatima bezahlt und sagt: Danke, auf Wiedersehen!",
+    "ar": "اليوم السبت. تذهب فاطمة إلى السوق في الرباط. تشتري برتقالاً وخبزاً وجبناً. يكلف البرتقال عشرة دراهم. الخبز طازج. تدفع فاطمة وتقول: شكراً، إلى اللقاء!",
+    "fr": "Aujourd’hui, c’est samedi. Fatima va au marché à Rabat. Elle achète des oranges, du pain et du fromage. Les oranges coûtent dix dirhams. Le pain est frais. Fatima paie et dit : merci, au revoir !",
+    "vocab": [
+      { "de": "der Markt", "ar": "سوق", "fr": "marché" },
+      { "de": "die Orange", "ar": "برتقالة", "fr": "orange" },
+      { "de": "der Käse", "ar": "جبن", "fr": "fromage" },
+      { "de": "bezahlen", "ar": "يدفع", "fr": "payer" }
+    ],
+    "questions": [
+      { "q": "Wann geht Fatima auf den Markt?", "o": ["am Samstag", "am Montag", "am Sonntag"], "a": 0 },
+      { "q": "Was kauft Fatima?", "o": ["Orangen, Brot und Käse", "Äpfel und Tee", "Fisch und Reis"], "a": 0 },
+      { "q": "Wie ist das Brot?", "o": ["alt", "frisch", "teuer"], "a": 1 }
+    ]
+  },
+  {
+    "id": "t06",
+    "level": "A1",
+    "title": {
+      "darija": "الطقس",
+      "arabic": "الطقس",
+      "french": "Le temps",
+      "german": "Das Wetter"
+    },
+    "de": "Heute ist das Wetter schön. Die Sonne scheint und es ist warm. Wir gehen in den Park. Die Kinder spielen Fußball. Am Abend regnet es. Wir gehen nach Hause und trinken Tee.",
+    "ar": "الطقس اليوم جميل. الشمس مشرقة والجو دافئ. نذهب إلى الحديقة. يلعب الأطفال كرة القدم. في المساء تمطر. نذهب إلى البيت ونشرب الشاي.",
+    "fr": "Aujourd’hui, il fait beau. Le soleil brille et il fait chaud. Nous allons au parc. Les enfants jouent au football. Le soir, il pleut. Nous rentrons à la maison et buvons du thé.",
+    "vocab": [
+      { "de": "das Wetter", "ar": "طقس", "fr": "temps" },
+      { "de": "die Sonne", "ar": "شمس", "fr": "soleil" },
+      { "de": "regnen", "ar": "تمطر", "fr": "pleuvoir" },
+      { "de": "der Park", "ar": "حديقة", "fr": "parc" }
+    ],
+    "questions": [
+      { "q": "Wie ist das Wetter heute?", "o": ["schlecht", "schön", "kalt"], "a": 1 },
+      { "q": "Was spielen die Kinder?", "o": ["Tennis", "Fußball", "Karten"], "a": 1 },
+      { "q": "Was machen sie am Abend?", "o": ["Sie gehen ins Kino", "Sie gehen nach Hause", "Sie gehen in den Park"], "a": 1 }
+    ]
+  },
+  {
+    "id": "t07",
+    "level": "A1",
+    "title": {
+      "darija": "سفر لبرلين",
+      "arabic": "رحلة إلى برلين",
+      "french": "Un voyage à Berlin",
+      "german": "Eine Reise nach Berlin"
+    },
+    "de": "Karim fährt nach Berlin. Er nimmt den Zug um acht Uhr. Die Reise dauert vier Stunden. In Berlin besucht er einen Freund. Sie essen zusammen und sprechen Deutsch. Karim ist glücklich.",
+    "ar": "يسافر كريم إلى برلين. يستقل القطار في الساعة الثامنة. تستغرق الرحلة أربع ساعات. في برلين يزور صديقاً. يأكلان معاً ويتحدثان بالألمانية. كريم سعيد.",
+    "fr": "Karim va à Berlin. Il prend le train de huit heures. Le voyage dure quatre heures. À Berlin, il rend visite à un ami. Ils mangent ensemble et parlent allemand. Karim est heureux.",
+    "vocab": [
+      { "de": "der Zug", "ar": "قطار", "fr": "train" },
+      { "de": "die Reise", "ar": "رحلة", "fr": "voyage" },
+      { "de": "besuchen", "ar": "يزور", "fr": "rendre visite" },
+      { "de": "glücklich", "ar": "سعيد", "fr": "heureux" }
+    ],
+    "questions": [
+      { "q": "Wohin fährt Karim?", "o": ["nach Berlin", "nach Rabat", "nach Paris"], "a": 0 },
+      { "q": "Wie lange dauert die Reise?", "o": ["zwei Stunden", "vier Stunden", "acht Stunden"], "a": 1 },
+      { "q": "Welche Sprache sprechen sie?", "o": ["Arabisch", "Französisch", "Deutsch"], "a": 2 }
+    ]
+  },
+  {
+    "id": "t08",
+    "level": "A1",
+    "title": {
+      "darija": "شقتي",
+      "arabic": "شقتي",
+      "french": "Mon appartement",
+      "german": "Meine Wohnung"
+    },
+    "de": "Ich wohne in einer kleinen Wohnung in Casablanca. Die Wohnung hat drei Zimmer: ein Wohnzimmer, ein Schlafzimmer und eine Küche. Das Wohnzimmer ist groß und hell. In der Küche koche ich jeden Tag. Ich mag meine Wohnung.",
+    "ar": "أسكن في شقة صغيرة في الدار البيضاء. للشقة ثلاث غرف: غرفة جلوس وغرفة نوم ومطبخ. غرفة الجلوس كبيرة ومضيئة. في المطبخ أطبخ كل يوم. أحب شقتي.",
+    "fr": "J’habite dans un petit appartement à Casablanca. L’appartement a trois pièces : un salon, une chambre et une cuisine. Le salon est grand et lumineux. Dans la cuisine, je cuisine tous les jours. J’aime mon appartement.",
+    "vocab": [
+      { "de": "die Wohnung", "ar": "شقة", "fr": "appartement" },
+      { "de": "das Zimmer", "ar": "غرفة", "fr": "pièce" },
+      { "de": "die Küche", "ar": "مطبخ", "fr": "cuisine" },
+      { "de": "hell", "ar": "مضيء", "fr": "lumineux" }
+    ],
+    "questions": [
+      { "q": "Wie viele Zimmer hat die Wohnung?", "o": ["zwei", "drei", "vier"], "a": 1 },
+      { "q": "Wie ist das Wohnzimmer?", "o": ["klein und dunkel", "groß und hell", "alt"], "a": 1 },
+      { "q": "Was macht die Person in der Küche?", "o": ["Sie schläft", "Sie kocht", "Sie liest"], "a": 1 }
+    ]
+  }
+]
+
+=== FILE: assets/content/data/exercises_a1_01.json ===
+[
+  {
+    "id": "uhrzeit",
+    "level": "A1",
+    "title": {
+      "darija": "الساعة",
+      "arabic": "الساعة",
+      "french": "L’heure",
+      "german": "Die Uhrzeit"
+    },
+    "summary": {
+      "darija": "6 أسئلة: nach, vor, halb, um",
+      "arabic": "6 أسئلة: nach, vor, halb, um",
+      "french": "6 questions : nach, vor, halb, um",
+      "german": "6 Fragen: nach, vor, halb, um"
+    },
+    "note": {
+      "darija": "تذكير: Viertel nach = و ربع، Viertel vor = إلا ربع، halb drei = 2:30 (نص ساعة قبل الثالثة)، um = فـ (الساعة).",
+      "arabic": "تذكير: Viertel nach = و ربع، Viertel vor = إلا ربع، halb drei = 2:30 (نصف ساعة قبل الثالثة)، um = في (الساعة).",
+      "french": "Rappel : Viertel nach = et quart, Viertel vor = moins le quart, halb drei = 2h30, um = à (l’heure).",
+      "german": "Merke: Viertel nach, Viertel vor, halb drei = 2:30, um + Uhrzeit."
+    },
+    "questions": [
+      { "q": "3:15 = Es ist Viertel ___ drei.", "o": ["nach", "vor", "halb"], "a": 0 },
+      { "q": "3:30 = Es ist ___ vier.", "o": ["halb", "Viertel", "nach"], "a": 0 },
+      { "q": "2:45 = Es ist Viertel ___ drei.", "o": ["nach", "vor", "halb"], "a": 1 },
+      { "q": "1:00 = Es ist ___ Uhr.", "o": ["eins", "ein", "einer"], "a": 1 },
+      { "q": "___ wie viel Uhr beginnt der Kurs?", "o": ["Um", "In", "Auf"], "a": 0 },
+      { "q": "Ich stehe ___ sieben Uhr auf.", "o": ["um", "in", "bei"], "a": 0 }
+    ]
+  },
+  {
+    "id": "datum",
+    "level": "A1",
+    "title": {
+      "darija": "الأيام والشهور والتاريخ",
+      "arabic": "الأيام والأشهر والتاريخ",
+      "french": "Jours, mois et date",
+      "german": "Tage, Monate, Datum"
+    },
+    "summary": {
+      "darija": "6 أسئلة: am، im، الترتيبي",
+      "arabic": "6 أسئلة: am، im، الأعداد الترتيبية",
+      "french": "6 questions : am, im, ordinaux",
+      "german": "6 Fragen: am, im, Ordnungszahlen"
+    },
+    "note": {
+      "darija": "تذكير: am + نهار (am Montag)، im + شهر (im Mai)، am + الترتيبي (am ersten، am dritten).",
+      "arabic": "تذكير: am + اليوم (am Montag)، im + الشهر (im Mai)، am + الترتيبي (am ersten، am dritten).",
+      "french": "Rappel : am + jour (am Montag), im + mois (im Mai), am + ordinal (am ersten, am dritten).",
+      "german": "Merke: am + Tag, im + Monat, am + Ordnungszahl (am ersten)."
+    },
+    "questions": [
+      { "q": "___ Montag arbeite ich.", "o": ["Am", "Im", "Um"], "a": 0 },
+      { "q": "___ Mai ist es warm.", "o": ["Am", "Im", "Um"], "a": 1 },
+      { "q": "Der Tag nach Montag ist ___.", "o": ["Sonntag", "Dienstag", "Mittwoch"], "a": 1 },
+      { "q": "Der Monat vor März ist ___.", "o": ["April", "Februar", "Januar"], "a": 1 },
+      { "q": "Mein Geburtstag ist am ___ März. (1.)", "o": ["eins", "erste", "ersten"], "a": 2 },
+      { "q": "Heute ist der ___ Dezember. (6.)", "o": ["sechs", "sechste", "sechsten"], "a": 1 }
+    ]
+  },
+  {
+    "id": "vokalwechsel",
+    "level": "A1",
+    "title": {
+      "darija": "أفعال كتبدل الحرف",
+      "arabic": "أفعال تغيّر حرف العلة",
+      "french": "Verbes à changement de voyelle",
+      "german": "Verben mit Vokalwechsel"
+    },
+    "summary": {
+      "darija": "6 أسئلة: sprechen, lesen, fahren...",
+      "arabic": "6 أسئلة: sprechen, lesen, fahren...",
+      "french": "6 questions : sprechen, lesen, fahren...",
+      "german": "6 Fragen: sprechen, lesen, fahren ..."
+    },
+    "note": {
+      "darija": "تذكير: كيتبدل غير مع du وer/sie/es: du sprichst، er liest، du fährst، du schläfst، ich esse ← du isst.",
+      "arabic": "تذكير: يتغير فقط مع du وer/sie/es: du sprichst، er liest، du fährst، du schläfst، ich esse ← du isst.",
+      "french": "Rappel : seulement avec du et er/sie/es : du sprichst, er liest, du fährst, du schläfst, ich esse → du isst.",
+      "german": "Merke: nur bei du und er/sie/es: du sprichst, er liest, du fährst, du schläfst, du isst."
+    },
+    "questions": [
+      { "q": "Du ___ Deutsch. (sprechen)", "o": ["sprechst", "sprichst", "spricht"], "a": 1 },
+      { "q": "Er ___ ein Buch. (lesen)", "o": ["liest", "lesen", "lest"], "a": 0 },
+      { "q": "Sie ___ nach Rabat. (fahren)", "o": ["fahrt", "fährt", "fahre"], "a": 1 },
+      { "q": "Ich ___ viel Brot. (essen)", "o": ["esse", "isst", "esst"], "a": 0 },
+      { "q": "Du ___ lange. (schlafen)", "o": ["schlafst", "schläfst", "schläft"], "a": 1 },
+      { "q": "Wir ___ Deutsch. (sprechen)", "o": ["sprechen", "sprichen", "sprecht"], "a": 0 }
+    ]
+  },
+  {
+    "id": "dativ",
+    "level": "A1",
+    "title": {
+      "darija": "حالة Dativ",
+      "arabic": "حالة Dativ",
+      "french": "Le datif",
+      "german": "Der Dativ"
+    },
+    "summary": {
+      "darija": "6 أسئلة: dem، dir، mit، bei، zum",
+      "arabic": "6 أسئلة: dem، dir، mit، bei، zum",
+      "french": "6 questions : dem, dir, mit, bei, zum",
+      "german": "6 Fragen: dem, dir, mit, bei, zum"
+    },
+    "note": {
+      "darija": "تذكير: Dativ: dem (m/n)، der (f)، den+n (جمع). mir، dir، ihm، ihr. mit، bei، von، zu، aus، nach + Dativ. zu dem = zum.",
+      "arabic": "تذكير: Dativ: dem (مذكر/محايد)، der (مؤنث)، den+n (جمع). mir، dir، ihm، ihr. mit، bei، von، zu، aus، nach + Dativ. zu dem = zum.",
+      "french": "Rappel : datif : dem (m/n), der (f), den+n (pluriel). mir, dir, ihm, ihr. mit, bei, von, zu, aus, nach + datif. zu dem = zum.",
+      "german": "Merke: dem (m/n), der (f), den + n (Plural); mir, dir, ihm, ihr; mit, bei, von, zu, aus, nach + Dativ."
+    },
+    "questions": [
+      { "q": "Ich gebe ___ Mann das Buch.", "o": ["der", "dem", "den"], "a": 1 },
+      { "q": "Ich helfe ___. (du)", "o": ["du", "dich", "dir"], "a": 2 },
+      { "q": "Ich fahre mit ___ Bus.", "o": ["der", "dem", "den"], "a": 1 },
+      { "q": "Ich wohne bei ___ Familie.", "o": ["meine", "meiner", "meinem"], "a": 1 },
+      { "q": "Er geht ___ Arzt.", "o": ["zu", "zum", "zur"], "a": 1 },
+      { "q": "Das Buch gehört ___. (er)", "o": ["er", "ihn", "ihm"], "a": 2 }
+    ]
+  },
+  {
+    "id": "praepositionen",
+    "level": "A1",
+    "title": {
+      "darija": "حروف الجر",
+      "arabic": "حروف الجر",
+      "french": "Les prépositions",
+      "german": "Präpositionen"
+    },
+    "summary": {
+      "darija": "6 أسئلة: nach, in, aus, auf, für, zur",
+      "arabic": "6 أسئلة: nach, in, aus, auf, für, zur",
+      "french": "6 questions : nach, in, aus, auf, für, zur",
+      "german": "6 Fragen: nach, in, aus, auf, für, zur"
+    },
+    "note": {
+      "darija": "تذكير: nach + مدينة/بلد (الوجهة)، in + مكان، aus = من، auf dem Tisch، zu + Dativ (zur Schule)، für + Akkusativ.",
+      "arabic": "تذكير: nach + مدينة/بلد (الوجهة)، in + مكان، aus = من، auf dem Tisch، zu + Dativ (zur Schule)، für + Akkusativ.",
+      "french": "Rappel : nach + ville/pays (destination), in + lieu, aus = de, auf dem Tisch, zu + datif (zur Schule), für + accusatif.",
+      "german": "Merke: nach (Ziel), in (Ort), aus (Herkunft), auf dem Tisch, zu + Dativ, für + Akkusativ."
+    },
+    "questions": [
+      { "q": "Ich fahre ___ Deutschland.", "o": ["in", "nach", "zu"], "a": 1 },
+      { "q": "Ich wohne ___ Berlin.", "o": ["nach", "in", "aus"], "a": 1 },
+      { "q": "Er kommt ___ Marokko.", "o": ["aus", "nach", "zu"], "a": 0 },
+      { "q": "Das Buch liegt ___ dem Tisch.", "o": ["auf", "nach", "aus"], "a": 0 },
+      { "q": "Das Geschenk ist ___ dich.", "o": ["mit", "für", "bei"], "a": 1 },
+      { "q": "Ich gehe ___ Schule.", "o": ["zu", "zur", "zum"], "a": 1 }
+    ]
+  },
+  {
+    "id": "konnektoren",
+    "level": "A1",
+    "title": {
+      "darija": "أدوات الربط",
+      "arabic": "أدوات الربط",
+      "french": "Les conjonctions",
+      "german": "Konjunktionen"
+    },
+    "summary": {
+      "darija": "6 أسئلة: und, oder, aber, denn",
+      "arabic": "6 أسئلة: und, oder, aber, denn",
+      "french": "6 questions : und, oder, aber, denn",
+      "german": "6 Fragen: und, oder, aber, denn"
+    },
+    "note": {
+      "darija": "تذكير: und = و، oder = ولا، aber = ولكن، denn = حيت. ترتيب الجملة ما كيتبدلش.",
+      "arabic": "تذكير: und = و، oder = أو، aber = لكن، denn = لأن. ترتيب الجملة لا يتغير.",
+      "french": "Rappel : und = et, oder = ou, aber = mais, denn = car. L’ordre des mots ne change pas.",
+      "german": "Merke: und, oder, aber, denn – die Wortstellung bleibt gleich."
+    },
+    "questions": [
+      { "q": "Ich trinke Tee ___ Kaffee.", "o": ["und", "aber", "denn"], "a": 0 },
+      { "q": "Möchtest du Tee ___ Kaffee?", "o": ["und", "oder", "denn"], "a": 1 },
+      { "q": "Er ist klein, ___ stark.", "o": ["und", "oder", "aber"], "a": 2 },
+      { "q": "Ich bleibe zu Hause, ___ es regnet.", "o": ["aber", "denn", "oder"], "a": 1 },
+      { "q": "Ich bin müde, ___ ich arbeite viel.", "o": ["denn", "aber", "oder"], "a": 0 },
+      { "q": "Ich komme heute, ___ ich bleibe nicht lange.", "o": ["aber", "denn", "oder"], "a": 0 }
+    ]
+  },
+  {
+    "id": "adjektive",
+    "level": "A1",
+    "title": {
+      "darija": "الألوان والصفات",
+      "arabic": "الألوان والصفات",
+      "french": "Couleurs et adjectifs",
+      "german": "Farben und Adjektive"
+    },
+    "summary": {
+      "darija": "6 أسئلة: الألوان والأضداد",
+      "arabic": "6 أسئلة: الألوان والأضداد",
+      "french": "6 questions : couleurs et contraires",
+      "german": "6 Fragen: Farben und Gegensätze"
+    },
+    "note": {
+      "darija": "تذكير: rot، blau، grün، gelb، schwarz، weiß. groß ≠ klein، heiß ≠ kalt، teuer ≠ billig. sehr = بزاف.",
+      "arabic": "تذكير: rot، blau، grün، gelb، schwarz، weiß. groß ≠ klein، heiß ≠ kalt، teuer ≠ billig. sehr = جداً.",
+      "french": "Rappel : rot, blau, grün, gelb, schwarz, weiß. groß ≠ klein, heiß ≠ kalt, teuer ≠ billig. sehr = très.",
+      "german": "Merke: Farben und Gegensätze: groß – klein, heiß – kalt, teuer – billig. sehr = stark."
+    },
+    "questions": [
+      { "q": "Der Schnee ist ___.", "o": ["schwarz", "weiß", "grün"], "a": 1 },
+      { "q": "Die Banane ist ___.", "o": ["gelb", "blau", "rot"], "a": 0 },
+      { "q": "Das Gegenteil von groß ist ___.", "o": ["alt", "klein", "neu"], "a": 1 },
+      { "q": "Das Gegenteil von heiß ist ___.", "o": ["kalt", "schnell", "billig"], "a": 0 },
+      { "q": "Das Gegenteil von teuer ist ___.", "o": ["neu", "billig", "gut"], "a": 1 },
+      { "q": "Der Kaffee ist ___ heiß.", "o": ["sehr", "kein", "nein"], "a": 0 }
+    ]
+  }
+]
+
+=== FILE: test/phase6_test.dart ===
+import 'dart:convert';
+import 'dart:io';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:deutsch_lernen/data/models/lesson.dart';
+import 'package:deutsch_lernen/data/models/reading.dart';
+
+const _langs = ['darija', 'arabic', 'french', 'german'];
+
+bool _ok(Map<String, String> m, String k) => m[k]?.trim().isNotEmpty ?? false;
+
+String _name(File f) => f.path.split(Platform.pathSeparator).last;
+
+List<File> _files(String dir, String prefix) {
+  final d = Directory(dir);
+  if (!d.existsSync()) return [];
+  return d
+      .listSync()
+      .whereType<File>()
+      .where((f) => _name(f).startsWith(prefix) && _name(f).endsWith('.json'))
+      .toList()
+    ..sort((a, b) => a.path.compareTo(b.path));
+}
+
+List<dynamic> _read(File f) =>
+    json.decode(f.readAsStringSync()) as List<dynamic>;
+
+void main() {
+  test('كل الدروس (كل المستويات) صحيحة وids ماشي مكررة', () {
+    final files = [
+      ..._files('assets/content/a1', 'lessons'),
+      ..._files('assets/content/data', 'lessons_'),
+    ];
+    final ids = <String>{};
+    for (final f in files) {
+      final fromData = f.path.contains('data');
+      final lvl = fromData ? _name(f).split('_')[1].toUpperCase() : 'A1';
+      for (final e in _read(f)) {
+        final l = Lesson.fromJson(e as Map<String, dynamic>);
+        expect(ids.add(l.id), true, reason: 'id مكرر ${l.id}');
+        expect(l.level, lvl, reason: '${l.id} level != ${_name(f)}');
+        expect(l.kind == 'lesson' || l.kind == 'grammar', true,
+            reason: '${l.id} kind');
+        for (final lang in _langs) {
+          expect(_ok(l.title, lang), true, reason: '${l.id} title $lang');
+          expect(_ok(l.summary, lang), true, reason: '${l.id} summary $lang');
+        }
+        expect(l.points.isNotEmpty, true, reason: '${l.id} points');
+        for (final pt in l.points) {
+          expect(pt.examples.isNotEmpty, true, reason: '${l.id} examples');
+          for (final lang in _langs) {
+            expect(_ok(pt.text, lang), true, reason: '${l.id} text $lang');
+          }
+        }
+      }
+    }
+    expect(ids.length >= 23, true);
+  });
+
+  test('كل النصوص والتمارين (كل المستويات) صحيحة', () {
+    final textIds = <String>{};
+    final setIds = <String>{};
+
+    void checkQs(List<QuizQuestion> qs, String where) {
+      expect(qs.isNotEmpty, true, reason: where);
+      for (final q in qs) {
+        expect(q.options.length >= 2, true, reason: '$where ${q.q}');
+        expect(q.answer >= 0 && q.answer < q.options.length, true,
+            reason: '$where answer index: ${q.q}');
+      }
+    }
+
+    for (final f in [
+      ..._files('assets/content/reading', 'texts'),
+      ..._files('assets/content/data', 'texts_'),
+    ]) {
+      for (final e in _read(f)) {
+        final t = ReadingText.fromJson(e as Map<String, dynamic>);
+        expect(textIds.add(t.id), true, reason: 'text id مكرر ${t.id}');
+        for (final lang in _langs) {
+          expect(_ok(t.title, lang), true, reason: '${t.id} title $lang');
+        }
+        expect(t.de.trim().isNotEmpty && t.ar.trim().isNotEmpty, true);
+        expect(t.fr.trim().isNotEmpty, true);
+        expect(t.vocab.isNotEmpty, true, reason: '${t.id} vocab');
+        checkQs(t.questions, t.id);
+      }
+    }
+
+    for (final f in [
+      ..._files('assets/content/exercises', 'exercises'),
+      ..._files('assets/content/data', 'exercises_'),
+    ]) {
+      for (final e in _read(f)) {
+        final x = ExerciseSet.fromJson(e as Map<String, dynamic>);
+        expect(setIds.add(x.id), true, reason: 'exercise id مكرر ${x.id}');
+        for (final lang in _langs) {
+          expect(_ok(x.title, lang), true, reason: '${x.id} title $lang');
+          expect(_ok(x.summary, lang), true, reason: '${x.id} summary $lang');
+          expect(_ok(x.note, lang), true, reason: '${x.id} note $lang');
+        }
+        checkQs(x.questions, x.id);
+      }
+    }
+    expect(textIds.length >= 8, true);
+    expect(setIds.length >= 14, true);
+  });
+}
