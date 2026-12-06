@@ -1,0 +1,242 @@
+=== FILE: assets/content/data/lessons_a2_03.json ===
+[
+  {
+    "id": "a2_10",
+    "level": "A2",
+    "kind": "lesson",
+    "title": {
+      "darija": "عند الطبيب",
+      "arabic": "عند الطبيب",
+      "french": "Chez le médecin",
+      "german": "Beim Arzt"
+    },
+    "summary": {
+      "darija": "أعضاء الجسم، الأعراض، ونصائح الطبيب.",
+      "arabic": "أعضاء الجسم والأعراض ونصائح الطبيب.",
+      "french": "Parties du corps, symptômes et conseils du médecin.",
+      "german": "Körperteile, Symptome und Ratschläge."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "أعضاء الجسم: der Kopf (الراس)، der Hals (العنق)، der Bauch (البطن)، der Rücken (الظهر)، die Hand (اليد)، der Arm (الذراع)، das Bein (الرجل)، der Fuß (القدم)، das Auge (العين)، das Ohr (الودن)، der Zahn (السن). للألم: ... tut weh.",
+          "arabic": "أعضاء الجسم: der Kopf (الرأس)، der Hals (العنق)، der Bauch (البطن)، der Rücken (الظهر)، die Hand (اليد)، der Arm (الذراع)، das Bein (الرجل)، der Fuß (القدم)، das Auge (العين)، das Ohr (الأذن)، der Zahn (السن). وللألم: ... tut weh.",
+          "french": "Le corps : der Kopf (la tête), der Hals (le cou), der Bauch (le ventre), der Rücken (le dos), die Hand (la main), der Arm (le bras), das Bein (la jambe), der Fuß (le pied), das Auge (l’œil), das Ohr (l’oreille), der Zahn (la dent). Pour la douleur : ... tut weh.",
+          "german": "Körperteile: Kopf, Hals, Bauch, Rücken, Hand, Arm, Bein, Fuß, Auge, Ohr, Zahn. Schmerz: ... tut weh."
+        },
+        "examples": [
+          { "de": "Mein Kopf tut weh.", "ar": "رأسي يؤلمني.", "fr": "J’ai mal à la tête." },
+          { "de": "Mein Rücken tut weh.", "ar": "ظهري يؤلمني.", "fr": "J’ai mal au dos." },
+          { "de": "Mir tun die Beine weh.", "ar": "رجلاي تؤلمانني.", "fr": "J’ai mal aux jambes." },
+          { "de": "Ich habe Bauchschmerzen.", "ar": "عندي ألم في البطن.", "fr": "J’ai mal au ventre." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الأعراض: Fieber (حمى)، Husten (سعال)، Schnupfen (زكام الأنف)، Halsschmerzen (ألم الحلق)، Kopfschmerzen (صداع). وكنقولو: Ich bin krank (مريض)، Ich bin erkältet (مزكوم).",
+          "arabic": "الأعراض: Fieber (حمى)، Husten (سعال)، Schnupfen (رشح)، Halsschmerzen (ألم الحلق)، Kopfschmerzen (صداع). ونقول: Ich bin krank (مريض)، Ich bin erkältet (مصاب بالزكام).",
+          "french": "Symptômes : Fieber (fièvre), Husten (toux), Schnupfen (nez qui coule), Halsschmerzen (mal de gorge), Kopfschmerzen (mal de tête). On dit : Ich bin krank (je suis malade), Ich bin erkältet (je suis enrhumé).",
+          "german": "Symptome: Fieber, Husten, Schnupfen, Halsschmerzen, Kopfschmerzen. Ich bin krank. Ich bin erkältet."
+        },
+        "examples": [
+          { "de": "Ich bin krank.", "ar": "أنا مريض.", "fr": "Je suis malade." },
+          { "de": "Ich habe Fieber und Husten.", "ar": "عندي حمى وسعال.", "fr": "J’ai de la fièvre et de la toux." },
+          { "de": "Ich habe Halsschmerzen.", "ar": "عندي ألم في الحلق.", "fr": "J’ai mal à la gorge." },
+          { "de": "Ich bin erkältet.", "ar": "أنا مصاب بالزكام.", "fr": "Je suis enrhumé." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "عند الطبيب: كتطلب موعد (Termin)، والطبيب كيقول ليك: Sie müssen ... ولا Nehmen Sie ... (فعل الأمر الرسمي).",
+          "arabic": "عند الطبيب: تطلب موعداً (Termin)، والطبيب يقول لك: Sie müssen ... أو Nehmen Sie ... (الأمر الرسمي).",
+          "french": "Chez le médecin : vous demandez un rendez-vous (Termin) et le médecin dit : Sie müssen ... ou Nehmen Sie ... (impératif de politesse).",
+          "german": "Beim Arzt: Termin, Sie müssen ..., Nehmen Sie ..."
+        },
+        "examples": [
+          { "de": "Ich brauche einen Termin beim Arzt.", "ar": "أحتاج موعداً عند الطبيب.", "fr": "J’ai besoin d’un rendez-vous chez le médecin." },
+          { "de": "Nehmen Sie diese Tabletten dreimal am Tag.", "ar": "تناول هذه الأقراص ثلاث مرات في اليوم.", "fr": "Prenez ces comprimés trois fois par jour." },
+          { "de": "Sie müssen im Bett bleiben.", "ar": "عليك أن تبقى في الفراش.", "fr": "Vous devez rester au lit." },
+          { "de": "Trinken Sie viel Wasser.", "ar": "اشرب الكثير من الماء.", "fr": "Buvez beaucoup d’eau." },
+          { "de": "Gute Besserung!", "ar": "الشفاء العاجل!", "fr": "Bon rétablissement !" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2_11",
+    "level": "A2",
+    "kind": "grammar",
+    "title": {
+      "darija": "الجمل الفرعية: weil, dass, wenn",
+      "arabic": "الجمل الفرعية: weil, dass, wenn",
+      "french": "Les subordonnées : weil, dass, wenn",
+      "german": "Nebensätze: weil, dass, wenn"
+    },
+    "summary": {
+      "darija": "الفعل المصرّف كيمشي لآخر الجملة.",
+      "arabic": "الفعل المصرَّف يذهب إلى آخر الجملة.",
+      "french": "Le verbe conjugué part en fin de phrase.",
+      "german": "Das konjugierte Verb steht am Ende."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "weil = حيت (السبب). بعد weil كيمشي الفعل المصرّف لآخر الجملة. وفاش كاين فعل مساعد، الفعل المصرّف هو الأخير.",
+          "arabic": "weil = لأن (السبب). بعد weil يذهب الفعل المصرَّف إلى آخر الجملة. وإذا وُجد فعل مساعد فهو الأخير.",
+          "french": "weil = parce que (raison). Après weil, le verbe conjugué part à la fin de la phrase. Avec un modal, c’est le modal conjugué qui est le dernier mot.",
+          "german": "weil: Das konjugierte Verb steht am Ende des Nebensatzes."
+        },
+        "examples": [
+          { "de": "Ich bleibe zu Hause, weil ich krank bin.", "ar": "أبقى في البيت لأنني مريض.", "fr": "Je reste à la maison parce que je suis malade." },
+          { "de": "Er kommt nicht, weil er arbeiten muss.", "ar": "هو لا يأتي لأن عليه أن يعمل.", "fr": "Il ne vient pas parce qu’il doit travailler." },
+          { "de": "Warum lernst du Deutsch? Weil ich nach Berlin fahren will.", "ar": "لماذا تتعلم الألمانية؟ لأنني أريد السفر إلى برلين.", "fr": "Pourquoi apprends-tu l’allemand ? Parce que je veux aller à Berlin." },
+          { "de": "Wir bleiben im Haus, weil es regnet.", "ar": "نبقى في البيت لأنها تمطر.", "fr": "Nous restons à la maison parce qu’il pleut." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "dass = أن. كنستعملوها بعد أفعال بحال glauben (ظن)، wissen (عرف)، sagen (قال)، وبعد عبارات بحال Es ist wichtig. وكنحطو فاصلة قبل dass.",
+          "arabic": "dass = أنّ. تُستعمل بعد أفعال مثل glauben (يعتقد)، wissen (يعرف)، sagen (يقول)، وبعد عبارات مثل Es ist wichtig. ونضع فاصلة قبل dass.",
+          "french": "dass = que. On l’utilise après des verbes comme glauben (croire), wissen (savoir), sagen (dire), et après des expressions comme Es ist wichtig. Une virgule précède dass.",
+          "german": "dass nach glauben, wissen, sagen, Es ist wichtig ... Vor dass steht ein Komma."
+        },
+        "examples": [
+          { "de": "Ich glaube, dass er recht hat.", "ar": "أعتقد أنه على حق.", "fr": "Je crois qu’il a raison." },
+          { "de": "Ich weiß, dass du müde bist.", "ar": "أعرف أنك متعب.", "fr": "Je sais que tu es fatigué." },
+          { "de": "Er sagt, dass er heute nicht kommt.", "ar": "يقول إنه لن يأتي اليوم.", "fr": "Il dit qu’il ne vient pas aujourd’hui." },
+          { "de": "Es ist wichtig, dass du jeden Tag lernst.", "ar": "من المهم أن تدرس كل يوم.", "fr": "Il est important que tu étudies chaque jour." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "wenn = إلا / ملي. الفعل المصرّف فآخر الجملة الفرعية. وإلا بدينا بـ wenn-Satz، الجملة الرئيسية كتبدا بالفعل: Wenn es regnet, bleibe ich zu Hause. والفعل المنفصل كيرجع كامل: ich ankomme.",
+          "arabic": "wenn = إذا / عندما. الفعل المصرَّف في آخر الجملة الفرعية. وإذا بدأنا بجملة wenn فالجملة الرئيسية تبدأ بالفعل: Wenn es regnet, bleibe ich zu Hause. والفعل المنفصل يعود كاملاً: ich ankomme.",
+          "french": "wenn = si / quand. Le verbe conjugué est à la fin de la subordonnée. Si la phrase commence par wenn, la principale commence par le verbe : Wenn es regnet, bleibe ich zu Hause. Le verbe séparable se réunit : ich ankomme.",
+          "german": "wenn: Verb am Ende. Beginnt der Satz mit wenn, steht das Verb des Hauptsatzes direkt danach. Trennbare Verben bleiben zusammen."
+        },
+        "examples": [
+          { "de": "Wenn es regnet, bleibe ich zu Hause.", "ar": "إذا أمطرت أبقى في البيت.", "fr": "S’il pleut, je reste à la maison." },
+          { "de": "Ich rufe dich an, wenn ich ankomme.", "ar": "أتصل بك عندما أصل.", "fr": "Je t’appelle quand j’arrive." },
+          { "de": "Wenn ich Zeit habe, lese ich ein Buch.", "ar": "إذا كان عندي وقت أقرأ كتاباً.", "fr": "Si j’ai le temps, je lis un livre." },
+          { "de": "Wenn ich müde bin, trinke ich Tee.", "ar": "عندما أكون متعباً أشرب الشاي.", "fr": "Quand je suis fatigué, je bois du thé." }
+        ]
+      }
+    ]
+  }
+]
+
+=== FILE: assets/content/data/texts_a2_02.json ===
+[
+  {
+    "id": "t12",
+    "level": "A2",
+    "title": {
+      "darija": "عند الطبيب",
+      "arabic": "عند الطبيب",
+      "french": "Chez le médecin",
+      "german": "Beim Arzt"
+    },
+    "de": "Gestern war Hamid krank. Er hatte Fieber und Kopfschmerzen. Er konnte nicht arbeiten. Am Nachmittag ist er zum Arzt gegangen. Der Arzt hat gesagt: Sie haben eine Erkältung. Hamid musste Tabletten nehmen und im Bett bleiben. Heute geht es ihm besser.",
+    "ar": "كان حميد مريضاً أمس. كان عنده حمى وصداع. لم يستطع العمل. بعد الظهر ذهب إلى الطبيب. قال الطبيب: أنت مصاب بالزكام. كان على حميد أن يتناول الأقراص ويبقى في الفراش. اليوم هو أفضل.",
+    "fr": "Hier, Hamid était malade. Il avait de la fièvre et mal à la tête. Il n’a pas pu travailler. L’après-midi, il est allé chez le médecin. Le médecin a dit : vous avez un rhume. Hamid a dû prendre des comprimés et rester au lit. Aujourd’hui, il va mieux.",
+    "vocab": [
+      { "de": "die Erkältung", "ar": "زكام", "fr": "rhume" },
+      { "de": "die Tablette", "ar": "قرص", "fr": "comprimé" },
+      { "de": "das Fieber", "ar": "حمى", "fr": "fièvre" },
+      { "de": "besser", "ar": "أفضل", "fr": "mieux" }
+    ],
+    "questions": [
+      { "q": "Was hatte Hamid?", "o": ["Fieber und Kopfschmerzen", "Hunger und Durst", "Angst"], "a": 0 },
+      { "q": "Wann ist er zum Arzt gegangen?", "o": ["am Morgen", "am Nachmittag", "am Abend"], "a": 1 },
+      { "q": "Wie geht es Hamid heute?", "o": ["schlechter", "besser", "gleich"], "a": 1 }
+    ]
+  },
+  {
+    "id": "t13",
+    "level": "A2",
+    "title": {
+      "darija": "جوج خاوة",
+      "arabic": "أخوان",
+      "french": "Deux frères",
+      "german": "Zwei Brüder"
+    },
+    "de": "Samir und Younes sind Brüder. Samir ist älter als Younes. Er ist auch größer und stärker. Aber Younes ist schneller und lustiger. Samir spielt am liebsten Fußball, Younes spielt lieber Tennis. Beide lernen Deutsch, und Younes spricht besser als Samir.",
+    "ar": "سمير ويونس أخوان. سمير أكبر من يونس. وهو أطول وأقوى. لكن يونس أسرع وأكثر مرحاً. يحب سمير لعب كرة القدم أكثر من أي شيء، أما يونس فيفضّل التنس. كلاهما يتعلم الألمانية، ويتحدث يونس بشكل أفضل من سمير.",
+    "fr": "Samir et Younes sont frères. Samir est plus âgé que Younes. Il est aussi plus grand et plus fort. Mais Younes est plus rapide et plus drôle. Samir préfère par-dessus tout jouer au football, Younes préfère le tennis. Tous deux apprennent l’allemand, et Younes parle mieux que Samir.",
+    "vocab": [
+      { "de": "älter", "ar": "أكبر سناً", "fr": "plus âgé" },
+      { "de": "stärker", "ar": "أقوى", "fr": "plus fort" },
+      { "de": "lustig", "ar": "مرح", "fr": "drôle" },
+      { "de": "beide", "ar": "كلاهما", "fr": "tous les deux" }
+    ],
+    "questions": [
+      { "q": "Wer ist älter?", "o": ["Samir", "Younes", "Beide"], "a": 0 },
+      { "q": "Wer ist schneller?", "o": ["Samir", "Younes", "Der Vater"], "a": 1 },
+      { "q": "Wer spricht besser Deutsch?", "o": ["Samir", "Younes", "Niemand"], "a": 1 }
+    ]
+  }
+]
+
+=== FILE: assets/content/data/exercises_a2_02.json ===
+[
+  {
+    "id": "nebensaetze",
+    "level": "A2",
+    "title": {
+      "darija": "weil, dass, wenn",
+      "arabic": "weil, dass, wenn",
+      "french": "weil, dass, wenn",
+      "german": "weil, dass, wenn"
+    },
+    "summary": {
+      "darija": "6 أسئلة: الفعل فآخر الجملة الفرعية",
+      "arabic": "6 أسئلة: الفعل في آخر الجملة الفرعية",
+      "french": "6 questions : le verbe à la fin de la subordonnée",
+      "german": "6 Fragen: Verb am Ende des Nebensatzes"
+    },
+    "note": {
+      "darija": "تذكير: weil = حيت، dass = أن، wenn = إلا/ملي. الفعل المصرّف فالأخر. وإلا بدينا بـ wenn-Satz، الجملة الرئيسية كتبدا بالفعل.",
+      "arabic": "تذكير: weil = لأن، dass = أنّ، wenn = إذا/عندما. الفعل المصرَّف في الآخر. وإذا بدأنا بجملة wenn فالجملة الرئيسية تبدأ بالفعل.",
+      "french": "Rappel : weil = parce que, dass = que, wenn = si/quand. Le verbe conjugué est à la fin. Si la phrase commence par wenn, la principale commence par le verbe.",
+      "german": "Merke: weil, dass, wenn schicken das konjugierte Verb ans Ende. Beginnt der Satz mit wenn, folgt das Verb des Hauptsatzes."
+    },
+    "questions": [
+      { "q": "Ich bleibe zu Hause, ___ ich krank bin.", "o": ["weil", "aber", "und"], "a": 0 },
+      { "q": "Er kommt nicht, weil er ___ muss. (arbeiten)", "o": ["arbeiten", "arbeitet", "arbeite"], "a": 0 },
+      { "q": "Ich weiß, dass du müde ___.", "o": ["bist", "bin", "ist"], "a": 0 },
+      { "q": "Ich rufe dich an, ___ ich ankomme.", "o": ["wenn", "weil", "dass"], "a": 0 },
+      { "q": "Es ist wichtig, ___ du jeden Tag lernst.", "o": ["weil", "dass", "wenn"], "a": 1 },
+      { "q": "Ich glaube, dass er recht ___.", "o": ["hat", "haben", "hast"], "a": 0 }
+    ]
+  },
+  {
+    "id": "gesundheit",
+    "level": "A2",
+    "title": {
+      "darija": "الصحة والمطعم",
+      "arabic": "الصحة والمطعم",
+      "french": "Santé et restaurant",
+      "german": "Gesundheit und Restaurant"
+    },
+    "summary": {
+      "darija": "6 أسئلة: الطبيب والمطعم",
+      "arabic": "6 أسئلة: الطبيب والمطعم",
+      "french": "6 questions : médecin et restaurant",
+      "german": "6 Fragen: Arzt und Restaurant"
+    },
+    "note": {
+      "darija": "تذكير: Mein Kopf tut weh، Ich habe Fieber، Die Rechnung bitte، Ich hätte gern ...، Sie müssen im Bett bleiben، Gute Besserung!",
+      "arabic": "تذكير: Mein Kopf tut weh، Ich habe Fieber، Die Rechnung bitte، Ich hätte gern ...، Sie müssen im Bett bleiben، Gute Besserung!",
+      "french": "Rappel : Mein Kopf tut weh, Ich habe Fieber, Die Rechnung bitte, Ich hätte gern ..., Sie müssen im Bett bleiben, Gute Besserung !",
+      "german": "Merke: Mein Kopf tut weh. Ich habe Fieber. Die Rechnung, bitte. Ich hätte gern ... Gute Besserung!"
+    },
+    "questions": [
+      { "q": "Mein Kopf tut ___.", "o": ["weh", "schmerz", "krank"], "a": 0 },
+      { "q": "Ich habe Fieber und ___.", "o": ["Husten", "Tisch", "Brot"], "a": 0 },
+      { "q": "Ich möchte bezahlen: Die ___, bitte.", "o": ["Speisekarte", "Rechnung", "Suppe"], "a": 1 },
+      { "q": "Ich ___ gern einen Tee.", "o": ["hätte", "habe", "bin"], "a": 0 },
+      { "q": "Sie müssen im Bett ___.", "o": ["bleiben", "bleibt", "geblieben"], "a": 0 },
+      { "q": "Du bist krank. Ich sage: Gute ___!", "o": ["Besserung", "Reise", "Nacht"], "a": 0 }
+    ]
+  }
+]
