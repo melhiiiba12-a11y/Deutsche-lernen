@@ -1,0 +1,41 @@
+=== FILE: patch_manifest.py ===
+import os
+
+PATH = 'android/app/src/main/AndroidManifest.xml'
+INTENT = '<intent><action android:name="android.intent.action.TTS_SERVICE"/></intent>'
+PERMISSION = '<uses-permission android:name="android.permission.INTERNET"/>'
+
+if not os.path.exists(PATH):
+    raise SystemExit('Manifest not found: ' + PATH)
+
+with open(PATH, encoding='utf-8') as f:
+    text = f.read()
+
+changed = False
+
+# 1) Internet permission (release builds do not have it by default)
+if 'android.permission.INTERNET' not in text:
+    if '<application' not in text:
+        raise SystemExit('No <application> tag found in manifest')
+    text = text.replace('<application', PERMISSION + '\n    <application', 1)
+    changed = True
+    print('Added INTERNET permission')
+else:
+    print('INTERNET permission already present')
+
+# 2) Text-to-speech service query (Android 11+)
+if 'TTS_SERVICE' in text:
+    print('Manifest already has TTS_SERVICE')
+elif '<queries>' in text:
+    text = text.replace('<queries>', '<queries>\n        ' + INTENT, 1)
+    changed = True
+    print('Added TTS query (existing queries block)')
+else:
+    block = '<queries>\n        ' + INTENT + '\n    </queries>\n    '
+    text = text.replace('<application', block + '<application', 1)
+    changed = True
+    print('Added TTS query (new queries block)')
+
+if changed:
+    with open(PATH, 'w', encoding='utf-8') as f:
+        f.write(text)
