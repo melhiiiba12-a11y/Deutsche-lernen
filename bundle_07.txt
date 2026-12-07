@@ -1,0 +1,818 @@
+=== FILE: assets/content/data/lessons_a2_01.json ===
+[
+  {
+    "id": "a2_01",
+    "level": "A2",
+    "kind": "grammar",
+    "title": {
+      "darija": "الماضي Perfekt: الأفعال العادية",
+      "arabic": "الماضي Perfekt: الأفعال المنتظمة",
+      "french": "Le Perfekt : verbes réguliers",
+      "german": "Perfekt: regelmäßige Verben"
+    },
+    "summary": {
+      "darija": "ich habe gelernt، er hat gespielt...",
+      "arabic": "ich habe gelernt، er hat gespielt...",
+      "french": "ich habe gelernt, er hat gespielt...",
+      "german": "ich habe gelernt, er hat gespielt ..."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "الماضي كيتكون من haben (فالمكان التاني) + Partizip II (فآخر الجملة). الفعل العادي: ge + الجذر + t. machen ← gemacht، lernen ← gelernt، spielen ← gespielt، kaufen ← gekauft. وarbeiten ← gearbeitet (كيزيد e).",
+          "arabic": "يتكوّن الماضي من haben (في الموضع الثاني) + Partizip II (في آخر الجملة). الفعل المنتظم: ge + الجذر + t. machen ← gemacht، lernen ← gelernt، spielen ← gespielt، kaufen ← gekauft. وarbeiten ← gearbeitet (يضاف e).",
+          "french": "Le Perfekt = haben (2e position) + Partizip II (en fin de phrase). Verbe régulier : ge + radical + t. machen → gemacht, lernen → gelernt, spielen → gespielt, kaufen → gekauft. arbeiten → gearbeitet (avec e).",
+          "german": "Perfekt = haben (Position 2) + Partizip II (am Ende). Regelmäßig: ge + Stamm + t."
+        },
+        "examples": [
+          { "de": "Ich habe Deutsch gelernt.", "ar": "تعلمت الألمانية.", "fr": "J’ai appris l’allemand." },
+          { "de": "Er hat Fußball gespielt.", "ar": "لعب كرة القدم.", "fr": "Il a joué au football." },
+          { "de": "Wir haben ein Auto gekauft.", "ar": "اشترينا سيارة.", "fr": "Nous avons acheté une voiture." },
+          { "de": "Sie hat im Büro gearbeitet.", "ar": "عملت في المكتب.", "fr": "Elle a travaillé au bureau." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الفعل haben كيبقى فالمكان التاني والـ Partizip II فالآخر. كنستعملو كلمات الوقت: gestern (البارح)، letzte Woche (الجمعة اللي فاتت)، am Montag.",
+          "arabic": "يبقى haben في الموضع الثاني والـ Partizip II في النهاية. ونستعمل كلمات الزمن: gestern (أمس)، letzte Woche (الأسبوع الماضي)، am Montag.",
+          "french": "haben reste en 2e position et le Partizip II en fin de phrase. Mots de temps : gestern (hier), letzte Woche (la semaine dernière), am Montag.",
+          "german": "haben steht an Position 2, das Partizip II am Ende. Zeitangaben: gestern, letzte Woche, am Montag."
+        },
+        "examples": [
+          { "de": "Gestern habe ich den ganzen Tag gearbeitet.", "ar": "أمس عملت طوال اليوم.", "fr": "Hier, j’ai travaillé toute la journée." },
+          { "de": "Was hast du am Wochenende gemacht?", "ar": "ماذا فعلت في عطلة نهاية الأسبوع؟", "fr": "Qu’as-tu fait ce week-end ?" },
+          { "de": "Ich habe nichts gemacht.", "ar": "لم أفعل شيئاً.", "fr": "Je n’ai rien fait." },
+          { "de": "Hast du schon gekocht?", "ar": "هل طبخت بعد؟", "fr": "As-tu déjà cuisiné ?" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الأفعال اللي كتبدا بـ be- وver- وer- وent- ولا كتسالي بـ -ieren ما كتزيدش ge-: besuchen ← besucht، bezahlen ← bezahlt، erzählen ← erzählt. والمنفصلة كتزيد ge فالوسط: einkaufen ← eingekauft، aufmachen ← aufgemacht.",
+          "arabic": "الأفعال التي تبدأ بـ be- وver- وer- وent- أو تنتهي بـ -ieren لا تأخذ ge-: besuchen ← besucht، bezahlen ← bezahlt، erzählen ← erzählt. والمنفصلة تأخذ ge في الوسط: einkaufen ← eingekauft، aufmachen ← aufgemacht.",
+          "french": "Les verbes en be-, ver-, er-, ent- ou -ieren n’ont pas de ge- : besuchen → besucht, bezahlen → bezahlt, erzählen → erzählt. Les séparables prennent ge au milieu : einkaufen → eingekauft, aufmachen → aufgemacht.",
+          "german": "Ohne ge-: be-, ver-, er-, ent-, -ieren. Trennbar: ge in der Mitte (eingekauft)."
+        },
+        "examples": [
+          { "de": "Ich habe meinen Freund besucht.", "ar": "زرت صديقي.", "fr": "J’ai rendu visite à mon ami." },
+          { "de": "Wir haben die Rechnung bezahlt.", "ar": "دفعنا الفاتورة.", "fr": "Nous avons payé l’addition." },
+          { "de": "Sie hat eine Geschichte erzählt.", "ar": "حكت قصة.", "fr": "Elle a raconté une histoire." },
+          { "de": "Ich habe das Fenster aufgemacht.", "ar": "فتحت النافذة.", "fr": "J’ai ouvert la fenêtre." },
+          { "de": "Er hat gestern eingekauft.", "ar": "تسوق أمس.", "fr": "Il a fait les courses hier." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2_02",
+    "level": "A2",
+    "kind": "grammar",
+    "title": {
+      "darija": "Perfekt: الأفعال الشاذة ومع sein",
+      "arabic": "Perfekt: الأفعال الشاذة ومع sein",
+      "french": "Perfekt : verbes irréguliers et avec sein",
+      "german": "Perfekt: unregelmäßige Verben und sein"
+    },
+    "summary": {
+      "darija": "ich habe gegessen، ich bin gefahren",
+      "arabic": "ich habe gegessen، ich bin gefahren",
+      "french": "ich habe gegessen, ich bin gefahren",
+      "german": "ich habe gegessen, ich bin gefahren"
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "الأفعال الشاذة كيسالي الـ Partizip II ديالها بـ -en وكيتبدل فيها الحرف. خاصك تحفظها: essen ← gegessen، trinken ← getrunken، sehen ← gesehen، nehmen ← genommen، schreiben ← geschrieben، sprechen ← gesprochen، finden ← gefunden.",
+          "arabic": "الأفعال الشاذة ينتهي الـ Partizip II فيها بـ -en ويتغير فيها حرف العلة. يجب حفظها: essen ← gegessen، trinken ← getrunken، sehen ← gesehen، nehmen ← genommen، schreiben ← geschrieben، sprechen ← gesprochen، finden ← gefunden.",
+          "french": "Les verbes irréguliers ont un Partizip II en -en, souvent avec changement de voyelle. À apprendre par cœur : essen → gegessen, trinken → getrunken, sehen → gesehen, nehmen → genommen, schreiben → geschrieben, sprechen → gesprochen, finden → gefunden.",
+          "german": "Unregelmäßige Verben: Partizip II auf -en, oft mit Vokalwechsel. Auswendig lernen!"
+        },
+        "examples": [
+          { "de": "Ich habe Tee getrunken.", "ar": "شربت الشاي.", "fr": "J’ai bu du thé." },
+          { "de": "Er hat einen Film gesehen.", "ar": "شاهد فيلماً.", "fr": "Il a vu un film." },
+          { "de": "Wir haben Brot gegessen.", "ar": "أكلنا الخبز.", "fr": "Nous avons mangé du pain." },
+          { "de": "Sie hat einen Brief geschrieben.", "ar": "كتبت رسالة.", "fr": "Elle a écrit une lettre." },
+          { "de": "Ich habe mit ihm gesprochen.", "ar": "تحدثت معه.", "fr": "J’ai parlé avec lui." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مع أفعال الحركة وتغيير الحالة كنستعملو sein بدل haben: gehen ← gegangen، fahren ← gefahren، kommen ← gekommen، fliegen ← geflogen، aufstehen ← aufgestanden، bleiben ← geblieben.",
+          "arabic": "مع أفعال الحركة وتغيّر الحالة نستعمل sein بدل haben: gehen ← gegangen، fahren ← gefahren، kommen ← gekommen، fliegen ← geflogen، aufstehen ← aufgestanden، bleiben ← geblieben.",
+          "french": "Avec les verbes de mouvement et de changement d’état, on utilise sein au lieu de haben : gehen → gegangen, fahren → gefahren, kommen → gekommen, fliegen → geflogen, aufstehen → aufgestanden, bleiben → geblieben.",
+          "german": "Bewegung und Zustandsänderung: sein + Partizip II."
+        },
+        "examples": [
+          { "de": "Ich bin nach Berlin gefahren.", "ar": "سافرت إلى برلين.", "fr": "Je suis allé à Berlin." },
+          { "de": "Er ist früh aufgestanden.", "ar": "نهض باكراً.", "fr": "Il s’est levé tôt." },
+          { "de": "Wir sind zu Hause geblieben.", "ar": "بقينا في البيت.", "fr": "Nous sommes restés à la maison." },
+          { "de": "Sie ist um acht Uhr gekommen.", "ar": "وصلت في الثامنة.", "fr": "Elle est venue à huit heures." },
+          { "de": "Bist du gestern ins Kino gegangen?", "ar": "هل ذهبت إلى السينما أمس؟", "fr": "Es-tu allé au cinéma hier ?" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مع sein وhaben نفسهم كنستعملو غالباً Präteritum بدل Perfekt: ich war، ich hatte.",
+          "arabic": "مع sein وhaben أنفسهما نستعمل غالباً Präteritum بدل Perfekt: ich war، ich hatte.",
+          "french": "Avec sein et haben eux-mêmes, on utilise le plus souvent le Präteritum : ich war, ich hatte.",
+          "german": "Bei sein und haben benutzt man meist das Präteritum: ich war, ich hatte."
+        },
+        "examples": [
+          { "de": "Ich war gestern müde.", "ar": "كنت متعباً أمس.", "fr": "J’étais fatigué hier." },
+          { "de": "Ich hatte keine Zeit.", "ar": "لم يكن لدي وقت.", "fr": "Je n’avais pas le temps." },
+          { "de": "Wir waren in Rabat.", "ar": "كنا في الرباط.", "fr": "Nous étions à Rabat." },
+          { "de": "Er hatte Hunger.", "ar": "كان جائعاً.", "fr": "Il avait faim." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2_03",
+    "level": "A2",
+    "kind": "grammar",
+    "title": {
+      "darija": "Präteritum: war وhatte",
+      "arabic": "Präteritum: war وhatte",
+      "french": "Präteritum : war et hatte",
+      "german": "Präteritum: sein und haben"
+    },
+    "summary": {
+      "darija": "كنت، كان عندي: ich war، ich hatte",
+      "arabic": "كنت، كان لدي: ich war، ich hatte",
+      "french": "j’étais, j’avais : ich war, ich hatte",
+      "german": "ich war, ich hatte"
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "sein فالماضي: ich war، du warst، er/sie/es war، wir waren، ihr wart، sie/Sie waren.",
+          "arabic": "sein في الماضي: ich war، du warst، er/sie/es war، wir waren، ihr wart، sie/Sie waren.",
+          "french": "sein au passé : ich war, du warst, er/sie/es war, wir waren, ihr wart, sie/Sie waren.",
+          "german": "sein im Präteritum: war, warst, war, waren, wart, waren."
+        },
+        "examples": [
+          { "de": "Ich war gestern im Büro.", "ar": "كنت أمس في المكتب.", "fr": "Hier, j’étais au bureau." },
+          { "de": "Du warst müde.", "ar": "كنت متعباً.", "fr": "Tu étais fatigué." },
+          { "de": "Wir waren im Urlaub.", "ar": "كنا في عطلة.", "fr": "Nous étions en vacances." },
+          { "de": "Wo wart ihr am Samstag?", "ar": "أين كنتم يوم السبت؟", "fr": "Où étiez-vous samedi ?" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "haben فالماضي: ich hatte، du hattest، er/sie/es hatte، wir hatten، ihr hattet، sie/Sie hatten.",
+          "arabic": "haben في الماضي: ich hatte، du hattest، er/sie/es hatte، wir hatten، ihr hattet، sie/Sie hatten.",
+          "french": "haben au passé : ich hatte, du hattest, er/sie/es hatte, wir hatten, ihr hattet, sie/Sie hatten.",
+          "german": "haben im Präteritum: hatte, hattest, hatte, hatten, hattet, hatten."
+        },
+        "examples": [
+          { "de": "Ich hatte Kopfschmerzen.", "ar": "كان عندي صداع.", "fr": "J’avais mal à la tête." },
+          { "de": "Er hatte keine Zeit.", "ar": "لم يكن عنده وقت.", "fr": "Il n’avait pas le temps." },
+          { "de": "Wir hatten Glück.", "ar": "كان عندنا حظ.", "fr": "Nous avons eu de la chance." },
+          { "de": "Hattest du Hunger?", "ar": "هل كنت جائعاً؟", "fr": "Avais-tu faim ?" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "Präteritum كيتستعمل بزاف فالكتابة، ومع sein وhaben وmodalverben حتى فالهضرة. وفالهضرة العادية كنستعملو Perfekt مع باقي الأفعال.",
+          "arabic": "يُستعمل Präteritum كثيراً في الكتابة، ومع sein وhaben والأفعال المساعدة حتى في الكلام. وفي الكلام العادي نستعمل Perfekt مع بقية الأفعال.",
+          "french": "Le Präteritum est très utilisé à l’écrit, et à l’oral avec sein, haben et les verbes modaux. À l’oral, on utilise le Perfekt pour les autres verbes.",
+          "german": "Präteritum: schriftlich häufig; mündlich vor allem bei sein, haben und Modalverben."
+        },
+        "examples": [
+          { "de": "Gestern war das Wetter schön.", "ar": "كان الطقس جميلاً أمس.", "fr": "Hier, il faisait beau." },
+          { "de": "Früher hatte ich ein Fahrrad.", "ar": "كان عندي دراجة سابقاً.", "fr": "Avant, j’avais un vélo." },
+          { "de": "Letzten Sommer waren wir in Spanien.", "ar": "الصيف الماضي كنا في إسبانيا.", "fr": "L’été dernier, nous étions en Espagne." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2_04",
+    "level": "A2",
+    "kind": "grammar",
+    "title": {
+      "darija": "الأفعال المساعدة فالماضي",
+      "arabic": "الأفعال المساعدة في الماضي",
+      "french": "Les verbes modaux au passé",
+      "german": "Modalverben im Präteritum"
+    },
+    "summary": {
+      "darija": "konnte، musste، wollte، durfte، sollte",
+      "arabic": "konnte، musste، wollte، durfte، sollte",
+      "french": "konnte, musste, wollte, durfte, sollte",
+      "german": "konnte, musste, wollte, durfte, sollte"
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "فالماضي كيضيع الـ Umlaut: können ← konnte، müssen ← musste، wollen ← wollte، dürfen ← durfte، sollen ← sollte. النهايات: -te، -test، -te، -ten، -tet، -ten.",
+          "arabic": "في الماضي يختفي الـ Umlaut: können ← konnte، müssen ← musste، wollen ← wollte، dürfen ← durfte، sollen ← sollte. النهايات: -te، -test، -te، -ten، -tet، -ten.",
+          "french": "Au passé, le tréma disparaît : können → konnte, müssen → musste, wollen → wollte, dürfen → durfte, sollen → sollte. Terminaisons : -te, -test, -te, -ten, -tet, -ten.",
+          "german": "Im Präteritum fällt der Umlaut weg: konnte, musste, wollte, durfte, sollte."
+        },
+        "examples": [
+          { "de": "Ich konnte nicht kommen.", "ar": "لم أستطع أن آتي.", "fr": "Je n’ai pas pu venir." },
+          { "de": "Er musste lange arbeiten.", "ar": "كان عليه أن يعمل طويلاً.", "fr": "Il a dû travailler longtemps." },
+          { "de": "Wir wollten ins Kino gehen.", "ar": "أردنا أن نذهب إلى السينما.", "fr": "Nous voulions aller au cinéma." },
+          { "de": "Als Kind durfte ich nicht fernsehen.", "ar": "عندما كنت طفلاً لم يكن مسموحاً لي مشاهدة التلفاز.", "fr": "Enfant, je n’avais pas le droit de regarder la télé." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الترتيب بحال الحاضر: الفعل المساعد فالمكان التاني، والفعل الآخر فآخر الجملة بصيغة Infinitiv.",
+          "arabic": "الترتيب مثل الحاضر: الفعل المساعد في الموضع الثاني، والفعل الآخر في نهاية الجملة بصيغة Infinitiv.",
+          "french": "L’ordre est le même qu’au présent : le modal en 2e position, l’autre verbe à l’infinitif en fin de phrase.",
+          "german": "Wortstellung wie im Präsens: Modalverb an Position 2, Infinitiv am Ende."
+        },
+        "examples": [
+          { "de": "Gestern musste ich früh aufstehen.", "ar": "أمس كان علي أن أستيقظ باكراً.", "fr": "Hier, j’ai dû me lever tôt." },
+          { "de": "Konntest du gestern kommen?", "ar": "هل استطعت أن تأتي أمس؟", "fr": "As-tu pu venir hier ?" },
+          { "de": "Sie wollte nicht länger warten.", "ar": "لم ترد أن تنتظر أكثر.", "fr": "Elle ne voulait pas attendre plus longtemps." },
+          { "de": "Wir mussten den Zug nehmen.", "ar": "كان علينا أن نستقل القطار.", "fr": "Nous avons dû prendre le train." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "sollen كتعني «خاصو» من طرف شخص آخر (الطبيب، الأستاذ...). الماضي: sollte.",
+          "arabic": "sollen تعني «يجب» بناءً على طلب شخص آخر (الطبيب، المعلم...). وماضيها: sollte.",
+          "french": "sollen exprime une obligation venant de quelqu’un d’autre (médecin, professeur...). Passé : sollte.",
+          "german": "sollen: Aufforderung von anderen. Präteritum: sollte."
+        },
+        "examples": [
+          { "de": "Der Arzt sagte: Du sollst mehr Wasser trinken.", "ar": "قال الطبيب: يجب أن تشرب ماءً أكثر.", "fr": "Le médecin a dit : tu dois boire plus d’eau." },
+          { "de": "Ich sollte um zehn Uhr zu Hause sein.", "ar": "كان يفترض أن أكون في البيت في العاشرة.", "fr": "Je devais être à la maison à dix heures." },
+          { "de": "Wir sollten die Hausaufgaben machen.", "ar": "كان علينا أن نقوم بالواجبات.", "fr": "Nous devions faire les devoirs." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2_05",
+    "level": "A2",
+    "kind": "grammar",
+    "title": {
+      "darija": "حروف الجر Wechselpräpositionen",
+      "arabic": "حروف الجر المتغيرة Wechselpräpositionen",
+      "french": "Les prépositions mixtes (Wechselpräpositionen)",
+      "german": "Wechselpräpositionen"
+    },
+    "summary": {
+      "darija": "Wo؟ ← Dativ. Wohin؟ ← Akkusativ.",
+      "arabic": "Wo؟ ← Dativ. Wohin؟ ← Akkusativ.",
+      "french": "Wo ? → datif. Wohin ? → accusatif.",
+      "german": "Wo? → Dativ. Wohin? → Akkusativ."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "9 حروف: an، auf، hinter، in، neben، über، unter، vor، zwischen. إلا كان السؤال Wo؟ (فين، مكان ثابت) كنستعملو Dativ. وإلا كان Wohin؟ (لفين، حركة) كنستعملو Akkusativ.",
+          "arabic": "تسعة حروف: an، auf، hinter، in، neben، über، unter، vor، zwischen. إذا كان السؤال Wo؟ (أين، مكان ثابت) نستعمل Dativ. وإذا كان Wohin؟ (إلى أين، حركة) نستعمل Akkusativ.",
+          "french": "9 prépositions : an, auf, hinter, in, neben, über, unter, vor, zwischen. Question Wo ? (où, lieu fixe) → datif. Question Wohin ? (vers où, mouvement) → accusatif.",
+          "german": "Neun Präpositionen. Wo? → Dativ (Ort). Wohin? → Akkusativ (Richtung)."
+        },
+        "examples": [
+          { "de": "Das Buch liegt auf dem Tisch.", "ar": "الكتاب فوق الطاولة.", "fr": "Le livre est sur la table." },
+          { "de": "Ich lege das Buch auf den Tisch.", "ar": "أضع الكتاب على الطاولة.", "fr": "Je pose le livre sur la table." },
+          { "de": "Ich bin in der Küche.", "ar": "أنا في المطبخ.", "fr": "Je suis dans la cuisine." },
+          { "de": "Ich gehe in die Küche.", "ar": "أذهب إلى المطبخ.", "fr": "Je vais dans la cuisine." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "أفعال المكان (Wo؟): stehen، liegen، sitzen، hängen. وأفعال الحركة (Wohin؟): stellen، legen، setzen، hängen.",
+          "arabic": "أفعال المكان (Wo؟): stehen، liegen، sitzen، hängen. وأفعال الحركة (Wohin؟): stellen، legen، setzen، hängen.",
+          "french": "Verbes de position (Wo ?) : stehen, liegen, sitzen, hängen. Verbes de mouvement (Wohin ?) : stellen, legen, setzen, hängen.",
+          "german": "Position: stehen, liegen, sitzen, hängen. Bewegung: stellen, legen, setzen, hängen."
+        },
+        "examples": [
+          { "de": "Die Flasche steht neben dem Glas.", "ar": "القنينة بجانب الكأس.", "fr": "La bouteille est à côté du verre." },
+          { "de": "Ich stelle die Flasche neben das Glas.", "ar": "أضع القنينة بجانب الكأس.", "fr": "Je mets la bouteille à côté du verre." },
+          { "de": "Der Hund sitzt unter dem Tisch.", "ar": "الكلب جالس تحت الطاولة.", "fr": "Le chien est assis sous la table." },
+          { "de": "Das Bild hängt an der Wand.", "ar": "الصورة معلقة على الحائط.", "fr": "Le tableau est accroché au mur." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "اختصارات: in dem = im، an dem = am، in das = ins، an das = ans، auf das = aufs.",
+          "arabic": "اختصارات: in dem = im، an dem = am، in das = ins، an das = ans، auf das = aufs.",
+          "french": "Contractions : in dem = im, an dem = am, in das = ins, an das = ans, auf das = aufs.",
+          "german": "Kurzformen: im, am, ins, ans, aufs."
+        },
+        "examples": [
+          { "de": "Ich bin im Garten.", "ar": "أنا في الحديقة.", "fr": "Je suis dans le jardin." },
+          { "de": "Wir gehen ins Kino.", "ar": "نذهب إلى السينما.", "fr": "Nous allons au cinéma." },
+          { "de": "Das Auto steht vor dem Haus.", "ar": "السيارة أمام البيت.", "fr": "La voiture est devant la maison." },
+          { "de": "Er geht ans Fenster.", "ar": "يذهب إلى النافذة.", "fr": "Il va à la fenêtre." }
+        ]
+      }
+    ]
+  }
+]
+
+=== FILE: assets/content/data/lessons_a2_02.json ===
+[
+  {
+    "id": "a2_06",
+    "level": "A2",
+    "kind": "grammar",
+    "title": {
+      "darija": "الأفعال الانعكاسية",
+      "arabic": "الأفعال الانعكاسية",
+      "french": "Les verbes pronominaux",
+      "german": "Reflexive Verben"
+    },
+    "summary": {
+      "darija": "ich wasche mich، er setzt sich...",
+      "arabic": "ich wasche mich، er setzt sich...",
+      "french": "ich wasche mich, er setzt sich...",
+      "german": "ich wasche mich, er setzt sich ..."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "الضمائر الانعكاسية: ich ← mich، du ← dich، er/sie/es ← sich، wir ← uns، ihr ← euch، sie/Sie ← sich. أفعال مهمة: sich waschen، sich freuen، sich setzen، sich treffen، sich beeilen.",
+          "arabic": "الضمائر الانعكاسية: ich ← mich، du ← dich، er/sie/es ← sich، wir ← uns، ihr ← euch، sie/Sie ← sich. أفعال مهمة: sich waschen، sich freuen، sich setzen، sich treffen، sich beeilen.",
+          "french": "Pronoms réfléchis : ich → mich, du → dich, er/sie/es → sich, wir → uns, ihr → euch, sie/Sie → sich. Verbes importants : sich waschen, sich freuen, sich setzen, sich treffen, sich beeilen.",
+          "german": "Reflexivpronomen: mich, dich, sich, uns, euch, sich."
+        },
+        "examples": [
+          { "de": "Ich wasche mich.", "ar": "أغسل نفسي.", "fr": "Je me lave." },
+          { "de": "Du freust dich.", "ar": "أنت سعيد.", "fr": "Tu te réjouis." },
+          { "de": "Er setzt sich auf den Stuhl.", "ar": "يجلس على الكرسي.", "fr": "Il s’assoit sur la chaise." },
+          { "de": "Wir treffen uns um acht Uhr.", "ar": "نلتقي في الثامنة.", "fr": "Nous nous retrouvons à huit heures." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "أفعال الروتين اليومي: sich duschen، sich anziehen (لبس)، sich ausruhen (ارتاح). الفعل المنفصل كيبقى منفصل: ich ziehe mich an.",
+          "arabic": "أفعال الروتين اليومي: sich duschen، sich anziehen (يرتدي)، sich ausruhen (يرتاح). والفعل المنفصل يبقى منفصلاً: ich ziehe mich an.",
+          "french": "Verbes de la routine quotidienne : sich duschen, sich anziehen (s’habiller), sich ausruhen (se reposer). Le verbe séparable reste séparé : ich ziehe mich an.",
+          "german": "Tagesablauf: sich duschen, sich anziehen, sich ausruhen. Trennbar: ich ziehe mich an."
+        },
+        "examples": [
+          { "de": "Ich dusche mich jeden Morgen.", "ar": "أستحم كل صباح.", "fr": "Je me douche tous les matins." },
+          { "de": "Sie zieht sich schnell an.", "ar": "ترتدي ملابسها بسرعة.", "fr": "Elle s’habille vite." },
+          { "de": "Beeil dich!", "ar": "أسرع!", "fr": "Dépêche-toi !" },
+          { "de": "Ich ruhe mich am Wochenende aus.", "ar": "أرتاح في عطلة نهاية الأسبوع.", "fr": "Je me repose le week-end." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "إلا كان كاين مفعول آخر (جزء من الجسم)، الضمير كيكون Dativ: mir، dir، sich. وفالماضي: ich habe mich gefreut.",
+          "arabic": "إذا وُجد مفعول آخر (جزء من الجسم) يكون الضمير Dativ: mir، dir، sich. وفي الماضي: ich habe mich gefreut.",
+          "french": "Quand il y a un autre complément (partie du corps), le pronom est au datif : mir, dir, sich. Au passé : ich habe mich gefreut.",
+          "german": "Mit Körperteil: Dativ (mir, dir). Perfekt: ich habe mich gefreut."
+        },
+        "examples": [
+          { "de": "Ich wasche mir die Hände.", "ar": "أغسل يدي.", "fr": "Je me lave les mains." },
+          { "de": "Ich putze mir die Zähne.", "ar": "أنظف أسناني.", "fr": "Je me brosse les dents." },
+          { "de": "Ich habe mich sehr gefreut.", "ar": "فرحت كثيراً.", "fr": "J’ai été très content." },
+          { "de": "Wir haben uns gestern getroffen.", "ar": "التقينا أمس.", "fr": "Nous nous sommes vus hier." },
+          { "de": "Ich freue mich auf das Wochenende.", "ar": "أنتظر عطلة نهاية الأسبوع بفرح.", "fr": "Je me réjouis du week-end." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2_07",
+    "level": "A2",
+    "kind": "grammar",
+    "title": {
+      "darija": "المقارنة والتفضيل",
+      "arabic": "المقارنة والتفضيل",
+      "french": "Comparatif et superlatif",
+      "german": "Komparativ und Superlativ"
+    },
+    "summary": {
+      "darija": "größer als، am schnellsten",
+      "arabic": "größer als، am schnellsten",
+      "french": "größer als, am schnellsten",
+      "german": "größer als, am schnellsten"
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "المقارنة: الصفة + er + als. بعض الصفات القصيرة كتزيد Umlaut: groß ← größer، alt ← älter، jung ← jünger، warm ← wärmer، kalt ← kälter.",
+          "arabic": "المقارنة: الصفة + er + als. وبعض الصفات القصيرة تأخذ Umlaut: groß ← größer، alt ← älter، jung ← jünger، warm ← wärmer، kalt ← kälter.",
+          "french": "Comparatif : adjectif + er + als. Certains adjectifs courts prennent un tréma : groß → größer, alt → älter, jung → jünger, warm → wärmer, kalt → kälter.",
+          "german": "Komparativ: Adjektiv + er + als. Oft mit Umlaut: größer, älter, jünger."
+        },
+        "examples": [
+          { "de": "Casablanca ist größer als Rabat.", "ar": "الدار البيضاء أكبر من الرباط.", "fr": "Casablanca est plus grande que Rabat." },
+          { "de": "Mein Bruder ist älter als ich.", "ar": "أخي أكبر مني.", "fr": "Mon frère est plus âgé que moi." },
+          { "de": "Der Zug ist schneller als der Bus.", "ar": "القطار أسرع من الحافلة.", "fr": "Le train est plus rapide que le bus." },
+          { "de": "Im Sommer ist es wärmer als im Winter.", "ar": "في الصيف الجو أدفأ من الشتاء.", "fr": "En été, il fait plus chaud qu’en hiver." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "المساواة: so ... wie. الاستثناءات المهمة: gut ← besser، gern ← lieber، viel ← mehr.",
+          "arabic": "المساواة: so ... wie. استثناءات مهمة: gut ← besser، gern ← lieber، viel ← mehr.",
+          "french": "Égalité : so ... wie. Exceptions importantes : gut → besser, gern → lieber, viel → mehr.",
+          "german": "Gleichheit: so ... wie. Unregelmäßig: besser, lieber, mehr."
+        },
+        "examples": [
+          { "de": "Ich bin so groß wie mein Vater.", "ar": "أنا بطول أبي.", "fr": "Je suis aussi grand que mon père." },
+          { "de": "Das ist besser.", "ar": "هذا أفضل.", "fr": "C’est mieux." },
+          { "de": "Ich trinke lieber Tee als Kaffee.", "ar": "أفضّل شرب الشاي على القهوة.", "fr": "Je préfère boire du thé que du café." },
+          { "de": "Ich habe mehr Zeit als du.", "ar": "عندي وقت أكثر منك.", "fr": "J’ai plus de temps que toi." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "التفضيل: am + الصفة + sten: am ältesten، am schnellsten. الاستثناءات: am besten، am meisten، am liebsten. وقبل الاسم: das beste Restaurant.",
+          "arabic": "التفضيل: am + الصفة + sten: am ältesten، am schnellsten. الاستثناءات: am besten، am meisten، am liebsten. وقبل الاسم: das beste Restaurant.",
+          "french": "Superlatif : am + adjectif + sten : am ältesten, am schnellsten. Exceptions : am besten, am meisten, am liebsten. Devant un nom : das beste Restaurant.",
+          "german": "Superlativ: am + Adjektiv + sten. Unregelmäßig: am besten, am meisten, am liebsten."
+        },
+        "examples": [
+          { "de": "Der Zug ist am schnellsten.", "ar": "القطار هو الأسرع.", "fr": "Le train est le plus rapide." },
+          { "de": "Meine Schwester ist am jüngsten.", "ar": "أختي هي الأصغر.", "fr": "Ma sœur est la plus jeune." },
+          { "de": "Ich esse am liebsten Couscous.", "ar": "أحب أكل الكسكس أكثر من أي شيء.", "fr": "Ce que je préfère manger, c’est le couscous." },
+          { "de": "Das ist das beste Restaurant.", "ar": "هذا أفضل مطعم.", "fr": "C’est le meilleur restaurant." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2_08",
+    "level": "A2",
+    "kind": "lesson",
+    "title": {
+      "darija": "السؤال على الطريق",
+      "arabic": "السؤال عن الطريق",
+      "french": "Demander son chemin",
+      "german": "Nach dem Weg fragen"
+    },
+    "summary": {
+      "darija": "كيفاش تسقسي وتفهم الاتجاهات.",
+      "arabic": "كيف تسأل وتفهم الاتجاهات.",
+      "french": "Comment demander et comprendre un itinéraire.",
+      "german": "So fragt man nach dem Weg und versteht Wegbeschreibungen."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "باش تسقسي: Entschuldigung (عفاك)، wo ist ...؟ ولا Wie komme ich zu ...؟ ولا Gibt es hier ...؟",
+          "arabic": "للسؤال: Entschuldigung (عفواً)، wo ist ...؟ أو Wie komme ich zu ...؟ أو Gibt es hier ...؟",
+          "french": "Pour demander : Entschuldigung (excusez-moi), wo ist ... ? ou Wie komme ich zu ... ? ou Gibt es hier ... ?",
+          "german": "Fragen: Entschuldigung, wo ist ...? Wie komme ich zu ...? Gibt es hier ...?"
+        },
+        "examples": [
+          { "de": "Entschuldigung, wo ist der Bahnhof?", "ar": "عفواً، أين محطة القطار؟", "fr": "Excusez-moi, où est la gare ?" },
+          { "de": "Wie komme ich zum Bahnhof?", "ar": "كيف أصل إلى المحطة؟", "fr": "Comment aller à la gare ?" },
+          { "de": "Gibt es hier eine Bank?", "ar": "هل يوجد هنا بنك؟", "fr": "Y a-t-il une banque ici ?" },
+          { "de": "Ist das weit von hier?", "ar": "هل هذا بعيد من هنا؟", "fr": "Est-ce loin d’ici ?" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الاتجاهات: geradeaus (مباشرة)، links (يسار)، rechts (يمين)، abbiegen (دور)، die erste/zweite Straße، an der Ampel (عند الضوء).",
+          "arabic": "الاتجاهات: geradeaus (مباشرة)، links (يسار)، rechts (يمين)، abbiegen (ينعطف)، die erste/zweite Straße، an der Ampel (عند الإشارة).",
+          "french": "Directions : geradeaus (tout droit), links (gauche), rechts (droite), abbiegen (tourner), die erste/zweite Straße, an der Ampel (au feu).",
+          "german": "Richtungen: geradeaus, links, rechts, abbiegen, die erste/zweite Straße, an der Ampel."
+        },
+        "examples": [
+          { "de": "Gehen Sie geradeaus.", "ar": "اذهب مباشرة.", "fr": "Allez tout droit." },
+          { "de": "Biegen Sie links ab.", "ar": "انعطف يساراً.", "fr": "Tournez à gauche." },
+          { "de": "Nehmen Sie die zweite Straße rechts.", "ar": "خذ الشارع الثاني على اليمين.", "fr": "Prenez la deuxième rue à droite." },
+          { "de": "Der Bahnhof ist neben der Post.", "ar": "المحطة بجانب البريد.", "fr": "La gare est à côté de la poste." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "باش تقول كيفاش غادي تمشي: zu Fuß (على رجليك)، mit dem Bus، mit der Straßenbahn. وباش تشكر: Vielen Dank für Ihre Hilfe!",
+          "arabic": "لقول كيف ستذهب: zu Fuß (مشياً)، mit dem Bus، mit der Straßenbahn. وللشكر: Vielen Dank für Ihre Hilfe!",
+          "french": "Pour dire comment y aller : zu Fuß (à pied), mit dem Bus, mit der Straßenbahn. Pour remercier : Vielen Dank für Ihre Hilfe !",
+          "german": "Verkehrsmittel: zu Fuß, mit dem Bus, mit der Straßenbahn. Danke: Vielen Dank für Ihre Hilfe!"
+        },
+        "examples": [
+          { "de": "Das ist nicht weit.", "ar": "هذا ليس بعيداً.", "fr": "Ce n’est pas loin." },
+          { "de": "Sie können zu Fuß gehen.", "ar": "يمكنك أن تذهب مشياً.", "fr": "Vous pouvez y aller à pied." },
+          { "de": "Nehmen Sie den Bus Nummer fünf.", "ar": "خذ الحافلة رقم خمسة.", "fr": "Prenez le bus numéro cinq." },
+          { "de": "Vielen Dank für Ihre Hilfe!", "ar": "شكراً جزيلاً على مساعدتكم!", "fr": "Merci beaucoup pour votre aide !" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2_09",
+    "level": "A2",
+    "kind": "lesson",
+    "title": {
+      "darija": "فالمطعم",
+      "arabic": "في المطعم",
+      "french": "Au restaurant",
+      "german": "Im Restaurant"
+    },
+    "summary": {
+      "darija": "كيفاش تطلب الماكلة وتخلص.",
+      "arabic": "كيف تطلب الطعام وتدفع.",
+      "french": "Comment commander et payer.",
+      "german": "So bestellt und bezahlt man."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "باش تطلب بأدب: Haben Sie einen Tisch für ... Personen؟ Die Speisekarte, bitte. Ich hätte gern ... (بغيت).",
+          "arabic": "للطلب بأدب: Haben Sie einen Tisch für ... Personen؟ Die Speisekarte, bitte. Ich hätte gern ... (أودّ).",
+          "french": "Pour demander poliment : Haben Sie einen Tisch für ... Personen ? Die Speisekarte, bitte. Ich hätte gern ... (je voudrais).",
+          "german": "Höflich bestellen: Haben Sie einen Tisch für ...? Die Speisekarte, bitte. Ich hätte gern ..."
+        },
+        "examples": [
+          { "de": "Haben Sie einen Tisch für zwei Personen?", "ar": "هل عندكم طاولة لشخصين؟", "fr": "Avez-vous une table pour deux personnes ?" },
+          { "de": "Die Speisekarte, bitte.", "ar": "قائمة الطعام من فضلك.", "fr": "La carte, s’il vous plaît." },
+          { "de": "Ich hätte gern eine Suppe.", "ar": "أودّ حساءً.", "fr": "Je voudrais une soupe." },
+          { "de": "Was empfehlen Sie?", "ar": "ماذا تنصحون؟", "fr": "Que recommandez-vous ?" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مفردات: das Wasser (الما)، der Saft (العصير)، das Fleisch (اللحم)، der Fisch (الحوت)، das Gemüse (الخضرة)، der Reis (الرز)، der Nachtisch (الحلوى).",
+          "arabic": "مفردات: das Wasser (الماء)، der Saft (العصير)، das Fleisch (اللحم)، der Fisch (السمك)، das Gemüse (الخضار)، der Reis (الأرز)، der Nachtisch (الحلوى).",
+          "french": "Vocabulaire : das Wasser (l’eau), der Saft (le jus), das Fleisch (la viande), der Fisch (le poisson), das Gemüse (les légumes), der Reis (le riz), der Nachtisch (le dessert).",
+          "german": "Wortschatz: Wasser, Saft, Fleisch, Fisch, Gemüse, Reis, Nachtisch."
+        },
+        "examples": [
+          { "de": "Ich nehme das Hähnchen mit Reis.", "ar": "آخذ الدجاج مع الأرز.", "fr": "Je prends le poulet avec du riz." },
+          { "de": "Als Nachtisch möchte ich einen Kuchen.", "ar": "للحلوى أريد كعكة.", "fr": "En dessert, je voudrais un gâteau." },
+          { "de": "Ich trinke Wasser ohne Gas.", "ar": "أشرب ماءً بدون غاز.", "fr": "Je bois de l’eau plate." },
+          { "de": "Ich esse kein Schweinefleisch.", "ar": "لا آكل لحم الخنزير.", "fr": "Je ne mange pas de porc." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "فالأخير: Die Rechnung, bitte (الحساب). النادل كيسقسي: Zusammen oder getrennt؟ (مجموع ولا كل واحد بوحدو).",
+          "arabic": "في النهاية: Die Rechnung, bitte (الفاتورة). ويسأل النادل: Zusammen oder getrennt؟ (معاً أم كل على حدة).",
+          "french": "À la fin : Die Rechnung, bitte (l’addition). Le serveur demande : Zusammen oder getrennt ? (ensemble ou séparément).",
+          "german": "Zum Schluss: Die Rechnung, bitte. Der Kellner fragt: Zusammen oder getrennt?"
+        },
+        "examples": [
+          { "de": "Die Rechnung, bitte.", "ar": "الفاتورة من فضلك.", "fr": "L’addition, s’il vous plaît." },
+          { "de": "Zusammen oder getrennt?", "ar": "معاً أم كل واحد على حدة؟", "fr": "Ensemble ou séparément ?" },
+          { "de": "Getrennt, bitte.", "ar": "كل واحد على حدة من فضلك.", "fr": "Séparément, s’il vous plaît." },
+          { "de": "Das Essen war sehr lecker.", "ar": "كان الطعام لذيذاً جداً.", "fr": "Le repas était très bon." }
+        ]
+      }
+    ]
+  }
+]
+
+=== FILE: assets/content/data/texts_a2_01.json ===
+[
+  {
+    "id": "t09",
+    "level": "A2",
+    "title": {
+      "darija": "عطلة نهاية الأسبوع ديالي",
+      "arabic": "عطلة نهاية الأسبوع",
+      "french": "Mon week-end",
+      "german": "Mein Wochenende"
+    },
+    "de": "Am Samstag bin ich früh aufgestanden. Ich habe Tee getrunken und Brot gegessen. Dann bin ich mit dem Bus in die Stadt gefahren. Dort habe ich einen Freund getroffen. Wir haben zusammen eingekauft und im Café gesessen. Am Abend bin ich müde, aber glücklich nach Hause gekommen.",
+    "ar": "يوم السبت استيقظت باكراً. شربت الشاي وأكلت الخبز. ثم ذهبت بالحافلة إلى المدينة. هناك التقيت بصديق. تسوقنا معاً وجلسنا في المقهى. في المساء عدت إلى البيت متعباً لكن سعيداً.",
+    "fr": "Samedi, je me suis levé tôt. J’ai bu du thé et mangé du pain. Ensuite, je suis allé en ville en bus. Là-bas, j’ai rencontré un ami. Nous avons fait les courses ensemble et nous nous sommes assis au café. Le soir, je suis rentré à la maison, fatigué mais heureux.",
+    "vocab": [
+      { "de": "früh", "ar": "باكراً", "fr": "tôt" },
+      { "de": "treffen", "ar": "يلتقي", "fr": "rencontrer" },
+      { "de": "die Stadt", "ar": "مدينة", "fr": "ville" },
+      { "de": "zusammen", "ar": "معاً", "fr": "ensemble" }
+    ],
+    "questions": [
+      { "q": "Womit ist er in die Stadt gefahren?", "o": ["mit dem Auto", "mit dem Bus", "mit dem Zug"], "a": 1 },
+      { "q": "Wen hat er getroffen?", "o": ["einen Freund", "seinen Lehrer", "seine Mutter"], "a": 0 },
+      { "q": "Wie war er am Abend?", "o": ["traurig", "müde, aber glücklich", "wütend"], "a": 1 }
+    ]
+  },
+  {
+    "id": "t10",
+    "level": "A2",
+    "title": {
+      "darija": "فالمطعم",
+      "arabic": "في المطعم",
+      "french": "Au restaurant",
+      "german": "Im Restaurant"
+    },
+    "de": "Familie Benani ist im Restaurant. Der Kellner bringt die Speisekarte. Der Vater bestellt Fisch mit Gemüse. Die Mutter nimmt eine Suppe. Die Kinder möchten Hähnchen mit Reis. Das Essen war sehr lecker. Am Ende sagt der Vater: Die Rechnung, bitte!",
+    "ar": "عائلة بناني في المطعم. يحضر النادل قائمة الطعام. يطلب الأب سمكاً مع الخضار. تأخذ الأم حساء. ويريد الأطفال دجاجاً مع أرز. كان الطعام لذيذاً جداً. وفي النهاية يقول الأب: الفاتورة من فضلك!",
+    "fr": "La famille Benani est au restaurant. Le serveur apporte la carte. Le père commande du poisson avec des légumes. La mère prend une soupe. Les enfants veulent du poulet avec du riz. Le repas était très bon. À la fin, le père dit : l’addition, s’il vous plaît !",
+    "vocab": [
+      { "de": "bestellen", "ar": "يطلب", "fr": "commander" },
+      { "de": "die Suppe", "ar": "حساء", "fr": "soupe" },
+      { "de": "das Hähnchen", "ar": "دجاج", "fr": "poulet" },
+      { "de": "die Rechnung", "ar": "فاتورة", "fr": "addition" }
+    ],
+    "questions": [
+      { "q": "Was bestellt der Vater?", "o": ["Suppe", "Fisch mit Gemüse", "Hähnchen"], "a": 1 },
+      { "q": "Was möchten die Kinder?", "o": ["Hähnchen mit Reis", "Fisch", "Kuchen"], "a": 0 },
+      { "q": "Wie war das Essen?", "o": ["kalt", "sehr lecker", "zu teuer"], "a": 1 }
+    ]
+  },
+  {
+    "id": "t11",
+    "level": "A2",
+    "title": {
+      "darija": "السؤال على الطريق",
+      "arabic": "السؤال عن الطريق",
+      "french": "Demander son chemin",
+      "german": "Nach dem Weg fragen"
+    },
+    "de": "Sara ist neu in der Stadt. Sie sucht die Post. Sie fragt einen Mann: Entschuldigung, wo ist die Post? Der Mann antwortet: Gehen Sie geradeaus und dann links. Die Post ist neben der Bank. Sara sagt: Vielen Dank! Nach fünf Minuten ist sie dort.",
+    "ar": "سارة جديدة في المدينة. تبحث عن مكتب البريد. تسأل رجلاً: عفواً، أين مكتب البريد؟ يجيب الرجل: اذهبي مباشرة ثم يساراً. مكتب البريد بجانب البنك. تقول سارة: شكراً جزيلاً! وبعد خمس دقائق تصل إلى هناك.",
+    "fr": "Sara est nouvelle en ville. Elle cherche la poste. Elle demande à un homme : excusez-moi, où est la poste ? L’homme répond : allez tout droit puis à gauche. La poste est à côté de la banque. Sara dit : merci beaucoup ! Au bout de cinq minutes, elle y est.",
+    "vocab": [
+      { "de": "suchen", "ar": "يبحث", "fr": "chercher" },
+      { "de": "antworten", "ar": "يجيب", "fr": "répondre" },
+      { "de": "geradeaus", "ar": "مباشرة", "fr": "tout droit" },
+      { "de": "neben", "ar": "بجانب", "fr": "à côté de" }
+    ],
+    "questions": [
+      { "q": "Was sucht Sara?", "o": ["die Bank", "die Post", "den Bahnhof"], "a": 1 },
+      { "q": "Wo ist die Post?", "o": ["neben der Bank", "neben dem Bahnhof", "vor der Schule"], "a": 0 },
+      { "q": "Wie lange braucht Sara?", "o": ["fünf Minuten", "zehn Minuten", "eine Stunde"], "a": 0 }
+    ]
+  }
+]
+
+=== FILE: assets/content/data/exercises_a2_01.json ===
+[
+  {
+    "id": "perfekt_haben",
+    "level": "A2",
+    "title": {
+      "darija": "Perfekt مع haben",
+      "arabic": "Perfekt مع haben",
+      "french": "Perfekt avec haben",
+      "german": "Perfekt mit haben"
+    },
+    "summary": {
+      "darija": "6 أسئلة: gelernt, getrunken, besucht...",
+      "arabic": "6 أسئلة: gelernt, getrunken, besucht...",
+      "french": "6 questions : gelernt, getrunken, besucht...",
+      "german": "6 Fragen: gelernt, getrunken, besucht ..."
+    },
+    "note": {
+      "darija": "تذكير: haben فالمكان التاني + Partizip II فالأخر. العادي: ge + جذر + t. الشاذ: ge ... en. بلا ge مع be- وver- وer- و-ieren. المنفصل: aufgemacht.",
+      "arabic": "تذكير: haben في الموضع الثاني + Partizip II في النهاية. المنتظم: ge + جذر + t. الشاذ: ge ... en. بدون ge مع be- وver- وer- و-ieren. المنفصل: aufgemacht.",
+      "french": "Rappel : haben en 2e position + Partizip II en fin de phrase. Régulier : ge + radical + t. Irrégulier : ge ... en. Pas de ge avec be-, ver-, er-, -ieren. Séparable : aufgemacht.",
+      "german": "Merke: haben + Partizip II. Regelmäßig: ge...t. Unregelmäßig: ge...en. Ohne ge: be-, ver-, er-, -ieren. Trennbar: aufgemacht."
+    },
+    "questions": [
+      { "q": "Ich habe Deutsch ___. (lernen)", "o": ["gelernt", "gelernen", "lernt"], "a": 0 },
+      { "q": "Er hat Fußball ___. (spielen)", "o": ["gespielt", "spielt", "gespielen"], "a": 0 },
+      { "q": "Wir haben Tee ___. (trinken)", "o": ["getrinkt", "getrunken", "trunken"], "a": 1 },
+      { "q": "Sie hat einen Brief ___. (schreiben)", "o": ["geschreibt", "geschrieben", "schrieben"], "a": 1 },
+      { "q": "Ich habe das Fenster ___. (aufmachen)", "o": ["geaufmacht", "aufgemacht", "aufgemachen"], "a": 1 },
+      { "q": "Wir haben den Freund ___. (besuchen)", "o": ["gebesucht", "besucht", "besuchen"], "a": 1 }
+    ]
+  },
+  {
+    "id": "perfekt_sein",
+    "level": "A2",
+    "title": {
+      "darija": "Perfekt: haben ولا sein؟",
+      "arabic": "Perfekt: haben أم sein؟",
+      "french": "Perfekt : haben ou sein ?",
+      "german": "Perfekt: haben oder sein?"
+    },
+    "summary": {
+      "darija": "6 أسئلة: ich bin gefahren، ich habe gesehen",
+      "arabic": "6 أسئلة: ich bin gefahren، ich habe gesehen",
+      "french": "6 questions : ich bin gefahren, ich habe gesehen",
+      "german": "6 Fragen: ich bin gefahren, ich habe gesehen"
+    },
+    "note": {
+      "darija": "تذكير: sein مع الحركة وتغيير الحالة (gehen، fahren، kommen، aufstehen، bleiben). الباقي مع haben.",
+      "arabic": "تذكير: sein مع الحركة وتغيّر الحالة (gehen، fahren، kommen، aufstehen، bleiben). والباقي مع haben.",
+      "french": "Rappel : sein avec mouvement et changement d’état (gehen, fahren, kommen, aufstehen, bleiben). Le reste avec haben.",
+      "german": "Merke: sein bei Bewegung und Zustandsänderung (gehen, fahren, kommen, aufstehen, bleiben). Sonst haben."
+    },
+    "questions": [
+      { "q": "Ich ___ nach Berlin gefahren.", "o": ["habe", "bin", "ist"], "a": 1 },
+      { "q": "Er ___ früh aufgestanden.", "o": ["hat", "ist", "bin"], "a": 1 },
+      { "q": "Wir ___ Pizza gegessen.", "o": ["haben", "sind", "seid"], "a": 0 },
+      { "q": "Sie ___ zu Hause geblieben.", "o": ["haben", "ist", "hat"], "a": 1 },
+      { "q": "Ich ___ einen Film gesehen.", "o": ["bin", "habe", "ist"], "a": 1 },
+      { "q": "Bist du gestern ins Kino ___?", "o": ["gegangen", "gegehen", "gehen"], "a": 0 }
+    ]
+  },
+  {
+    "id": "praeteritum",
+    "level": "A2",
+    "title": {
+      "darija": "Präteritum: war, hatte, konnte",
+      "arabic": "Präteritum: war, hatte, konnte",
+      "french": "Präteritum : war, hatte, konnte",
+      "german": "Präteritum: war, hatte, konnte"
+    },
+    "summary": {
+      "darija": "6 أسئلة على sein وhaben والأفعال المساعدة",
+      "arabic": "6 أسئلة على sein وhaben والأفعال المساعدة",
+      "french": "6 questions sur sein, haben et les modaux",
+      "german": "6 Fragen zu sein, haben und Modalverben"
+    },
+    "note": {
+      "darija": "تذكير: war، warst، war، waren، wart، waren. hatte، hattest، hatte، hatten، hattet، hatten. konnte، musste، wollte، durfte، sollte (بلا Umlaut).",
+      "arabic": "تذكير: war، warst، war، waren، wart، waren. hatte، hattest، hatte، hatten، hattet، hatten. konnte، musste، wollte، durfte، sollte (بدون Umlaut).",
+      "french": "Rappel : war, warst, war, waren, wart, waren. hatte, hattest, hatte, hatten, hattet, hatten. konnte, musste, wollte, durfte, sollte (sans tréma).",
+      "german": "Merke: war, hatte; konnte, musste, wollte, durfte, sollte (ohne Umlaut)."
+    },
+    "questions": [
+      { "q": "Gestern ___ ich müde. (sein)", "o": ["bin", "war", "warst"], "a": 1 },
+      { "q": "Wir ___ im Urlaub. (sein)", "o": ["war", "waren", "wart"], "a": 1 },
+      { "q": "Ich ___ Hunger. (haben)", "o": ["habe", "hatte", "hattest"], "a": 1 },
+      { "q": "Er ___ keine Zeit. (haben)", "o": ["hatte", "hattet", "hatten"], "a": 0 },
+      { "q": "Ich ___ nicht kommen. (können)", "o": ["kann", "konnte", "könnte"], "a": 1 },
+      { "q": "Er ___ lange arbeiten. (müssen)", "o": ["muss", "musste", "müsste"], "a": 1 }
+    ]
+  },
+  {
+    "id": "wechselpraep",
+    "level": "A2",
+    "title": {
+      "darija": "حروف الجر Wo؟ / Wohin؟",
+      "arabic": "حروف الجر Wo؟ / Wohin؟",
+      "french": "Prépositions Wo ? / Wohin ?",
+      "german": "Wechselpräpositionen"
+    },
+    "summary": {
+      "darija": "6 أسئلة: Dativ ولا Akkusativ؟",
+      "arabic": "6 أسئلة: Dativ أم Akkusativ؟",
+      "french": "6 questions : datif ou accusatif ?",
+      "german": "6 Fragen: Dativ oder Akkusativ?"
+    },
+    "note": {
+      "darija": "تذكير: Wo؟ ← Dativ (auf dem Tisch). Wohin؟ ← Akkusativ (auf den Tisch). in dem = im، in das = ins.",
+      "arabic": "تذكير: Wo؟ ← Dativ (auf dem Tisch). Wohin؟ ← Akkusativ (auf den Tisch). in dem = im، in das = ins.",
+      "french": "Rappel : Wo ? → datif (auf dem Tisch). Wohin ? → accusatif (auf den Tisch). in dem = im, in das = ins.",
+      "german": "Merke: Wo? → Dativ. Wohin? → Akkusativ. im = in dem, ins = in das."
+    },
+    "questions": [
+      { "q": "Das Buch liegt auf ___ Tisch. (Wo?)", "o": ["dem", "den", "der"], "a": 0 },
+      { "q": "Ich lege das Buch auf ___ Tisch. (Wohin?)", "o": ["dem", "den", "der"], "a": 1 },
+      { "q": "Ich bin in ___ Küche. (Wo?)", "o": ["der", "die", "den"], "a": 0 },
+      { "q": "Ich gehe in ___ Küche. (Wohin?)", "o": ["der", "die", "dem"], "a": 1 },
+      { "q": "Wir gehen ___ Kino. (in das)", "o": ["im", "ins", "in"], "a": 1 },
+      { "q": "Das Auto steht vor ___ Haus. (Wo?)", "o": ["dem", "das", "den"], "a": 0 }
+    ]
+  },
+  {
+    "id": "reflexiv",
+    "level": "A2",
+    "title": {
+      "darija": "الأفعال الانعكاسية",
+      "arabic": "الأفعال الانعكاسية",
+      "french": "Verbes pronominaux",
+      "german": "Reflexive Verben"
+    },
+    "summary": {
+      "darija": "6 أسئلة: mich, dich, sich, uns...",
+      "arabic": "6 أسئلة: mich, dich, sich, uns...",
+      "french": "6 questions : mich, dich, sich, uns...",
+      "german": "6 Fragen: mich, dich, sich, uns ..."
+    },
+    "note": {
+      "darija": "تذكير: mich، dich، sich، uns، euch، sich. مع مفعول آخر كنستعملو Dativ: ich putze mir die Zähne.",
+      "arabic": "تذكير: mich، dich، sich، uns، euch، sich. ومع مفعول آخر نستعمل Dativ: ich putze mir die Zähne.",
+      "french": "Rappel : mich, dich, sich, uns, euch, sich. Avec un autre complément : datif : ich putze mir die Zähne.",
+      "german": "Merke: mich, dich, sich, uns, euch, sich. Mit Körperteil: mir, dir (ich putze mir die Zähne)."
+    },
+    "questions": [
+      { "q": "Ich wasche ___.", "o": ["mich", "dich", "sich"], "a": 0 },
+      { "q": "Er setzt ___ auf den Stuhl.", "o": ["mich", "sich", "uns"], "a": 1 },
+      { "q": "Wir treffen ___ um acht Uhr.", "o": ["euch", "sich", "uns"], "a": 2 },
+      { "q": "Beeil ___!", "o": ["mich", "dich", "sich"], "a": 1 },
+      { "q": "Ich putze ___ die Zähne.", "o": ["mich", "mir", "sich"], "a": 1 },
+      { "q": "Ich habe ___ gefreut.", "o": ["mich", "mir", "dich"], "a": 0 }
+    ]
+  },
+  {
+    "id": "komparativ",
+    "level": "A2",
+    "title": {
+      "darija": "المقارنة والتفضيل",
+      "arabic": "المقارنة والتفضيل",
+      "french": "Comparatif et superlatif",
+      "german": "Komparativ und Superlativ"
+    },
+    "summary": {
+      "darija": "6 أسئلة: größer, besser, am besten...",
+      "arabic": "6 أسئلة: größer, besser, am besten...",
+      "french": "6 questions : größer, besser, am besten...",
+      "german": "6 Fragen: größer, besser, am besten ..."
+    },
+    "note": {
+      "darija": "تذكير: صفة + er + als (größer، älter). gut ← besser ← am besten، gern ← lieber ← am liebsten. so ... wie = بنفس.",
+      "arabic": "تذكير: صفة + er + als (größer، älter). gut ← besser ← am besten، gern ← lieber ← am liebsten. so ... wie = بنفس القدر.",
+      "french": "Rappel : adjectif + er + als (größer, älter). gut → besser → am besten, gern → lieber → am liebsten. so ... wie = aussi ... que.",
+      "german": "Merke: Adjektiv + er + als. gut – besser – am besten; gern – lieber – am liebsten; so ... wie."
+    },
+    "questions": [
+      { "q": "Casablanca ist ___ als Rabat. (groß)", "o": ["größer", "großer", "am größten"], "a": 0 },
+      { "q": "Mein Bruder ist ___ als ich. (alt)", "o": ["alter", "älter", "ältesten"], "a": 1 },
+      { "q": "Der Kaffee ist ___ als der Tee. (gut)", "o": ["guter", "besser", "am besten"], "a": 1 },
+      { "q": "Ich trinke ___ Tee als Kaffee. (gern)", "o": ["gern", "lieber", "am liebsten"], "a": 1 },
+      { "q": "Ich bin so groß ___ mein Vater.", "o": ["als", "wie", "so"], "a": 1 },
+      { "q": "Das ist das ___ Restaurant. (gut)", "o": ["beste", "besser", "gut"], "a": 0 }
+    ]
+  }
+]
