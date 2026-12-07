@@ -1,4 +1,4 @@
-import os
+  import os
 import re
 import sys
 
@@ -24,8 +24,6 @@ print('Wrote android/key.properties')
 KTS = 'android/app/build.gradle.kts'
 GROOVY = 'android/app/build.gradle'
 
-# In Gradle Kotlin DSL the word "java" refers to the Java extension, so the
-# classes must be imported at the very top of the file instead of java.util.X.
 KTS_IMPORTS = '''import java.io.FileInputStream
 import java.util.Properties
 
