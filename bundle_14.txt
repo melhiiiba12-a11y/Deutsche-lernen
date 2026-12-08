@@ -1,0 +1,1929 @@
+=== FILE: lib/data/models/reading.dart ===
+Map<String, String> _strMap(dynamic v) => (v as Map)
+    .map((k, val) => MapEntry(k as String, val as String));
+
+/// الشرح بلغة المستخدم (الدارجة كتطيح على العربية، وإلا الألمانية).
+String pickExplain(Map<String, String> m, String lang) =>
+    m[lang] ??
+    (lang == 'darija' ? m['arabic'] : null) ??
+    m['german'] ??
+    m['arabic'] ??
+    '';
+
+class QuizQuestion {
+  final String q;
+  final List<String> options;
+  final int answer;
+  final String? passage; // نص خاص بهاد السؤال (قراءة/استماع)
+  final Map<String, String>? explanation; // شرح الجواب
+
+  const QuizQuestion({
+    required this.q,
+    required this.options,
+    required this.answer,
+    this.passage,
+    this.explanation,
+  });
+
+  factory QuizQuestion.fromJson(Map<String, dynamic> j) => QuizQuestion(
+        q: j['q'] as String,
+        options:
+            (j['o'] as List<dynamic>).map((e) => e as String).toList(),
+        answer: j['a'] as int,
+        passage: j['p'] as String?,
+        explanation: j['e'] == null ? null : _strMap(j['e']),
+      );
+}
+
+List<QuizQuestion> _questions(dynamic v) => (v as List<dynamic>)
+    .map((e) => QuizQuestion.fromJson(e as Map<String, dynamic>))
+    .toList();
+
+class VocabItem {
+  final String de;
+  final String ar;
+  final String fr;
+
+  const VocabItem({required this.de, required this.ar, required this.fr});
+
+  factory VocabItem.fromJson(Map<String, dynamic> j) => VocabItem(
+        de: j['de'] as String,
+        ar: j['ar'] as String,
+        fr: j['fr'] as String,
+      );
+}
+
+class ReadingText {
+  final String id;
+  final String level;
+  final Map<String, String> title;
+  final String de;
+  final String ar;
+  final String fr;
+  final List<VocabItem> vocab;
+  final List<QuizQuestion> questions;
+
+  const ReadingText({
+    required this.id,
+    required this.level,
+    required this.title,
+    required this.de,
+    required this.ar,
+    required this.fr,
+    required this.vocab,
+    required this.questions,
+  });
+
+  factory ReadingText.fromJson(Map<String, dynamic> j) => ReadingText(
+        id: j['id'] as String,
+        level: j['level'] as String,
+        title: _strMap(j['title']),
+        de: j['de'] as String,
+        ar: j['ar'] as String,
+        fr: j['fr'] as String,
+        vocab: (j['vocab'] as List<dynamic>)
+            .map((e) => VocabItem.fromJson(e as Map<String, dynamic>))
+            .toList(),
+        questions: _questions(j['questions']),
+      );
+}
+
+class ExerciseSet {
+  final String id;
+  final String level;
+  final Map<String, String> title;
+  final Map<String, String> summary;
+  final Map<String, String> note;
+  final List<QuizQuestion> questions;
+  final String? passage; // نص مشترك لكل الأسئلة
+  final bool audioOnly; // استماع: النص كيتخبا حتى تجاوب
+  final bool exam; // نموذج امتحان (Goethe)
+
+  const ExerciseSet({
+    required this.id,
+    required this.level,
+    required this.title,
+    required this.summary,
+    required this.note,
+    required this.questions,
+    this.passage,
+    this.audioOnly = false,
+    this.exam = false,
+  });
+
+  factory ExerciseSet.fromJson(Map<String, dynamic> j) => ExerciseSet(
+        id: j['id'] as String,
+        level: j['level'] as String,
+        title: _strMap(j['title']),
+        summary: _strMap(j['summary']),
+        note: _strMap(j['note']),
+        questions: _questions(j['questions']),
+        passage: j['passage'] as String?,
+        audioOnly: (j['audioOnly'] as bool?) ?? false,
+        exam: (j['exam'] as bool?) ?? false,
+      );
+}
+
+=== FILE: lib/core/l10n/app_strings_p9.dart ===
+import '../settings/settings_provider.dart';
+import 'app_strings.dart';
+import 'app_strings_p4.dart';
+
+const Map<String, Map<AppLang, String>> appStringsPhase9 = {
+  'examLabel': {
+    AppLang.darija: 'نموذج امتحان',
+    AppLang.arabic: 'نموذج امتحان',
+    AppLang.french: 'Modèle d’examen',
+    AppLang.german: 'Prüfungsmodell',
+  },
+  'hiddenTranscript': {
+    AppLang.darija: 'سمع مزيان، والنص غادي يبان من بعد ما تجاوب.',
+    AppLang.arabic: 'استمع جيداً، وسيظهر النص بعد أن تجيب.',
+    AppLang.french: 'Écoutez bien : le texte s’affichera après votre réponse.',
+    AppLang.german: 'Hör gut zu: Der Text erscheint nach deiner Antwort.',
+  },
+  'examPassed': {
+    AppLang.darija: 'نجحتي ✅ (60% ولا أكثر)',
+    AppLang.arabic: 'نجحت ✅ (60% أو أكثر)',
+    AppLang.french: 'Réussi ✅ (60 % ou plus)',
+    AppLang.german: 'Bestanden ✅ (60 % oder mehr)',
+  },
+  'examFailed': {
+    AppLang.darija: 'ما وصلتيش لـ 60%. عاود وراجع الشروحات.',
+    AppLang.arabic: 'لم تصل إلى 60%. أعد المحاولة وراجع الشروحات.',
+    AppLang.french: 'Moins de 60 %. Réessayez et relisez les explications.',
+    AppLang.german: 'Unter 60 %. Versuche es noch einmal und lies die Erklärungen.',
+  },
+};
+
+extension S9 on S {
+  String t9(String key) => appStringsPhase9[key]?[lang] ?? t4(key);
+}
+
+=== FILE: lib/features/exercises/exercises_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/app_strings_p9.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/content_repository.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/level_provider.dart';
+import '../../data/progress/quiz_scores.dart';
+import 'quiz_screen.dart';
+
+class ExercisesScreen extends ConsumerWidget {
+  const ExercisesScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final level = ref.watch(levelProvider);
+    final sets = ref.watch(exercisesProvider);
+    final scores = ref.watch(quizScoresProvider);
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    final arrow = rtl ? Icons.chevron_left : Icons.chevron_right;
+
+    return Scaffold(
+      appBar: AppBar(title: Text('${s.t9('tileExercises')} • $level')),
+      body: sets.when(
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, _) => Center(child: Text('$e')),
+        data: (all) {
+          final list = all.where((e) => e.level == level).toList();
+          return ListView.builder(
+            padding: const EdgeInsets.all(16),
+            itemCount: list.length,
+            itemBuilder: (context, i) {
+              final e = list[i];
+              final best = scores['ex_${e.id}'];
+              final summary = pickLang(e.summary, lang);
+              return Card(
+                child: ListTile(
+                  leading: CircleAvatar(
+                    child: e.exam
+                        ? const Icon(Icons.workspace_premium)
+                        : Text('${i + 1}'),
+                  ),
+                  title: Text(pickLang(e.title, lang)),
+                  subtitle: Text(
+                    e.exam ? '${s.t9('examLabel')} • $summary' : summary,
+                  ),
+                  trailing: best != null
+                      ? Chip(label: Text('$best%'))
+                      : Icon(arrow),
+                  onTap: () => Navigator.of(context).push(
+                    MaterialPageRoute(
+                      builder: (_) => QuizScreen(
+                        quizId: 'ex_${e.id}',
+                        title: pickLang(e.title, lang),
+                        note: pickLang(e.note, lang),
+                        questions: e.questions,
+                        passage: e.passage,
+                        audioOnly: e.audioOnly,
+                        exam: e.exam,
+                      ),
+                    ),
+                  ),
+                ),
+              );
+            },
+          );
+        },
+      ),
+    );
+  }
+}
+
+=== FILE: lib/features/exercises/quiz_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/app_strings_p9.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/models/reading.dart';
+import '../../data/progress/quiz_scores.dart';
+import '../audio/slow_toggle.dart';
+import '../audio/tts_service.dart';
+
+class QuizScreen extends ConsumerStatefulWidget {
+  final String quizId;
+  final String title;
+  final String note;
+  final List<QuizQuestion> questions;
+  final String? passage;
+  final bool audioOnly;
+  final bool exam;
+
+  const QuizScreen({
+    super.key,
+    required this.quizId,
+    required this.title,
+    required this.note,
+    required this.questions,
+    this.passage,
+    this.audioOnly = false,
+    this.exam = false,
+  });
+
+  @override
+  ConsumerState<QuizScreen> createState() => _QuizScreenState();
+}
+
+class _QuizScreenState extends ConsumerState<QuizScreen> {
+  int _index = 0;
+  int _score = 0;
+  int? _picked;
+  bool _finished = false;
+
+  QuizQuestion get _q => widget.questions[_index];
+
+  void _pick(int i) {
+    if (_picked != null) return;
+    setState(() {
+      _picked = i;
+      if (i == _q.answer) _score++;
+    });
+  }
+
+  void _next() {
+    if (_index < widget.questions.length - 1) {
+      setState(() {
+        _index++;
+        _picked = null;
+      });
+    } else {
+      final pct = (_score * 100 / widget.questions.length).round();
+      ref.read(quizScoresProvider.notifier).record(widget.quizId, pct);
+      setState(() => _finished = true);
+    }
+  }
+
+  void _restart() {
+    setState(() {
+      _index = 0;
+      _score = 0;
+      _picked = null;
+      _finished = false;
+    });
+  }
+
+  Future<void> _speak(String text) async {
+    final s = ref.read(stringsProvider);
+    final ok = await ref
+        .read(ttsProvider)
+        .speak(text, slow: ref.read(slowProvider));
+    if (!ok && mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text(s.t('noGermanVoice'))),
+      );
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final theme = Theme.of(context);
+    final total = widget.questions.length;
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(widget.title),
+        actions: const [SlowToggleButton()],
+      ),
+      body: _finished
+          ? _result(s, theme, total)
+          : _question(s, theme, total, lang),
+    );
+  }
+
+  Widget _result(S s, ThemeData theme, int total) {
+    final pct = (_score * 100 / total).round();
+    final passed = pct >= 60;
+    return Center(
+      child: Padding(
+        padding: const EdgeInsets.all(24),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(Icons.emoji_events,
+                size: 88, color: theme.colorScheme.secondary),
+            const SizedBox(height: 16),
+            Text('${s.t9('yourScore')}: $_score / $total',
+                style: theme.textTheme.headlineSmall),
+            const SizedBox(height: 8),
+            Text('$pct%',
+                style: theme.textTheme.displaySmall
+                    ?.copyWith(color: theme.colorScheme.primary)),
+            if (widget.exam) ...[
+              const SizedBox(height: 12),
+              Text(
+                s.t9(passed ? 'examPassed' : 'examFailed'),
+                textAlign: TextAlign.center,
+                style: theme.textTheme.titleMedium,
+              ),
+            ],
+            const SizedBox(height: 24),
+            FilledButton(
+              onPressed: _restart,
+              child: Text(s.t9('tryAgain')),
+            ),
+            const SizedBox(height: 12),
+            OutlinedButton(
+              onPressed: () => Navigator.of(context).pop(),
+              child: Text(s.t9('back')),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _passageCard(String text, S s, ThemeData theme) {
+    final hide = widget.audioOnly && _picked == null;
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            FilledButton.tonalIcon(
+              onPressed: () => _speak(text),
+              icon: const Icon(Icons.volume_up),
+              label: Text(s.t9('listenText')),
+            ),
+            const SizedBox(height: 8),
+            if (hide)
+              Text(s.t9('hiddenTranscript'), style: theme.textTheme.bodySmall)
+            else
+              Directionality(
+                textDirection: TextDirection.ltr,
+                child: Text(
+                  text,
+                  style: theme.textTheme.bodyLarge?.copyWith(height: 1.6),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _question(S s, ThemeData theme, int total, String lang) {
+    final picked = _picked;
+    final correct = picked == _q.answer;
+    final ex = _q.explanation;
+    final tip = ex != null ? pickExplain(ex, lang) : widget.note;
+    final setPassage = widget.passage;
+    final qPassage = _q.passage;
+
+    return ListView(
+      padding: const EdgeInsets.all(16),
+      children: [
+        LinearProgressIndicator(
+          value: (_index + (picked != null ? 1 : 0)) / total,
+          minHeight: 8,
+          borderRadius: BorderRadius.circular(8),
+        ),
+        const SizedBox(height: 12),
+        Text('${s.t9('question')} ${_index + 1} / $total',
+            style: theme.textTheme.labelLarge),
+        const SizedBox(height: 4),
+        Text(s.t9('chooseAnswer'), style: theme.textTheme.bodyMedium),
+        const SizedBox(height: 12),
+        if (setPassage != null) _passageCard(setPassage, s, theme),
+        if (qPassage != null) _passageCard(qPassage, s, theme),
+        Card(
+          child: Padding(
+            padding: const EdgeInsets.all(20),
+            child: Directionality(
+              textDirection: TextDirection.ltr,
+              child: Text(
+                _q.q,
+                style: theme.textTheme.headlineSmall
+                    ?.copyWith(fontWeight: FontWeight.bold),
+              ),
+            ),
+          ),
+        ),
+        const SizedBox(height: 8),
+        for (var i = 0; i < _q.options.length; i++) _option(i, theme),
+        if (picked != null) ...[
+          const SizedBox(height: 8),
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      Icon(
+                        correct ? Icons.check_circle : Icons.cancel,
+                        color: correct
+                            ? const Color(0xFF2E7D32)
+                            : const Color(0xFFC62828),
+                      ),
+                      const SizedBox(width: 8),
+                      Text(
+                        s.t9(correct ? 'correct' : 'wrong'),
+                        style: theme.textTheme.titleMedium
+                            ?.copyWith(fontWeight: FontWeight.bold),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 8),
+                  if (!correct)
+                    Directionality(
+                      textDirection: TextDirection.ltr,
+                      child: Text(
+                        '${s.t9('rightAnswer')}: ${_q.options[_q.answer]}',
+                        style: theme.textTheme.bodyLarge
+                            ?.copyWith(fontWeight: FontWeight.bold),
+                      ),
+                    ),
+                  if (!correct) const SizedBox(height: 8),
+                  Text(tip),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 12),
+          FilledButton(
+            onPressed: _next,
+            child: Text(s.t9(_index == total - 1 ? 'finish' : 'next')),
+          ),
+        ],
+      ],
+    );
+  }
+
+  Widget _option(int i, ThemeData theme) {
+    final picked = _picked;
+    Color? bg;
+    IconData? icon;
+    if (picked != null) {
+      if (i == _q.answer) {
+        bg = const Color(0xFF2E7D32).withAlpha(60);
+        icon = Icons.check_circle;
+      } else if (i == picked) {
+        bg = const Color(0xFFC62828).withAlpha(60);
+        icon = Icons.cancel;
+      }
+    }
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 4),
+      child: Card(
+        color: bg,
+        child: ListTile(
+          title: Align(
+            alignment: Alignment.centerLeft,
+            child: Text(
+              _q.options[i],
+              textDirection: TextDirection.ltr,
+              style: theme.textTheme.titleMedium,
+            ),
+          ),
+          trailing: icon != null ? Icon(icon) : null,
+          onTap: picked == null ? () => _pick(i) : null,
+        ),
+      ),
+    );
+  }
+}
+
+=== FILE: test/phase14_test.dart ===
+import 'dart:convert';
+import 'dart:io';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:deutsch_lernen/core/l10n/app_strings_p9.dart';
+import 'package:deutsch_lernen/core/settings/settings_provider.dart';
+import 'package:deutsch_lernen/data/models/reading.dart';
+
+String _name(File f) => f.path.split(Platform.pathSeparator).last;
+
+void main() {
+  test('نصوص نماذج الامتحان موجودة بالـ 4 لغات', () {
+    appStringsPhase9.forEach((key, tr) {
+      for (final lang in AppLang.values) {
+        expect(tr[lang]?.trim().isNotEmpty ?? false, true,
+            reason: 'ناقصة: $key / ${lang.name}');
+      }
+    });
+  });
+
+  test('نماذج الامتحان: كل سؤال عندو شرح بـ 3 لغات وجواب صحيح', () {
+    final dir = Directory('assets/content/data');
+    final files = dir
+        .listSync()
+        .whereType<File>()
+        .where((f) =>
+            _name(f).startsWith('exercises_') && _name(f).endsWith('_20.json'))
+        .toList();
+    var exams = 0;
+    for (final f in files) {
+      for (final e in json.decode(f.readAsStringSync()) as List<dynamic>) {
+        final set = ExerciseSet.fromJson(e as Map<String, dynamic>);
+        if (!set.exam) continue;
+        exams++;
+        expect(set.questions.length >= 5, true, reason: set.id);
+        final hasSetPassage = (set.passage ?? '').trim().isNotEmpty;
+        for (final q in set.questions) {
+          final hasOwn = (q.passage ?? '').trim().isNotEmpty;
+          if (set.audioOnly || set.id.contains('lesen')) {
+            expect(hasSetPassage || hasOwn, true,
+                reason: '${set.id}: no passage for ${q.q}');
+          }
+          final x = q.explanation;
+          expect(x != null, true, reason: '${set.id}: no explanation');
+          for (final k in ['arabic', 'french', 'german']) {
+            expect(x![k]?.trim().isNotEmpty ?? false, true,
+                reason: '${set.id}: explanation $k');
+          }
+          expect(q.answer >= 0 && q.answer < q.options.length, true,
+              reason: '${set.id}: ${q.q}');
+        }
+      }
+    }
+    expect(exams >= 7, true);
+  });
+}
+
+=== FILE: assets/content/data/lessons_a2_20.json ===
+[
+ {
+  "id": "a2_31",
+  "level": "A2",
+  "kind": "grammar",
+  "title": {
+   "darija": "Infinitiv مع zu",
+   "arabic": "Infinitiv مع zu",
+   "french": "L’infinitif avec zu",
+   "german": "Infinitiv mit zu"
+  },
+  "summary": {
+   "darija": "zu، um ... zu، وفين ما كنستعملوهاش",
+   "arabic": "zu، um ... zu، ومتى لا نستعملها",
+   "french": "zu, um ... zu, et quand ne pas l’utiliser",
+   "german": "zu, um ... zu, und wann man zu weglässt"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "بعد بعض الأفعال والعبارات (versuchen، vergessen، Lust haben، Zeit haben، Es ist wichtig) كنستعملو zu + Infinitiv فآخر الجملة. مع الأفعال المنفصلة كتجي zu بين الجزئين: aufzustehen، anzurufen.",
+     "arabic": "بعد بعض الأفعال والعبارات (versuchen، vergessen، Lust haben، Zeit haben، Es ist wichtig) نستعمل zu + Infinitiv في آخر الجملة. ومع الأفعال المنفصلة تأتي zu بين الجزأين: aufzustehen، anzurufen.",
+     "french": "Après certains verbes et expressions (versuchen, vergessen, Lust haben, Zeit haben, Es ist wichtig), on utilise zu + infinitif en fin de phrase. Avec un verbe séparable, zu s’intercale : aufzustehen, anzurufen.",
+     "german": "Nach bestimmten Verben und Ausdrücken steht zu + Infinitiv am Ende. Bei trennbaren Verben steht zu in der Mitte: aufzustehen."
+    },
+    "examples": [
+     {
+      "de": "Es ist wichtig, jeden Tag zu lernen.",
+      "ar": "من المهم أن تدرس كل يوم.",
+      "fr": "Il est important d’apprendre chaque jour."
+     },
+     {
+      "de": "Ich habe vergessen, dich anzurufen.",
+      "ar": "نسيت أن أتصل بك.",
+      "fr": "J’ai oublié de t’appeler."
+     },
+     {
+      "de": "Er hat keine Lust, heute zu arbeiten.",
+      "ar": "ليس لديه رغبة في العمل اليوم.",
+      "fr": "Il n’a pas envie de travailler aujourd’hui."
+     },
+     {
+      "de": "Sie versucht, früh aufzustehen.",
+      "ar": "هي تحاول الاستيقاظ باكراً.",
+      "fr": "Elle essaie de se lever tôt."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "um ... zu كتعني «باش» (الغرض). الفاعل كيكون هو نفسو فالجملتين.",
+     "arabic": "um ... zu تعني «من أجل أن» (الغرض). ويكون الفاعل نفسه في الجملتين.",
+     "french": "um ... zu exprime le but (« pour »). Le sujet est le même dans les deux parties.",
+     "german": "um ... zu drückt den Zweck aus. Das Subjekt ist in beiden Teilen gleich."
+    },
+    "examples": [
+     {
+      "de": "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+      "ar": "أتعلم الألمانية لأعمل في ألمانيا.",
+      "fr": "J’apprends l’allemand pour travailler en Allemagne."
+     },
+     {
+      "de": "Er fährt nach Berlin, um seinen Freund zu besuchen.",
+      "ar": "يسافر إلى برلين ليزور صديقه.",
+      "fr": "Il va à Berlin pour rendre visite à son ami."
+     },
+     {
+      "de": "Wir sparen Geld, um ein Auto zu kaufen.",
+      "ar": "ندخر المال لنشتري سيارة.",
+      "fr": "Nous économisons de l’argent pour acheter une voiture."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "مع الأفعال المساعدة (können، müssen، wollen، möchten) ما كنستعملوش zu.",
+     "arabic": "مع الأفعال المساعدة (können، müssen، wollen، möchten) لا نستعمل zu.",
+     "french": "Avec les verbes modaux (können, müssen, wollen, möchten), on n’utilise pas zu.",
+     "german": "Nach Modalverben steht kein zu."
+    },
+    "examples": [
+     {
+      "de": "Ich kann gut schwimmen.",
+      "ar": "أستطيع السباحة جيداً.",
+      "fr": "Je sais bien nager."
+     },
+     {
+      "de": "Ich möchte morgen kommen.",
+      "ar": "أريد أن آتي غداً.",
+      "fr": "Je voudrais venir demain."
+     },
+     {
+      "de": "Ich habe vor, im Sommer nach Marokko zu fahren.",
+      "ar": "أنوي السفر إلى المغرب في الصيف.",
+      "fr": "J’ai l’intention d’aller au Maroc cet été."
+     },
+     {
+      "de": "Hast du Zeit, mir zu helfen?",
+      "ar": "هل لديك وقت لتساعدني؟",
+      "fr": "As-tu le temps de m’aider ?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a2_32",
+  "level": "A2",
+  "kind": "grammar",
+  "title": {
+   "darija": "نهايات الصفات",
+   "arabic": "نهايات الصفات",
+   "french": "Les terminaisons des adjectifs",
+   "german": "Adjektivendungen"
+  },
+  "summary": {
+   "darija": "der neue Lehrer، ein guter Film...",
+   "arabic": "der neue Lehrer، ein guter Film...",
+   "french": "der neue Lehrer, ein guter Film...",
+   "german": "der neue Lehrer, ein guter Film ..."
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "الصفة قبل الاسم كتاخد نهاية. بعد der/die/das: النهاية -e فالمرفوع (Nominativ) ومع die/das فـ Akkusativ، وفباقي الحالات -en: der neue Lehrer، den neuen Lehrer.",
+     "arabic": "الصفة قبل الاسم تأخذ نهاية. بعد der/die/das: النهاية -e في Nominativ ومع die/das في Akkusativ، وفي بقية الحالات -en: der neue Lehrer، den neuen Lehrer.",
+     "french": "L’adjectif devant le nom prend une terminaison. Après der/die/das : -e au nominatif (et à l’accusatif féminin/neutre), -en ailleurs : der neue Lehrer, den neuen Lehrer.",
+     "german": "Nach dem bestimmten Artikel: -e (Nominativ, Akkusativ f/n), sonst -en."
+    },
+    "examples": [
+     {
+      "de": "Der neue Lehrer ist nett.",
+      "ar": "المعلم الجديد لطيف.",
+      "fr": "Le nouveau professeur est sympa."
+     },
+     {
+      "de": "Die kleine Stadt ist ruhig.",
+      "ar": "المدينة الصغيرة هادئة.",
+      "fr": "La petite ville est calme."
+     },
+     {
+      "de": "Ich kaufe den roten Pullover.",
+      "ar": "أشتري البلوفر الأحمر.",
+      "fr": "J’achète le pull rouge."
+     },
+     {
+      "de": "Das alte Haus gefällt mir.",
+      "ar": "البيت القديم يعجبني.",
+      "fr": "La vieille maison me plaît."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "بعد ein/eine فـ Nominativ: -er (مذكر)، -e (مؤنث)، -es (محايد). وفـ Akkusativ: -en للمذكر.",
+     "arabic": "بعد ein/eine في Nominativ: -er (مذكر)، -e (مؤنث)، -es (محايد). وفي Akkusativ: -en للمذكر.",
+     "french": "Après ein/eine au nominatif : -er (masc.), -e (fém.), -es (neutre). À l’accusatif masculin : -en.",
+     "german": "Nach ein/eine: -er, -e, -es; Akkusativ maskulin: -en."
+    },
+    "examples": [
+     {
+      "de": "Das ist ein guter Film.",
+      "ar": "هذا فيلم جيد.",
+      "fr": "C’est un bon film."
+     },
+     {
+      "de": "Sie hat eine schöne Wohnung.",
+      "ar": "لديها شقة جميلة.",
+      "fr": "Elle a un bel appartement."
+     },
+     {
+      "de": "Wir haben ein kleines Kind.",
+      "ar": "عندنا طفل صغير.",
+      "fr": "Nous avons un petit enfant."
+     },
+     {
+      "de": "Ich suche einen billigen Computer.",
+      "ar": "أبحث عن حاسوب رخيص.",
+      "fr": "Je cherche un ordinateur bon marché."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "فـ Dativ وفالجمع: النهاية دايماً -en.",
+     "arabic": "في Dativ وفي الجمع: النهاية دائماً -en.",
+     "french": "Au datif et au pluriel : la terminaison est toujours -en.",
+     "german": "Im Dativ und im Plural: immer -en."
+    },
+    "examples": [
+     {
+      "de": "Ich wohne in der kleinen Stadt.",
+      "ar": "أسكن في المدينة الصغيرة.",
+      "fr": "J’habite dans la petite ville."
+     },
+     {
+      "de": "Er spricht mit dem netten Mann.",
+      "ar": "يتحدث مع الرجل اللطيف.",
+      "fr": "Il parle avec l’homme sympathique."
+     },
+     {
+      "de": "Wir fahren mit dem neuen Auto.",
+      "ar": "نسافر بالسيارة الجديدة.",
+      "fr": "Nous partons avec la nouvelle voiture."
+     },
+     {
+      "de": "Die neuen Bücher sind teuer.",
+      "ar": "الكتب الجديدة غالية.",
+      "fr": "Les nouveaux livres sont chers."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a2_33",
+  "level": "A2",
+  "kind": "grammar",
+  "title": {
+   "darija": "تعابير الوقت",
+   "arabic": "تعابير الوقت",
+   "french": "Les indications de temps",
+   "german": "Zeitangaben"
+  },
+  "summary": {
+   "darija": "seit، vor، in، für، nach، bis، ab",
+   "arabic": "seit، vor، in، für، nach، bis، ab",
+   "french": "seit, vor, in, für, nach, bis, ab",
+   "german": "seit, vor, in, für, nach, bis, ab"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "seit + Dativ = منذ (كيبدا ولا زال)، vor + Dativ = قبل (فات)، in + Dativ = بعد (فالمستقبل)، für + Akkusativ = لمدة.",
+     "arabic": "seit + Dativ = منذ (بدأ وما زال)، vor + Dativ = قبل (مضى)، in + Dativ = بعد (في المستقبل)، für + Akkusativ = لمدة.",
+     "french": "seit + datif = depuis (toujours en cours), vor + datif = il y a, in + datif = dans (futur), für + accusatif = pour (durée).",
+     "german": "seit (Beginn bis jetzt), vor (in der Vergangenheit), in (in der Zukunft), für (Dauer)."
+    },
+    "examples": [
+     {
+      "de": "Ich lerne seit einem Jahr Deutsch.",
+      "ar": "أتعلم الألمانية منذ سنة.",
+      "fr": "J’apprends l’allemand depuis un an."
+     },
+     {
+      "de": "Er ist vor zwei Tagen gekommen.",
+      "ar": "جاء قبل يومين.",
+      "fr": "Il est venu il y a deux jours."
+     },
+     {
+      "de": "In einer Woche habe ich Urlaub.",
+      "ar": "بعد أسبوع عندي عطلة.",
+      "fr": "Dans une semaine, j’ai des vacances."
+     },
+     {
+      "de": "Wir bleiben für drei Wochen.",
+      "ar": "سنبقى لمدة ثلاثة أسابيع.",
+      "fr": "Nous restons trois semaines."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "أوقات اليوم: morgens، mittags، abends، nachts. والتكرار: immer، oft، manchmal، selten، nie.",
+     "arabic": "أوقات اليوم: morgens، mittags، abends، nachts. والتكرار: immer، oft، manchmal، selten، nie.",
+     "french": "Moments de la journée : morgens, mittags, abends, nachts. Fréquence : immer, oft, manchmal, selten, nie.",
+     "german": "Tageszeiten: morgens, mittags, abends, nachts. Häufigkeit: immer, oft, manchmal, selten, nie."
+    },
+    "examples": [
+     {
+      "de": "Morgens trinke ich Tee.",
+      "ar": "صباحاً أشرب الشاي.",
+      "fr": "Le matin, je bois du thé."
+     },
+     {
+      "de": "Ich gehe oft ins Café.",
+      "ar": "أذهب كثيراً إلى المقهى.",
+      "fr": "Je vais souvent au café."
+     },
+     {
+      "de": "Er kommt nie zu spät.",
+      "ar": "لا يتأخر أبداً.",
+      "fr": "Il n’arrive jamais en retard."
+     },
+     {
+      "de": "Wir fahren manchmal nach Rabat.",
+      "ar": "نسافر أحياناً إلى الرباط.",
+      "fr": "Nous allons parfois à Rabat."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "nach وvor + Dativ = بعد وقبل. von ... bis = من ... حتى. ab = ابتداءً من.",
+     "arabic": "nach وvor + Dativ = بعد وقبل. von ... bis = من ... إلى. ab = ابتداءً من.",
+     "french": "nach et vor + datif = après et avant. von ... bis = de ... à. ab = à partir de.",
+     "german": "nach/vor + Dativ; von ... bis; ab."
+    },
+    "examples": [
+     {
+      "de": "Nach dem Essen trinke ich Tee.",
+      "ar": "بعد الأكل أشرب الشاي.",
+      "fr": "Après le repas, je bois du thé."
+     },
+     {
+      "de": "Vor der Arbeit gehe ich joggen.",
+      "ar": "قبل العمل أذهب للجري.",
+      "fr": "Avant le travail, je vais courir."
+     },
+     {
+      "de": "Das Geschäft ist von neun bis achtzehn Uhr geöffnet.",
+      "ar": "المحل مفتوح من التاسعة إلى السادسة مساءً.",
+      "fr": "Le magasin est ouvert de neuf à dix-huit heures."
+     },
+     {
+      "de": "Ab Montag habe ich Urlaub.",
+      "ar": "ابتداءً من الاثنين عندي عطلة.",
+      "fr": "À partir de lundi, j’ai des vacances."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a2_34",
+  "level": "A2",
+  "kind": "grammar",
+  "title": {
+   "darija": "أفعال مع حروف جر",
+   "arabic": "أفعال مع حروف جر",
+   "french": "Verbes avec prépositions",
+   "german": "Verben mit Präpositionen"
+  },
+  "summary": {
+   "darija": "warten auf، denken an، sich freuen auf...",
+   "arabic": "warten auf، denken an، sich freuen auf...",
+   "french": "warten auf, denken an, sich freuen auf...",
+   "german": "warten auf, denken an, sich freuen auf ..."
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "بعض الأفعال عندها حرف جر ثابت: warten auf + Akk، denken an + Akk، sich freuen auf + Akk، sich interessieren für + Akk. خاصك تحفظهم مع الفعل.",
+     "arabic": "لبعض الأفعال حرف جر ثابت: warten auf + Akk، denken an + Akk، sich freuen auf + Akk، sich interessieren für + Akk. يجب حفظها مع الفعل.",
+     "french": "Certains verbes ont une préposition fixe : warten auf + acc., denken an + acc., sich freuen auf + acc., sich interessieren für + acc. À apprendre avec le verbe.",
+     "german": "Feste Verb-Präposition-Verbindungen mit Akkusativ."
+    },
+    "examples": [
+     {
+      "de": "Ich warte auf den Bus.",
+      "ar": "أنتظر الحافلة.",
+      "fr": "J’attends le bus."
+     },
+     {
+      "de": "Er denkt an seine Familie.",
+      "ar": "هو يفكر في عائلته.",
+      "fr": "Il pense à sa famille."
+     },
+     {
+      "de": "Wir freuen uns auf den Urlaub.",
+      "ar": "نحن متحمسون للعطلة.",
+      "fr": "Nous nous réjouissons des vacances."
+     },
+     {
+      "de": "Sie interessiert sich für Kunst.",
+      "ar": "هي مهتمة بالفن.",
+      "fr": "Elle s’intéresse à l’art."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "أفعال أخرى: sprechen über + Akk، sich ärgern über + Akk، träumen von + Dativ، Angst haben vor + Dativ.",
+     "arabic": "أفعال أخرى: sprechen über + Akk، sich ärgern über + Akk، träumen von + Dativ، Angst haben vor + Dativ.",
+     "french": "Autres verbes : sprechen über + acc., sich ärgern über + acc., träumen von + datif, Angst haben vor + datif.",
+     "german": "Weitere: sprechen über, sich ärgern über (Akk); träumen von, Angst haben vor (Dativ)."
+    },
+    "examples": [
+     {
+      "de": "Wir sprechen über das Wetter.",
+      "ar": "نتحدث عن الطقس.",
+      "fr": "Nous parlons du temps."
+     },
+     {
+      "de": "Ich ärgere mich über den Lärm.",
+      "ar": "أنزعج من الضجيج.",
+      "fr": "Je m’énerve à cause du bruit."
+     },
+     {
+      "de": "Sie träumt von einem Haus am Meer.",
+      "ar": "هي تحلم ببيت على البحر.",
+      "fr": "Elle rêve d’une maison au bord de la mer."
+     },
+     {
+      "de": "Er hat Angst vor dem Hund.",
+      "ar": "هو خائف من الكلب.",
+      "fr": "Il a peur du chien."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "للسؤال: مع الأشياء كنستعملو wo + الحرف (Worauf، Woran)، ومع الأشخاص حرف الجر + wen/wem (Auf wen، Von wem).",
+     "arabic": "للسؤال: مع الأشياء نستعمل wo + حرف الجر (Worauf، Woran)، ومع الأشخاص حرف الجر + wen/wem (Auf wen، Von wem).",
+     "french": "Pour poser la question : pour les choses wo + préposition (Worauf, Woran), pour les personnes préposition + wen/wem (Auf wen, Von wem).",
+     "german": "Sachen: Worauf? Woran? Personen: Auf wen? Von wem?"
+    },
+    "examples": [
+     {
+      "de": "Worauf wartest du?",
+      "ar": "ماذا تنتظر؟",
+      "fr": "Qu’attends-tu ?"
+     },
+     {
+      "de": "Auf wen wartest du?",
+      "ar": "من تنتظر؟",
+      "fr": "Qui attends-tu ?"
+     },
+     {
+      "de": "Woran denkst du?",
+      "ar": "في ماذا تفكر؟",
+      "fr": "À quoi penses-tu ?"
+     },
+     {
+      "de": "Ich warte darauf.",
+      "ar": "أنتظر ذلك.",
+      "fr": "Je l’attends."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a2_35",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "Goethe A2: الكتابة والكلام",
+   "arabic": "Goethe A2: الكتابة والمحادثة",
+   "french": "Goethe A2 : écrit et oral",
+   "german": "Goethe A2: Schreiben und Sprechen"
+  },
+  "summary": {
+   "darija": "رسالة، تقديم النفس، وطلبات.",
+   "arabic": "رسالة وتقديم النفس وطلبات.",
+   "french": "E-mail, se présenter et demandes.",
+   "german": "E-Mail, sich vorstellen und Bitten."
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "رسالة لصديق (Schreiben): 1) Anrede (Liebe Anna،) 2) السبب 3) سؤال ولا طلب 4) Gruß (Viele Grüße). كتب جمل قصيرة وواضحة وجاوب على كل النقط فالمهمة.",
+     "arabic": "رسالة لصديق (Schreiben): 1) Anrede (Liebe Anna،) 2) السبب 3) سؤال أو طلب 4) Gruß (Viele Grüße). اكتب جملاً قصيرة وواضحة وأجب عن كل النقاط في المهمة.",
+     "french": "E-mail à un ami (Schreiben) : 1) Anrede (Liebe Anna,) 2) le motif 3) une question ou demande 4) Gruß (Viele Grüße). Écrivez des phrases courtes et répondez à tous les points de la consigne.",
+     "german": "E-Mail an Freunde: Anrede, Grund, Frage/Bitte, Gruß. Kurze Sätze, alle Punkte der Aufgabe bearbeiten."
+    },
+    "examples": [
+     {
+      "de": "Liebe Anna, vielen Dank für deine E-Mail.",
+      "ar": "عزيزتي آنا، شكراً على رسالتك.",
+      "fr": "Chère Anna, merci pour ton e-mail."
+     },
+     {
+      "de": "Leider kann ich am Samstag nicht kommen, weil ich arbeiten muss.",
+      "ar": "للأسف لا أستطيع المجيء يوم السبت لأن عليّ أن أعمل.",
+      "fr": "Malheureusement, je ne peux pas venir samedi parce que je dois travailler."
+     },
+     {
+      "de": "Können wir uns am Sonntag treffen?",
+      "ar": "هل يمكننا أن نلتقي يوم الأحد؟",
+      "fr": "Pouvons-nous nous voir dimanche ?"
+     },
+     {
+      "de": "Viele Grüße, Karim",
+      "ar": "تحياتي، كريم",
+      "fr": "Amicalement, Karim"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "رسالة رسمية: Sehr geehrte Damen und Herren، / Sehr geehrte Frau Becker، ... Mit freundlichen Grüßen. استعمل Sie وجمل مؤدبة: Ich möchte ...، Könnten Sie ...?",
+     "arabic": "رسالة رسمية: Sehr geehrte Damen und Herren، / Sehr geehrte Frau Becker، ... Mit freundlichen Grüßen. استعمل Sie وجملاً مهذبة: Ich möchte ...، Könnten Sie ...?",
+     "french": "E-mail formel : Sehr geehrte Damen und Herren, / Sehr geehrte Frau Becker, ... Mit freundlichen Grüßen. Utilisez Sie et des formules polies : Ich möchte ..., Könnten Sie ... ?",
+     "german": "Formell: Sehr geehrte ..., Sie-Form, höfliche Wendungen, Mit freundlichen Grüßen."
+    },
+    "examples": [
+     {
+      "de": "Sehr geehrte Frau Becker,",
+      "ar": "السيدة بيكر المحترمة،",
+      "fr": "Madame Becker,"
+     },
+     {
+      "de": "Ich möchte mich für den Deutschkurs anmelden.",
+      "ar": "أريد أن أسجل في دورة اللغة الألمانية.",
+      "fr": "Je voudrais m’inscrire au cours d’allemand."
+     },
+     {
+      "de": "Könnten Sie mir bitte die Kosten mitteilen?",
+      "ar": "هل يمكنكم إبلاغي بالتكاليف من فضلكم؟",
+      "fr": "Pourriez-vous me communiquer les frais, s’il vous plaît ?"
+     },
+     {
+      "de": "Mit freundlichen Grüßen",
+      "ar": "مع خالص التحية",
+      "fr": "Cordialement"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الكلام (Sprechen): قدّم راسك (الاسم، البلد، المدينة، الخدمة، الهوايات)، سقسي بأسئلة بسيطة، وطلب بأدب. إلا ما فهمتيش: Können Sie das bitte wiederholen؟",
+     "arabic": "المحادثة (Sprechen): قدّم نفسك (الاسم، البلد، المدينة، المهنة، الهوايات)، اسأل أسئلة بسيطة، واطلب بأدب. وإن لم تفهم: Können Sie das bitte wiederholen؟",
+     "french": "Oral (Sprechen) : présentez-vous (nom, pays, ville, métier, loisirs), posez des questions simples et faites des demandes polies. Si vous ne comprenez pas : Können Sie das bitte wiederholen ?",
+     "german": "Sprechen: sich vorstellen, einfache Fragen stellen, höflich bitten, bei Unklarheiten nachfragen."
+    },
+    "examples": [
+     {
+      "de": "Ich heiße Karim und komme aus Marokko. Ich wohne in Casablanca.",
+      "ar": "اسمي كريم وأنا من المغرب. أسكن في الدار البيضاء.",
+      "fr": "Je m’appelle Karim et je viens du Maroc. J’habite à Casablanca."
+     },
+     {
+      "de": "In meiner Freizeit spiele ich gern Fußball.",
+      "ar": "في وقت فراغي أحب لعب كرة القدم.",
+      "fr": "Pendant mon temps libre, j’aime jouer au football."
+     },
+     {
+      "de": "Entschuldigung, wie komme ich zum Bahnhof?",
+      "ar": "عفواً، كيف أصل إلى محطة القطار؟",
+      "fr": "Excusez-moi, comment aller à la gare ?"
+     },
+     {
+      "de": "Können Sie das bitte wiederholen?",
+      "ar": "هل يمكنكم إعادة ذلك من فضلكم؟",
+      "fr": "Pourriez-vous répéter, s’il vous plaît ?"
+     }
+    ]
+   }
+  ]
+ }
+]
+=== FILE: assets/content/data/lessons_b1_20.json ===
+[
+ {
+  "id": "b1_31",
+  "level": "B1",
+  "kind": "grammar",
+  "title": {
+   "darija": "أدوات الربط: deshalb، trotzdem...",
+   "arabic": "أدوات الربط: deshalb، trotzdem...",
+   "french": "Connecteurs : deshalb, trotzdem...",
+   "german": "Konnektoren: deshalb, trotzdem ..."
+  },
+  "summary": {
+   "darija": "الفعل كيجي مباشرة من بعدهم.",
+   "arabic": "يأتي الفعل مباشرة بعدها.",
+   "french": "Le verbe suit directement.",
+   "german": "Das Verb steht direkt danach."
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "deshalb/deswegen = لهاد السبب (النتيجة). الجملة الثانية كتبدا بـ deshalb ومن بعدو الفعل مباشرة.",
+     "arabic": "deshalb/deswegen = لهذا السبب (النتيجة). تبدأ الجملة الثانية بـ deshalb ثم الفعل مباشرة.",
+     "french": "deshalb/deswegen = c’est pourquoi (conséquence). La deuxième phrase commence par deshalb, puis le verbe directement.",
+     "german": "deshalb/deswegen: Folge; danach sofort das Verb."
+    },
+    "examples": [
+     {
+      "de": "Es regnet, deshalb bleibe ich zu Hause.",
+      "ar": "تمطر لذلك أبقى في البيت.",
+      "fr": "Il pleut, c’est pourquoi je reste à la maison."
+     },
+     {
+      "de": "Er ist krank, deswegen kommt er nicht.",
+      "ar": "هو مريض لذلك لا يأتي.",
+      "fr": "Il est malade, c’est pourquoi il ne vient pas."
+     },
+     {
+      "de": "Ich habe viel gelernt, deshalb habe ich die Prüfung bestanden.",
+      "ar": "درست كثيراً لذلك نجحت في الامتحان.",
+      "fr": "J’ai beaucoup étudié, c’est pourquoi j’ai réussi l’examen."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "trotzdem/dennoch = ومع ذلك (تناقض). نفس الترتيب: الفعل مباشرة من بعدهم.",
+     "arabic": "trotzdem/dennoch = ومع ذلك (تناقض). نفس الترتيب: الفعل مباشرة بعدها.",
+     "french": "trotzdem/dennoch = pourtant, malgré cela (contraste). Même ordre : le verbe suit directement.",
+     "german": "trotzdem/dennoch: Gegensatz; Verb direkt danach."
+    },
+    "examples": [
+     {
+      "de": "Es regnet, trotzdem gehen wir spazieren.",
+      "ar": "تمطر ومع ذلك نذهب للتنزه.",
+      "fr": "Il pleut, pourtant nous allons nous promener."
+     },
+     {
+      "de": "Er ist müde, trotzdem arbeitet er weiter.",
+      "ar": "هو متعب ومع ذلك يواصل العمل.",
+      "fr": "Il est fatigué, pourtant il continue de travailler."
+     },
+     {
+      "de": "Das Auto ist alt, dennoch fährt es gut.",
+      "ar": "السيارة قديمة ومع ذلك تسير جيداً.",
+      "fr": "La voiture est vieille, pourtant elle roule bien."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "باش تنظم الأفكار: außerdem (بالإضافة)، zuerst ... danach ... schließlich (أولاً ... بعد ... أخيراً)، einerseits ... andererseits (من جهة ... من جهة أخرى).",
+     "arabic": "لتنظيم الأفكار: außerdem (بالإضافة إلى ذلك)، zuerst ... danach ... schließlich (أولاً ... ثم ... أخيراً)، einerseits ... andererseits (من جهة ... ومن جهة أخرى).",
+     "french": "Pour structurer : außerdem (de plus), zuerst ... danach ... schließlich (d’abord ... ensuite ... enfin), einerseits ... andererseits (d’une part ... d’autre part).",
+     "german": "Textstruktur: außerdem, zuerst/danach/schließlich, einerseits/andererseits."
+    },
+    "examples": [
+     {
+      "de": "Ich mag den Kurs, außerdem sind die Lehrer nett.",
+      "ar": "أحب الدورة وبالإضافة إلى ذلك المعلمون لطفاء.",
+      "fr": "J’aime le cours, de plus les professeurs sont gentils."
+     },
+     {
+      "de": "Zuerst frühstücke ich, danach gehe ich zur Arbeit.",
+      "ar": "أولاً أتناول الفطور ثم أذهب إلى العمل.",
+      "fr": "D’abord je prends le petit-déjeuner, ensuite je vais au travail."
+     },
+     {
+      "de": "Einerseits ist die Stadt laut, andererseits ist sie sehr lebendig.",
+      "ar": "من جهة المدينة صاخبة ومن جهة أخرى حيّة جداً.",
+      "fr": "D’une part la ville est bruyante, d’autre part elle est très vivante."
+     },
+     {
+      "de": "Schließlich hat er die Prüfung bestanden.",
+      "ar": "أخيراً نجح في الامتحان.",
+      "fr": "Finalement, il a réussi l’examen."
+     }
+    ]
+   }
+  ]
+ }
+]
+=== FILE: assets/content/data/exercises_a2_20.json ===
+[
+ {
+  "id": "modell1_a2_lesen1",
+  "level": "A2",
+  "exam": true,
+  "title": {
+   "darija": "Goethe A2 • القراءة 1 (مقال)",
+   "arabic": "Goethe A2 • القراءة 1 (مقال)",
+   "french": "Goethe A2 • Lecture 1 (article)",
+   "german": "Goethe A2 • Lesen 1 (Artikel)"
+  },
+  "summary": {
+   "darija": "5 أسئلة: richtig ولا falsch",
+   "arabic": "5 أسئلة: richtig أم falsch",
+   "french": "5 questions : richtig ou falsch",
+   "german": "5 Fragen: richtig oder falsch"
+  },
+  "note": {
+   "darija": "قارن كل جملة بالنص.",
+   "arabic": "قارن كل جملة بالنص.",
+   "french": "Comparez chaque phrase avec le texte.",
+   "german": "Vergleiche jede Aussage mit dem Text."
+  },
+  "passage": "Neue Fahrradwege in Freiburg. Die Stadt Freiburg baut in diesem Jahr zehn Kilometer neue Fahrradwege. Der Bürgermeister sagt, dass immer mehr Menschen mit dem Fahrrad zur Arbeit fahren. Im Sommer wird auch eine neue Fahrradgarage am Bahnhof eröffnet. Dort können 500 Fahrräder sicher parken. Die Garage kostet pro Monat fünf Euro. Die Bauarbeiten beginnen im März und dauern bis September. In dieser Zeit müssen Autofahrer in einigen Straßen langsamer fahren.",
+  "questions": [
+   {
+    "q": "Die Stadt baut zehn Kilometer neue Fahrradwege.",
+    "o": [
+     "richtig",
+     "falsch"
+    ],
+    "a": 0,
+    "e": {
+     "arabic": "ذُكر في النص: عشرة كيلومترات جديدة.",
+     "french": "Le texte dit : dix kilomètres de nouvelles pistes.",
+     "german": "Im Text: zehn Kilometer neue Fahrradwege."
+    }
+   },
+   {
+    "q": "Die Fahrradgarage ist schon am Bahnhof eröffnet.",
+    "o": [
+     "richtig",
+     "falsch"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "الكراج سيُفتح في الصيف، ولم يُفتح بعد.",
+     "french": "Le garage ouvrira en été, il n’est pas encore ouvert.",
+     "german": "Die Garage wird erst im Sommer eröffnet."
+    }
+   },
+   {
+    "q": "In der Garage können 500 Fahrräder parken.",
+    "o": [
+     "richtig",
+     "falsch"
+    ],
+    "a": 0,
+    "e": {
+     "arabic": "يتسع لـ 500 دراجة.",
+     "french": "Il y a de la place pour 500 vélos.",
+     "german": "Dort können 500 Fahrräder sicher parken."
+    }
+   },
+   {
+    "q": "Das Parken in der Garage ist kostenlos.",
+    "o": [
+     "richtig",
+     "falsch"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "يكلف 5 يورو شهرياً.",
+     "french": "Cela coûte cinq euros par mois.",
+     "german": "Die Garage kostet fünf Euro pro Monat."
+    }
+   },
+   {
+    "q": "Die Bauarbeiten dauern von März bis September.",
+    "o": [
+     "richtig",
+     "falsch"
+    ],
+    "a": 0,
+    "e": {
+     "arabic": "تبدأ الأعمال في مارس وتنتهي في سبتمبر.",
+     "french": "Les travaux durent de mars à septembre.",
+     "german": "Die Bauarbeiten beginnen im März und dauern bis September."
+    }
+   }
+  ]
+ },
+ {
+  "id": "modell1_a2_lesen2",
+  "level": "A2",
+  "exam": true,
+  "title": {
+   "darija": "Goethe A2 • القراءة 2 (رسالة)",
+   "arabic": "Goethe A2 • القراءة 2 (رسالة)",
+   "french": "Goethe A2 • Lecture 2 (e-mail)",
+   "german": "Goethe A2 • Lesen 2 (E-Mail)"
+  },
+  "summary": {
+   "darija": "5 أسئلة اختيار من متعدد",
+   "arabic": "5 أسئلة اختيار من متعدد",
+   "french": "5 questions à choix multiple",
+   "german": "5 Multiple-Choice-Fragen"
+  },
+  "note": {
+   "darija": "اقرا الرسالة مزيان قبل ما تجاوب.",
+   "arabic": "اقرأ الرسالة جيداً قبل أن تجيب.",
+   "french": "Lisez bien l’e-mail avant de répondre.",
+   "german": "Lies die E-Mail genau, bevor du antwortest."
+  },
+  "passage": "Liebe Karin, wie geht es dir? Ich habe tolle Neuigkeiten: Ich habe endlich eine neue Wohnung gefunden! Sie liegt im Zentrum, nur fünf Minuten vom Bahnhof entfernt. Die Wohnung hat zwei Zimmer, eine kleine Küche und einen Balkon. Am Samstag ziehe ich um. Hast du Zeit, mir zu helfen? Wir können danach zusammen Pizza essen. Ich lade dich ein! Bitte schreib mir bis Donnerstag. Viele Grüße, Lena",
+  "questions": [
+   {
+    "q": "Wo liegt Lenas neue Wohnung?",
+    "o": [
+     "am Stadtrand",
+     "im Zentrum",
+     "auf dem Land"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "الشقة في المركز، قرب المحطة.",
+     "french": "L’appartement est au centre, près de la gare.",
+     "german": "Sie liegt im Zentrum, fünf Minuten vom Bahnhof."
+    }
+   },
+   {
+    "q": "Wie viele Zimmer hat die Wohnung?",
+    "o": [
+     "eins",
+     "zwei",
+     "drei"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "غرفتان ومطبخ صغير وشرفة.",
+     "french": "Deux pièces, une petite cuisine et un balcon.",
+     "german": "Zwei Zimmer, eine kleine Küche und ein Balkon."
+    }
+   },
+   {
+    "q": "Wann zieht Lena um?",
+    "o": [
+     "am Donnerstag",
+     "am Samstag",
+     "am Sonntag"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "تنتقل يوم السبت.",
+     "french": "Elle déménage samedi.",
+     "german": "Am Samstag ziehe ich um."
+    }
+   },
+   {
+    "q": "Was möchte Lena von Karin?",
+    "o": [
+     "Geld",
+     "Hilfe beim Umzug",
+     "ein Auto"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "تطلب المساعدة: Hast du Zeit, mir zu helfen؟",
+     "french": "Elle demande de l’aide pour le déménagement.",
+     "german": "Sie fragt: Hast du Zeit, mir zu helfen?"
+    }
+   },
+   {
+    "q": "Was passiert nach dem Umzug?",
+    "o": [
+     "Sie essen zusammen Pizza.",
+     "Sie gehen ins Kino.",
+     "Sie fahren nach Hause."
+    ],
+    "a": 0,
+    "e": {
+     "arabic": "بعد ذلك يأكلان البيتزا معاً.",
+     "french": "Ensuite, elles mangent une pizza ensemble.",
+     "german": "Danach essen sie zusammen Pizza."
+    }
+   }
+  ]
+ },
+ {
+  "id": "modell1_a2_hoeren",
+  "level": "A2",
+  "exam": true,
+  "audioOnly": true,
+  "title": {
+   "darija": "Goethe A2 • الاستماع",
+   "arabic": "Goethe A2 • الاستماع",
+   "french": "Goethe A2 • Écoute",
+   "german": "Goethe A2 • Hören"
+  },
+  "summary": {
+   "darija": "5 مقاطع قصيرة، سمع وجاوب",
+   "arabic": "5 مقاطع قصيرة، استمع وأجب",
+   "french": "5 courts extraits : écoutez et répondez",
+   "german": "5 kurze Texte: hören und antworten"
+  },
+  "note": {
+   "darija": "سمع النص، يمكنك تعاود السماع.",
+   "arabic": "استمع إلى النص، ويمكنك إعادة الاستماع.",
+   "french": "Écoutez le texte, vous pouvez le réécouter.",
+   "german": "Höre den Text, du kannst ihn wiederholen."
+  },
+  "questions": [
+   {
+    "p": "Entschuldigung, wann fährt der nächste Zug nach München? Der Zug fährt um vierzehn Uhr zwanzig von Gleis drei.",
+    "q": "Wann fährt der Zug nach München?",
+    "o": [
+     "um 14:02 Uhr",
+     "um 14:20 Uhr",
+     "um 12:40 Uhr"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "القطار يغادر الساعة 14:20 من الرصيف 3.",
+     "french": "Le train part à 14 h 20, voie 3.",
+     "german": "Der Zug fährt um vierzehn Uhr zwanzig."
+    }
+   },
+   {
+    "p": "Guten Tag, ich möchte einen Termin beim Arzt. Haben Sie am Mittwoch um zehn Uhr Zeit? Mittwoch geht leider nicht. Ich arbeite bis siebzehn Uhr. Dann vielleicht am Donnerstag um achtzehn Uhr?",
+    "q": "Wann bekommt die Person vielleicht einen Termin?",
+    "o": [
+     "Mittwoch um zehn Uhr",
+     "Donnerstag um achtzehn Uhr",
+     "Mittwoch um siebzehn Uhr"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "الأربعاء لا يناسب، فاقترحوا الخميس 18:00.",
+     "french": "Mercredi ne convient pas, jeudi à 18 h est proposé.",
+     "german": "Mittwoch geht nicht, also Donnerstag um achtzehn Uhr."
+    }
+   },
+   {
+    "p": "Hallo Tom, hier ist Sara. Ich kann heute leider nicht ins Kino kommen, weil mein Sohn krank ist. Ruf mich bitte morgen an.",
+    "q": "Warum kann Sara nicht kommen?",
+    "o": [
+     "Sie hat keine Zeit.",
+     "Ihr Sohn ist krank.",
+     "Der Film ist schlecht."
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "ابنها مريض.",
+     "french": "Son fils est malade.",
+     "german": "Mein Sohn ist krank."
+    }
+   },
+   {
+    "p": "Achtung, eine Durchsage für die Kunden: Heute gibt es im Supermarkt Äpfel und Orangen zum halben Preis. Das Angebot gilt nur bis achtzehn Uhr.",
+    "q": "Was ist heute billiger?",
+    "o": [
+     "Fleisch und Fisch",
+     "Äpfel und Orangen",
+     "Brot und Käse"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "التفاح والبرتقال بنصف الثمن.",
+     "french": "Pommes et oranges à moitié prix.",
+     "german": "Äpfel und Orangen kosten die Hälfte."
+    }
+   },
+   {
+    "p": "Das Wetter morgen: Im Norden regnet es den ganzen Tag. Im Süden scheint die Sonne, und es wird bis zu fünfundzwanzig Grad warm.",
+    "q": "Wie wird das Wetter im Süden?",
+    "o": [
+     "Es regnet.",
+     "Es ist sonnig und warm.",
+     "Es schneit."
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "في الجنوب الشمس والجو دافئ.",
+     "french": "Dans le sud, il y a du soleil et il fait chaud.",
+     "german": "Im Süden scheint die Sonne."
+    }
+   }
+  ]
+ },
+ {
+  "id": "modell1_a2_grammatik",
+  "level": "A2",
+  "exam": true,
+  "title": {
+   "darija": "Goethe A2 • القواعد والمفردات",
+   "arabic": "Goethe A2 • القواعد والمفردات",
+   "french": "Goethe A2 • Grammaire et vocabulaire",
+   "german": "Goethe A2 • Grammatik und Wortschatz"
+  },
+  "summary": {
+   "darija": "6 جمل ناقصة",
+   "arabic": "6 جمل ناقصة",
+   "french": "6 phrases à compléter",
+   "german": "6 Lückensätze"
+  },
+  "note": {
+   "darija": "اختار الكلمة اللي كتناسب القاعدة.",
+   "arabic": "اختر الكلمة التي تناسب القاعدة.",
+   "french": "Choisissez le mot qui correspond à la règle.",
+   "german": "Wähle das passende Wort."
+  },
+  "questions": [
+   {
+    "q": "Gestern ___ ich ins Kino gegangen.",
+    "o": [
+     "habe",
+     "bin",
+     "war"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "الحركة تأخذ sein: ich bin gegangen.",
+     "french": "Mouvement → sein : ich bin gegangen.",
+     "german": "Bewegung: sein + Partizip II."
+    }
+   },
+   {
+    "q": "Ich warte ___ den Bus.",
+    "o": [
+     "für",
+     "auf",
+     "an"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "warten auf + Akkusativ.",
+     "french": "warten auf + accusatif.",
+     "german": "warten auf + Akkusativ."
+    }
+   },
+   {
+    "q": "Er ist ___ als sein Bruder.",
+    "o": [
+     "groß",
+     "größer",
+     "am größten"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "المقارنة: groß ← größer (+ als).",
+     "french": "Comparatif : groß → größer.",
+     "german": "Komparativ: größer als."
+    }
+   },
+   {
+    "q": "Ich bleibe zu Hause, ___ ich krank bin.",
+    "o": [
+     "weil",
+     "denn",
+     "oder"
+    ],
+    "a": 0,
+    "e": {
+     "arabic": "weil يرسل الفعل إلى الآخر: ich krank bin.",
+     "french": "weil envoie le verbe à la fin.",
+     "german": "weil: Verb am Ende."
+    }
+   },
+   {
+    "q": "Das Buch liegt auf ___ Tisch.",
+    "o": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "a": 0,
+    "e": {
+     "arabic": "Wo؟ ← Dativ: auf dem Tisch.",
+     "french": "Wo ? → datif : auf dem Tisch.",
+     "german": "Wo? → Dativ."
+    }
+   },
+   {
+    "q": "Ich habe keine Lust, heute ___ arbeiten.",
+    "o": [
+     "zu",
+     "um",
+     "für"
+    ],
+    "a": 0,
+    "e": {
+     "arabic": "Lust haben + zu + Infinitiv.",
+     "french": "Lust haben + zu + infinitif.",
+     "german": "Keine Lust haben, ... zu arbeiten."
+    }
+   }
+  ]
+ }
+]
+=== FILE: assets/content/data/exercises_b1_20.json ===
+[
+ {
+  "id": "modell1_b1_lesen1",
+  "level": "B1",
+  "exam": true,
+  "title": {
+   "darija": "Goethe B1 • القراءة 1 (مقال)",
+   "arabic": "Goethe B1 • القراءة 1 (مقال)",
+   "french": "Goethe B1 • Lecture 1 (article)",
+   "german": "Goethe B1 • Lesen 1 (Artikel)"
+  },
+  "summary": {
+   "darija": "5 أسئلة اختيار من متعدد",
+   "arabic": "5 أسئلة اختيار من متعدد",
+   "french": "5 questions à choix multiple",
+   "german": "5 Multiple-Choice-Fragen"
+  },
+  "note": {
+   "darija": "حدد الفكرة الرئيسية ثم التفاصيل.",
+   "arabic": "حدد الفكرة الرئيسية ثم التفاصيل.",
+   "french": "Repérez l’idée principale, puis les détails.",
+   "german": "Erkenne erst die Hauptidee, dann die Details."
+  },
+  "passage": "Homeoffice: Fluch oder Segen? Seit der Pandemie arbeiten viele Deutsche mindestens einen Tag pro Woche von zu Hause. Eine aktuelle Umfrage zeigt, dass siebzig Prozent der Befragten das Homeoffice schätzen, weil sie Zeit für den Arbeitsweg sparen. Allerdings klagt fast jeder Dritte über Einsamkeit, da der Kontakt zu den Kollegen fehlt. Außerdem fällt es manchen schwer, Arbeit und Privatleben zu trennen. Experten empfehlen deshalb feste Arbeitszeiten und regelmäßige Pausen. Viele Firmen bieten inzwischen ein Modell an, bei dem man zwei Tage im Büro und drei Tage zu Hause arbeitet.",
+  "questions": [
+   {
+    "q": "Warum mögen viele Menschen das Homeoffice?",
+    "o": [
+     "Sie verdienen mehr Geld.",
+     "Sie sparen Zeit auf dem Arbeitsweg.",
+     "Sie haben mehr Urlaub."
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "يوفرون وقت الذهاب إلى العمل.",
+     "french": "Ils gagnent du temps sur le trajet.",
+     "german": "Sie sparen Zeit für den Arbeitsweg."
+    }
+   },
+   {
+    "q": "Wie viele Personen fühlen sich einsam?",
+    "o": [
+     "fast jeder Dritte",
+     "die Hälfte",
+     "niemand"
+    ],
+    "a": 0,
+    "e": {
+     "arabic": "تقريباً كل ثالث شخص.",
+     "french": "Presque une personne sur trois.",
+     "german": "Fast jeder Dritte klagt über Einsamkeit."
+    }
+   },
+   {
+    "q": "Was ist für manche ein Problem?",
+    "o": [
+     "Arbeit und Privatleben zu trennen",
+     "zu wenig Arbeit",
+     "zu viele Kollegen"
+    ],
+    "a": 0,
+    "e": {
+     "arabic": "يصعب الفصل بين العمل والحياة الخاصة.",
+     "french": "Séparer travail et vie privée est difficile.",
+     "german": "Arbeit und Privatleben zu trennen."
+    }
+   },
+   {
+    "q": "Was empfehlen Experten?",
+    "o": [
+     "mehr Überstunden",
+     "feste Arbeitszeiten und Pausen",
+     "nur noch im Büro zu arbeiten"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "أوقات عمل ثابتة واستراحات منتظمة.",
+     "french": "Horaires fixes et pauses régulières.",
+     "german": "Feste Arbeitszeiten und regelmäßige Pausen."
+    }
+   },
+   {
+    "q": "Was bieten viele Firmen an?",
+    "o": [
+     "vier Tage Büro",
+     "ein Modell mit Büro und Homeoffice",
+     "nur Homeoffice"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "نموذج: يومان في المكتب وثلاثة في البيت.",
+     "french": "Modèle : deux jours au bureau, trois à la maison.",
+     "german": "Zwei Tage im Büro, drei Tage zu Hause."
+    }
+   }
+  ]
+ },
+ {
+  "id": "modell1_b1_lesen2",
+  "level": "B1",
+  "exam": true,
+  "title": {
+   "darija": "Goethe B1 • القراءة 2 (رسالة قارئ)",
+   "arabic": "Goethe B1 • القراءة 2 (رسالة قارئ)",
+   "french": "Goethe B1 • Lecture 2 (lettre de lecteur)",
+   "german": "Goethe B1 • Lesen 2 (Leserbrief)"
+  },
+  "summary": {
+   "darija": "5 أسئلة على رأي الكاتبة",
+   "arabic": "5 أسئلة عن رأي الكاتبة",
+   "french": "5 questions sur l’opinion de l’auteure",
+   "german": "5 Fragen zur Meinung der Autorin"
+  },
+  "note": {
+   "darija": "ركز على الرأي والأسباب.",
+   "arabic": "ركز على الرأي والأسباب.",
+   "french": "Concentrez-vous sur l’opinion et les raisons.",
+   "german": "Achte auf Meinung und Gründe."
+  },
+  "passage": "Leserbrief zum Artikel „Weniger Autos in der Innenstadt“. Ich finde die Idee gut, dass in der Innenstadt weniger Autos fahren sollen. Seit ich in der Nähe des Marktplatzes wohne, leide ich unter dem Lärm und der schlechten Luft. Allerdings muss die Stadt zuerst mehr Busse und Bahnen anbieten, damit auch ältere Menschen bequem in die Stadt kommen. Wenn die Fahrkarten billiger wären, würden bestimmt mehr Leute das Auto zu Hause lassen. Ich hoffe, dass der Stadtrat bald eine Lösung findet. Monika Berger",
+  "questions": [
+   {
+    "q": "Wie findet Frau Berger die Idee?",
+    "o": [
+     "schlecht",
+     "gut",
+     "unwichtig"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "تقول: Ich finde die Idee gut.",
+     "french": "Elle trouve l’idée bonne.",
+     "german": "Ich finde die Idee gut."
+    }
+   },
+   {
+    "q": "Worunter leidet sie?",
+    "o": [
+     "Lärm und schlechte Luft",
+     "zu viele Touristen",
+     "hohe Mieten"
+    ],
+    "a": 0,
+    "e": {
+     "arabic": "الضجيج والهواء السيئ.",
+     "french": "Le bruit et la mauvaise qualité de l’air.",
+     "german": "Lärm und schlechte Luft."
+    }
+   },
+   {
+    "q": "Was muss die Stadt zuerst tun?",
+    "o": [
+     "mehr Parkplätze bauen",
+     "mehr Busse und Bahnen anbieten",
+     "den Markt schließen"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "أولاً مزيد من الحافلات والقطارات.",
+     "french": "D’abord plus de bus et de trains.",
+     "german": "Zuerst mehr Busse und Bahnen."
+    }
+   },
+   {
+    "q": "Was würde passieren, wenn die Fahrkarten billiger wären?",
+    "o": [
+     "Mehr Leute würden das Auto zu Hause lassen.",
+     "Es gäbe mehr Staus.",
+     "Die Busse wären leer."
+    ],
+    "a": 0,
+    "e": {
+     "arabic": "Konjunktiv II: لو كانت أرخص لترك المزيد سياراتهم.",
+     "french": "Konjunktiv II : si les billets étaient moins chers, plus de gens laisseraient la voiture.",
+     "german": "Wenn die Fahrkarten billiger wären, würden mehr Leute ... lassen."
+    }
+   },
+   {
+    "q": "Was hofft Frau Berger?",
+    "o": [
+     "dass der Stadtrat bald eine Lösung findet",
+     "dass sie umzieht",
+     "dass es mehr Autos gibt"
+    ],
+    "a": 0,
+    "e": {
+     "arabic": "تأمل أن يجد المجلس حلاً قريباً.",
+     "french": "Elle espère que le conseil trouvera vite une solution.",
+     "german": "Sie hofft, dass der Stadtrat bald eine Lösung findet."
+    }
+   }
+  ]
+ },
+ {
+  "id": "modell1_b1_hoeren",
+  "level": "B1",
+  "exam": true,
+  "audioOnly": true,
+  "title": {
+   "darija": "Goethe B1 • الاستماع (حوار إذاعي)",
+   "arabic": "Goethe B1 • الاستماع (حوار إذاعي)",
+   "french": "Goethe B1 • Écoute (interview radio)",
+   "german": "Goethe B1 • Hören (Radiointerview)"
+  },
+  "summary": {
+   "darija": "حوار واحد، 5 أسئلة",
+   "arabic": "حوار واحد، 5 أسئلة",
+   "french": "Une interview, 5 questions",
+   "german": "Ein Interview, 5 Fragen"
+  },
+  "note": {
+   "darija": "سمع الحوار كامل، ويمكنك تعاود.",
+   "arabic": "استمع إلى الحوار كاملاً، ويمكنك الإعادة.",
+   "french": "Écoutez l’interview en entier, vous pouvez la réécouter.",
+   "german": "Höre das ganze Gespräch, du kannst es wiederholen."
+  },
+  "passage": "Moderatorin: Herr Weber, Sie sind Trainer in einem Sportverein. Warum ist Sport für Kinder so wichtig? Herr Weber: Kinder bewegen sich heute viel weniger als früher, weil sie viel Zeit am Computer verbringen. Im Verein lernen sie nicht nur Fußball spielen, sondern auch, im Team zu arbeiten. Moderatorin: Ab welchem Alter können Kinder anfangen? Herr Weber: Schon mit fünf Jahren. Wichtig ist, dass es Spaß macht. Moderatorin: Und was kostet das? Herr Weber: Der Beitrag beträgt zwölf Euro im Monat. Familien mit wenig Geld bekommen sogar einen Zuschuss. Moderatorin: Vielen Dank für das Gespräch.",
+  "questions": [
+   {
+    "q": "Warum bewegen sich Kinder weniger?",
+    "o": [
+     "Sie verbringen viel Zeit am Computer.",
+     "Sie haben keine Schuhe.",
+     "Es gibt keine Vereine."
+    ],
+    "a": 0,
+    "e": {
+     "arabic": "يقضون وقتاً طويلاً أمام الحاسوب.",
+     "french": "Ils passent beaucoup de temps à l’ordinateur.",
+     "german": "Sie verbringen viel Zeit am Computer."
+    }
+   },
+   {
+    "q": "Was lernen Kinder im Verein außerdem?",
+    "o": [
+     "Kochen",
+     "im Team zu arbeiten",
+     "Deutsch"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "يتعلمون العمل ضمن فريق.",
+     "french": "Ils apprennent le travail d’équipe.",
+     "german": "Sie lernen, im Team zu arbeiten."
+    }
+   },
+   {
+    "q": "Ab welchem Alter können Kinder anfangen?",
+    "o": [
+     "ab drei Jahren",
+     "ab fünf Jahren",
+     "ab zehn Jahren"
+    ],
+    "a": 1,
+    "e": {
+     "arabic": "من سن خمس سنوات.",
+     "french": "Dès cinq ans.",
+     "german": "Schon mit fünf Jahren."
+    }
+   },
+   {
+    "q": "Wie viel kostet der Beitrag?",
+    "o": [
+     "zwölf Euro im Monat",
+     "zwanzig Euro im Monat",
+     "zwölf Euro im Jahr"
+    ],
+    "a": 0,
+    "e": {
+     "arabic": "12 يورو شهرياً.",
+     "french": "Douze euros par mois.",
+     "german": "Zwölf Euro im Monat."
+    }
+   },
+   {
+    "q": "Was bekommen Familien mit wenig Geld?",
+    "o": [
+     "einen Zuschuss",
+     "eine Reise",
+     "kostenlose Schuhe"
+    ],
+    "a": 0,
+    "e": {
+     "arabic": "العائلات ذات الدخل المحدود تحصل على دعم.",
+     "french": "Les familles modestes reçoivent une aide.",
+     "german": "Familien mit wenig Geld bekommen einen Zuschuss."
+    }
+   }
+  ]
+ }
+]

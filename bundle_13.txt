@@ -1,0 +1,692 @@
+=== FILE: assets/content/data/lessons_b1_02.json ===
+[
+  {
+    "id": "b1_04",
+    "level": "B1",
+    "kind": "grammar",
+    "title": {
+      "darija": "حالة Genitiv",
+      "arabic": "حالة Genitiv",
+      "french": "Le génitif",
+      "german": "Der Genitiv"
+    },
+    "summary": {
+      "darija": "des Mannes، der Frau، wegen، trotz، während",
+      "arabic": "des Mannes، der Frau، wegen، trotz، während",
+      "french": "des Mannes, der Frau, wegen, trotz, während",
+      "german": "des Mannes, der Frau, wegen, trotz, während"
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "Genitiv كيعبر على الملكية (ديال). مذكر ومحايد: des + اسم + (e)s. مؤنث وجمع: der. مثلاً das Auto des Mannes.",
+          "arabic": "يعبّر Genitiv عن الملكية (الإضافة). مذكر ومحايد: des + اسم + (e)s. مؤنث وجمع: der. مثلاً das Auto des Mannes.",
+          "french": "Le génitif exprime la possession (de). Masculin et neutre : des + nom + (e)s. Féminin et pluriel : der. Par exemple : das Auto des Mannes.",
+          "german": "Genitiv = Besitz: des + Nomen + (e)s (m/n), der (f und Plural)."
+        },
+        "examples": [
+          { "de": "Das Auto des Mannes ist neu.", "ar": "سيارة الرجل جديدة.", "fr": "La voiture de l’homme est neuve." },
+          { "de": "Die Tasche der Frau ist rot.", "ar": "حقيبة المرأة حمراء.", "fr": "Le sac de la femme est rouge." },
+          { "de": "Das Zimmer des Kindes ist klein.", "ar": "غرفة الطفل صغيرة.", "fr": "La chambre de l’enfant est petite." },
+          { "de": "Die Bücher der Kinder liegen hier.", "ar": "كتب الأطفال هنا.", "fr": "Les livres des enfants sont ici." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مع الأسماء الخاصة كنزيدو s: Annas Buch. وفالهضرة كنستعملو بزاف von + Dativ: das Auto von meinem Vater.",
+          "arabic": "مع الأسماء الخاصة نضيف s: Annas Buch. وفي الكلام نستعمل كثيراً von + Dativ: das Auto von meinem Vater.",
+          "french": "Avec les prénoms on ajoute s : Annas Buch. À l’oral, on utilise souvent von + datif : das Auto von meinem Vater.",
+          "german": "Namen: Annas Buch. Gesprochen oft: von + Dativ."
+        },
+        "examples": [
+          { "de": "Annas Buch liegt auf dem Tisch.", "ar": "كتاب آنا على الطاولة.", "fr": "Le livre d’Anna est sur la table." },
+          { "de": "Das ist das Haus meiner Eltern.", "ar": "هذا بيت والديّ.", "fr": "C’est la maison de mes parents." },
+          { "de": "Das Auto von meinem Vater ist alt.", "ar": "سيارة أبي قديمة.", "fr": "La voiture de mon père est vieille." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "حروف جر كتجيب Genitiv: wegen (بسبب)، trotz (رغم)، während (أثناء)، statt (بدل).",
+          "arabic": "حروف جر تأخذ Genitiv: wegen (بسبب)، trotz (رغم)، während (أثناء)، statt (بدلاً من).",
+          "french": "Prépositions avec le génitif : wegen (à cause de), trotz (malgré), während (pendant), statt (au lieu de).",
+          "german": "Mit Genitiv: wegen, trotz, während, statt."
+        },
+        "examples": [
+          { "de": "Wegen des Regens bleiben wir zu Hause.", "ar": "بسبب المطر نبقى في البيت.", "fr": "À cause de la pluie, nous restons à la maison." },
+          { "de": "Trotz der Kälte gehen wir spazieren.", "ar": "رغم البرد نخرج للمشي.", "fr": "Malgré le froid, nous allons nous promener." },
+          { "de": "Während des Kurses darf man nicht telefonieren.", "ar": "أثناء الدورة لا يُسمح بالاتصال.", "fr": "Pendant le cours, il est interdit de téléphoner." },
+          { "de": "Statt des Busses nehmen wir den Zug.", "ar": "بدل الحافلة نأخذ القطار.", "fr": "Au lieu du bus, nous prenons le train." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b1_05",
+    "level": "B1",
+    "kind": "grammar",
+    "title": {
+      "darija": "Plusquamperfekt وnachdem",
+      "arabic": "Plusquamperfekt وnachdem",
+      "french": "Le plus-que-parfait et nachdem",
+      "german": "Plusquamperfekt und nachdem"
+    },
+    "summary": {
+      "darija": "hatte gegessen، war gegangen، nachdem...",
+      "arabic": "hatte gegessen، war gegangen، nachdem...",
+      "french": "hatte gegessen, war gegangen, nachdem...",
+      "german": "hatte gegessen, war gegangen, nachdem ..."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "Plusquamperfekt = ماضي سابق لماضي: hatte/war + Partizip II. كنستعملو hatte مع haben وwar مع sein.",
+          "arabic": "Plusquamperfekt = ماضٍ سابق لماضٍ آخر: hatte/war + Partizip II. نستعمل hatte مع haben وwar مع sein.",
+          "french": "Plus-que-parfait = passé antérieur à un autre passé : hatte/war + Partizip II. hatte avec haben, war avec sein.",
+          "german": "Plusquamperfekt: hatte/war + Partizip II (Vorvergangenheit)."
+        },
+        "examples": [
+          { "de": "Ich hatte schon gegessen, als er kam.", "ar": "كنت قد أكلت عندما جاء.", "fr": "J’avais déjà mangé quand il est arrivé." },
+          { "de": "Wir waren schon gegangen, als es zu regnen begann.", "ar": "كنا قد ذهبنا عندما بدأت تمطر.", "fr": "Nous étions déjà partis quand il a commencé à pleuvoir." },
+          { "de": "Er hatte den Zug verpasst.", "ar": "كان قد فاته القطار.", "fr": "Il avait raté le train." },
+          { "de": "Ich hatte vorher nie Deutsch gelernt.", "ar": "لم أكن قد تعلمت الألمانية من قبل.", "fr": "Je n’avais jamais appris l’allemand auparavant." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "nachdem (بعد ما): الجملة الفرعية بـ Plusquamperfekt، والرئيسية بـ Präteritum ولا Perfekt. والفعل المصرّف فآخر الجملة الفرعية.",
+          "arabic": "nachdem (بعد أن): الجملة الفرعية بـ Plusquamperfekt، والرئيسية بـ Präteritum أو Perfekt. والفعل المصرَّف في آخر الجملة الفرعية.",
+          "french": "nachdem (après que) : la subordonnée au plus-que-parfait, la principale au Präteritum ou au Perfekt. Le verbe conjugué est à la fin de la subordonnée.",
+          "german": "nachdem + Plusquamperfekt, Hauptsatz im Präteritum oder Perfekt."
+        },
+        "examples": [
+          { "de": "Nachdem ich gegessen hatte, ging ich spazieren.", "ar": "بعد أن أكلت ذهبت للمشي.", "fr": "Après avoir mangé, je suis allé me promener." },
+          { "de": "Nachdem sie angekommen war, rief sie ihre Mutter an.", "ar": "بعد أن وصلت اتصلت بأمها.", "fr": "Après être arrivée, elle a appelé sa mère." },
+          { "de": "Nachdem wir den Film gesehen hatten, gingen wir nach Hause.", "ar": "بعد أن شاهدنا الفيلم ذهبنا إلى البيت.", "fr": "Après avoir vu le film, nous sommes rentrés." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الحدث الأول بـ Plusquamperfekt والثاني بـ Präteritum. وbevor (قبل ما) كيجي مع الحدث التاني.",
+          "arabic": "الحدث الأول بـ Plusquamperfekt والثاني بـ Präteritum. وbevor (قبل أن) يأتي مع الحدث الثاني.",
+          "french": "Le premier événement au plus-que-parfait, le second au Präteritum. bevor (avant que) introduit le second événement.",
+          "german": "Erstes Ereignis: Plusquamperfekt, zweites: Präteritum. bevor + zweites Ereignis."
+        },
+        "examples": [
+          { "de": "Bevor ich nach Hause ging, kaufte ich Brot.", "ar": "قبل أن أذهب إلى البيت اشتريت خبزاً.", "fr": "Avant de rentrer, j’ai acheté du pain." },
+          { "de": "Ich ging nach Hause, nachdem ich Brot gekauft hatte.", "ar": "ذهبت إلى البيت بعد أن اشتريت الخبز.", "fr": "Je suis rentré après avoir acheté du pain." },
+          { "de": "Als ich ankam, hatte der Film schon begonnen.", "ar": "عندما وصلت كان الفيلم قد بدأ.", "fr": "Quand je suis arrivé, le film avait déjà commencé." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b1_06",
+    "level": "B1",
+    "kind": "grammar",
+    "title": {
+      "darija": "obwohl، damit، während، falls",
+      "arabic": "obwohl، damit، während، falls",
+      "french": "obwohl, damit, während, falls",
+      "german": "obwohl, damit, während, falls"
+    },
+    "summary": {
+      "darija": "روابط مركبة: الفعل المصرّف فالآخر.",
+      "arabic": "روابط مركبة: الفعل المصرَّف في الآخر.",
+      "french": "Conjonctions : le verbe conjugué à la fin.",
+      "german": "Konjunktionen: konjugiertes Verb am Ende."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "obwohl = رغم أن (تناقض). الفعل المصرّف فآخر الجملة الفرعية.",
+          "arabic": "obwohl = رغم أنّ (تناقض). الفعل المصرَّف في آخر الجملة الفرعية.",
+          "french": "obwohl = bien que (contraste). Le verbe conjugué est à la fin de la subordonnée.",
+          "german": "obwohl = Gegensatz; Verb am Ende."
+        },
+        "examples": [
+          { "de": "Ich gehe zur Arbeit, obwohl ich krank bin.", "ar": "أذهب إلى العمل رغم أنني مريض.", "fr": "Je vais travailler bien que je sois malade." },
+          { "de": "Obwohl es regnet, gehen wir spazieren.", "ar": "رغم أنها تمطر نخرج للمشي.", "fr": "Bien qu’il pleuve, nous allons nous promener." },
+          { "de": "Er lernt viel, obwohl er müde ist.", "ar": "هو يدرس كثيراً رغم أنه متعب.", "fr": "Il étudie beaucoup bien qu’il soit fatigué." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "damit = باش (الهدف). كنستعملوها ملي الفاعل ديال الجملتين مختلف. وإلا كان نفس الفاعل كنستعملو um ... zu.",
+          "arabic": "damit = كي (الهدف). نستعملها عندما يختلف فاعل الجملتين. وإذا كان الفاعل نفسه نستعمل um ... zu.",
+          "french": "damit = pour que (but). On l’utilise quand les deux phrases ont des sujets différents. Avec le même sujet, on utilise um ... zu.",
+          "german": "damit bei verschiedenen Subjekten; gleiches Subjekt: um ... zu."
+        },
+        "examples": [
+          { "de": "Ich spreche langsam, damit du mich verstehst.", "ar": "أتكلم ببطء كي تفهمني.", "fr": "Je parle lentement pour que tu me comprennes." },
+          { "de": "Er spart Geld, damit seine Kinder studieren können.", "ar": "يدخر المال حتى يتمكن أولاده من الدراسة.", "fr": "Il économise pour que ses enfants puissent étudier." },
+          { "de": "Ich lerne viel, damit meine Eltern stolz sind.", "ar": "أدرس كثيراً كي يفتخر والداي.", "fr": "J’étudie beaucoup pour que mes parents soient fiers." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "während (فاش/بينما)، bevor (قبل ما)، falls (إلا)، sodass (بحيث).",
+          "arabic": "während (بينما)، bevor (قبل أن)، falls (في حال)، sodass (بحيث).",
+          "french": "während (pendant que), bevor (avant que), falls (au cas où), sodass (de sorte que).",
+          "german": "während, bevor, falls, sodass."
+        },
+        "examples": [
+          { "de": "Während ich koche, hört er Musik.", "ar": "بينما أطبخ هو يستمع للموسيقى.", "fr": "Pendant que je cuisine, il écoute de la musique." },
+          { "de": "Bevor du gehst, mach bitte das Licht aus!", "ar": "قبل أن تذهب أطفئ الضوء من فضلك!", "fr": "Avant de partir, éteins la lumière, s’il te plaît !" },
+          { "de": "Falls du Hilfe brauchst, ruf mich an.", "ar": "في حال احتجت مساعدة اتصل بي.", "fr": "Si tu as besoin d’aide, appelle-moi." },
+          { "de": "Es regnet stark, sodass wir nicht rausgehen können.", "ar": "تمطر بغزارة بحيث لا نستطيع الخروج.", "fr": "Il pleut tellement que nous ne pouvons pas sortir." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b1_07",
+    "level": "B1",
+    "kind": "grammar",
+    "title": {
+      "darija": "um ... zu، ohne ... zu، statt ... zu",
+      "arabic": "um ... zu، ohne ... zu، statt ... zu",
+      "french": "um ... zu, ohne ... zu, statt ... zu",
+      "german": "um ... zu, ohne ... zu, statt ... zu"
+    },
+    "summary": {
+      "darija": "جمل المصدر المركبة.",
+      "arabic": "جمل المصدر المركبة.",
+      "french": "Propositions infinitives.",
+      "german": "Infinitivsätze."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "um ... zu = باش (الهدف). نفس الفاعل. الجملة كتسالي بـ zu + Infinitiv.",
+          "arabic": "um ... zu = من أجل (الهدف). الفاعل نفسه. وتنتهي الجملة بـ zu + Infinitiv.",
+          "french": "um ... zu = pour (but). Même sujet. La proposition se termine par zu + infinitif.",
+          "german": "um ... zu: Zweck, gleiches Subjekt."
+        },
+        "examples": [
+          { "de": "Ich lerne Deutsch, um in Deutschland zu arbeiten.", "ar": "أتعلم الألمانية لأعمل في ألمانيا.", "fr": "J’apprends l’allemand pour travailler en Allemagne." },
+          { "de": "Er geht zum Markt, um Gemüse zu kaufen.", "ar": "يذهب إلى السوق ليشتري الخضار.", "fr": "Il va au marché pour acheter des légumes." },
+          { "de": "Sie spart Geld, um ein Auto zu kaufen.", "ar": "هي تدخر المال لتشتري سيارة.", "fr": "Elle économise pour acheter une voiture." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "ohne ... zu = بلا ما. كيعني أن شي حاجة وقعات من غير الشيء التاني.",
+          "arabic": "ohne ... zu = دون أن. تعني أن شيئاً حدث بدون الشيء الآخر.",
+          "french": "ohne ... zu = sans (faire). Une action se fait sans l’autre.",
+          "german": "ohne ... zu: etwas passiert ohne etwas anderes."
+        },
+        "examples": [
+          { "de": "Er ging weg, ohne ein Wort zu sagen.", "ar": "غادر دون أن يقول كلمة.", "fr": "Il est parti sans dire un mot." },
+          { "de": "Sie arbeitet, ohne Pause zu machen.", "ar": "هي تعمل دون أن تأخذ استراحة.", "fr": "Elle travaille sans faire de pause." },
+          { "de": "Ich habe den Text gelesen, ohne alles zu verstehen.", "ar": "قرأت النص دون أن أفهم كل شيء.", "fr": "J’ai lu le texte sans tout comprendre." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "statt ... zu = بدل ما. كنستعملوها باش نقارنو بين شيئين.",
+          "arabic": "statt ... zu = بدلاً من أن. نستعملها للمقارنة بين أمرين.",
+          "french": "statt ... zu = au lieu de. On l’utilise pour opposer deux actions.",
+          "german": "statt ... zu: Alternative."
+        },
+        "examples": [
+          { "de": "Statt zu lernen, sieht er fern.", "ar": "بدل أن يدرس يشاهد التلفاز.", "fr": "Au lieu d’étudier, il regarde la télé." },
+          { "de": "Sie ruft an, statt eine E-Mail zu schreiben.", "ar": "تتصل بدل أن تكتب بريداً.", "fr": "Elle appelle au lieu d’écrire un e-mail." },
+          { "de": "Er schläft, statt zu arbeiten.", "ar": "هو ينام بدل أن يعمل.", "fr": "Il dort au lieu de travailler." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b1_08",
+    "level": "B1",
+    "kind": "grammar",
+    "title": {
+      "darija": "الأسئلة غير المباشرة",
+      "arabic": "الأسئلة غير المباشرة",
+      "french": "Les questions indirectes",
+      "german": "Indirekte Fragen"
+    },
+    "summary": {
+      "darija": "Ich weiß nicht, ob er kommt.",
+      "arabic": "Ich weiß nicht, ob er kommt.",
+      "french": "Ich weiß nicht, ob er kommt.",
+      "german": "Ich weiß nicht, ob er kommt."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "سؤال نعم/لا كيولي ob: Kommt er؟ ← Ich weiß nicht, ob er kommt. الفعل فالآخر.",
+          "arabic": "سؤال نعم/لا يصبح ob: Kommt er؟ ← Ich weiß nicht, ob er kommt. والفعل في الآخر.",
+          "french": "Une question oui/non devient ob : Kommt er ? → Ich weiß nicht, ob er kommt. Le verbe est à la fin.",
+          "german": "Ja/Nein-Frage → ob, Verb am Ende."
+        },
+        "examples": [
+          { "de": "Ich weiß nicht, ob er kommt.", "ar": "لا أعرف إن كان سيأتي.", "fr": "Je ne sais pas s’il vient." },
+          { "de": "Weißt du, ob der Laden heute offen ist?", "ar": "هل تعرف إن كان المحل مفتوحاً اليوم؟", "fr": "Sais-tu si le magasin est ouvert aujourd’hui ?" },
+          { "de": "Sie fragt, ob wir Zeit haben.", "ar": "هي تسأل إن كان عندنا وقت.", "fr": "Elle demande si nous avons le temps." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "سؤال بكلمة W كيبقى بنفس الكلمة (wann، wo، warum...). والفعل فالآخر.",
+          "arabic": "السؤال بكلمة استفهام يحتفظ بها (wann، wo، warum...). والفعل في الآخر.",
+          "french": "Une question avec mot interrogatif garde ce mot (wann, wo, warum...). Le verbe est à la fin.",
+          "german": "W-Frage bleibt W-Wort; Verb am Ende."
+        },
+        "examples": [
+          { "de": "Ich möchte wissen, wann der Zug fährt.", "ar": "أريد أن أعرف متى يغادر القطار.", "fr": "Je voudrais savoir quand le train part." },
+          { "de": "Er fragt, warum ich müde bin.", "ar": "هو يسأل لماذا أنا متعب.", "fr": "Il demande pourquoi je suis fatigué." },
+          { "de": "Kannst du mir sagen, wo der Bahnhof ist?", "ar": "هل يمكنك أن تقول لي أين المحطة؟", "fr": "Peux-tu me dire où est la gare ?" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "للأدب كنبداو بعبارة: Könnten Sie mir sagen, ... ؟ Wissen Sie, ... ؟ Ich wollte fragen, ...",
+          "arabic": "للتأدب نبدأ بعبارة: Könnten Sie mir sagen, ... ؟ Wissen Sie, ... ؟ Ich wollte fragen, ...",
+          "french": "Pour être poli, on commence par : Könnten Sie mir sagen, ... ? Wissen Sie, ... ? Ich wollte fragen, ...",
+          "german": "Höflich: Könnten Sie mir sagen, ...? Wissen Sie, ...?"
+        },
+        "examples": [
+          { "de": "Könnten Sie mir sagen, wie spät es ist?", "ar": "هل يمكنكم أن تقولوا لي كم الساعة؟", "fr": "Pourriez-vous me dire quelle heure il est ?" },
+          { "de": "Wissen Sie, ob hier ein Arzt in der Nähe ist?", "ar": "هل تعرفون إن كان هناك طبيب قريب؟", "fr": "Savez-vous s’il y a un médecin près d’ici ?" },
+          { "de": "Ich wollte fragen, wie viel das kostet.", "ar": "أردت أن أسأل كم يكلف هذا.", "fr": "Je voulais demander combien cela coûte." }
+        ]
+      }
+    ]
+  }
+]
+
+=== FILE: assets/content/data/lessons_b1_03.json ===
+[
+  {
+    "id": "b1_09",
+    "level": "B1",
+    "kind": "lesson",
+    "title": {
+      "darija": "نموذج Goethe B1: الكتابة",
+      "arabic": "نموذج Goethe B1: الكتابة",
+      "french": "Modèle Goethe B1 : l’écrit",
+      "german": "Modell Goethe B1: Schreiben"
+    },
+    "summary": {
+      "darija": "3 مهام: إيميل لصديق، رأي فمنتدى، ورسالة رسمية.",
+      "arabic": "3 مهام: بريد لصديق، رأي في منتدى، ورسالة رسمية.",
+      "french": "3 tâches : e-mail à un ami, avis sur un forum, message formel.",
+      "german": "3 Aufgaben: E-Mail an Freund, Forumsbeitrag, formelle Nachricht."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "نموذج تدريب على شكل الامتحان (ماشي رسمي). المهمة 1: إيميل لصديق (حوالي 80 كلمة): كتجاوب على 4 نقط وكتستعمل الأسلوب الودي (du).",
+          "arabic": "نموذج تدريب على شكل الامتحان (وليس رسمياً). المهمة 1: بريد لصديق (نحو 80 كلمة): تجيب عن 4 نقاط بأسلوب ودي (du).",
+          "french": "Modèle d’entraînement dans le style de l’examen (pas officiel). Tâche 1 : e-mail à un ami (environ 80 mots) : répondez à 4 points avec le tutoiement (du).",
+          "german": "Übungsmodell im Prüfungsstil. Aufgabe 1: E-Mail an einen Freund (ca. 80 Wörter), vier Punkte, informell."
+        },
+        "examples": [
+          { "de": "Aufgabe: Ihr Freund Tim hat Sie zu seinem Geburtstag eingeladen. Sie können nicht kommen. Schreiben Sie: Warum? Was schenken Sie ihm? Wann sehen Sie sich?", "ar": "المهمة: دعاك صديقك تيم إلى عيد ميلاده ولا تستطيع الحضور. اكتب: لماذا؟ ماذا تهديه؟ متى تلتقيان؟", "fr": "Consigne : votre ami Tim vous a invité à son anniversaire. Vous ne pouvez pas venir. Écrivez : pourquoi ? Que lui offrez-vous ? Quand vous voyez-vous ?" },
+          { "de": "Lieber Tim, vielen Dank für die Einladung! Leider kann ich nicht kommen, weil ich am Samstag arbeiten muss. Ich schicke dir ein Buch, das dir bestimmt gefällt. Wollen wir uns nächste Woche im Café treffen? Dann kannst du mir von deiner Party erzählen. Viele Grüße, Karim", "ar": "عزيزي تيم، شكراً جزيلاً على الدعوة! للأسف لا أستطيع الحضور لأنني يجب أن أعمل يوم السبت. سأرسل لك كتاباً سيعجبك بالتأكيد. هل نلتقي الأسبوع المقبل في المقهى؟ وبعدها تحكي لي عن حفلتك. تحياتي، كريم.", "fr": "Cher Tim, merci beaucoup pour l’invitation ! Malheureusement, je ne peux pas venir parce que je dois travailler samedi. Je t’envoie un livre qui te plaira sûrement. On se retrouve au café la semaine prochaine ? Tu me raconteras ta fête. Amicalement, Karim." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "المهمة 2: رأي فمنتدى (حوالي 80 كلمة). عبارات مفيدة: Meiner Meinung nach ... / Ich finde, dass ... / Einerseits ..., andererseits ... / Zum Schluss möchte ich sagen, dass ...",
+          "arabic": "المهمة 2: رأي في منتدى (نحو 80 كلمة). عبارات مفيدة: Meiner Meinung nach ... / Ich finde, dass ... / Einerseits ..., andererseits ... / Zum Schluss möchte ich sagen, dass ...",
+          "french": "Tâche 2 : avis sur un forum (environ 80 mots). Expressions utiles : Meiner Meinung nach ... / Ich finde, dass ... / Einerseits ..., andererseits ... / Zum Schluss möchte ich sagen, dass ...",
+          "german": "Aufgabe 2: Forumsbeitrag (ca. 80 Wörter) mit Redemitteln."
+        },
+        "examples": [
+          { "de": "Meiner Meinung nach ist Homeoffice sehr praktisch.", "ar": "برأيي العمل من البيت عملي جداً.", "fr": "À mon avis, le télétravail est très pratique." },
+          { "de": "Einerseits spart man Zeit, andererseits fühlt man sich manchmal allein.", "ar": "من جهة يوفر المرء الوقت، ومن جهة أخرى يشعر أحياناً بالوحدة.", "fr": "D’un côté on gagne du temps, de l’autre on se sent parfois seul." },
+          { "de": "Ich finde, dass jede Firma das erlauben sollte.", "ar": "أرى أنه يجب على كل شركة أن تسمح بذلك.", "fr": "Je trouve que chaque entreprise devrait l’autoriser." },
+          { "de": "Zum Schluss möchte ich sagen, dass beide Möglichkeiten Vorteile haben.", "ar": "في الختام أود القول إن للخيارين مزايا.", "fr": "Pour finir, je voudrais dire que les deux possibilités ont des avantages." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "المهمة 3: رسالة رسمية (حوالي 40 كلمة): Sehr geehrte Damen und Herren, ... Mit freundlichen Grüßen. وراجع بهاد القائمة.",
+          "arabic": "المهمة 3: رسالة رسمية (نحو 40 كلمة): Sehr geehrte Damen und Herren, ... Mit freundlichen Grüßen. وراجع بهذه القائمة.",
+          "french": "Tâche 3 : message formel (environ 40 mots) : Sehr geehrte Damen und Herren, ... Mit freundlichen Grüßen. Relisez avec cette liste.",
+          "german": "Aufgabe 3: formelle Nachricht (ca. 40 Wörter) und Checkliste."
+        },
+        "examples": [
+          { "de": "Sehr geehrte Damen und Herren, ich möchte mich für den Deutschkurs im Mai anmelden. Könnten Sie mir bitte mitteilen, was der Kurs kostet? Mit freundlichen Grüßen, Karim Alami", "ar": "السيدات والسادة المحترمون، أود التسجيل في دورة الألمانية في مايو. هل يمكنكم إخباري من فضلكم بسعر الدورة؟ مع خالص التحية، كريم العلمي.", "fr": "Mesdames et Messieurs, je voudrais m’inscrire au cours d’allemand de mai. Pourriez-vous m’indiquer le prix du cours ? Cordialement, Karim Alami." },
+          { "de": "Checkliste: Anrede, Anlass, alle Punkte, höfliche Form (Sie), Gruß.", "ar": "قائمة التصحيح: التحية، سبب الكتابة، كل النقاط، صيغة مهذبة (Sie)، الخاتمة.", "fr": "Liste : formule d’appel, motif, tous les points, politesse (Sie), formule finale." },
+          { "de": "Prüfen: Verb am Ende im Nebensatz, Kommas, Groß- und Kleinschreibung.", "ar": "راجع: الفعل في آخر الجملة الفرعية، الفواصل، الحروف الكبيرة والصغيرة.", "fr": "Vérifier : verbe en fin de subordonnée, virgules, majuscules et minuscules." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b1_10",
+    "level": "B1",
+    "kind": "lesson",
+    "title": {
+      "darija": "نموذج Goethe B1: الكلام",
+      "arabic": "نموذج Goethe B1: التحدث",
+      "french": "Modèle Goethe B1 : l’oral",
+      "german": "Modell Goethe B1: Sprechen"
+    },
+    "summary": {
+      "darija": "تخطيط مشترك، عرض قصير، وأسئلة.",
+      "arabic": "تخطيط مشترك، عرض قصير، وأسئلة.",
+      "french": "Planification, exposé court et questions.",
+      "german": "Gemeinsam planen, Präsentation und Fragen."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "الجزء 1: تخطيط مشترك (مثلاً حفلة). كتقترح، كتسول، وكتوافق ولا كتقترح بديل.",
+          "arabic": "الجزء 1: تخطيط مشترك (مثلاً حفلة). تقترح وتسأل وتوافق أو تقترح بديلاً.",
+          "french": "Partie 1 : planification commune (par exemple une fête). Vous proposez, demandez, acceptez ou proposez une alternative.",
+          "german": "Teil 1: Gemeinsam planen: vorschlagen, nachfragen, zustimmen."
+        },
+        "examples": [
+          { "de": "Ich schlage vor, dass wir die Party im Garten machen.", "ar": "أقترح أن نقيم الحفلة في الحديقة.", "fr": "Je propose que nous fassions la fête dans le jardin." },
+          { "de": "Was hältst du davon?", "ar": "ما رأيك في ذلك؟", "fr": "Qu’en penses-tu ?" },
+          { "de": "Das finde ich gut, aber wir könnten auch im Restaurant feiern.", "ar": "هذا جيد، لكن يمكننا أيضاً أن نحتفل في مطعم.", "fr": "Je trouve ça bien, mais nous pourrions aussi fêter au restaurant." },
+          { "de": "Wer kümmert sich um das Essen?", "ar": "من يتكفل بالأكل؟", "fr": "Qui s’occupe du repas ?" }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الجزء 2: عرض قصير (3 دقائق). الهيكل: التقديم، تجربتك، الوضع فبلادك، الإيجابيات والسلبيات، الخاتمة.",
+          "arabic": "الجزء 2: عرض قصير (3 دقائق). الهيكل: التقديم، تجربتك، الوضع في بلدك، الإيجابيات والسلبيات، الخاتمة.",
+          "french": "Partie 2 : exposé court (3 minutes). Structure : introduction, votre expérience, la situation dans votre pays, avantages et inconvénients, conclusion.",
+          "german": "Teil 2: Kurze Präsentation: Einleitung, Erfahrung, Situation im Heimatland, Vor- und Nachteile, Schluss."
+        },
+        "examples": [
+          { "de": "Mein Thema ist: Lernen mit dem Handy.", "ar": "موضوعي هو: التعلم بالهاتف.", "fr": "Mon thème est : apprendre avec le téléphone." },
+          { "de": "Ich möchte zuerst über meine eigene Erfahrung sprechen.", "ar": "أود أولاً أن أتحدث عن تجربتي الشخصية.", "fr": "Je voudrais d’abord parler de ma propre expérience." },
+          { "de": "In Marokko benutzen viele Menschen ihr Handy zum Lernen.", "ar": "في المغرب يستعمل كثيرون هاتفهم للتعلم.", "fr": "Au Maroc, beaucoup de gens utilisent leur téléphone pour apprendre." },
+          { "de": "Ein Vorteil ist, dass man überall lernen kann. Ein Nachteil ist, dass man leicht abgelenkt wird.", "ar": "من المزايا أن المرء يستطيع التعلم في أي مكان. ومن العيوب أنه يتشتت بسهولة.", "fr": "Un avantage est qu’on peut apprendre partout. Un inconvénient est qu’on se laisse facilement distraire." }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الجزء 3: بعد العرض كيسولوك وكتجاوب. وكتشكر الجمهور فالآخر.",
+          "arabic": "الجزء 3: بعد العرض يسألك الممتحِن وتجيب. وتشكر المستمعين في النهاية.",
+          "french": "Partie 3 : après l’exposé, on vous pose des questions et vous répondez. Remerciez l’auditoire à la fin.",
+          "german": "Teil 3: Fragen beantworten und am Ende danken."
+        },
+        "examples": [
+          { "de": "Vielen Dank für Ihre Aufmerksamkeit.", "ar": "شكراً جزيلاً لانتباهكم.", "fr": "Merci beaucoup de votre attention." },
+          { "de": "Das ist eine gute Frage. Ich denke, dass ...", "ar": "هذا سؤال جيد. أعتقد أن ...", "fr": "C’est une bonne question. Je pense que ..." },
+          { "de": "Können Sie die Frage bitte wiederholen?", "ar": "هل يمكنكم إعادة السؤال من فضلكم؟", "fr": "Pourriez-vous répéter la question, s’il vous plaît ?" },
+          { "de": "Ich bin nicht ganz sicher, aber ich glaube, dass ...", "ar": "لست متأكداً تماماً لكنني أعتقد أن ...", "fr": "Je ne suis pas tout à fait sûr, mais je crois que ..." }
+        ]
+      }
+    ]
+  }
+]
+
+=== FILE: assets/content/data/texts_b1_02.json ===
+[
+  {
+    "id": "t17",
+    "level": "B1",
+    "title": {
+      "darija": "Goethe B1 · القراءة: العمل من البيت",
+      "arabic": "Goethe B1 · القراءة: العمل من البيت",
+      "french": "Goethe B1 · Lecture : le télétravail",
+      "german": "Goethe B1 · Lesen: Homeoffice"
+    },
+    "de": "Immer mehr Menschen arbeiten von zu Hause aus. Der größte Vorteil ist, dass man keine Zeit im Verkehr verliert. Außerdem kann man den Tag freier planen, und viele Mitarbeiter sagen, dass sie konzentrierter arbeiten, wenn niemand sie stört. Es gibt aber auch Nachteile: Manche Menschen fühlen sich allein, weil sie ihre Kollegen kaum sehen. Außerdem ist es schwierig, Arbeit und Freizeit zu trennen. Viele Firmen erlauben deshalb nur zwei oder drei Homeoffice-Tage pro Woche, damit die Teams im Kontakt bleiben.",
+    "ar": "يعمل عدد متزايد من الناس من بيوتهم. أكبر ميزة هي أن المرء لا يضيع وقتاً في الازدحام. كما يمكنه تنظيم يومه بحرية أكبر، ويقول كثير من الموظفين إنهم يعملون بتركيز أكبر عندما لا يزعجهم أحد. ولكن هناك عيوباً أيضاً: يشعر بعض الناس بالوحدة لأنهم نادراً ما يرون زملاءهم. كما أنه من الصعب الفصل بين العمل والوقت الحر. لذلك تسمح شركات كثيرة بيومين أو ثلاثة أيام فقط من العمل عن بعد في الأسبوع حتى تبقى الفرق على اتصال.",
+    "fr": "De plus en plus de personnes travaillent depuis chez elles. Le plus grand avantage est qu’on ne perd pas de temps dans les transports. De plus, on peut organiser sa journée plus librement, et beaucoup d’employés disent qu’ils travaillent avec plus de concentration quand personne ne les dérange. Mais il y a aussi des inconvénients : certaines personnes se sentent seules parce qu’elles voient à peine leurs collègues. Il est aussi difficile de séparer travail et loisirs. Beaucoup d’entreprises n’autorisent donc que deux ou trois jours de télétravail par semaine, afin que les équipes restent en contact.",
+    "vocab": [
+      { "de": "der Vorteil", "ar": "ميزة", "fr": "avantage" },
+      { "de": "der Nachteil", "ar": "عيب", "fr": "inconvénient" },
+      { "de": "konzentriert", "ar": "بتركيز", "fr": "concentré" },
+      { "de": "der Mitarbeiter", "ar": "موظف", "fr": "employé" }
+    ],
+    "questions": [
+      {
+        "q": "Was ist laut Text ein Vorteil von Homeoffice?",
+        "o": ["Man verliert keine Zeit im Verkehr.", "Man verdient mehr Geld.", "Man hat mehr Kollegen."],
+        "a": 0,
+        "e": {
+          "darija": "الدليل: «keine Zeit im Verkehr verliert»",
+          "arabic": "الدليل: «keine Zeit im Verkehr verliert»",
+          "french": "Indice : « keine Zeit im Verkehr verliert »",
+          "german": "Beleg: «keine Zeit im Verkehr verliert»"
+        }
+      },
+      {
+        "q": "Alle Mitarbeiter fühlen sich zu Hause allein.",
+        "o": ["Richtig", "Falsch"],
+        "a": 1,
+        "e": {
+          "darija": "الدليل: «Manche Menschen fühlen sich allein» (بعض الناس فقط)",
+          "arabic": "الدليل: «Manche Menschen fühlen sich allein» (بعض الناس فقط)",
+          "french": "Indice : « Manche Menschen fühlen sich allein » (certains seulement)",
+          "german": "Beleg: «Manche Menschen» – nicht alle."
+        }
+      },
+      {
+        "q": "Warum fühlen sich manche Menschen allein?",
+        "o": ["Sie haben keine Familie.", "Sie sehen ihre Kollegen kaum.", "Sie arbeiten zu viel."],
+        "a": 1,
+        "e": {
+          "darija": "الدليل: «weil sie ihre Kollegen kaum sehen»",
+          "arabic": "الدليل: «weil sie ihre Kollegen kaum sehen»",
+          "french": "Indice : « weil sie ihre Kollegen kaum sehen »",
+          "german": "Beleg: «weil sie ihre Kollegen kaum sehen»"
+        }
+      },
+      {
+        "q": "Was erlauben viele Firmen?",
+        "o": ["Nur zwei oder drei Homeoffice-Tage pro Woche", "Immer Homeoffice", "Nie Homeoffice"],
+        "a": 0,
+        "e": {
+          "darija": "الدليل: «nur zwei oder drei Homeoffice-Tage pro Woche»",
+          "arabic": "الدليل: «nur zwei oder drei Homeoffice-Tage pro Woche»",
+          "french": "Indice : « nur zwei oder drei Homeoffice-Tage pro Woche »",
+          "german": "Beleg: «nur zwei oder drei Homeoffice-Tage pro Woche»"
+        }
+      },
+      {
+        "q": "Warum gibt es diese Regel?",
+        "o": ["Damit die Teams im Kontakt bleiben.", "Damit man mehr schläft.", "Damit die Büros leer sind."],
+        "a": 0,
+        "e": {
+          "darija": "الدليل: «damit die Teams im Kontakt bleiben»",
+          "arabic": "الدليل: «damit die Teams im Kontakt bleiben»",
+          "french": "Indice : « damit die Teams im Kontakt bleiben »",
+          "german": "Beleg: «damit die Teams im Kontakt bleiben»"
+        }
+      }
+    ]
+  },
+  {
+    "id": "t18",
+    "level": "B1",
+    "title": {
+      "darija": "Goethe B1 · السمع: رحلة الشركة",
+      "arabic": "Goethe B1 · الاستماع: رحلة الشركة",
+      "french": "Goethe B1 · Écoute : la sortie d’entreprise",
+      "german": "Goethe B1 · Hören: Betriebsausflug"
+    },
+    "de": "Anna: Hast du schon gehört? Unser Betriebsausflug findet dieses Jahr im Juni statt. – Tom: Ach, wirklich? Wohin fahren wir denn? – Anna: Wir fahren mit dem Bus an einen See in den Bergen. Wir übernachten dort in einem kleinen Hotel. – Tom: Das klingt toll! Aber ich muss vorher noch mit meinem Chef sprechen, weil ich am Freitag eigentlich einen Termin habe. – Anna: Das ist kein Problem. Die Anmeldung läuft noch bis zum 15. Mai. – Tom: Gut, dann melde ich mich morgen an. Was kostet das? – Anna: Die Firma bezahlt die Fahrt und das Hotel. Nur das Essen müssen wir selbst bezahlen.",
+    "ar": "آنا: هل سمعت؟ رحلة الشركة هذه السنة في يونيو. – توم: حقاً؟ إلى أين نذهب؟ – آنا: نسافر بالحافلة إلى بحيرة في الجبال. ونبيت هناك في فندق صغير. – توم: رائع! لكن يجب أن أتحدث أولاً مع مديري لأن عندي موعداً يوم الجمعة. – آنا: لا مشكلة. التسجيل مفتوح حتى 15 مايو. – توم: جيد، سأسجل غداً. كم التكلفة؟ – آنا: الشركة تدفع الرحلة والفندق. علينا فقط أن ندفع ثمن الأكل.",
+    "fr": "Anna : Tu as entendu ? Notre sortie d’entreprise a lieu en juin cette année. – Tom : Ah bon ? Où allons-nous ? – Anna : Nous allons en bus à un lac dans les montagnes. Nous y dormons dans un petit hôtel. – Tom : Ça a l’air super ! Mais je dois d’abord parler à mon chef, parce que j’ai en fait un rendez-vous vendredi. – Anna : Pas de problème. L’inscription est ouverte jusqu’au 15 mai. – Tom : Bien, alors je m’inscris demain. Combien ça coûte ? – Anna : L’entreprise paie le trajet et l’hôtel. Nous devons seulement payer le repas.",
+    "vocab": [
+      { "de": "der Betriebsausflug", "ar": "رحلة الشركة", "fr": "sortie d’entreprise" },
+      { "de": "übernachten", "ar": "يبيت", "fr": "passer la nuit" },
+      { "de": "die Anmeldung", "ar": "التسجيل", "fr": "inscription" },
+      { "de": "selbst bezahlen", "ar": "يدفع بنفسه", "fr": "payer soi-même" }
+    ],
+    "questions": [
+      {
+        "q": "Wann findet der Betriebsausflug statt?",
+        "o": ["im Mai", "im Juni", "im Juli"],
+        "a": 1,
+        "e": {
+          "darija": "الدليل: «findet dieses Jahr im Juni statt»",
+          "arabic": "الدليل: «findet dieses Jahr im Juni statt»",
+          "french": "Indice : « findet dieses Jahr im Juni statt »",
+          "german": "Beleg: «im Juni»"
+        }
+      },
+      {
+        "q": "Wie fahren die Kollegen?",
+        "o": ["mit dem Zug", "mit dem Bus", "mit dem Auto"],
+        "a": 1,
+        "e": {
+          "darija": "الدليل: «Wir fahren mit dem Bus»",
+          "arabic": "الدليل: «Wir fahren mit dem Bus»",
+          "french": "Indice : « Wir fahren mit dem Bus »",
+          "german": "Beleg: «mit dem Bus»"
+        }
+      },
+      {
+        "q": "Warum muss Tom mit seinem Chef sprechen?",
+        "o": ["Er hat am Freitag einen Termin.", "Er ist krank.", "Er will mehr Urlaub."],
+        "a": 0,
+        "e": {
+          "darija": "الدليل: «weil ich am Freitag eigentlich einen Termin habe»",
+          "arabic": "الدليل: «weil ich am Freitag eigentlich einen Termin habe»",
+          "french": "Indice : « weil ich am Freitag eigentlich einen Termin habe »",
+          "german": "Beleg: «weil ich am Freitag ... einen Termin habe»"
+        }
+      },
+      {
+        "q": "Bis wann kann man sich anmelden?",
+        "o": ["bis zum 5. Mai", "bis zum 15. Mai", "bis zum 15. Juni"],
+        "a": 1,
+        "e": {
+          "darija": "الدليل: «läuft noch bis zum 15. Mai»",
+          "arabic": "الدليل: «läuft noch bis zum 15. Mai»",
+          "french": "Indice : « läuft noch bis zum 15. Mai »",
+          "german": "Beleg: «bis zum 15. Mai»"
+        }
+      },
+      {
+        "q": "Was müssen die Kollegen selbst bezahlen?",
+        "o": ["Das Hotel", "Die Fahrt", "Das Essen"],
+        "a": 2,
+        "e": {
+          "darija": "الدليل: «Nur das Essen müssen wir selbst bezahlen»",
+          "arabic": "الدليل: «Nur das Essen müssen wir selbst bezahlen»",
+          "french": "Indice : « Nur das Essen müssen wir selbst bezahlen »",
+          "german": "Beleg: «Nur das Essen müssen wir selbst bezahlen»"
+        }
+      }
+    ]
+  }
+]
+
+=== FILE: assets/content/data/exercises_b1_02.json ===
+[
+  {
+    "id": "goethe_b1_grammatik",
+    "level": "B1",
+    "title": {
+      "darija": "Goethe B1 · القواعد (Sprachbausteine)",
+      "arabic": "Goethe B1 · القواعد (Sprachbausteine)",
+      "french": "Goethe B1 · Grammaire (Sprachbausteine)",
+      "german": "Goethe B1 · Grammatik (Sprachbausteine)"
+    },
+    "summary": {
+      "darija": "8 أسئلة بتصحيح مفصل لكل سؤال",
+      "arabic": "8 أسئلة بتصحيح مفصل لكل سؤال",
+      "french": "8 questions avec correction détaillée",
+      "german": "8 Fragen mit ausführlicher Korrektur"
+    },
+    "note": {
+      "darija": "راجع قواعد B1 قبل ما تعاود.",
+      "arabic": "راجع قواعد B1 قبل أن تعيد.",
+      "french": "Révisez la grammaire B1 avant de recommencer.",
+      "german": "Wiederhole die B1-Grammatik vor dem nächsten Versuch."
+    },
+    "questions": [
+      {
+        "q": "Das Auto ___ Mannes ist neu.",
+        "o": ["des", "dem", "den"],
+        "a": 0,
+        "e": {
+          "darija": "Genitiv مذكر: des + اسم + (e)s: des Mannes.",
+          "arabic": "Genitiv مذكر: des + اسم + (e)s: des Mannes.",
+          "french": "Génitif masculin : des + nom + (e)s : des Mannes.",
+          "german": "Genitiv maskulin: des Mannes."
+        }
+      },
+      {
+        "q": "___ des Regens bleiben wir zu Hause.",
+        "o": ["Wegen", "Weil", "Obwohl"],
+        "a": 0,
+        "e": {
+          "darija": "wegen + Genitiv = بسبب. أما weil وobwohl فكيجيو مع جملة فرعية.",
+          "arabic": "wegen + Genitiv = بسبب. أما weil وobwohl فيأتيان مع جملة فرعية.",
+          "french": "wegen + génitif = à cause de. weil et obwohl introduisent une subordonnée.",
+          "german": "wegen + Genitiv; weil/obwohl leiten Nebensätze ein."
+        }
+      },
+      {
+        "q": "Ich ging nach Hause, nachdem ich Brot gekauft ___.",
+        "o": ["habe", "hatte", "hätte"],
+        "a": 1,
+        "e": {
+          "darija": "nachdem + Plusquamperfekt: hatte gekauft.",
+          "arabic": "nachdem + Plusquamperfekt: hatte gekauft.",
+          "french": "nachdem + plus-que-parfait : hatte gekauft.",
+          "german": "nachdem + Plusquamperfekt (hatte gekauft)."
+        }
+      },
+      {
+        "q": "___ es regnet, gehen wir spazieren.",
+        "o": ["Obwohl", "Damit", "Falls"],
+        "a": 0,
+        "e": {
+          "darija": "obwohl = رغم أن: تناقض بين المطر والمشي.",
+          "arabic": "obwohl = رغم أنّ: تناقض بين المطر والمشي.",
+          "french": "obwohl = bien que : contraste entre pluie et promenade.",
+          "german": "obwohl drückt einen Gegensatz aus."
+        }
+      },
+      {
+        "q": "Er spart Geld, ___ seine Kinder studieren können.",
+        "o": ["um", "damit", "ohne"],
+        "a": 1,
+        "e": {
+          "darija": "الفاعل مختلف (er / seine Kinder) ← damit. um ... zu غير مع نفس الفاعل.",
+          "arabic": "الفاعل مختلف (er / seine Kinder) ← damit. أما um ... zu فمع الفاعل نفسه.",
+          "french": "Sujets différents (er / seine Kinder) → damit. um ... zu seulement avec le même sujet.",
+          "german": "Verschiedene Subjekte → damit."
+        }
+      },
+      {
+        "q": "Er ging weg, ohne ein Wort ___ sagen.",
+        "o": ["zu", "um", "an"],
+        "a": 0,
+        "e": {
+          "darija": "ohne ... zu + Infinitiv.",
+          "arabic": "ohne ... zu + Infinitiv.",
+          "french": "ohne ... zu + infinitif.",
+          "german": "ohne ... zu + Infinitiv."
+        }
+      },
+      {
+        "q": "Ich weiß nicht, ___ er morgen kommt.",
+        "o": ["ob", "dass", "weil"],
+        "a": 0,
+        "e": {
+          "darija": "سؤال غير مباشر نعم/لا ← ob، والفعل فالآخر.",
+          "arabic": "سؤال غير مباشر نعم/لا ← ob، والفعل في الآخر.",
+          "french": "Question indirecte oui/non → ob, verbe à la fin.",
+          "german": "Indirekte Ja/Nein-Frage → ob, Verb am Ende."
+        }
+      },
+      {
+        "q": "Wenn ich mehr Zeit ___, würde ich öfter ins Kino gehen.",
+        "o": ["habe", "hätte", "hatte"],
+        "a": 1,
+        "e": {
+          "darija": "شرط غير واقعي ← Konjunktiv II: hätte.",
+          "arabic": "شرط غير واقعي ← Konjunktiv II: hätte.",
+          "french": "Condition irréelle → Konjunktiv II : hätte.",
+          "german": "Irreale Bedingung → Konjunktiv II: hätte."
+        }
+      }
+    ]
+  }
+]
