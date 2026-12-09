@@ -1,0 +1,1179 @@
+=== FILE: pubspec.yaml ===
+name: deutsch_lernen
+description: German learning app A1-B2
+publish_to: 'none'
+version: 0.8.0+9
+
+environment:
+  sdk: ^3.3.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  shared_preferences: ^2.2.3
+  flutter_tts: ^4.0.2
+  http: ^1.2.1
+  path_provider: ^2.1.3
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content/a1/
+    - assets/content/reading/
+    - assets/content/exercises/
+    - assets/content/data/
+
+=== FILE: patch_manifest.py ===
+import os
+
+PATH = 'android/app/src/main/AndroidManifest.xml'
+PERMISSION = '<uses-permission android:name="android.permission.INTERNET"/>'
+INTENTS = [
+    # text-to-speech service (Android 11+)
+    '<intent><action android:name="android.intent.action.TTS_SERVICE"/></intent>',
+    # open https links (YouTube) with other apps
+    '<intent><action android:name="android.intent.action.VIEW"/><data android:scheme="https"/></intent>',
+]
+
+if not os.path.exists(PATH):
+    raise SystemExit('Manifest not found: ' + PATH)
+
+with open(PATH, encoding='utf-8') as f:
+    text = f.read()
+
+changed = False
+
+# 1) Internet permission (release builds do not have it by default)
+if 'android.permission.INTERNET' not in text:
+    if '<application' not in text:
+        raise SystemExit('No <application> tag found in manifest')
+    text = text.replace('<application', PERMISSION + '\n    <application', 1)
+    changed = True
+    print('Added INTERNET permission')
+else:
+    print('INTERNET permission already present')
+
+# 2) <queries> entries
+for intent in INTENTS:
+    if intent in text:
+        print('Query already present')
+    elif '<queries>' in text:
+        text = text.replace('<queries>', '<queries>\n        ' + intent, 1)
+        changed = True
+        print('Added query (existing queries block)')
+    else:
+        if '<application' not in text:
+            raise SystemExit('No <application> tag found in manifest')
+        block = '<queries>\n        ' + intent + '\n    </queries>\n    '
+        text = text.replace('<application', block + '<application', 1)
+        changed = True
+        print('Added query (new queries block)')
+
+if changed:
+    with open(PATH, 'w', encoding='utf-8') as f:
+        f.write(text)
+
+=== FILE: lib/data/models/video.dart ===
+Map<String, String> _strMap(dynamic v) => (v as Map)
+    .map((k, val) => MapEntry(k as String, val as String));
+
+class VideoItem {
+  final String id;
+  final String level;
+  final Map<String, String> title;
+  final Map<String, String> description;
+  final String url;
+
+  const VideoItem({
+    required this.id,
+    required this.level,
+    required this.title,
+    required this.description,
+    required this.url,
+  });
+
+  factory VideoItem.fromJson(Map<String, dynamic> j) => VideoItem(
+        id: j['id'] as String,
+        level: j['level'] as String,
+        title: _strMap(j['title']),
+        description: _strMap(j['description']),
+        url: j['url'] as String,
+      );
+}
+
+=== FILE: lib/data/remote/content_store.dart ===
+import 'dart:convert';
+import 'dart:io';
+import 'package:http/http.dart' as http;
+import 'package:path_provider/path_provider.dart';
+import '../models/lesson.dart';
+import '../models/reading.dart';
+import '../models/video.dart';
+
+class UpdateResult {
+  final int downloaded;
+  final int skipped;
+  final int version;
+  final String? error;
+
+  const UpdateResult({
+    this.downloaded = 0,
+    this.skipped = 0,
+    this.version = 0,
+    this.error,
+  });
+}
+
+// أسماء الملفات المسموحة فقط (حماية): lessons_a2_03.json، texts_b1_01.json ...
+final RegExp _validName =
+    RegExp(r'^(lessons|texts|exercises|videos)_(a1|a2|b1|b2)_\d{2}\.json$');
+
+Future<Directory> contentDir() async {
+  final base = await getApplicationDocumentsDirectory();
+  final d = Directory('${base.path}/content');
+  if (!await d.exists()) {
+    await d.create(recursive: true);
+  }
+  return d;
+}
+
+/// كيقرا الملفات اللي تحملو من الأنترنت (إلا كاينين).
+Future<List<Map<String, dynamic>>> readLocalItems(String prefix) async {
+  final out = <Map<String, dynamic>>[];
+  try {
+    final dir = await contentDir();
+    final files = dir
+        .listSync()
+        .whereType<File>()
+        .where((f) {
+          final n = f.uri.pathSegments.last;
+          return n.startsWith('${prefix}_') && n.endsWith('.json');
+        })
+        .toList()
+      ..sort((a, b) => a.path.compareTo(b.path));
+    for (final f in files) {
+      try {
+        final list = json.decode(await f.readAsString()) as List<dynamic>;
+        for (final e in list) {
+          out.add(e as Map<String, dynamic>);
+        }
+      } catch (_) {
+        // ملف خربان: كنتخطاوه
+      }
+    }
+  } catch (_) {}
+  return out;
+}
+
+void _validate(String name, List<dynamic> list) {
+  for (final e in list) {
+    final m = e as Map<String, dynamic>;
+    if (name.startsWith('lessons')) {
+      Lesson.fromJson(m);
+    } else if (name.startsWith('texts')) {
+      ReadingText.fromJson(m);
+    } else if (name.startsWith('videos')) {
+      VideoItem.fromJson(m);
+    } else {
+      ExerciseSet.fromJson(m);
+    }
+  }
+}
+
+String _bust() => '?t=${DateTime.now().millisecondsSinceEpoch}';
+
+/// كيحمّل index.json ومن بعد كل ملف مذكور فيه، وكيتأكد أنه صحيح قبل ما يحفظو.
+Future<UpdateResult> updateContent(String baseUrl) async {
+  var base = baseUrl.trim();
+  if (base.isEmpty) return const UpdateResult(error: 'no_url');
+  if (!base.startsWith('https://')) return const UpdateResult(error: 'bad_url');
+  if (base.endsWith('/')) base = base.substring(0, base.length - 1);
+
+  try {
+    final idx = await http
+        .get(Uri.parse('$base/index.json${_bust()}'))
+        .timeout(const Duration(seconds: 20));
+    if (idx.statusCode != 200) {
+      return UpdateResult(error: 'http_${idx.statusCode}');
+    }
+    final m = json.decode(utf8.decode(idx.bodyBytes)) as Map<String, dynamic>;
+    final version = (m['version'] as num?)?.toInt() ?? 0;
+    final files =
+        (m['files'] as List<dynamic>? ?? []).map((e) => e as String).toList();
+
+    final dir = await contentDir();
+    var ok = 0;
+    var bad = 0;
+    for (final name in files) {
+      if (!_validName.hasMatch(name)) {
+        bad++;
+        continue;
+      }
+      try {
+        final r = await http
+            .get(Uri.parse('$base/$name${_bust()}'))
+            .timeout(const Duration(seconds: 20));
+        if (r.statusCode != 200) {
+          bad++;
+          continue;
+        }
+        final text = utf8.decode(r.bodyBytes);
+        final list = json.decode(text);
+        if (list is! List<dynamic>) {
+          bad++;
+          continue;
+        }
+        _validate(name, list);
+        await File('${dir.path}/$name').writeAsString(text);
+        ok++;
+      } catch (_) {
+        bad++;
+      }
+    }
+    return UpdateResult(downloaded: ok, skipped: bad, version: version);
+  } catch (_) {
+    return const UpdateResult(error: 'network');
+  }
+}
+
+=== FILE: lib/data/content_repository.dart ===
+import 'dart:convert';
+import 'package:flutter/services.dart' show rootBundle;
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'models/lesson.dart';
+import 'models/reading.dart';
+import 'models/video.dart';
+import 'remote/content_store.dart';
+
+// المحتوى = ملفات داخل التطبيق + ملفات تحملات من الأنترنت (إلا كاينين).
+// ملف جديد من الأنترنت بنفس id كيعوض القديم.
+const List<String> _levels = ['a1', 'a2', 'b1', 'b2'];
+
+String _nn(int i) => i.toString().padLeft(2, '0');
+
+Future<List<dynamic>> _tryLoad(String path) async {
+  String raw;
+  try {
+    raw = await rootBundle.loadString(path);
+  } catch (_) {
+    return const [];
+  }
+  return json.decode(raw) as List<dynamic>;
+}
+
+Future<List<T>> _loadAll<T>(
+  List<String> paths,
+  T Function(Map<String, dynamic>) parse,
+) async {
+  final all = <T>[];
+  for (final p in paths) {
+    final list = await _tryLoad(p);
+    for (final e in list) {
+      all.add(parse(e as Map<String, dynamic>));
+    }
+  }
+  return all;
+}
+
+List<String> _dataPaths(String kind, int maxPerLevel) {
+  final out = <String>[];
+  for (final lv in _levels) {
+    for (var i = 1; i <= maxPerLevel; i++) {
+      out.add('assets/content/data/${kind}_${lv}_${_nn(i)}.json');
+    }
+  }
+  return out;
+}
+
+List<T> _merge<T>(List<T> base, List<T> extra, String Function(T) idOf) {
+  final out = List<T>.from(base);
+  for (final e in extra) {
+    final i = out.indexWhere((x) => idOf(x) == idOf(e));
+    if (i >= 0) {
+      out[i] = e;
+    } else {
+      out.add(e);
+    }
+  }
+  return out;
+}
+
+Future<List<Lesson>> loadLessons() {
+  final paths = <String>['assets/content/a1/lessons.json'];
+  for (var i = 2; i <= 9; i++) {
+    paths.add('assets/content/a1/lessons_${_nn(i)}.json');
+  }
+  paths.addAll(_dataPaths('lessons', 30));
+  return _loadAll<Lesson>(paths, Lesson.fromJson);
+}
+
+final lessonsProvider = FutureProvider<List<Lesson>>((ref) async {
+  final base = await loadLessons();
+  final extra =
+      (await readLocalItems('lessons')).map(Lesson.fromJson).toList();
+  return _merge<Lesson>(base, extra, (l) => l.id);
+});
+
+final textsProvider = FutureProvider<List<ReadingText>>((ref) async {
+  final paths = <String>['assets/content/reading/texts.json'];
+  paths.addAll(_dataPaths('texts', 10));
+  final base = await _loadAll<ReadingText>(paths, ReadingText.fromJson);
+  final extra =
+      (await readLocalItems('texts')).map(ReadingText.fromJson).toList();
+  return _merge<ReadingText>(base, extra, (t) => t.id);
+});
+
+final exercisesProvider = FutureProvider<List<ExerciseSet>>((ref) async {
+  final paths = <String>['assets/content/exercises/exercises.json'];
+  paths.addAll(_dataPaths('exercises', 10));
+  final base = await _loadAll<ExerciseSet>(paths, ExerciseSet.fromJson);
+  final extra =
+      (await readLocalItems('exercises')).map(ExerciseSet.fromJson).toList();
+  return _merge<ExerciseSet>(base, extra, (e) => e.id);
+});
+
+final videosProvider = FutureProvider<List<VideoItem>>((ref) async {
+  final paths = _dataPaths('videos', 10);
+  final base = await _loadAll<VideoItem>(paths, VideoItem.fromJson);
+  final extra =
+      (await readLocalItems('videos')).map(VideoItem.fromJson).toList();
+  return _merge<VideoItem>(base, extra, (v) => v.id);
+});
+
+=== FILE: lib/core/l10n/app_strings_p10.dart ===
+import '../settings/settings_provider.dart';
+import 'app_strings.dart';
+import 'app_strings_p9.dart';
+
+const Map<String, Map<AppLang, String>> appStringsPhase10 = {
+  'tileVideos': {
+    AppLang.darija: 'الفيديوهات',
+    AppLang.arabic: 'الفيديوهات',
+    AppLang.french: 'Vidéos',
+    AppLang.german: 'Videos',
+  },
+  'unitVideos': {
+    AppLang.darija: 'فيديوهات',
+    AppLang.arabic: 'فيديوهات',
+    AppLang.french: 'vidéos',
+    AppLang.german: 'Videos',
+  },
+  'videosEmpty': {
+    AppLang.darija: 'ما كاين حتى فيديو فهاد المستوى بعد.',
+    AppLang.arabic: 'لا توجد فيديوهات في هذا المستوى بعد.',
+    AppLang.french: 'Pas encore de vidéos pour ce niveau.',
+    AppLang.german: 'Für dieses Niveau gibt es noch keine Videos.',
+  },
+  'videoOpenError': {
+    AppLang.darija: 'ما قدرتش نفتح الفيديو. تأكد من الأنترنت وتطبيق YouTube.',
+    AppLang.arabic: 'تعذّر فتح الفيديو. تأكد من الإنترنت وتطبيق YouTube.',
+    AppLang.french: 'Impossible d’ouvrir la vidéo. Vérifiez la connexion et l’application YouTube.',
+    AppLang.german: 'Das Video konnte nicht geöffnet werden. Prüfe die Verbindung und die YouTube-App.',
+  },
+};
+
+extension S10 on S {
+  String t10(String key) => appStringsPhase10[key]?[lang] ?? t9(key);
+}
+
+=== FILE: lib/features/videos/videos_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:url_launcher/url_launcher.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/app_strings_p10.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/content_repository.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/level_provider.dart';
+
+class VideosScreen extends ConsumerWidget {
+  const VideosScreen({super.key});
+
+  Future<void> _open(BuildContext context, S s, String url) async {
+    var ok = false;
+    try {
+      ok = await launchUrl(
+        Uri.parse(url),
+        mode: LaunchMode.externalApplication,
+      );
+    } catch (_) {
+      ok = false;
+    }
+    if (!ok && context.mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text(s.t10('videoOpenError'))),
+      );
+    }
+  }
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final level = ref.watch(levelProvider);
+    final videos = ref.watch(videosProvider);
+
+    return Scaffold(
+      appBar: AppBar(title: Text('${s.t10('tileVideos')} • $level')),
+      body: videos.when(
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, _) => Center(child: Text('$e')),
+        data: (all) {
+          final list = all.where((v) => v.level == level).toList();
+          if (list.isEmpty) {
+            return Center(
+              child: Padding(
+                padding: const EdgeInsets.all(24),
+                child: Text(
+                  s.t10('videosEmpty'),
+                  textAlign: TextAlign.center,
+                ),
+              ),
+            );
+          }
+          return ListView.builder(
+            padding: const EdgeInsets.all(16),
+            itemCount: list.length,
+            itemBuilder: (context, i) {
+              final v = list[i];
+              return Card(
+                child: ListTile(
+                  leading: const CircleAvatar(child: Icon(Icons.play_arrow)),
+                  title: Text(pickLang(v.title, lang)),
+                  subtitle: Text(pickLang(v.description, lang)),
+                  trailing: const Icon(Icons.open_in_new),
+                  onTap: () => _open(context, s, v.url),
+                ),
+              );
+            },
+          );
+        },
+      ),
+    );
+  }
+}
+
+=== FILE: lib/features/home/home_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/app_strings_p10.dart';
+import '../../core/l10n/app_strings_p3.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/content_repository.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/level_provider.dart';
+import '../../data/progress/progress_provider.dart';
+import '../course/lesson_list_screen.dart';
+import '../exercises/exercises_screen.dart';
+import '../grammar/lesson_screen.dart';
+import '../reading/reading_list_screen.dart';
+import '../settings/settings_screen.dart';
+import '../videos/videos_screen.dart';
+
+class HomeScreen extends ConsumerWidget {
+  const HomeScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final level = ref.watch(levelProvider);
+    final progress = ref.watch(progressProvider);
+    final lessons = ref.watch(lessonsProvider);
+    final textCount = (ref.watch(textsProvider).valueOrNull ?? [])
+        .where((t) => t.level == level)
+        .length;
+    final setCount = (ref.watch(exercisesProvider).valueOrNull ?? [])
+        .where((e) => e.level == level)
+        .length;
+    final videoCount = (ref.watch(videosProvider).valueOrNull ?? [])
+        .where((v) => v.level == level)
+        .length;
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(s.t('appName')),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.settings),
+            tooltip: s.t('settings'),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const SettingsScreen()),
+            ),
+          ),
+        ],
+      ),
+      body: lessons.when(
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, _) => Center(child: Text('$e')),
+        data: (list) => _Dashboard(
+          s: s,
+          lang: lang,
+          level: level,
+          progress: progress,
+          lessons: list,
+          textCount: textCount,
+          setCount: setCount,
+          videoCount: videoCount,
+          onLevel: (lv) => ref.read(levelProvider.notifier).set(lv),
+        ),
+      ),
+    );
+  }
+}
+
+class _Dashboard extends StatelessWidget {
+  final S s;
+  final String lang;
+  final String level;
+  final Progress progress;
+  final List<Lesson> allLessons;
+  final int textCount;
+  final int setCount;
+  final int videoCount;
+  final void Function(String) onLevel;
+
+  _Dashboard({
+    required this.s,
+    required this.lang,
+    required this.level,
+    required this.progress,
+    required List<Lesson> lessons,
+    required this.textCount,
+    required this.setCount,
+    required this.videoCount,
+    required this.onLevel,
+  }) : allLessons = lessons;
+
+  @override
+  Widget build(BuildContext context) {
+    final now = DateTime.now();
+    final theme = Theme.of(context);
+    final levels = allLevels
+        .where((lv) => allLessons.any((l) => l.level == lv))
+        .toList();
+    final lessons = allLessons.where((l) => l.level == level).toList();
+    final total = lessons.length;
+    final done =
+        lessons.where((l) => progress.completed.contains(l.id)).length;
+    final ratio = total == 0 ? 0.0 : done / total;
+    final basic = lessons.where((l) => l.kind == 'lesson').toList();
+    final grammar = lessons.where((l) => l.kind == 'grammar').toList();
+    final pending =
+        lessons.where((l) => !progress.completed.contains(l.id)).toList();
+    final next = pending.isEmpty ? null : pending.first;
+
+    int doneIn(List<Lesson> l) =>
+        l.where((x) => progress.completed.contains(x.id)).length;
+
+    final recent = <Lesson>[];
+    for (final id in progress.recent) {
+      for (final l in allLessons) {
+        if (l.id == id) recent.add(l);
+      }
+    }
+
+    final goalReached = progress.todayDone(now) >= 1;
+    final streak = progress.currentStreak(now);
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    final arrow = rtl ? Icons.chevron_left : Icons.chevron_right;
+
+    void go(Widget w) {
+      Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
+    }
+
+    return ListView(
+      padding: const EdgeInsets.all(12),
+      children: [
+        if (levels.length > 1)
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 4),
+            child: Wrap(
+              spacing: 8,
+              children: [
+                for (final lv in levels)
+                  ChoiceChip(
+                    label: Text(lv),
+                    selected: lv == level,
+                    onSelected: (_) => onLevel(lv),
+                  ),
+              ],
+            ),
+          ),
+        Row(
+          children: [
+            Expanded(
+              child: _Tile(
+                icon: Icons.school,
+                color: const Color(0xFFB71C1C),
+                title: s.t3('tileLessons'),
+                subtitle: '${doneIn(basic)} / ${basic.length}',
+                onTap: () => go(const LessonListScreen(
+                    kind: 'lesson', titleKey: 'tileLessons')),
+              ),
+            ),
+            Expanded(
+              child: _Tile(
+                icon: Icons.spellcheck,
+                color: const Color(0xFF1565C0),
+                title: s.t3('tileGrammar'),
+                subtitle: '${doneIn(grammar)} / ${grammar.length}',
+                onTap: () => go(const LessonListScreen(
+                    kind: 'grammar', titleKey: 'tileGrammar')),
+              ),
+            ),
+          ],
+        ),
+        Row(
+          children: [
+            Expanded(
+              child: _Tile(
+                icon: Icons.auto_stories,
+                color: const Color(0xFF2E7D32),
+                title: s.t3('tileTexts'),
+                subtitle: '$textCount ${s.t3('unitTexts')}',
+                onTap: () => go(const ReadingListScreen()),
+              ),
+            ),
+            Expanded(
+              child: _Tile(
+                icon: Icons.quiz,
+                color: const Color(0xFFEF6C00),
+                title: s.t3('tileExercises'),
+                subtitle: '$setCount ${s.t3('unitSets')}',
+                onTap: () => go(const ExercisesScreen()),
+              ),
+            ),
+          ],
+        ),
+        Row(
+          children: [
+            Expanded(
+              child: _Tile(
+                icon: Icons.play_circle_fill,
+                color: const Color(0xFF6A1B9A),
+                title: s.t10('tileVideos'),
+                subtitle: '$videoCount ${s.t10('unitVideos')}',
+                onTap: () => go(const VideosScreen()),
+              ),
+            ),
+            const Expanded(child: SizedBox()),
+          ],
+        ),
+        const SizedBox(height: 8),
+        Card(
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text('${s.t('currentLevel')}: $level',
+                    style: theme.textTheme.titleLarge),
+                const SizedBox(height: 12),
+                LinearProgressIndicator(
+                  value: ratio,
+                  minHeight: 10,
+                  borderRadius: BorderRadius.circular(8),
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  '${s.t('completedLessons')}: $done / $total  •  ${(ratio * 100).round()}%',
+                ),
+              ],
+            ),
+          ),
+        ),
+        IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Expanded(
+                child: Card(
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(Icons.local_fire_department,
+                            size: 32, color: theme.colorScheme.secondary),
+                        Text('$streak',
+                            style: theme.textTheme.headlineMedium),
+                        Text(s.t('streak'), textAlign: TextAlign.center),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+              Expanded(
+                child: Card(
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(
+                          goalReached ? Icons.check_circle : Icons.flag,
+                          size: 32,
+                          color: theme.colorScheme.primary,
+                        ),
+                        const SizedBox(height: 8),
+                        Text(
+                          s.t(goalReached ? 'goalDone' : 'dailyGoal'),
+                          textAlign: TextAlign.center,
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 8),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 4),
+          child: Text(s.t('nextLesson'), style: theme.textTheme.titleMedium),
+        ),
+        const SizedBox(height: 4),
+        if (next != null)
+          Card(
+            child: ListTile(
+              title: Text(pickLang(next.title, lang)),
+              subtitle: Text(pickLang(next.summary, lang)),
+              trailing: Icon(arrow),
+              onTap: () => go(LessonScreen(lesson: next)),
+            ),
+          )
+        else
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Text(s.t('allDone')),
+            ),
+          ),
+        const SizedBox(height: 8),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 4),
+          child: Text(s.t('recent'), style: theme.textTheme.titleMedium),
+        ),
+        const SizedBox(height: 4),
+        if (recent.isEmpty)
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 4),
+            child: Text(s.t('noRecent')),
+          )
+        else
+          for (final l in recent)
+            Card(
+              child: ListTile(
+                leading: const Icon(Icons.check_circle),
+                title: Text(pickLang(l.title, lang)),
+                trailing: Icon(arrow),
+                onTap: () => go(LessonScreen(lesson: l)),
+              ),
+            ),
+      ],
+    );
+  }
+}
+
+class _Tile extends StatelessWidget {
+  final IconData icon;
+  final Color color;
+  final String title;
+  final String subtitle;
+  final VoidCallback onTap;
+
+  const _Tile({
+    required this.icon,
+    required this.color,
+    required this.title,
+    required this.subtitle,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Card(
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: onTap,
+        child: SizedBox(
+          height: 140,
+          child: Padding(
+            padding: const EdgeInsets.all(12),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                CircleAvatar(
+                  radius: 26,
+                  backgroundColor: color.withAlpha(40),
+                  child: Icon(icon, color: color, size: 30),
+                ),
+                const SizedBox(height: 10),
+                Text(
+                  title,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.titleMedium
+                      ?.copyWith(fontWeight: FontWeight.bold),
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  subtitle,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.bodySmall,
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+=== FILE: test/phase15_test.dart ===
+import 'dart:convert';
+import 'dart:io';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:deutsch_lernen/core/l10n/app_strings_p10.dart';
+import 'package:deutsch_lernen/core/settings/settings_provider.dart';
+import 'package:deutsch_lernen/data/models/video.dart';
+
+const _langs = ['darija', 'arabic', 'french', 'german'];
+
+bool _ok(Map<String, String> m, String k) => m[k]?.trim().isNotEmpty ?? false;
+
+String _name(File f) => f.path.split(Platform.pathSeparator).last;
+
+void main() {
+  test('نصوص الفيديوهات موجودة بالـ 4 لغات', () {
+    appStringsPhase10.forEach((key, tr) {
+      for (final lang in AppLang.values) {
+        expect(tr[lang]?.trim().isNotEmpty ?? false, true,
+            reason: 'ناقصة: $key / ${lang.name}');
+      }
+    });
+  });
+
+  test('ملفات الفيديوهات صحيحة', () {
+    final files = Directory('assets/content/data')
+        .listSync()
+        .whereType<File>()
+        .where((f) => _name(f).startsWith('videos_') && _name(f).endsWith('.json'))
+        .toList();
+    expect(files.isNotEmpty, true);
+    final ids = <String>{};
+    for (final f in files) {
+      final lvl = _name(f).split('_')[1].toUpperCase();
+      for (final e in json.decode(f.readAsStringSync()) as List<dynamic>) {
+        final v = VideoItem.fromJson(e as Map<String, dynamic>);
+        expect(ids.add(v.id), true, reason: 'id مكرر ${v.id}');
+        expect(v.level, lvl, reason: '${v.id} level');
+        expect(v.url.startsWith('https://'), true, reason: '${v.id} url');
+        for (final lang in _langs) {
+          expect(_ok(v.title, lang), true, reason: '${v.id} title $lang');
+          expect(_ok(v.description, lang), true,
+              reason: '${v.id} description $lang');
+        }
+      }
+    }
+  });
+}
+
+=== FILE: assets/content/data/videos_a1_01.json ===
+[
+ {
+  "id": "v_a1_01",
+  "level": "A1",
+  "title": {
+   "darija": "التحية والتعريف بالنفس",
+   "arabic": "التحية والتعريف بالنفس",
+   "french": "Salutations et présentation",
+   "german": "Begrüßung und Vorstellung"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Begrüßung Vorstellung",
+   "arabic": "نتائج البحث في YouTube: Begrüßung Vorstellung",
+   "french": "Résultats de recherche YouTube : Begrüßung Vorstellung",
+   "german": "YouTube-Suche: Begrüßung Vorstellung"
+  },
+  "url": "https://www.youtube.com/results?search_query=Deutsch+lernen+A1+Begr%C3%BC%C3%9Fung+Vorstellung"
+ },
+ {
+  "id": "v_a1_02",
+  "level": "A1",
+  "title": {
+   "darija": "الأرقام والساعة",
+   "arabic": "الأرقام والساعة",
+   "french": "Nombres et heure",
+   "german": "Zahlen und Uhrzeit"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Zahlen Uhrzeit",
+   "arabic": "نتائج البحث في YouTube: Zahlen Uhrzeit",
+   "french": "Résultats de recherche YouTube : Zahlen Uhrzeit",
+   "german": "YouTube-Suche: Zahlen Uhrzeit"
+  },
+  "url": "https://www.youtube.com/results?search_query=Deutsch+A1+Zahlen+Uhrzeit"
+ },
+ {
+  "id": "v_a1_03",
+  "level": "A1",
+  "title": {
+   "darija": "الأدوات der, die, das",
+   "arabic": "الأدوات der, die, das",
+   "french": "Les articles der, die, das",
+   "german": "Artikel der, die, das"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Artikel der die das",
+   "arabic": "نتائج البحث في YouTube: Artikel der die das",
+   "french": "Résultats de recherche YouTube : Artikel der die das",
+   "german": "YouTube-Suche: Artikel der die das"
+  },
+  "url": "https://www.youtube.com/results?search_query=Deutsch+A1+Artikel+der+die+das"
+ },
+ {
+  "id": "v_a1_04",
+  "level": "A1",
+  "title": {
+   "darija": "الأفعال فالحاضر",
+   "arabic": "الأفعال في المضارع",
+   "french": "Les verbes au présent",
+   "german": "Verben im Präsens"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Verben Präsens",
+   "arabic": "نتائج البحث في YouTube: Verben Präsens",
+   "french": "Résultats de recherche YouTube : Verben Präsens",
+   "german": "YouTube-Suche: Verben Präsens"
+  },
+  "url": "https://www.youtube.com/results?search_query=Deutsch+A1+Verben+Pr%C3%A4sens"
+ },
+ {
+  "id": "v_a1_05",
+  "level": "A1",
+  "title": {
+   "darija": "النطق: Umlaute",
+   "arabic": "النطق: Umlaute",
+   "french": "Prononciation : Umlaute",
+   "german": "Aussprache: Umlaute"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Aussprache Umlaute",
+   "arabic": "نتائج البحث في YouTube: Aussprache Umlaute",
+   "french": "Résultats de recherche YouTube : Aussprache Umlaute",
+   "german": "YouTube-Suche: Aussprache Umlaute"
+  },
+  "url": "https://www.youtube.com/results?search_query=Deutsch+Aussprache+Umlaute+%C3%A4+%C3%B6+%C3%BC"
+ },
+ {
+  "id": "v_a1_06",
+  "level": "A1",
+  "title": {
+   "darija": "دورة Nicos Weg A1",
+   "arabic": "دورة Nicos Weg A1",
+   "french": "Cours Nicos Weg A1",
+   "german": "Kurs: Nicos Weg A1"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Nicos Weg A1",
+   "arabic": "نتائج البحث في YouTube: Nicos Weg A1",
+   "french": "Résultats de recherche YouTube : Nicos Weg A1",
+   "german": "YouTube-Suche: Nicos Weg A1"
+  },
+  "url": "https://www.youtube.com/results?search_query=Nicos+Weg+A1+Deutsche+Welle"
+ }
+]
+
+=== FILE: assets/content/data/videos_a2_01.json ===
+[
+ {
+  "id": "v_a2_01",
+  "level": "A2",
+  "title": {
+   "darija": "الماضي Perfekt",
+   "arabic": "الماضي Perfekt",
+   "french": "Le Perfekt",
+   "german": "Das Perfekt"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Perfekt erklärt",
+   "arabic": "نتائج البحث في YouTube: Perfekt erklärt",
+   "french": "Résultats de recherche YouTube : Perfekt erklärt",
+   "german": "YouTube-Suche: Perfekt erklärt"
+  },
+  "url": "https://www.youtube.com/results?search_query=Deutsch+A2+Perfekt+erkl%C3%A4rt"
+ },
+ {
+  "id": "v_a2_02",
+  "level": "A2",
+  "title": {
+   "darija": "Wechselpräpositionen",
+   "arabic": "Wechselpräpositionen",
+   "french": "Prépositions à double régime",
+   "german": "Wechselpräpositionen"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Wechselpräpositionen",
+   "arabic": "نتائج البحث في YouTube: Wechselpräpositionen",
+   "french": "Résultats de recherche YouTube : Wechselpräpositionen",
+   "german": "YouTube-Suche: Wechselpräpositionen"
+  },
+  "url": "https://www.youtube.com/results?search_query=Deutsch+A2+Wechselpr%C3%A4positionen"
+ },
+ {
+  "id": "v_a2_03",
+  "level": "A2",
+  "title": {
+   "darija": "نهايات الصفات",
+   "arabic": "نهايات الصفات",
+   "french": "Terminaisons des adjectifs",
+   "german": "Adjektivendungen"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Adjektivendungen",
+   "arabic": "نتائج البحث في YouTube: Adjektivendungen",
+   "french": "Résultats de recherche YouTube : Adjektivendungen",
+   "german": "YouTube-Suche: Adjektivendungen"
+  },
+  "url": "https://www.youtube.com/results?search_query=Deutsch+A2+Adjektivendungen"
+ },
+ {
+  "id": "v_a2_04",
+  "level": "A2",
+  "title": {
+   "darija": "weil, dass, wenn",
+   "arabic": "weil, dass, wenn",
+   "french": "weil, dass, wenn",
+   "german": "weil, dass, wenn"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Nebensätze",
+   "arabic": "نتائج البحث في YouTube: Nebensätze",
+   "french": "Résultats de recherche YouTube : Nebensätze",
+   "german": "YouTube-Suche: Nebensätze"
+  },
+  "url": "https://www.youtube.com/results?search_query=Deutsch+A2+weil+dass+wenn+Nebens%C3%A4tze"
+ },
+ {
+  "id": "v_a2_05",
+  "level": "A2",
+  "title": {
+   "darija": "Goethe A2: الاستماع",
+   "arabic": "Goethe A2: الاستماع",
+   "french": "Goethe A2 : écoute",
+   "german": "Goethe A2: Hören"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Goethe A2 Hören",
+   "arabic": "نتائج البحث في YouTube: Goethe A2 Hören",
+   "french": "Résultats de recherche YouTube : Goethe A2 Hören",
+   "german": "YouTube-Suche: Goethe A2 Hören"
+  },
+  "url": "https://www.youtube.com/results?search_query=Goethe+Zertifikat+A2+H%C3%B6ren+Modelltest"
+ },
+ {
+  "id": "v_a2_06",
+  "level": "A2",
+  "title": {
+   "darija": "دورة Nicos Weg A2",
+   "arabic": "دورة Nicos Weg A2",
+   "french": "Cours Nicos Weg A2",
+   "german": "Kurs: Nicos Weg A2"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Nicos Weg A2",
+   "arabic": "نتائج البحث في YouTube: Nicos Weg A2",
+   "french": "Résultats de recherche YouTube : Nicos Weg A2",
+   "german": "YouTube-Suche: Nicos Weg A2"
+  },
+  "url": "https://www.youtube.com/results?search_query=Nicos+Weg+A2+Deutsche+Welle"
+ }
+]
+
+=== FILE: assets/content/data/videos_b1_01.json ===
+[
+ {
+  "id": "v_b1_01",
+  "level": "B1",
+  "title": {
+   "darija": "المبني للمجهول Passiv",
+   "arabic": "المبني للمجهول Passiv",
+   "french": "Le passif",
+   "german": "Das Passiv"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Passiv erklärt",
+   "arabic": "نتائج البحث في YouTube: Passiv erklärt",
+   "french": "Résultats de recherche YouTube : Passiv erklärt",
+   "german": "YouTube-Suche: Passiv erklärt"
+  },
+  "url": "https://www.youtube.com/results?search_query=Deutsch+B1+Passiv+erkl%C3%A4rt"
+ },
+ {
+  "id": "v_b1_02",
+  "level": "B1",
+  "title": {
+   "darija": "Konjunktiv II",
+   "arabic": "Konjunktiv II",
+   "french": "Le Konjunktiv II",
+   "german": "Der Konjunktiv II"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Konjunktiv II",
+   "arabic": "نتائج البحث في YouTube: Konjunktiv II",
+   "french": "Résultats de recherche YouTube : Konjunktiv II",
+   "german": "YouTube-Suche: Konjunktiv II"
+  },
+  "url": "https://www.youtube.com/results?search_query=Deutsch+B1+Konjunktiv+II"
+ },
+ {
+  "id": "v_b1_03",
+  "level": "B1",
+  "title": {
+   "darija": "Goethe B1: الكلام",
+   "arabic": "Goethe B1: المحادثة",
+   "french": "Goethe B1 : oral",
+   "german": "Goethe B1: Sprechen"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Goethe B1 Sprechen",
+   "arabic": "نتائج البحث في YouTube: Goethe B1 Sprechen",
+   "french": "Résultats de recherche YouTube : Goethe B1 Sprechen",
+   "german": "YouTube-Suche: Goethe B1 Sprechen"
+  },
+  "url": "https://www.youtube.com/results?search_query=Goethe+Zertifikat+B1+Sprechen+Beispiel"
+ },
+ {
+  "id": "v_b1_04",
+  "level": "B1",
+  "title": {
+   "darija": "دورة Nicos Weg B1",
+   "arabic": "دورة Nicos Weg B1",
+   "french": "Cours Nicos Weg B1",
+   "german": "Kurs: Nicos Weg B1"
+  },
+  "description": {
+   "darija": "نتائج البحث فـ YouTube: Nicos Weg B1",
+   "arabic": "نتائج البحث في YouTube: Nicos Weg B1",
+   "french": "Résultats de recherche YouTube : Nicos Weg B1",
+   "german": "YouTube-Suche: Nicos Weg B1"
+  },
+  "url": "https://www.youtube.com/results?search_query=Nicos+Weg+B1+Deutsche+Welle"
+ }
+]
+
