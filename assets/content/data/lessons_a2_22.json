@@ -20,14 +20,14 @@
     "text": {
      "darija": "إمتى كيمشي القطار؟",
      "arabic": "إمتى كيمشي القطار؟",
-     "french": "",
+     "french": "Quand part le train ?",
      "german": "Wann fährt der Zug ab?"
     },
     "examples": [
      {
       "de": "Wann fährt der Zug ab?",
       "ar": "إمتى كيمشي القطار؟",
-      "fr": ""
+      "fr": "Quand part le train ?"
      }
     ]
    },
@@ -35,14 +35,14 @@
     "text": {
      "darija": "تذكرة لبرلين من فضلك",
      "arabic": "تذكرة لبرلين من فضلك",
-     "french": "",
+     "french": "Un billet pour Berlin, s'il vous plaît.",
      "german": "Eine Fahrkarte nach Berlin, bitte."
     },
     "examples": [
      {
       "de": "Eine Fahrkarte nach Berlin, bitte.",
       "ar": "تذكرة لبرلين من فضلك",
-      "fr": ""
+      "fr": "Un billet pour Berlin, s'il vous plaît."
      }
     ]
    },
@@ -50,14 +50,14 @@
     "text": {
      "darija": "القطار عندو تأخير",
      "arabic": "القطار عندو تأخير",
-     "french": "",
+     "french": "Le train a du retard.",
      "german": "Der Zug hat Verspätung."
     },
     "examples": [
      {
       "de": "Der Zug hat Verspätung.",
       "ar": "القطار عندو تأخير",
-      "fr": ""
+      "fr": "Le train a du retard."
      }
     ]
    },
@@ -65,14 +65,14 @@
     "text": {
      "darija": "من أي رصيف؟",
      "arabic": "من أي رصيف؟",
-     "french": "",
+     "french": "De quel quai ?",
      "german": "Von welchem Gleis?"
     },
     "examples": [
      {
       "de": "Von welchem Gleis?",
       "ar": "من أي رصيف؟",
-      "fr": ""
+      "fr": "De quel quai ?"
      }
     ]
    }
@@ -109,14 +109,14 @@
     "text": {
      "darija": "عندي صداع",
      "arabic": "عندي صداع",
-     "french": "",
+     "french": "J'ai mal à la tête.",
      "german": "Ich habe Kopfschmerzen."
     },
     "examples": [
      {
       "de": "Ich habe Kopfschmerzen.",
       "ar": "عندي صداع",
-      "fr": ""
+      "fr": "J'ai mal à la tête."
      }
     ]
    },
@@ -124,14 +124,14 @@
     "text": {
      "darija": "من إمتى ونتا مريض؟",
      "arabic": "من إمتى ونتا مريض؟",
-     "french": "",
+     "french": "Depuis quand êtes-vous malade ?",
      "german": "Seit wann sind Sie krank?"
     },
     "examples": [
      {
       "de": "Seit wann sind Sie krank?",
       "ar": "من إمتى ونتا مريض؟",
-      "fr": ""
+      "fr": "Depuis quand êtes-vous malade ?"
      }
     ]
    },
@@ -139,14 +139,14 @@
     "text": {
      "darija": "خد هاد الحبوب",
      "arabic": "خد هاد الحبوب",
-     "french": "",
+     "french": "Prenez ces médicaments.",
      "german": "Nehmen Sie diese Tabletten."
     },
     "examples": [
      {
       "de": "Nehmen Sie diese Tabletten.",
       "ar": "خد هاد الحبوب",
-      "fr": ""
+      "fr": "Prenez ces médicaments."
      }
     ]
    },
@@ -154,14 +154,14 @@
     "text": {
      "darija": "بالشفاء!",
      "arabic": "بالشفاء!",
-     "french": "",
+     "french": "Bon rétablissement !",
      "german": "Gute Besserung!"
     },
     "examples": [
      {
       "de": "Gute Besserung!",
       "ar": "بالشفاء!",
-      "fr": ""
+      "fr": "Bon rétablissement !"
      }
     ]
    }
@@ -198,14 +198,14 @@
     "text": {
      "darija": "كنقلب على شقة",
      "arabic": "كنقلب على شقة",
-     "french": "",
+     "french": "Je cherche un appartement.",
      "german": "Ich suche eine Wohnung."
     },
     "examples": [
      {
       "de": "Ich suche eine Wohnung.",
       "ar": "كنقلب على شقة",
-      "fr": ""
+      "fr": "Je cherche un appartement."
      }
     ]
    },
@@ -213,14 +213,14 @@
     "text": {
      "darija": "شحال الكراء؟",
      "arabic": "شحال الكراء؟",
-     "french": "",
+     "french": "Quel est le loyer ?",
      "german": "Wie hoch ist die Miete?"
     },
     "examples": [
      {
       "de": "Wie hoch ist die Miete?",
       "ar": "شحال الكراء؟",
-      "fr": ""
+      "fr": "Quel est le loyer ?"
      }
     ]
    },
@@ -228,14 +228,14 @@
     "text": {
      "darija": "الشقة مضيئة",
      "arabic": "الشقة مضيئة",
-     "french": "",
+     "french": "L'appartement est lumineux.",
      "german": "Die Wohnung ist hell."
     },
     "examples": [
      {
       "de": "Die Wohnung ist hell.",
       "ar": "الشقة مضيئة",
-      "fr": ""
+      "fr": "L'appartement est lumineux."
      }
     ]
    },
@@ -243,14 +243,14 @@
     "text": {
      "darija": "من إمتى خاوية؟",
      "arabic": "من إمتى خاوية؟",
-     "french": "",
+     "french": "À partir de quand est-il libre ?",
      "german": "Ab wann ist sie frei?"
     },
     "examples": [
      {
       "de": "Ab wann ist sie frei?",
       "ar": "من إمتى خاوية؟",
-      "fr": ""
+      "fr": "À partir de quand est-il libre ?"
      }
     ]
    }
@@ -287,14 +287,14 @@
     "text": {
      "darija": "عندي تجربة",
      "arabic": "عندي تجربة",
-     "french": "",
+     "french": "J'ai de l'expérience.",
      "german": "Ich habe Erfahrung."
     },
     "examples": [
      {
       "de": "Ich habe Erfahrung.",
       "ar": "عندي تجربة",
-      "fr": ""
+      "fr": "J'ai de l'expérience."
      }
     ]
    },
@@ -302,14 +302,14 @@
     "text": {
      "darija": "كنخدم في فريق",
      "arabic": "كنخدم في فريق",
-     "french": "",
+     "french": "Je travaille en équipe.",
      "german": "Ich arbeite im Team."
     },
     "examples": [
      {
       "de": "Ich arbeite im Team.",
       "ar": "كنخدم في فريق",
-      "fr": ""
+      "fr": "Je travaille en équipe."
      }
     ]
    },
@@ -317,14 +317,14 @@
     "text": {
      "darija": "إمتى نقدر نبدا؟",
      "arabic": "إمتى نقدر نبدا؟",
-     "french": "",
+     "french": "Quand puis-je commencer ?",
      "german": "Wann kann ich anfangen?"
     },
     "examples": [
      {
       "de": "Wann kann ich anfangen?",
       "ar": "إمتى نقدر نبدا؟",
-      "fr": ""
+      "fr": "Quand puis-je commencer ?"
      }
     ]
    },
@@ -332,14 +332,14 @@
     "text": {
      "darija": "السيرة الذاتية ديالي هنا",
      "arabic": "السيرة الذاتية ديالي هنا",
-     "french": "",
+     "french": "Voici mon CV.",
      "german": "Mein Lebenslauf ist hier."
     },
     "examples": [
      {
       "de": "Mein Lebenslauf ist hier.",
       "ar": "السيرة الذاتية ديالي هنا",
-      "fr": ""
+      "fr": "Voici mon CV."
      }
     ]
    }
@@ -376,14 +376,14 @@
     "text": {
      "darija": "غادي نمشي للبحر",
      "arabic": "غادي نمشي للبحر",
-     "french": "",
+     "french": "Je vais à la mer.",
      "german": "Ich fahre ans Meer."
     },
     "examples": [
      {
       "de": "Ich fahre ans Meer.",
       "ar": "غادي نمشي للبحر",
-      "fr": ""
+      "fr": "Je vais à la mer."
      }
     ]
    },
@@ -391,14 +391,14 @@
     "text": {
      "darija": "حجزنا أوطيل",
      "arabic": "حجزنا أوطيل",
-     "french": "",
+     "french": "Nous avons réservé un hôtel.",
      "german": "Wir haben ein Hotel gebucht."
     },
     "examples": [
      {
       "de": "Wir haben ein Hotel gebucht.",
       "ar": "حجزنا أوطيل",
-      "fr": ""
+      "fr": "Nous avons réservé un hôtel."
      }
     ]
    },
@@ -406,14 +406,14 @@
     "text": {
      "darija": "الرحلة كتدوم ثلاث سوايع",
      "arabic": "الرحلة كتدوم ثلاث سوايع",
-     "french": "",
+     "french": "Le vol dure trois heures.",
      "german": "Der Flug dauert drei Stunden."
     },
     "examples": [
      {
       "de": "Der Flug dauert drei Stunden.",
       "ar": "الرحلة كتدوم ثلاث سوايع",
-      "fr": ""
+      "fr": "Le vol dure trois heures."
      }
     ]
    },
@@ -421,14 +421,14 @@
     "text": {
      "darija": "كنصور بزاف",
      "arabic": "كنصور بزاف",
-     "french": "",
+     "french": "Je prends beaucoup de photos.",
      "german": "Ich mache viele Fotos."
     },
     "examples": [
      {
       "de": "Ich mache viele Fotos.",
       "ar": "كنصور بزاف",
-      "fr": ""
+      "fr": "Je prends beaucoup de photos."
      }
     ]
    }
@@ -465,14 +465,14 @@
     "text": {
      "darija": "أفعال الحركة مع sein.",
      "arabic": "أفعال الحركة مع sein.",
-     "french": "",
+     "french": "Je suis allé à Berlin.",
      "german": "Ich bin nach Berlin gefahren."
     },
     "examples": [
      {
       "de": "Ich bin nach Berlin gefahren.",
       "ar": "أفعال الحركة مع sein.",
-      "fr": ""
+      "fr": "Je suis allé à Berlin."
      }
     ]
    },
@@ -480,14 +480,14 @@
     "text": {
      "darija": "أفعال الحركة مع sein.",
      "arabic": "أفعال الحركة مع sein.",
-     "french": "",
+     "french": "Elle s'est levée tôt.",
      "german": "Sie ist früh aufgestanden."
     },
     "examples": [
      {
       "de": "Sie ist früh aufgestanden.",
       "ar": "أفعال الحركة مع sein.",
-      "fr": ""
+      "fr": "Elle s'est levée tôt."
      }
     ]
    },
@@ -495,14 +495,14 @@
     "text": {
      "darija": "أفعال الحركة مع sein.",
      "arabic": "أفعال الحركة مع sein.",
-     "french": "",
+     "french": "Nous sommes restés à la maison.",
      "german": "Wir sind zu Hause geblieben."
     },
     "examples": [
      {
       "de": "Wir sind zu Hause geblieben.",
       "ar": "أفعال الحركة مع sein.",
-      "fr": ""
+      "fr": "Nous sommes restés à la maison."
      }
     ]
    },
@@ -510,14 +510,14 @@
     "text": {
      "darija": "أفعال الحركة مع sein.",
      "arabic": "أفعال الحركة مع sein.",
-     "french": "",
+     "french": "Il a couru vite.",
      "german": "Er ist schnell gelaufen."
     },
     "examples": [
      {
       "de": "Er ist schnell gelaufen.",
       "ar": "أفعال الحركة مع sein.",
-      "fr": ""
+      "fr": "Il a couru vite."
      }
     ]
    }
@@ -544,14 +544,14 @@
     "text": {
      "darija": "الفعل في آخر الجملة الفرعية.",
      "arabic": "الفعل في آخر الجملة الفرعية.",
-     "french": "",
+     "french": "J'apprends l'allemand parce que je veux travailler en Allemagne.",
      "german": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte."
     },
     "examples": [
      {
       "de": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
       "ar": "الفعل في آخر الجملة الفرعية.",
-      "fr": ""
+      "fr": "J'apprends l'allemand parce que je veux travailler en Allemagne."
      }
     ]
    },
@@ -559,14 +559,14 @@
     "text": {
      "darija": "الفعل في آخر الجملة الفرعية.",
      "arabic": "الفعل في آخر الجملة الفرعية.",
-     "french": "",
+     "french": "Il dit qu'il viendra demain.",
      "german": "Er sagt, dass er morgen kommt."
     },
     "examples": [
      {
       "de": "Er sagt, dass er morgen kommt.",
       "ar": "الفعل في آخر الجملة الفرعية.",
-      "fr": ""
+      "fr": "Il dit qu'il viendra demain."
      }
     ]
    },
@@ -574,14 +574,14 @@
     "text": {
      "darija": "الفعل في آخر الجملة الفرعية.",
      "arabic": "الفعل في آخر الجملة الفرعية.",
-     "french": "",
+     "french": "Elle reste à la maison parce qu'elle est malade.",
      "german": "Sie bleibt zu Hause, weil sie krank ist."
     },
     "examples": [
      {
       "de": "Sie bleibt zu Hause, weil sie krank ist.",
       "ar": "الفعل في آخر الجملة الفرعية.",
-      "fr": ""
+      "fr": "Elle reste à la maison parce qu'elle est malade."
      }
     ]
    },
@@ -589,14 +589,14 @@
     "text": {
      "darija": "الفعل في آخر الجملة الفرعية.",
      "arabic": "الفعل في آخر الجملة الفرعية.",
-     "french": "",
+     "french": "J'espère que tu viendras.",
      "german": "Ich hoffe, dass du kommst."
     },
     "examples": [
      {
       "de": "Ich hoffe, dass du kommst.",
       "ar": "الفعل في آخر الجملة الفرعية.",
-      "fr": ""
+      "fr": "J'espère que tu viendras."
      }
     ]
    }

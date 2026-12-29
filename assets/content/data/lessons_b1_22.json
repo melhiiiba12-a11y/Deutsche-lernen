@@ -20,14 +20,14 @@
     "text": {
      "darija": "خاصنا نحميو البيئة",
      "arabic": "خاصنا نحميو البيئة",
-     "french": "",
+     "french": "Nous devons protéger l'environnement.",
      "german": "Wir müssen die Umwelt schützen."
     },
     "examples": [
      {
       "de": "Wir müssen die Umwelt schützen.",
       "ar": "خاصنا نحميو البيئة",
-      "fr": ""
+      "fr": "Nous devons protéger l'environnement."
      }
     ]
    },
@@ -35,14 +35,14 @@
     "text": {
      "darija": "البلاستيك مشكلة كبيرة",
      "arabic": "البلاستيك مشكلة كبيرة",
-     "french": "",
+     "french": "Le plastique est un grand problème.",
      "german": "Plastik ist ein großes Problem."
     },
     "examples": [
      {
       "de": "Plastik ist ein großes Problem.",
       "ar": "البلاستيك مشكلة كبيرة",
-      "fr": ""
+      "fr": "Le plastique est un grand problème."
      }
     ]
    },
@@ -50,14 +50,14 @@
     "text": {
      "darija": "كنمشي بالدراجة",
      "arabic": "كنمشي بالدراجة",
-     "french": "",
+     "french": "Je vais à vélo.",
      "german": "Ich fahre mit dem Fahrrad."
     },
     "examples": [
      {
       "de": "Ich fahre mit dem Fahrrad.",
       "ar": "كنمشي بالدراجة",
-      "fr": ""
+      "fr": "Je vais à vélo."
      }
     ]
    },
@@ -65,14 +65,14 @@
     "text": {
      "darija": "إعادة التدوير مهمة",
      "arabic": "إعادة التدوير مهمة",
-     "french": "",
+     "french": "Le recyclage est important.",
      "german": "Recycling ist wichtig."
     },
     "examples": [
      {
       "de": "Recycling ist wichtig.",
       "ar": "إعادة التدوير مهمة",
-      "fr": ""
+      "fr": "Le recyclage est important."
      }
     ]
    }
@@ -109,14 +109,14 @@
     "text": {
      "darija": "الإنترنت كيبدل حياتنا",
      "arabic": "الإنترنت كيبدل حياتنا",
-     "french": "",
+     "french": "Internet change notre vie.",
      "german": "Das Internet verändert unser Leben."
     },
     "examples": [
      {
       "de": "Das Internet verändert unser Leben.",
       "ar": "الإنترنت كيبدل حياتنا",
-      "fr": ""
+      "fr": "Internet change notre vie."
      }
     ]
    },
@@ -124,14 +124,14 @@
     "text": {
      "darija": "كنخدم من الدار",
      "arabic": "كنخدم من الدار",
-     "french": "",
+     "french": "Je travaille de la maison.",
      "german": "Ich arbeite von zu Hause."
     },
     "examples": [
      {
       "de": "Ich arbeite von zu Hause.",
       "ar": "كنخدم من الدار",
-      "fr": ""
+      "fr": "Je travaille de la maison."
      }
     ]
    },
@@ -139,14 +139,14 @@
     "text": {
      "darija": "الذكاء الاصطناعي كيعاونا",
      "arabic": "الذكاء الاصطناعي كيعاونا",
-     "french": "",
+     "french": "L'intelligence artificielle nous aide.",
      "german": "Künstliche Intelligenz hilft uns."
     },
     "examples": [
      {
       "de": "Künstliche Intelligenz hilft uns.",
       "ar": "الذكاء الاصطناعي كيعاونا",
-      "fr": ""
+      "fr": "L'intelligence artificielle nous aide."
      }
     ]
    },
@@ -154,14 +154,14 @@
     "text": {
      "darija": "خاص الواحد يكون حذر",
      "arabic": "خاص الواحد يكون حذر",
-     "french": "",
+     "french": "Il faut être prudent.",
      "german": "Man muss vorsichtig sein."
     },
     "examples": [
      {
       "de": "Man muss vorsichtig sein.",
       "ar": "خاص الواحد يكون حذر",
-      "fr": ""
+      "fr": "Il faut être prudent."
      }
     ]
    }
@@ -198,14 +198,14 @@
     "text": {
      "darija": "الرياضة صحية",
      "arabic": "الرياضة صحية",
-     "french": "",
+     "french": "Le sport est bon pour la santé.",
      "german": "Sport ist gesund."
     },
     "examples": [
      {
       "de": "Sport ist gesund.",
       "ar": "الرياضة صحية",
-      "fr": ""
+      "fr": "Le sport est bon pour la santé."
      }
     ]
    },
@@ -213,14 +213,14 @@
     "text": {
      "darija": "كنجري كل صباح",
      "arabic": "كنجري كل صباح",
-     "french": "",
+     "french": "Je cours chaque matin.",
      "german": "Ich laufe jeden Morgen."
     },
     "examples": [
      {
       "de": "Ich laufe jeden Morgen.",
       "ar": "كنجري كل صباح",
-      "fr": ""
+      "fr": "Je cours chaque matin."
      }
     ]
    },
@@ -228,14 +228,14 @@
     "text": {
      "darija": "خاص الواحد ينعس بما فيه الكفاية",
      "arabic": "خاص الواحد ينعس بما فيه الكفاية",
-     "french": "",
+     "french": "Il faut dormir suffisamment.",
      "german": "Man sollte genug schlafen."
     },
     "examples": [
      {
       "de": "Man sollte genug schlafen.",
       "ar": "خاص الواحد ينعس بما فيه الكفاية",
-      "fr": ""
+      "fr": "Il faut dormir suffisamment."
      }
     ]
    },
@@ -243,14 +243,14 @@
     "text": {
      "darija": "التغذية المتوازنة مهمة",
      "arabic": "التغذية المتوازنة مهمة",
-     "french": "",
+     "french": "Une alimentation équilibrée est importante.",
      "german": "Eine ausgewogene Ernährung ist wichtig."
     },
     "examples": [
      {
       "de": "Eine ausgewogene Ernährung ist wichtig.",
       "ar": "التغذية المتوازنة مهمة",
-      "fr": ""
+      "fr": "Une alimentation équilibrée est importante."
      }
     ]
    }
@@ -287,14 +287,14 @@
     "text": {
      "darija": "كل ثقافة مختلفة",
      "arabic": "كل ثقافة مختلفة",
-     "french": "",
+     "french": "Chaque culture est différente.",
      "german": "Jede Kultur ist anders."
     },
     "examples": [
      {
       "de": "Jede Kultur ist anders.",
       "ar": "كل ثقافة مختلفة",
-      "fr": ""
+      "fr": "Chaque culture est différente."
      }
     ]
    },
@@ -302,14 +302,14 @@
     "text": {
      "darija": "الاحترام مهم بزاف",
      "arabic": "الاحترام مهم بزاف",
-     "french": "",
+     "french": "Le respect est très important.",
      "german": "Respekt ist sehr wichtig."
     },
     "examples": [
      {
       "de": "Respekt ist sehr wichtig.",
       "ar": "الاحترام مهم بزاف",
-      "fr": ""
+      "fr": "Le respect est très important."
      }
     ]
    },
@@ -317,14 +317,14 @@
     "text": {
      "darija": "كنتعلمو من بعضنا",
      "arabic": "كنتعلمو من بعضنا",
-     "french": "",
+     "french": "Nous apprenons les uns des autres.",
      "german": "Wir lernen voneinander."
     },
     "examples": [
      {
       "de": "Wir lernen voneinander.",
       "ar": "كنتعلمو من بعضنا",
-      "fr": ""
+      "fr": "Nous apprenons les uns des autres."
      }
     ]
    },
@@ -332,14 +332,14 @@
     "text": {
      "darija": "الاندماج خاصو الوقت",
      "arabic": "الاندماج خاصو الوقت",
-     "french": "",
+     "french": "L'intégration demande du temps.",
      "german": "Integration braucht Zeit."
     },
     "examples": [
      {
       "de": "Integration braucht Zeit.",
       "ar": "الاندماج خاصو الوقت",
-      "fr": ""
+      "fr": "L'intégration demande du temps."
      }
     ]
    }
@@ -376,14 +376,14 @@
     "text": {
      "darija": "بغيت نقرا في ألمانيا",
      "arabic": "بغيت نقرا في ألمانيا",
-     "french": "",
+     "french": "Je veux étudier en Allemagne.",
      "german": "Ich möchte in Deutschland studieren."
     },
     "examples": [
      {
       "de": "Ich möchte in Deutschland studieren.",
       "ar": "بغيت نقرا في ألمانيا",
-      "fr": ""
+      "fr": "Je veux étudier en Allemagne."
      }
     ]
    },
@@ -391,14 +391,14 @@
     "text": {
      "darija": "الهدف ديالي خدمة مزيانة",
      "arabic": "الهدف ديالي خدمة مزيانة",
-     "french": "",
+     "french": "Mon objectif est un bon travail.",
      "german": "Mein Ziel ist ein guter Job."
     },
     "examples": [
      {
       "de": "Mein Ziel ist ein guter Job.",
       "ar": "الهدف ديالي خدمة مزيانة",
-      "fr": ""
+      "fr": "Mon objectif est un bon travail."
      }
     ]
    },
@@ -406,14 +406,14 @@
     "text": {
      "darija": "خاص الواحد يخدم بجد",
      "arabic": "خاص الواحد يخدم بجد",
-     "french": "",
+     "french": "Il faut travailler dur.",
      "german": "Man muss hart arbeiten."
     },
     "examples": [
      {
       "de": "Man muss hart arbeiten.",
       "ar": "خاص الواحد يخدم بجد",
-      "fr": ""
+      "fr": "Il faut travailler dur."
      }
     ]
    },
@@ -421,14 +421,14 @@
     "text": {
      "darija": "كنتيق في راسي",
      "arabic": "كنتيق في راسي",
-     "french": "",
+     "french": "Je crois en moi.",
      "german": "Ich glaube an mich."
     },
     "examples": [
      {
       "de": "Ich glaube an mich.",
       "ar": "كنتيق في راسي",
-      "fr": ""
+      "fr": "Je crois en moi."
      }
     ]
    }
@@ -465,14 +465,14 @@
     "text": {
      "darija": "للتمني والطلب بأدب.",
      "arabic": "للتمني والطلب بأدب.",
-     "french": "",
+     "french": "J'aimerais voyager.",
      "german": "Ich würde gern reisen."
     },
     "examples": [
      {
       "de": "Ich würde gern reisen.",
       "ar": "للتمني والطلب بأدب.",
-      "fr": ""
+      "fr": "J'aimerais voyager."
      }
     ]
    },
@@ -480,14 +480,14 @@
     "text": {
      "darija": "للتمني والطلب بأدب.",
      "arabic": "للتمني والطلب بأدب.",
-     "french": "",
+     "french": "Pourriez-vous m'aider ?",
      "german": "Könnten Sie mir helfen?"
     },
     "examples": [
      {
       "de": "Könnten Sie mir helfen?",
       "ar": "للتمني والطلب بأدب.",
-      "fr": ""
+      "fr": "Pourriez-vous m'aider ?"
      }
     ]
    },
@@ -495,14 +495,14 @@
     "text": {
      "darija": "للتمني والطلب بأدب.",
      "arabic": "للتمني والطلب بأدب.",
-     "french": "",
+     "french": "Si j'avais le temps, je viendrais.",
      "german": "Wenn ich Zeit hätte, würde ich kommen."
     },
     "examples": [
      {
       "de": "Wenn ich Zeit hätte, würde ich kommen.",
       "ar": "للتمني والطلب بأدب.",
-      "fr": ""
+      "fr": "Si j'avais le temps, je viendrais."
      }
     ]
    },
@@ -510,14 +510,14 @@
     "text": {
      "darija": "للتمني والطلب بأدب.",
      "arabic": "للتمني والطلب بأدب.",
-     "french": "",
+     "french": "Il aimerait être riche.",
      "german": "Er wäre gern reich."
     },
     "examples": [
      {
       "de": "Er wäre gern reich.",
       "ar": "للتمني والطلب بأدب.",
-      "fr": ""
+      "fr": "Il aimerait être riche."
      }
     ]
    }
@@ -544,14 +544,14 @@
     "text": {
      "darija": "المبني للمجهول مع werden.",
      "arabic": "المبني للمجهول مع werden.",
-     "french": "",
+     "french": "La maison est en construction.",
      "german": "Das Haus wird gebaut."
     },
     "examples": [
      {
       "de": "Das Haus wird gebaut.",
       "ar": "المبني للمجهول مع werden.",
-      "fr": ""
+      "fr": "La maison est en construction."
      }
     ]
    },
@@ -559,14 +559,14 @@
     "text": {
      "darija": "المبني للمجهول مع werden.",
      "arabic": "المبني للمجهول مع werden.",
-     "french": "",
+     "french": "La lettre a été écrite.",
      "german": "Der Brief wurde geschrieben."
     },
     "examples": [
      {
       "de": "Der Brief wurde geschrieben.",
       "ar": "المبني للمجهول مع werden.",
-      "fr": ""
+      "fr": "La lettre a été écrite."
      }
     ]
    },
@@ -574,14 +574,14 @@
     "text": {
      "darija": "المبني للمجهول مع werden.",
      "arabic": "المبني للمجهول مع werden.",
-     "french": "",
+     "french": "Ici on parle allemand.",
      "german": "Hier wird Deutsch gesprochen."
     },
     "examples": [
      {
       "de": "Hier wird Deutsch gesprochen.",
       "ar": "المبني للمجهول مع werden.",
-      "fr": ""
+      "fr": "Ici on parle allemand."
      }
     ]
    },
@@ -589,14 +589,14 @@
     "text": {
      "darija": "المبني للمجهول مع werden.",
      "arabic": "المبني للمجهول مع werden.",
-     "french": "",
+     "french": "La voiture a été réparée.",
      "german": "Das Auto ist repariert worden."
     },
     "examples": [
      {
       "de": "Das Auto ist repariert worden.",
       "ar": "المبني للمجهول مع werden.",
-      "fr": ""
+      "fr": "La voiture a été réparée."
      }
     ]
    }

@@ -20,14 +20,14 @@
     "text": {
      "darija": "بغيت قهوة من فضلك",
      "arabic": "بغيت قهوة من فضلك",
-     "french": "",
+     "french": "Je voudrais un café, s'il vous plaît.",
      "german": "Ich möchte einen Kaffee, bitte."
     },
     "examples": [
      {
       "de": "Ich möchte einen Kaffee, bitte.",
       "ar": "بغيت قهوة من فضلك",
-      "fr": ""
+      "fr": "Je voudrais un café, s'il vous plaît."
      }
     ]
    },
@@ -35,14 +35,14 @@
     "text": {
      "darija": "الحساب من فضلك",
      "arabic": "الحساب من فضلك",
-     "french": "",
+     "french": "L'addition, s'il vous plaît.",
      "german": "Die Rechnung, bitte."
     },
     "examples": [
      {
       "de": "Die Rechnung, bitte.",
       "ar": "الحساب من فضلك",
-      "fr": ""
+      "fr": "L'addition, s'il vous plaît."
      }
     ]
    },
@@ -50,14 +50,14 @@
     "text": {
      "darija": "بالحليب والسكر",
      "arabic": "بالحليب والسكر",
-     "french": "",
+     "french": "Avec du lait et du sucre.",
      "german": "Mit Milch und Zucker."
     },
     "examples": [
      {
       "de": "Mit Milch und Zucker.",
       "ar": "بالحليب والسكر",
-      "fr": ""
+      "fr": "Avec du lait et du sucre."
      }
     ]
    },
@@ -65,14 +65,14 @@
     "text": {
      "darija": "هادا بنين!",
      "arabic": "هادا بنين!",
-     "french": "",
+     "french": "C'est délicieux !",
      "german": "Das schmeckt gut!"
     },
     "examples": [
      {
       "de": "Das schmeckt gut!",
       "ar": "هادا بنين!",
-      "fr": ""
+      "fr": "C'est délicieux !"
      }
     ]
    }
@@ -109,14 +109,14 @@
     "text": {
      "darija": "شحال الثمن؟",
      "arabic": "شحال الثمن؟",
-     "french": "",
+     "french": "Combien ça coûte ?",
      "german": "Wie viel kostet das?"
     },
     "examples": [
      {
       "de": "Wie viel kostet das?",
       "ar": "شحال الثمن؟",
-      "fr": ""
+      "fr": "Combien ça coûte ?"
      }
     ]
    },
@@ -124,14 +124,14 @@
     "text": {
      "darija": "هادا غالي بزاف",
      "arabic": "هادا غالي بزاف",
-     "french": "",
+     "french": "C'est trop cher.",
      "german": "Das ist zu teuer."
     },
     "examples": [
      {
       "de": "Das ist zu teuer.",
       "ar": "هادا غالي بزاف",
-      "fr": ""
+      "fr": "C'est trop cher."
      }
     ]
    },
@@ -139,14 +139,14 @@
     "text": {
      "darija": "غادي ناخدو",
      "arabic": "غادي ناخدو",
-     "french": "",
+     "french": "Je le prends.",
      "german": "Ich nehme es."
     },
     "examples": [
      {
       "de": "Ich nehme es.",
       "ar": "غادي ناخدو",
-      "fr": ""
+      "fr": "Je le prends."
      }
     ]
    },
@@ -154,14 +154,14 @@
     "text": {
      "darija": "عندك هادا في مقاس M؟",
      "arabic": "عندك هادا في مقاس M؟",
-     "french": "",
+     "french": "Vous avez ça en taille M ?",
      "german": "Haben Sie das in Größe M?"
     },
     "examples": [
      {
       "de": "Haben Sie das in Größe M?",
       "ar": "عندك هادا في مقاس M؟",
-      "fr": ""
+      "fr": "Vous avez ça en taille M ?"
      }
     ]
    }
@@ -198,14 +198,14 @@
     "text": {
      "darija": "الجو مشمس",
      "arabic": "الجو مشمس",
-     "french": "",
+     "french": "Il fait soleil.",
      "german": "Es ist sonnig."
     },
     "examples": [
      {
       "de": "Es ist sonnig.",
       "ar": "الجو مشمس",
-      "fr": ""
+      "fr": "Il fait soleil."
      }
     ]
    },
@@ -213,14 +213,14 @@
     "text": {
      "darija": "اليوم كتصب الشتا",
      "arabic": "اليوم كتصب الشتا",
-     "french": "",
+     "french": "Il pleut aujourd'hui.",
      "german": "Es regnet heute."
     },
     "examples": [
      {
       "de": "Es regnet heute.",
       "ar": "اليوم كتصب الشتا",
-      "fr": ""
+      "fr": "Il pleut aujourd'hui."
      }
     ]
    },
@@ -228,14 +228,14 @@
     "text": {
      "darija": "الجو بارد",
      "arabic": "الجو بارد",
-     "french": "",
+     "french": "Il fait froid.",
      "german": "Es ist kalt."
     },
     "examples": [
      {
       "de": "Es ist kalt.",
       "ar": "الجو بارد",
-      "fr": ""
+      "fr": "Il fait froid."
      }
     ]
    },
@@ -243,14 +243,14 @@
     "text": {
      "darija": "غدا غادي يكون الجو دافئ",
      "arabic": "غدا غادي يكون الجو دافئ",
-     "french": "",
+     "french": "Demain il fera chaud.",
      "german": "Morgen wird es warm."
     },
     "examples": [
      {
       "de": "Morgen wird es warm.",
       "ar": "غدا غادي يكون الجو دافئ",
-      "fr": ""
+      "fr": "Demain il fera chaud."
      }
     ]
    }
@@ -287,14 +287,14 @@
     "text": {
      "darija": "كنتعلم الألمانية",
      "arabic": "كنتعلم الألمانية",
-     "french": "",
+     "french": "J'apprends l'allemand.",
      "german": "Ich lerne Deutsch."
     },
     "examples": [
      {
       "de": "Ich lerne Deutsch.",
       "ar": "كنتعلم الألمانية",
-      "fr": ""
+      "fr": "J'apprends l'allemand."
      }
     ]
    },
@@ -302,14 +302,14 @@
     "text": {
      "darija": "الأستاذ كيشرح القاعدة",
      "arabic": "الأستاذ كيشرح القاعدة",
-     "french": "",
+     "french": "Le professeur explique la règle.",
      "german": "Der Lehrer erklärt die Regel."
     },
     "examples": [
      {
       "de": "Der Lehrer erklärt die Regel.",
       "ar": "الأستاذ كيشرح القاعدة",
-      "fr": ""
+      "fr": "Le professeur explique la règle."
      }
     ]
    },
@@ -317,14 +317,14 @@
     "text": {
      "darija": "عندي سؤال",
      "arabic": "عندي سؤال",
-     "french": "",
+     "french": "J'ai une question.",
      "german": "Ich habe eine Frage."
     },
     "examples": [
      {
       "de": "Ich habe eine Frage.",
       "ar": "عندي سؤال",
-      "fr": ""
+      "fr": "J'ai une question."
      }
     ]
    },
@@ -332,14 +332,14 @@
     "text": {
      "darija": "عاود من فضلك",
      "arabic": "عاود من فضلك",
-     "french": "",
+     "french": "Répétez, s'il vous plaît.",
      "german": "Wiederholen Sie bitte."
     },
     "examples": [
      {
       "de": "Wiederholen Sie bitte.",
       "ar": "عاود من فضلك",
-      "fr": ""
+      "fr": "Répétez, s'il vous plaît."
      }
     ]
    }
@@ -376,14 +376,14 @@
     "text": {
      "darija": "السيارة حمراء",
      "arabic": "السيارة حمراء",
-     "french": "",
+     "french": "La voiture est rouge.",
      "german": "Das Auto ist rot."
     },
     "examples": [
      {
       "de": "Das Auto ist rot.",
       "ar": "السيارة حمراء",
-      "fr": ""
+      "fr": "La voiture est rouge."
      }
     ]
    },
@@ -391,14 +391,14 @@
     "text": {
      "darija": "السماء زرقاء",
      "arabic": "السماء زرقاء",
-     "french": "",
+     "french": "Le ciel est bleu.",
      "german": "Der Himmel ist blau."
     },
     "examples": [
      {
       "de": "Der Himmel ist blau.",
       "ar": "السماء زرقاء",
-      "fr": ""
+      "fr": "Le ciel est bleu."
      }
     ]
    },
@@ -406,14 +406,14 @@
     "text": {
      "darija": "طاولة مدورة",
      "arabic": "طاولة مدورة",
-     "french": "",
+     "french": "Une table ronde.",
      "german": "Ein runder Tisch."
     },
     "examples": [
      {
       "de": "Ein runder Tisch.",
       "ar": "طاولة مدورة",
-      "fr": ""
+      "fr": "Une table ronde."
      }
     ]
    },
@@ -421,14 +421,14 @@
     "text": {
      "darija": "أسود وأبيض",
      "arabic": "أسود وأبيض",
-     "french": "",
+     "french": "Noir et blanc.",
      "german": "Schwarz und weiß."
     },
     "examples": [
      {
       "de": "Schwarz und weiß.",
       "ar": "أسود وأبيض",
-      "fr": ""
+      "fr": "Noir et blanc."
      }
     ]
    }
@@ -465,14 +465,14 @@
     "text": {
      "darija": "الفعل دائماً في المرتبة الثانية.",
      "arabic": "الفعل دائماً في المرتبة الثانية.",
-     "french": "",
+     "french": "Aujourd'hui j'apprends l'allemand.",
      "german": "Ich lerne heute Deutsch."
     },
     "examples": [
      {
       "de": "Ich lerne heute Deutsch.",
       "ar": "الفعل دائماً في المرتبة الثانية.",
-      "fr": ""
+      "fr": "Aujourd'hui j'apprends l'allemand."
      }
     ]
    },
@@ -480,14 +480,14 @@
     "text": {
      "darija": "الفعل دائماً في المرتبة الثانية.",
      "arabic": "الفعل دائماً في المرتبة الثانية.",
-     "french": "",
+     "french": "Aujourd'hui, j'apprends l'allemand.",
      "german": "Heute lerne ich Deutsch."
     },
     "examples": [
      {
       "de": "Heute lerne ich Deutsch.",
       "ar": "الفعل دائماً في المرتبة الثانية.",
-      "fr": ""
+      "fr": "Aujourd'hui, j'apprends l'allemand."
      }
     ]
    },
@@ -495,14 +495,14 @@
     "text": {
      "darija": "الفعل دائماً في المرتبة الثانية.",
      "arabic": "الفعل دائماً في المرتبة الثانية.",
-     "french": "",
+     "french": "Demain je vais à Rabat.",
      "german": "Morgen fahre ich nach Rabat."
     },
     "examples": [
      {
       "de": "Morgen fahre ich nach Rabat.",
       "ar": "الفعل دائماً في المرتبة الثانية.",
-      "fr": ""
+      "fr": "Demain je vais à Rabat."
      }
     ]
    },
@@ -510,14 +510,14 @@
     "text": {
      "darija": "الفعل دائماً في المرتبة الثانية.",
      "arabic": "الفعل دائماً في المرتبة الثانية.",
-     "french": "",
+     "french": "Le soir je regarde la télévision.",
      "german": "Am Abend sehe ich fern."
     },
     "examples": [
      {
       "de": "Am Abend sehe ich fern.",
       "ar": "الفعل دائماً في المرتبة الثانية.",
-      "fr": ""
+      "fr": "Le soir je regarde la télévision."
      }
     ]
    }
@@ -544,14 +544,14 @@
     "text": {
      "darija": "البادئة كتمشي لآخر الجملة.",
      "arabic": "البادئة كتمشي لآخر الجملة.",
-     "french": "",
+     "french": "Je me lève à six heures.",
      "german": "Ich stehe um sechs Uhr auf."
     },
     "examples": [
      {
       "de": "Ich stehe um sechs Uhr auf.",
       "ar": "البادئة كتمشي لآخر الجملة.",
-      "fr": ""
+      "fr": "Je me lève à six heures."
      }
     ]
    },
@@ -559,14 +559,14 @@
     "text": {
      "darija": "البادئة كتمشي لآخر الجملة.",
      "arabic": "البادئة كتمشي لآخر الجملة.",
-     "french": "",
+     "french": "Il m'appellera demain.",
      "german": "Er ruft mich morgen an."
     },
     "examples": [
      {
       "de": "Er ruft mich morgen an.",
       "ar": "البادئة كتمشي لآخر الجملة.",
-      "fr": ""
+      "fr": "Il m'appellera demain."
      }
     ]
    },
@@ -574,14 +574,14 @@
     "text": {
      "darija": "البادئة كتمشي لآخر الجملة.",
      "arabic": "البادئة كتمشي لآخر الجملة.",
-     "french": "",
+     "french": "Nous faisons les courses au supermarché.",
      "german": "Wir kaufen im Supermarkt ein."
     },
     "examples": [
      {
       "de": "Wir kaufen im Supermarkt ein.",
       "ar": "البادئة كتمشي لآخر الجملة.",
-      "fr": ""
+      "fr": "Nous faisons les courses au supermarché."
      }
     ]
    },
@@ -589,14 +589,14 @@
     "text": {
      "darija": "البادئة كتمشي لآخر الجملة.",
      "arabic": "البادئة كتمشي لآخر الجملة.",
-     "french": "",
+     "french": "Elle vient avec nous aujourd'hui.",
      "german": "Sie kommt heute mit."
     },
     "examples": [
      {
       "de": "Sie kommt heute mit.",
       "ar": "البادئة كتمشي لآخر الجملة.",
-      "fr": ""
+      "fr": "Elle vient avec nous aujourd'hui."
      }
     ]
    }

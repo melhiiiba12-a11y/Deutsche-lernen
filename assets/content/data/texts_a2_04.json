@@ -5,12 +5,54 @@
   "title": {
    "darija": "رحلتي إلى برلين",
    "arabic": "رحلتي إلى برلين",
-   "french": "رحلتي إلى برلين",
-   "german": "رحلتي إلى برلين"
+   "french": "Mon voyage à Berlin",
+   "german": "Meine Reise nach Berlin"
   },
   "de": "Letztes Jahr bin ich nach Berlin gefahren. Die Stadt war groß und interessant. Ich habe viele Museen besucht und neue Freunde gefunden.",
-  "vocab": [],
-  "questions": []
+  "vocab": [
+   {
+    "de": "die Reise",
+    "ar": "الرحلة",
+    "fr": "le voyage"
+   },
+   {
+    "de": "das Museum",
+    "ar": "المتحف",
+    "fr": "le musée"
+   },
+   {
+    "de": "interessant",
+    "ar": "مثير للاهتمام",
+    "fr": "intéressant"
+   },
+   {
+    "de": "der Freund",
+    "ar": "الصديق",
+    "fr": "l'ami"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wann war er in Berlin?",
+    "o": [
+     "Letztes Jahr",
+     "Gestern",
+     "Morgen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was hat er besucht?",
+    "o": [
+     "Schulen",
+     "Museen",
+     "Krankenhäuser"
+    ],
+    "a": 1
+   }
+  ],
+  "ar": "العام اللي فات مشيت لبرلين. المدينة كانت كبيرة ومثيرة للاهتمام. زرت بزاف ديال المتاحف ولقيت أصدقاء جداد.",
+  "fr": "L'année dernière, je suis allé à Berlin. La ville était grande et intéressante. J'ai visité beaucoup de musées et trouvé de nouveaux amis."
  },
  {
   "id": "t2_04",
@@ -18,11 +60,53 @@
   "title": {
    "darija": "العمل الجديد",
    "arabic": "العمل الجديد",
-   "french": "العمل الجديد",
-   "german": "العمل الجديد"
+   "french": "Le nouveau travail",
+   "german": "Der neue Job"
   },
   "de": "Seit einem Monat habe ich einen neuen Job. Meine Kollegen sind freundlich und die Arbeit macht mir Spaß.",
-  "vocab": [],
-  "questions": []
+  "vocab": [
+   {
+    "de": "der Job",
+    "ar": "الخدمة",
+    "fr": "le travail"
+   },
+   {
+    "de": "der Kollege",
+    "ar": "الزميل",
+    "fr": "le collègue"
+   },
+   {
+    "de": "freundlich",
+    "ar": "لطيف",
+    "fr": "gentil"
+   },
+   {
+    "de": "Spaß machen",
+    "ar": "يعجب",
+    "fr": "faire plaisir"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Seit wann hat er den Job?",
+    "o": [
+     "Seit einem Jahr",
+     "Seit einem Monat",
+     "Seit einer Woche"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Wie sind die Kollegen?",
+    "o": [
+     "Freundlich",
+     "Krank",
+     "Müde"
+    ],
+    "a": 0
+   }
+  ],
+  "ar": "من شهر وأنا عندي خدمة جديدة. الزملاء ديالي لطفاء والخدمة كتعجبني.",
+  "fr": "Depuis un mois, j'ai un nouveau travail. Mes collègues sont gentils et le travail me plaît."
  }
 ]

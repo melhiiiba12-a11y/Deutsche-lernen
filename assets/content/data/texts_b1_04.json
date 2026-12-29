@@ -5,12 +5,54 @@
   "title": {
    "darija": "تعلم اللغات",
    "arabic": "تعلم اللغات",
-   "french": "تعلم اللغات",
-   "german": "تعلم اللغات"
+   "french": "Apprendre les langues",
+   "german": "Sprachen lernen"
   },
   "de": "Eine neue Sprache zu lernen ist nicht leicht, aber es lohnt sich. Man versteht andere Kulturen besser und findet leichter Arbeit.",
-  "vocab": [],
-  "questions": []
+  "vocab": [
+   {
+    "de": "die Sprache",
+    "ar": "اللغة",
+    "fr": "la langue"
+   },
+   {
+    "de": "die Kultur",
+    "ar": "الثقافة",
+    "fr": "la culture"
+   },
+   {
+    "de": "leicht",
+    "ar": "ساهل",
+    "fr": "facile"
+   },
+   {
+    "de": "sich lohnen",
+    "ar": "يستاهل",
+    "fr": "valoir la peine"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ist Sprachenlernen leicht?",
+    "o": [
+     "Ja, sehr",
+     "Nein, aber es lohnt sich",
+     "Unmöglich"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Was versteht man besser?",
+    "o": [
+     "Andere Kulturen",
+     "Mathematik",
+     "Sport"
+    ],
+    "a": 0
+   }
+  ],
+  "ar": "تعلم لغة جديدة ماشي ساهل، ولكن كيستاهل. الواحد كيفهم الثقافات الأخرى مزيان وكيلقى الخدمة بسهولة.",
+  "fr": "Apprendre une nouvelle langue n'est pas facile, mais cela vaut la peine. On comprend mieux les autres cultures et on trouve plus facilement du travail."
  },
  {
   "id": "t2_06",
@@ -18,11 +60,53 @@
   "title": {
    "darija": "الحياة في المدينة",
    "arabic": "الحياة في المدينة",
-   "french": "الحياة في المدينة",
-   "german": "الحياة في المدينة"
+   "french": "La vie en ville",
+   "german": "Das Leben in der Stadt"
   },
   "de": "Das Leben in der Stadt hat Vor- und Nachteile. Es gibt viele Möglichkeiten, aber auch viel Lärm und Stress.",
-  "vocab": [],
-  "questions": []
+  "vocab": [
+   {
+    "de": "die Stadt",
+    "ar": "المدينة",
+    "fr": "la ville"
+   },
+   {
+    "de": "der Vorteil",
+    "ar": "الإيجابية",
+    "fr": "l'avantage"
+   },
+   {
+    "de": "der Lärm",
+    "ar": "الضجيج",
+    "fr": "le bruit"
+   },
+   {
+    "de": "die Möglichkeit",
+    "ar": "الفرصة",
+    "fr": "la possibilité"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was gibt es in der Stadt?",
+    "o": [
+     "Nur Ruhe",
+     "Viele Möglichkeiten",
+     "Keine Arbeit"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Was ist ein Nachteil?",
+    "o": [
+     "Lärm und Stress",
+     "Viele Museen",
+     "Gute Arbeit"
+    ],
+    "a": 0
+   }
+  ],
+  "ar": "الحياة في المدينة عندها إيجابيات وسلبيات. كاينين بزاف ديال الفرص، ولكن حتى بزاف ديال الضجيج والتوتر.",
+  "fr": "La vie en ville a des avantages et des inconvénients. Il y a beaucoup de possibilités, mais aussi beaucoup de bruit et de stress."
  }
 ]

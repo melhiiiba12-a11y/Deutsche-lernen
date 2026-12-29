@@ -5,12 +5,54 @@
   "title": {
    "darija": "يومي",
    "arabic": "يومي",
-   "french": "يومي",
-   "german": "يومي"
+   "french": "Ma journée",
+   "german": "Mein Tag"
   },
   "de": "Mein Tag ist einfach. Ich stehe um sechs Uhr auf, frühstücke und gehe zur Arbeit. Am Abend lerne ich Deutsch und sehe fern.",
-  "vocab": [],
-  "questions": []
+  "vocab": [
+   {
+    "de": "der Tag",
+    "ar": "اليوم",
+    "fr": "le jour"
+   },
+   {
+    "de": "aufstehen",
+    "ar": "يفيق",
+    "fr": "se lever"
+   },
+   {
+    "de": "das Frühstück",
+    "ar": "الفطور",
+    "fr": "le petit-déjeuner"
+   },
+   {
+    "de": "die Arbeit",
+    "ar": "الخدمة",
+    "fr": "le travail"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wann steht er auf?",
+    "o": [
+     "Um sechs Uhr",
+     "Um acht Uhr",
+     "Um zehn Uhr"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was macht er am Abend?",
+    "o": [
+     "Er schläft",
+     "Er lernt Deutsch",
+     "Er arbeitet"
+    ],
+    "a": 1
+   }
+  ],
+  "ar": "يومي بسيط. كنفيق مع الستة، كنفطر وكنمشي للخدمة. في العشية كنتعلم الألمانية وكنتفرج في التلفزة.",
+  "fr": "Ma journée est simple. Je me lève à six heures, je prends le petit-déjeuner et je vais au travail. Le soir, j'apprends l'allemand et je regarde la télévision."
  },
  {
   "id": "t2_02",
@@ -18,11 +60,53 @@
   "title": {
    "darija": "عائلتي",
    "arabic": "عائلتي",
-   "french": "عائلتي",
-   "german": "عائلتي"
+   "french": "Ma famille",
+   "german": "Meine Familie"
   },
   "de": "Meine Familie ist groß. Ich habe zwei Brüder und eine Schwester. Wir wohnen in Casablanca und essen am Freitag zusammen.",
-  "vocab": [],
-  "questions": []
+  "vocab": [
+   {
+    "de": "die Familie",
+    "ar": "العائلة",
+    "fr": "la famille"
+   },
+   {
+    "de": "der Bruder",
+    "ar": "الأخ",
+    "fr": "le frère"
+   },
+   {
+    "de": "die Schwester",
+    "ar": "الأخت",
+    "fr": "la sœur"
+   },
+   {
+    "de": "zusammen",
+    "ar": "مجموعين",
+    "fr": "ensemble"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wie viele Brüder hat er?",
+    "o": [
+     "Einen",
+     "Zwei",
+     "Drei"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Wo wohnt die Familie?",
+    "o": [
+     "In Rabat",
+     "In Berlin",
+     "In Casablanca"
+    ],
+    "a": 2
+   }
+  ],
+  "ar": "عائلتي كبيرة. عندي جوج خوت وأخت وحدة. كنسكنو في الدار البيضاء وكناكلو مجموعين نهار الجمعة.",
+  "fr": "Ma famille est grande. J'ai deux frères et une sœur. Nous habitons à Casablanca et nous mangeons ensemble le vendredi."
  }
 ]
