@@ -1,0 +1,971 @@
+[
+ {
+  "id": "a1x_01",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "في المقهى",
+   "arabic": "في المقهى",
+   "french": "Au café",
+   "german": "Im Café"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: في المقهى",
+   "arabic": "في المقهى",
+   "french": "Au café",
+   "german": "Im Café"
+  },
+  "points": [
+   {
+    "de": "Ich möchte einen Kaffee, bitte.",
+    "darija": "بغيت قهوة من فضلك",
+    "arabic": "بغيت قهوة من فضلك"
+   },
+   {
+    "de": "Die Rechnung, bitte.",
+    "darija": "الحساب من فضلك",
+    "arabic": "الحساب من فضلك"
+   },
+   {
+    "de": "Mit Milch und Zucker.",
+    "darija": "بالحليب والسكر",
+    "arabic": "بالحليب والسكر"
+   },
+   {
+    "de": "Das schmeckt gut!",
+    "darija": "هادا بنين!",
+    "arabic": "هادا بنين!"
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Ich möchte einen Kaffee, bitte.",
+    "darija": "بغيت قهوة من فضلك"
+   },
+   {
+    "de": "Die Rechnung, bitte.",
+    "darija": "الحساب من فضلك"
+   }
+  ]
+ },
+ {
+  "id": "a1x_02",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "التسوق والأسعار",
+   "arabic": "التسوق والأسعار",
+   "french": "Les achats",
+   "german": "Einkaufen und Preise"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: التسوق والأسعار",
+   "arabic": "التسوق والأسعار",
+   "french": "Les achats",
+   "german": "Einkaufen und Preise"
+  },
+  "points": [
+   {
+    "de": "Wie viel kostet das?",
+    "darija": "شحال الثمن؟",
+    "arabic": "شحال الثمن؟"
+   },
+   {
+    "de": "Das ist zu teuer.",
+    "darija": "هادا غالي بزاف",
+    "arabic": "هادا غالي بزاف"
+   },
+   {
+    "de": "Ich nehme es.",
+    "darija": "غادي ناخدو",
+    "arabic": "غادي ناخدو"
+   },
+   {
+    "de": "Haben Sie das in Größe M?",
+    "darija": "عندك هادا في مقاس M؟",
+    "arabic": "عندك هادا في مقاس M؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Wie viel kostet das?",
+    "darija": "شحال الثمن؟"
+   },
+   {
+    "de": "Das ist zu teuer.",
+    "darija": "هادا غالي بزاف"
+   }
+  ]
+ },
+ {
+  "id": "a1x_03",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "الطقس",
+   "arabic": "الطقس",
+   "french": "La météo",
+   "german": "Das Wetter"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: الطقس",
+   "arabic": "الطقس",
+   "french": "La météo",
+   "german": "Das Wetter"
+  },
+  "points": [
+   {
+    "de": "Es ist sonnig.",
+    "darija": "الجو مشمس",
+    "arabic": "الجو مشمس"
+   },
+   {
+    "de": "Es regnet heute.",
+    "darija": "اليوم كتصب الشتا",
+    "arabic": "اليوم كتصب الشتا"
+   },
+   {
+    "de": "Es ist kalt.",
+    "darija": "الجو بارد",
+    "arabic": "الجو بارد"
+   },
+   {
+    "de": "Morgen wird es warm.",
+    "darija": "غدا غادي يكون الجو دافئ",
+    "arabic": "غدا غادي يكون الجو دافئ"
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Es ist sonnig.",
+    "darija": "الجو مشمس"
+   },
+   {
+    "de": "Es regnet heute.",
+    "darija": "اليوم كتصب الشتا"
+   }
+  ]
+ },
+ {
+  "id": "a1x_04",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "في المدرسة",
+   "arabic": "في المدرسة",
+   "french": "À l'école",
+   "german": "In der Schule"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: في المدرسة",
+   "arabic": "في المدرسة",
+   "french": "À l'école",
+   "german": "In der Schule"
+  },
+  "points": [
+   {
+    "de": "Ich lerne Deutsch.",
+    "darija": "كنتعلم الألمانية",
+    "arabic": "كنتعلم الألمانية"
+   },
+   {
+    "de": "Der Lehrer erklärt die Regel.",
+    "darija": "الأستاذ كيشرح القاعدة",
+    "arabic": "الأستاذ كيشرح القاعدة"
+   },
+   {
+    "de": "Ich habe eine Frage.",
+    "darija": "عندي سؤال",
+    "arabic": "عندي سؤال"
+   },
+   {
+    "de": "Wiederholen Sie bitte.",
+    "darija": "عاود من فضلك",
+    "arabic": "عاود من فضلك"
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Ich lerne Deutsch.",
+    "darija": "كنتعلم الألمانية"
+   },
+   {
+    "de": "Der Lehrer erklärt die Regel.",
+    "darija": "الأستاذ كيشرح القاعدة"
+   }
+  ]
+ },
+ {
+  "id": "a1x_05",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "الألوان والأشكال",
+   "arabic": "الألوان والأشكال",
+   "french": "Couleurs",
+   "german": "Farben und Formen"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: الألوان والأشكال",
+   "arabic": "الألوان والأشكال",
+   "french": "Couleurs",
+   "german": "Farben und Formen"
+  },
+  "points": [
+   {
+    "de": "Das Auto ist rot.",
+    "darija": "السيارة حمراء",
+    "arabic": "السيارة حمراء"
+   },
+   {
+    "de": "Der Himmel ist blau.",
+    "darija": "السماء زرقاء",
+    "arabic": "السماء زرقاء"
+   },
+   {
+    "de": "Ein runder Tisch.",
+    "darija": "طاولة مدورة",
+    "arabic": "طاولة مدورة"
+   },
+   {
+    "de": "Schwarz und weiß.",
+    "darija": "أسود وأبيض",
+    "arabic": "أسود وأبيض"
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Das Auto ist rot.",
+    "darija": "السيارة حمراء"
+   },
+   {
+    "de": "Der Himmel ist blau.",
+    "darija": "السماء زرقاء"
+   }
+  ]
+ },
+ {
+  "id": "a2x_01",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "في محطة القطار",
+   "arabic": "في محطة القطار",
+   "french": "À la gare",
+   "german": "Am Bahnhof"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: في محطة القطار",
+   "arabic": "في محطة القطار",
+   "french": "À la gare",
+   "german": "Am Bahnhof"
+  },
+  "points": [
+   {
+    "de": "Wann fährt der Zug ab?",
+    "darija": "إمتى كيمشي القطار؟",
+    "arabic": "إمتى كيمشي القطار؟"
+   },
+   {
+    "de": "Eine Fahrkarte nach Berlin, bitte.",
+    "darija": "تذكرة لبرلين من فضلك",
+    "arabic": "تذكرة لبرلين من فضلك"
+   },
+   {
+    "de": "Der Zug hat Verspätung.",
+    "darija": "القطار عندو تأخير",
+    "arabic": "القطار عندو تأخير"
+   },
+   {
+    "de": "Von welchem Gleis?",
+    "darija": "من أي رصيف؟",
+    "arabic": "من أي رصيف؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Wann fährt der Zug ab?",
+    "darija": "إمتى كيمشي القطار؟"
+   },
+   {
+    "de": "Eine Fahrkarte nach Berlin, bitte.",
+    "darija": "تذكرة لبرلين من فضلك"
+   }
+  ]
+ },
+ {
+  "id": "a2x_02",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "عند الطبيب",
+   "arabic": "عند الطبيب",
+   "french": "Chez le médecin",
+   "german": "Beim Arzt"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: عند الطبيب",
+   "arabic": "عند الطبيب",
+   "french": "Chez le médecin",
+   "german": "Beim Arzt"
+  },
+  "points": [
+   {
+    "de": "Ich habe Kopfschmerzen.",
+    "darija": "عندي صداع",
+    "arabic": "عندي صداع"
+   },
+   {
+    "de": "Seit wann sind Sie krank?",
+    "darija": "من إمتى ونتا مريض؟",
+    "arabic": "من إمتى ونتا مريض؟"
+   },
+   {
+    "de": "Nehmen Sie diese Tabletten.",
+    "darija": "خد هاد الحبوب",
+    "arabic": "خد هاد الحبوب"
+   },
+   {
+    "de": "Gute Besserung!",
+    "darija": "بالشفاء!",
+    "arabic": "بالشفاء!"
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Ich habe Kopfschmerzen.",
+    "darija": "عندي صداع"
+   },
+   {
+    "de": "Seit wann sind Sie krank?",
+    "darija": "من إمتى ونتا مريض؟"
+   }
+  ]
+ },
+ {
+  "id": "a2x_03",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "البحث عن سكن",
+   "arabic": "البحث عن سكن",
+   "french": "Chercher un logement",
+   "german": "Wohnungssuche"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: البحث عن سكن",
+   "arabic": "البحث عن سكن",
+   "french": "Chercher un logement",
+   "german": "Wohnungssuche"
+  },
+  "points": [
+   {
+    "de": "Ich suche eine Wohnung.",
+    "darija": "كنقلب على شقة",
+    "arabic": "كنقلب على شقة"
+   },
+   {
+    "de": "Wie hoch ist die Miete?",
+    "darija": "شحال الكراء؟",
+    "arabic": "شحال الكراء؟"
+   },
+   {
+    "de": "Die Wohnung ist hell.",
+    "darija": "الشقة مضيئة",
+    "arabic": "الشقة مضيئة"
+   },
+   {
+    "de": "Ab wann ist sie frei?",
+    "darija": "من إمتى خاوية؟",
+    "arabic": "من إمتى خاوية؟"
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Ich suche eine Wohnung.",
+    "darija": "كنقلب على شقة"
+   },
+   {
+    "de": "Wie hoch ist die Miete?",
+    "darija": "شحال الكراء؟"
+   }
+  ]
+ },
+ {
+  "id": "a2x_04",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "العمل والمقابلة",
+   "arabic": "العمل والمقابلة",
+   "french": "Le travail",
+   "german": "Arbeit und Bewerbung"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: العمل والمقابلة",
+   "arabic": "العمل والمقابلة",
+   "french": "Le travail",
+   "german": "Arbeit und Bewerbung"
+  },
+  "points": [
+   {
+    "de": "Ich habe Erfahrung.",
+    "darija": "عندي تجربة",
+    "arabic": "عندي تجربة"
+   },
+   {
+    "de": "Ich arbeite im Team.",
+    "darija": "كنخدم في فريق",
+    "arabic": "كنخدم في فريق"
+   },
+   {
+    "de": "Wann kann ich anfangen?",
+    "darija": "إمتى نقدر نبدا؟",
+    "arabic": "إمتى نقدر نبدا؟"
+   },
+   {
+    "de": "Mein Lebenslauf ist hier.",
+    "darija": "السيرة الذاتية ديالي هنا",
+    "arabic": "السيرة الذاتية ديالي هنا"
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Ich habe Erfahrung.",
+    "darija": "عندي تجربة"
+   },
+   {
+    "de": "Ich arbeite im Team.",
+    "darija": "كنخدم في فريق"
+   }
+  ]
+ },
+ {
+  "id": "a2x_05",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "العطل والسفر",
+   "arabic": "العطل والسفر",
+   "french": "Vacances",
+   "german": "Urlaub und Reisen"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: العطل والسفر",
+   "arabic": "العطل والسفر",
+   "french": "Vacances",
+   "german": "Urlaub und Reisen"
+  },
+  "points": [
+   {
+    "de": "Ich fahre ans Meer.",
+    "darija": "غادي نمشي للبحر",
+    "arabic": "غادي نمشي للبحر"
+   },
+   {
+    "de": "Wir haben ein Hotel gebucht.",
+    "darija": "حجزنا أوطيل",
+    "arabic": "حجزنا أوطيل"
+   },
+   {
+    "de": "Der Flug dauert drei Stunden.",
+    "darija": "الرحلة كتدوم ثلاث سوايع",
+    "arabic": "الرحلة كتدوم ثلاث سوايع"
+   },
+   {
+    "de": "Ich mache viele Fotos.",
+    "darija": "كنصور بزاف",
+    "arabic": "كنصور بزاف"
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Ich fahre ans Meer.",
+    "darija": "غادي نمشي للبحر"
+   },
+   {
+    "de": "Wir haben ein Hotel gebucht.",
+    "darija": "حجزنا أوطيل"
+   }
+  ]
+ },
+ {
+  "id": "b1x_01",
+  "level": "B1",
+  "kind": "lesson",
+  "title": {
+   "darija": "البيئة",
+   "arabic": "البيئة",
+   "french": "L'environnement",
+   "german": "Die Umwelt"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: البيئة",
+   "arabic": "البيئة",
+   "french": "L'environnement",
+   "german": "Die Umwelt"
+  },
+  "points": [
+   {
+    "de": "Wir müssen die Umwelt schützen.",
+    "darija": "خاصنا نحميو البيئة",
+    "arabic": "خاصنا نحميو البيئة"
+   },
+   {
+    "de": "Plastik ist ein großes Problem.",
+    "darija": "البلاستيك مشكلة كبيرة",
+    "arabic": "البلاستيك مشكلة كبيرة"
+   },
+   {
+    "de": "Ich fahre mit dem Fahrrad.",
+    "darija": "كنمشي بالدراجة",
+    "arabic": "كنمشي بالدراجة"
+   },
+   {
+    "de": "Recycling ist wichtig.",
+    "darija": "إعادة التدوير مهمة",
+    "arabic": "إعادة التدوير مهمة"
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Wir müssen die Umwelt schützen.",
+    "darija": "خاصنا نحميو البيئة"
+   },
+   {
+    "de": "Plastik ist ein großes Problem.",
+    "darija": "البلاستيك مشكلة كبيرة"
+   }
+  ]
+ },
+ {
+  "id": "b1x_02",
+  "level": "B1",
+  "kind": "lesson",
+  "title": {
+   "darija": "التكنولوجيا",
+   "arabic": "التكنولوجيا",
+   "french": "La technologie",
+   "german": "Technologie"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: التكنولوجيا",
+   "arabic": "التكنولوجيا",
+   "french": "La technologie",
+   "german": "Technologie"
+  },
+  "points": [
+   {
+    "de": "Das Internet verändert unser Leben.",
+    "darija": "الإنترنت كيبدل حياتنا",
+    "arabic": "الإنترنت كيبدل حياتنا"
+   },
+   {
+    "de": "Ich arbeite von zu Hause.",
+    "darija": "كنخدم من الدار",
+    "arabic": "كنخدم من الدار"
+   },
+   {
+    "de": "Künstliche Intelligenz hilft uns.",
+    "darija": "الذكاء الاصطناعي كيعاونا",
+    "arabic": "الذكاء الاصطناعي كيعاونا"
+   },
+   {
+    "de": "Man muss vorsichtig sein.",
+    "darija": "خاص الواحد يكون حذر",
+    "arabic": "خاص الواحد يكون حذر"
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Das Internet verändert unser Leben.",
+    "darija": "الإنترنت كيبدل حياتنا"
+   },
+   {
+    "de": "Ich arbeite von zu Hause.",
+    "darija": "كنخدم من الدار"
+   }
+  ]
+ },
+ {
+  "id": "b1x_03",
+  "level": "B1",
+  "kind": "lesson",
+  "title": {
+   "darija": "الصحة والرياضة",
+   "arabic": "الصحة والرياضة",
+   "french": "Santé et sport",
+   "german": "Gesundheit und Sport"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: الصحة والرياضة",
+   "arabic": "الصحة والرياضة",
+   "french": "Santé et sport",
+   "german": "Gesundheit und Sport"
+  },
+  "points": [
+   {
+    "de": "Sport ist gesund.",
+    "darija": "الرياضة صحية",
+    "arabic": "الرياضة صحية"
+   },
+   {
+    "de": "Ich laufe jeden Morgen.",
+    "darija": "كنجري كل صباح",
+    "arabic": "كنجري كل صباح"
+   },
+   {
+    "de": "Man sollte genug schlafen.",
+    "darija": "خاص الواحد ينعس بما فيه الكفاية",
+    "arabic": "خاص الواحد ينعس بما فيه الكفاية"
+   },
+   {
+    "de": "Eine ausgewogene Ernährung ist wichtig.",
+    "darija": "التغذية المتوازنة مهمة",
+    "arabic": "التغذية المتوازنة مهمة"
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Sport ist gesund.",
+    "darija": "الرياضة صحية"
+   },
+   {
+    "de": "Ich laufe jeden Morgen.",
+    "darija": "كنجري كل صباح"
+   }
+  ]
+ },
+ {
+  "id": "b1x_04",
+  "level": "B1",
+  "kind": "lesson",
+  "title": {
+   "darija": "المجتمع والثقافة",
+   "arabic": "المجتمع والثقافة",
+   "french": "Société",
+   "german": "Gesellschaft und Kultur"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: المجتمع والثقافة",
+   "arabic": "المجتمع والثقافة",
+   "french": "Société",
+   "german": "Gesellschaft und Kultur"
+  },
+  "points": [
+   {
+    "de": "Jede Kultur ist anders.",
+    "darija": "كل ثقافة مختلفة",
+    "arabic": "كل ثقافة مختلفة"
+   },
+   {
+    "de": "Respekt ist sehr wichtig.",
+    "darija": "الاحترام مهم بزاف",
+    "arabic": "الاحترام مهم بزاف"
+   },
+   {
+    "de": "Wir lernen voneinander.",
+    "darija": "كنتعلمو من بعضنا",
+    "arabic": "كنتعلمو من بعضنا"
+   },
+   {
+    "de": "Integration braucht Zeit.",
+    "darija": "الاندماج خاصو الوقت",
+    "arabic": "الاندماج خاصو الوقت"
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Jede Kultur ist anders.",
+    "darija": "كل ثقافة مختلفة"
+   },
+   {
+    "de": "Respekt ist sehr wichtig.",
+    "darija": "الاحترام مهم بزاف"
+   }
+  ]
+ },
+ {
+  "id": "b1x_05",
+  "level": "B1",
+  "kind": "lesson",
+  "title": {
+   "darija": "الأحلام والمستقبل",
+   "arabic": "الأحلام والمستقبل",
+   "french": "L'avenir",
+   "german": "Träume und Zukunft"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: الأحلام والمستقبل",
+   "arabic": "الأحلام والمستقبل",
+   "french": "L'avenir",
+   "german": "Träume und Zukunft"
+  },
+  "points": [
+   {
+    "de": "Ich möchte in Deutschland studieren.",
+    "darija": "بغيت نقرا في ألمانيا",
+    "arabic": "بغيت نقرا في ألمانيا"
+   },
+   {
+    "de": "Mein Ziel ist ein guter Job.",
+    "darija": "الهدف ديالي خدمة مزيانة",
+    "arabic": "الهدف ديالي خدمة مزيانة"
+   },
+   {
+    "de": "Man muss hart arbeiten.",
+    "darija": "خاص الواحد يخدم بجد",
+    "arabic": "خاص الواحد يخدم بجد"
+   },
+   {
+    "de": "Ich glaube an mich.",
+    "darija": "كنتيق في راسي",
+    "arabic": "كنتيق في راسي"
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Ich möchte in Deutschland studieren.",
+    "darija": "بغيت نقرا في ألمانيا"
+   },
+   {
+    "de": "Mein Ziel ist ein guter Job.",
+    "darija": "الهدف ديالي خدمة مزيانة"
+   }
+  ]
+ },
+ {
+  "id": "g_a1_01",
+  "level": "A1",
+  "kind": "grammar",
+  "title": {
+   "darija": "ترتيب الجملة",
+   "arabic": "ترتيب الجملة",
+   "french": "Ordre des mots",
+   "german": "Satzstellung"
+  },
+  "summary": {
+   "darija": "الفعل دائماً في المرتبة الثانية.",
+   "arabic": "الفعل دائماً في المرتبة الثانية.",
+   "french": "Ordre des mots",
+   "german": "Satzstellung"
+  },
+  "points": [
+   {
+    "de": "Ich lerne heute Deutsch.",
+    "darija": "الفعل دائماً في المرتبة الثانية.",
+    "arabic": "الفعل دائماً في المرتبة الثانية."
+   },
+   {
+    "de": "Heute lerne ich Deutsch.",
+    "darija": "الفعل دائماً في المرتبة الثانية.",
+    "arabic": "الفعل دائماً في المرتبة الثانية."
+   },
+   {
+    "de": "Morgen fahre ich nach Rabat.",
+    "darija": "الفعل دائماً في المرتبة الثانية.",
+    "arabic": "الفعل دائماً في المرتبة الثانية."
+   },
+   {
+    "de": "Am Abend sehe ich fern.",
+    "darija": "الفعل دائماً في المرتبة الثانية.",
+    "arabic": "الفعل دائماً في المرتبة الثانية."
+   }
+  ]
+ },
+ {
+  "id": "g_a1_02",
+  "level": "A1",
+  "kind": "grammar",
+  "title": {
+   "darija": "أفعال منفصلة",
+   "arabic": "أفعال منفصلة",
+   "french": "Verbes séparables",
+   "german": "Trennbare Verben"
+  },
+  "summary": {
+   "darija": "البادئة كتمشي لآخر الجملة.",
+   "arabic": "البادئة كتمشي لآخر الجملة.",
+   "french": "Verbes séparables",
+   "german": "Trennbare Verben"
+  },
+  "points": [
+   {
+    "de": "Ich stehe um sechs Uhr auf.",
+    "darija": "البادئة كتمشي لآخر الجملة.",
+    "arabic": "البادئة كتمشي لآخر الجملة."
+   },
+   {
+    "de": "Er ruft mich morgen an.",
+    "darija": "البادئة كتمشي لآخر الجملة.",
+    "arabic": "البادئة كتمشي لآخر الجملة."
+   },
+   {
+    "de": "Wir kaufen im Supermarkt ein.",
+    "darija": "البادئة كتمشي لآخر الجملة.",
+    "arabic": "البادئة كتمشي لآخر الجملة."
+   },
+   {
+    "de": "Sie kommt heute mit.",
+    "darija": "البادئة كتمشي لآخر الجملة.",
+    "arabic": "البادئة كتمشي لآخر الجملة."
+   }
+  ]
+ },
+ {
+  "id": "g_a2_01",
+  "level": "A2",
+  "kind": "grammar",
+  "title": {
+   "darija": "Perfekt مع sein",
+   "arabic": "Perfekt مع sein",
+   "french": "Perfekt avec sein",
+   "german": "Perfekt mit sein"
+  },
+  "summary": {
+   "darija": "أفعال الحركة مع sein.",
+   "arabic": "أفعال الحركة مع sein.",
+   "french": "Perfekt avec sein",
+   "german": "Perfekt mit sein"
+  },
+  "points": [
+   {
+    "de": "Ich bin nach Berlin gefahren.",
+    "darija": "أفعال الحركة مع sein.",
+    "arabic": "أفعال الحركة مع sein."
+   },
+   {
+    "de": "Sie ist früh aufgestanden.",
+    "darija": "أفعال الحركة مع sein.",
+    "arabic": "أفعال الحركة مع sein."
+   },
+   {
+    "de": "Wir sind zu Hause geblieben.",
+    "darija": "أفعال الحركة مع sein.",
+    "arabic": "أفعال الحركة مع sein."
+   },
+   {
+    "de": "Er ist schnell gelaufen.",
+    "darija": "أفعال الحركة مع sein.",
+    "arabic": "أفعال الحركة مع sein."
+   }
+  ]
+ },
+ {
+  "id": "g_a2_02",
+  "level": "A2",
+  "kind": "grammar",
+  "title": {
+   "darija": "جمل weil وdass",
+   "arabic": "جمل weil وdass",
+   "french": "weil et dass",
+   "german": "weil und dass"
+  },
+  "summary": {
+   "darija": "الفعل في آخر الجملة الفرعية.",
+   "arabic": "الفعل في آخر الجملة الفرعية.",
+   "french": "weil et dass",
+   "german": "weil und dass"
+  },
+  "points": [
+   {
+    "de": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+    "darija": "الفعل في آخر الجملة الفرعية.",
+    "arabic": "الفعل في آخر الجملة الفرعية."
+   },
+   {
+    "de": "Er sagt, dass er morgen kommt.",
+    "darija": "الفعل في آخر الجملة الفرعية.",
+    "arabic": "الفعل في آخر الجملة الفرعية."
+   },
+   {
+    "de": "Sie bleibt zu Hause, weil sie krank ist.",
+    "darija": "الفعل في آخر الجملة الفرعية.",
+    "arabic": "الفعل في آخر الجملة الفرعية."
+   },
+   {
+    "de": "Ich hoffe, dass du kommst.",
+    "darija": "الفعل في آخر الجملة الفرعية.",
+    "arabic": "الفعل في آخر الجملة الفرعية."
+   }
+  ]
+ },
+ {
+  "id": "g_b1_01",
+  "level": "B1",
+  "kind": "grammar",
+  "title": {
+   "darija": "Konjunktiv II",
+   "arabic": "Konjunktiv II",
+   "french": "Konjunktiv II",
+   "german": "Konjunktiv II"
+  },
+  "summary": {
+   "darija": "للتمني والطلب بأدب.",
+   "arabic": "للتمني والطلب بأدب.",
+   "french": "Konjunktiv II",
+   "german": "Konjunktiv II"
+  },
+  "points": [
+   {
+    "de": "Ich würde gern reisen.",
+    "darija": "للتمني والطلب بأدب.",
+    "arabic": "للتمني والطلب بأدب."
+   },
+   {
+    "de": "Könnten Sie mir helfen?",
+    "darija": "للتمني والطلب بأدب.",
+    "arabic": "للتمني والطلب بأدب."
+   },
+   {
+    "de": "Wenn ich Zeit hätte, würde ich kommen.",
+    "darija": "للتمني والطلب بأدب.",
+    "arabic": "للتمني والطلب بأدب."
+   },
+   {
+    "de": "Er wäre gern reich.",
+    "darija": "للتمني والطلب بأدب.",
+    "arabic": "للتمني والطلب بأدب."
+   }
+  ]
+ },
+ {
+  "id": "g_b1_02",
+  "level": "B1",
+  "kind": "grammar",
+  "title": {
+   "darija": "Passiv",
+   "arabic": "Passiv",
+   "french": "Le passif",
+   "german": "Das Passiv"
+  },
+  "summary": {
+   "darija": "المبني للمجهول مع werden.",
+   "arabic": "المبني للمجهول مع werden.",
+   "french": "Le passif",
+   "german": "Das Passiv"
+  },
+  "points": [
+   {
+    "de": "Das Haus wird gebaut.",
+    "darija": "المبني للمجهول مع werden.",
+    "arabic": "المبني للمجهول مع werden."
+   },
+   {
+    "de": "Der Brief wurde geschrieben.",
+    "darija": "المبني للمجهول مع werden.",
+    "arabic": "المبني للمجهول مع werden."
+   },
+   {
+    "de": "Hier wird Deutsch gesprochen.",
+    "darija": "المبني للمجهول مع werden.",
+    "arabic": "المبني للمجهول مع werden."
+   },
+   {
+    "de": "Das Auto ist repariert worden.",
+    "darija": "المبني للمجهول مع werden.",
+    "arabic": "المبني للمجهول مع werden."
+   }
+  ]
+ }
+]

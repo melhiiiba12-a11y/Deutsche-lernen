@@ -1,0 +1,1041 @@
+[
+ {
+  "id": "a1_24",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "العائلة",
+   "arabic": "العائلة",
+   "french": "La famille",
+   "german": "Die Familie"
+  },
+  "summary": {
+   "darija": "der Vater الأب، die Mutter الأم، der Bruder الأخ، die Schwes...",
+   "arabic": "der Vater الأب، die Mutter الأم، der Bruder الأخ، die Schwes...",
+   "french": "der Vater le père, die Mutter la mère, der Bruder le frère, ...",
+   "german": "Die Familie"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "der Vater الأب، die Mutter الأم، der Bruder الأخ، die Schwester الأخت، die Eltern الوالدين.",
+     "arabic": "der Vater الأب، die Mutter الأم، der Bruder الأخ، die Schwester الأخت، die Eltern الوالدان.",
+     "french": "der Vater le père, die Mutter la mère, der Bruder le frère, die Schwester la sœur.",
+     "german": "der Vater, die Mutter, der Bruder, die Schwester, die Eltern."
+    },
+    "examples": [
+     {
+      "de": "Mein Vater heißt Omar.",
+      "ar": "أبي اسمه عمر.",
+      "fr": "Mon père s'appelle Omar."
+     },
+     {
+      "de": "Ich habe eine Schwester.",
+      "ar": "عندي أخت.",
+      "fr": "J'ai une sœur."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "باش تقدم عائلتك: Das ist meine Mutter. وباش تسقسي: Hast du Geschwister?",
+     "arabic": "للتقديم: Das ist meine Mutter. وللسؤال: Hast du Geschwister?",
+     "french": "Pour présenter : Das ist meine Mutter. Hast du Geschwister ?",
+     "german": "Das ist meine Mutter. Hast du Geschwister?"
+    },
+    "examples": [
+     {
+      "de": "Hast du Geschwister?",
+      "ar": "واش عندك خوت؟",
+      "fr": "Tu as des frères et sœurs ?"
+     },
+     {
+      "de": "Ja, einen Bruder.",
+      "ar": "آه، أخ واحد.",
+      "fr": "Oui, un frère."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "mein مع المذكر والمحايد، meine مع المؤنث والجمع: mein Bruder، meine Schwester، meine Eltern.",
+     "arabic": "mein مع المذكر والمحايد، meine مع المؤنث والجمع.",
+     "french": "mein (masc./neutre), meine (fém./pluriel).",
+     "german": "mein Bruder, meine Schwester, meine Eltern."
+    },
+    "examples": [
+     {
+      "de": "Meine Eltern wohnen in Rabat.",
+      "ar": "والديا ساكنين في الرباط.",
+      "fr": "Mes parents habitent à Rabat."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a1_25",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "الماكلة والشرب",
+   "arabic": "الطعام والشراب",
+   "french": "Manger et boire",
+   "german": "Essen und Trinken"
+  },
+  "summary": {
+   "darija": "das Brot الخبز، der Käse الجبن، das Wasser الماء، der Tee أت...",
+   "arabic": "das Brot الخبز، der Käse الجبن، das Wasser الماء، der Tee ال...",
+   "french": "das Brot le pain, der Käse le fromage, das Wasser l'eau, der...",
+   "german": "Essen und Trinken"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "das Brot الخبز، der Käse الجبن، das Wasser الماء، der Tee أتاي، der Kaffee القهوة.",
+     "arabic": "das Brot الخبز، der Käse الجبن، das Wasser الماء، der Tee الشاي، der Kaffee القهوة.",
+     "french": "das Brot le pain, der Käse le fromage, das Wasser l'eau, der Tee le thé.",
+     "german": "das Brot, der Käse, das Wasser, der Tee, der Kaffee."
+    },
+    "examples": [
+     {
+      "de": "Ich trinke Tee.",
+      "ar": "كنشرب أتاي.",
+      "fr": "Je bois du thé."
+     },
+     {
+      "de": "Das Brot ist frisch.",
+      "ar": "الخبز طري.",
+      "fr": "Le pain est frais."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "فالمقهى: Ich möchte einen Kaffee, bitte. وباش تخلص: Die Rechnung, bitte.",
+     "arabic": "في المقهى: Ich möchte einen Kaffee, bitte. وللدفع: Die Rechnung, bitte.",
+     "french": "Au café : Ich möchte einen Kaffee, bitte. Die Rechnung, bitte.",
+     "german": "Ich möchte einen Kaffee, bitte. Die Rechnung, bitte."
+    },
+    "examples": [
+     {
+      "de": "Ich möchte Wasser, bitte.",
+      "ar": "بغيت الماء من فضلك.",
+      "fr": "Je voudrais de l'eau, s'il vous plaît."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "essen كيتبدل: ich esse، du isst، er isst. وtrinken عادي: ich trinke.",
+     "arabic": "essen يتغير: ich esse، du isst، er isst.",
+     "french": "essen : ich esse, du isst, er isst.",
+     "german": "ich esse, du isst, er isst; ich trinke."
+    },
+    "examples": [
+     {
+      "de": "Was isst du gern?",
+      "ar": "شنو كتاكل بعزيز عليك؟",
+      "fr": "Qu'aimes-tu manger ?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a1_26",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "الدار والبيوت",
+   "arabic": "البيت والغرف",
+   "french": "La maison",
+   "german": "Das Haus und die Zimmer"
+  },
+  "summary": {
+   "darija": "die Küche الكوزينة، das Bad الحمام، das Schlafzimmer بيت الن...",
+   "arabic": "die Küche المطبخ، das Bad الحمام، das Schlafzimmer غرفة النو...",
+   "french": "die Küche la cuisine, das Bad la salle de bain, das Schlafzi...",
+   "german": "Das Haus und die Zimmer"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "die Küche الكوزينة، das Bad الحمام، das Schlafzimmer بيت النعاس، das Wohnzimmer الصالون.",
+     "arabic": "die Küche المطبخ، das Bad الحمام، das Schlafzimmer غرفة النوم، das Wohnzimmer غرفة المعيشة.",
+     "french": "die Küche la cuisine, das Bad la salle de bain, das Schlafzimmer la chambre.",
+     "german": "die Küche, das Bad, das Schlafzimmer, das Wohnzimmer."
+    },
+    "examples": [
+     {
+      "de": "Die Küche ist groß.",
+      "ar": "الكوزينة كبيرة.",
+      "fr": "La cuisine est grande."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الأثاث: der Tisch الطبلة، der Stuhl الكرسي، das Bett الفراش، die Lampe الضو.",
+     "arabic": "الأثاث: der Tisch الطاولة، der Stuhl الكرسي، das Bett السرير، die Lampe المصباح.",
+     "french": "der Tisch la table, der Stuhl la chaise, das Bett le lit.",
+     "german": "der Tisch, der Stuhl, das Bett, die Lampe."
+    },
+    "examples": [
+     {
+      "de": "Das Bett ist neu.",
+      "ar": "الفراش جديد.",
+      "fr": "Le lit est nouveau."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "باش توصف دارك: Meine Wohnung hat drei Zimmer. Sie ist hell und ruhig.",
+     "arabic": "لوصف شقتك: Meine Wohnung hat drei Zimmer.",
+     "french": "Ma description : Meine Wohnung hat drei Zimmer.",
+     "german": "Meine Wohnung hat drei Zimmer. Sie ist hell."
+    },
+    "examples": [
+     {
+      "de": "Wie viele Zimmer hat deine Wohnung?",
+      "ar": "شحال من بيت في شقتك؟",
+      "fr": "Combien de pièces a ton appartement ?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a1_27",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "الحوايج والتسوق",
+   "arabic": "الملابس والتسوق",
+   "french": "Les vêtements",
+   "german": "Kleidung und Einkaufen"
+  },
+  "summary": {
+   "darija": "die Hose السروال، das Hemd القميجة، das Kleid الكسوة، die Sc...",
+   "arabic": "die Hose البنطلون، das Hemd القميص، das Kleid الفستان، die S...",
+   "french": "die Hose le pantalon, das Hemd la chemise, das Kleid la robe...",
+   "german": "Kleidung und Einkaufen"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "die Hose السروال، das Hemd القميجة، das Kleid الكسوة، die Schuhe الصباط، die Jacke الجاكيطة.",
+     "arabic": "die Hose البنطلون، das Hemd القميص، das Kleid الفستان، die Schuhe الأحذية.",
+     "french": "die Hose le pantalon, das Hemd la chemise, das Kleid la robe.",
+     "german": "die Hose, das Hemd, das Kleid, die Schuhe, die Jacke."
+    },
+    "examples": [
+     {
+      "de": "Die Jacke ist schwarz.",
+      "ar": "الجاكيطة كحلة.",
+      "fr": "La veste est noire."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "فالحانوت: Wie viel kostet das? الجواب: Das kostet zwanzig Euro. وباش تجرب: Kann ich das anprobieren?",
+     "arabic": "في المتجر: Wie viel kostet das? Das kostet zwanzig Euro.",
+     "french": "Wie viel kostet das ? Das kostet zwanzig Euro.",
+     "german": "Wie viel kostet das? Das kostet zwanzig Euro."
+    },
+    "examples": [
+     {
+      "de": "Kann ich das anprobieren?",
+      "ar": "نقدر نجرب هادا؟",
+      "fr": "Puis-je essayer ceci ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "المقاس: die Größe. صغير klein، كبير groß. إلا ما جاتش: Es ist zu klein.",
+     "arabic": "المقاس die Größe، صغير klein، كبير groß.",
+     "french": "die Größe la taille, klein petit, groß grand.",
+     "german": "die Größe, klein, groß, zu klein."
+    },
+    "examples": [
+     {
+      "de": "Haben Sie das in Größe M?",
+      "ar": "عندكم هادا في مقاس M؟",
+      "fr": "Avez-vous cela en taille M ?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a1_28",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "الجسم والصحة",
+   "arabic": "الجسم والصحة",
+   "french": "Le corps et la santé",
+   "german": "Körper und Gesundheit"
+  },
+  "summary": {
+   "darija": "der Kopf الراس، die Hand اليد، das Bein الرجل، der Bauch الك...",
+   "arabic": "der Kopf الرأس، die Hand اليد، das Bein الساق، der Bauch الب...",
+   "french": "der Kopf la tête, die Hand la main, das Bein la jambe....",
+   "german": "Körper und Gesundheit"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "der Kopf الراس، die Hand اليد، das Bein الرجل، der Bauch الكرش، der Rücken الظهر.",
+     "arabic": "der Kopf الرأس، die Hand اليد، das Bein الساق، der Bauch البطن، der Rücken الظهر.",
+     "french": "der Kopf la tête, die Hand la main, das Bein la jambe.",
+     "german": "der Kopf, die Hand, das Bein, der Bauch, der Rücken."
+    },
+    "examples": [
+     {
+      "de": "Mein Kopf tut weh.",
+      "ar": "راسي كيضرني.",
+      "fr": "J'ai mal à la tête."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الألم: Ich habe Kopfschmerzen. Ich habe Fieber. خاصني الطبيب: Ich brauche einen Arzt.",
+     "arabic": "الألم: Ich habe Kopfschmerzen. Ich habe Fieber. Ich brauche einen Arzt.",
+     "french": "Ich habe Kopfschmerzen. Ich habe Fieber.",
+     "german": "Ich habe Kopfschmerzen. Ich brauche einen Arzt."
+    },
+    "examples": [
+     {
+      "de": "Ich bin krank.",
+      "ar": "أنا مريض.",
+      "fr": "Je suis malade."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "النصيحة: Du musst viel Wasser trinken und schlafen. Gute Besserung! بالشفاء.",
+     "arabic": "النصيحة: Du musst viel Wasser trinken. Gute Besserung!",
+     "french": "Du musst viel Wasser trinken. Gute Besserung !",
+     "german": "Du musst schlafen. Gute Besserung!"
+    },
+    "examples": [
+     {
+      "de": "Gute Besserung!",
+      "ar": "بالشفاء العاجل!",
+      "fr": "Bon rétablissement !"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a1_29",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "المواصلات والسفر",
+   "arabic": "المواصلات والسفر",
+   "french": "Les transports",
+   "german": "Verkehr und Reisen"
+  },
+  "summary": {
+   "darija": "der Bus الطوبيس، der Zug التران، das Auto الطوموبيل، das Fah...",
+   "arabic": "der Bus الحافلة، der Zug القطار، das Auto السيارة، das Fahrr...",
+   "french": "der Bus le bus, der Zug le train, das Auto la voiture....",
+   "german": "Verkehr und Reisen"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "der Bus الطوبيس، der Zug التران، das Auto الطوموبيل، das Fahrrad البيكالا، das Flugzeug الطيارة.",
+     "arabic": "der Bus الحافلة، der Zug القطار، das Auto السيارة، das Fahrrad الدراجة.",
+     "french": "der Bus le bus, der Zug le train, das Auto la voiture.",
+     "german": "der Bus, der Zug, das Auto, das Fahrrad, das Flugzeug."
+    },
+    "examples": [
+     {
+      "de": "Ich fahre mit dem Bus.",
+      "ar": "كنمشي بالطوبيس.",
+      "fr": "Je prends le bus."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "mit + Dativ: mit dem Bus، mit der Bahn، mit dem Auto. على رجليك: zu Fuß.",
+     "arabic": "mit + Dativ: mit dem Bus، mit der Bahn. zu Fuß مشياً.",
+     "french": "mit dem Bus, mit der Bahn, zu Fuß.",
+     "german": "mit dem Bus, mit der Bahn, zu Fuß."
+    },
+    "examples": [
+     {
+      "de": "Gehst du zu Fuß?",
+      "ar": "غادي على رجليك؟",
+      "fr": "Tu vas à pied ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "التذكرة: die Fahrkarte. باش تسقسي: Wann fährt der Zug nach Berlin?",
+     "arabic": "التذكرة die Fahrkarte. Wann fährt der Zug nach Berlin?",
+     "french": "die Fahrkarte le billet. Wann fährt der Zug ?",
+     "german": "Wann fährt der Zug nach Berlin?"
+    },
+    "examples": [
+     {
+      "de": "Eine Fahrkarte nach Berlin, bitte.",
+      "ar": "تذكرة لبرلين من فضلك.",
+      "fr": "Un billet pour Berlin, s'il vous plaît."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a1_30",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "الخدمة والمهن",
+   "arabic": "العمل والمهن",
+   "french": "Le travail",
+   "german": "Arbeit und Berufe"
+  },
+  "summary": {
+   "darija": "der Lehrer الأستاذ، die Ärztin الطبيبة، der Ingenieur المهند...",
+   "arabic": "der Lehrer المعلم، die Ärztin الطبيبة، der Ingenieur المهندس...",
+   "french": "der Lehrer l'enseignant, die Ärztin la médecin....",
+   "german": "Arbeit und Berufe"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "der Lehrer الأستاذ، die Ärztin الطبيبة، der Ingenieur المهندس، die Verkäuferin البائعة، der Student الطالب.",
+     "arabic": "der Lehrer المعلم، die Ärztin الطبيبة، der Ingenieur المهندس، der Student الطالب.",
+     "french": "der Lehrer l'enseignant, die Ärztin la médecin.",
+     "german": "der Lehrer, die Ärztin, der Ingenieur, der Student."
+    },
+    "examples": [
+     {
+      "de": "Sie ist Ärztin.",
+      "ar": "هي طبيبة.",
+      "fr": "Elle est médecin."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "باش تسقسي على المهنة: Was bist du von Beruf? الجواب بلا أداة: Ich bin Lehrer.",
+     "arabic": "للسؤال عن المهنة: Was bist du von Beruf? Ich bin Lehrer.",
+     "french": "Was bist du von Beruf ? Ich bin Lehrer.",
+     "german": "Was bist du von Beruf? Ich bin Lehrer."
+    },
+    "examples": [
+     {
+      "de": "Ich arbeite in einem Büro.",
+      "ar": "كنخدم في مكتب.",
+      "fr": "Je travaille dans un bureau."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "بلاصة الخدمة: im Krankenhaus، in der Schule، im Büro، zu Hause.",
+     "arabic": "مكان العمل: im Krankenhaus، in der Schule، im Büro.",
+     "french": "im Krankenhaus, in der Schule, im Büro.",
+     "german": "im Krankenhaus, in der Schule, im Büro."
+    },
+    "examples": [
+     {
+      "de": "Wo arbeitest du?",
+      "ar": "فين كتخدم؟",
+      "fr": "Où travailles-tu ?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a1_31",
+  "level": "A1",
+  "kind": "grammar",
+  "title": {
+   "darija": "الأرقام من 21 حتى 100",
+   "arabic": "الأرقام من 21 إلى 100",
+   "french": "Les nombres 21-100",
+   "german": "Zahlen von 21 bis 100"
+  },
+  "summary": {
+   "darija": "الألمانية كتقلب: 21 einundzwanzig (واحد وعشرين)، 32 zweiundd...",
+   "arabic": "الألمانية تعكس: 21 einundzwanzig، 32 zweiunddreißig....",
+   "french": "21 einundzwanzig, 32 zweiunddreißig (unité avant dizaine)....",
+   "german": "Zahlen von 21 bis 100"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "الألمانية كتقلب: 21 einundzwanzig (واحد وعشرين)، 32 zweiunddreißig.",
+     "arabic": "الألمانية تعكس: 21 einundzwanzig، 32 zweiunddreißig.",
+     "french": "21 einundzwanzig, 32 zweiunddreißig (unité avant dizaine).",
+     "german": "21 einundzwanzig, 32 zweiunddreißig."
+    },
+    "examples": [
+     {
+      "de": "einundzwanzig",
+      "ar": "واحد وعشرون",
+      "fr": "vingt et un"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "العشرات: zwanzig 20، dreißig 30، vierzig 40، fünfzig 50، sechzig 60، siebzig 70، achtzig 80، neunzig 90، hundert 100.",
+     "arabic": "العشرات: zwanzig، dreißig، vierzig، fünfzig، sechzig، siebzig، achtzig، neunzig، hundert.",
+     "french": "zwanzig, dreißig, vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig, hundert.",
+     "german": "zwanzig, dreißig, vierzig, fünfzig, hundert."
+    },
+    "examples": [
+     {
+      "de": "fünfundvierzig",
+      "ar": "خمسة وأربعون",
+      "fr": "quarante-cinq"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الثمن والعمر: Das kostet 45 Euro. Ich bin 28 Jahre alt.",
+     "arabic": "الثمن والعمر: Das kostet 45 Euro. Ich bin 28 Jahre alt.",
+     "french": "Das kostet 45 Euro. Ich bin 28 Jahre alt.",
+     "german": "Das kostet 45 Euro. Ich bin 28 Jahre alt."
+    },
+    "examples": [
+     {
+      "de": "Wie alt bist du?",
+      "ar": "شحال في عمرك؟",
+      "fr": "Quel âge as-tu ?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a2_12",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "في الأوطيل والسفر",
+   "arabic": "في الفندق والسفر",
+   "french": "À l'hôtel",
+   "german": "Im Hotel und auf Reisen"
+  },
+  "summary": {
+   "darija": "الحجز: Ich habe ein Zimmer reserviert. الغرفة: das Doppelzim...",
+   "arabic": "الحجز: Ich habe ein Zimmer reserviert. mit Frühstück مع الفط...",
+   "french": "Ich habe ein Zimmer reserviert. mit Frühstück....",
+   "german": "Im Hotel und auf Reisen"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "الحجز: Ich habe ein Zimmer reserviert. الغرفة: das Doppelzimmer، das Einzelzimmer، مع الفطور mit Frühstück.",
+     "arabic": "الحجز: Ich habe ein Zimmer reserviert. mit Frühstück مع الفطور.",
+     "french": "Ich habe ein Zimmer reserviert. mit Frühstück.",
+     "german": "Ich habe ein Zimmer reserviert."
+    },
+    "examples": [
+     {
+      "de": "Haben Sie ein freies Zimmer?",
+      "ar": "عندكم غرفة خاوية؟",
+      "fr": "Avez-vous une chambre libre ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الطلبات: Können Sie mich um sieben Uhr wecken? واش كاين الويفي: Gibt es WLAN?",
+     "arabic": "Können Sie mich um sieben Uhr wecken? Gibt es WLAN?",
+     "french": "Gibt es WLAN ? Können Sie mich wecken ?",
+     "german": "Gibt es WLAN? Können Sie mich wecken?"
+    },
+    "examples": [
+     {
+      "de": "Das Zimmer ist zu laut.",
+      "ar": "الغرفة فيها الصداع بزاف.",
+      "fr": "La chambre est trop bruyante."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الشكوى بأدب: Entschuldigung, die Dusche funktioniert nicht. Können Sie helfen?",
+     "arabic": "الشكوى بأدب: Die Dusche funktioniert nicht.",
+     "french": "Die Dusche funktioniert nicht. Können Sie helfen ?",
+     "german": "Die Dusche funktioniert nicht."
+    },
+    "examples": [
+     {
+      "de": "Vielen Dank für Ihre Hilfe.",
+      "ar": "شكراً على المساعدة.",
+      "fr": "Merci pour votre aide."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a2_13",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "طلب الخدمة والمقابلة",
+   "arabic": "طلب العمل والمقابلة",
+   "french": "Candidature",
+   "german": "Bewerbung und Vorstellungsgespräch"
+  },
+  "summary": {
+   "darija": "السيرة: der Lebenslauf، الرسالة: das Anschreiben، الخبرة: di...",
+   "arabic": "السيرة الذاتية der Lebenslauf، رسالة التقديم das Anschreiben...",
+   "french": "der Lebenslauf le CV, das Anschreiben la lettre, die Erfahru...",
+   "german": "Bewerbung und Vorstellungsgespräch"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "السيرة: der Lebenslauf، الرسالة: das Anschreiben، الخبرة: die Erfahrung.",
+     "arabic": "السيرة الذاتية der Lebenslauf، رسالة التقديم das Anschreiben، الخبرة die Erfahrung.",
+     "french": "der Lebenslauf le CV, das Anschreiben la lettre, die Erfahrung l'expérience.",
+     "german": "der Lebenslauf, das Anschreiben, die Erfahrung."
+    },
+    "examples": [
+     {
+      "de": "Ich habe zwei Jahre Erfahrung.",
+      "ar": "عندي عامين خبرة.",
+      "fr": "J'ai deux ans d'expérience."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "تقدم راسك: Ich habe als Verkäufer gearbeitet. Ich spreche Arabisch, Französisch und Deutsch.",
+     "arabic": "Ich habe als Verkäufer gearbeitet. Ich spreche drei Sprachen.",
+     "french": "Ich habe als Verkäufer gearbeitet.",
+     "german": "Ich habe als Verkäufer gearbeitet."
+    },
+    "examples": [
+     {
+      "de": "Warum möchten Sie hier arbeiten?",
+      "ar": "علاش بغيتي تخدم هنا؟",
+      "fr": "Pourquoi voulez-vous travailler ici ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "نقاط القوة: Ich bin pünktlich, freundlich und arbeite gern im Team.",
+     "arabic": "نقاط القوة: Ich bin pünktlich und freundlich.",
+     "french": "Ich bin pünktlich, freundlich und teamfähig.",
+     "german": "Ich bin pünktlich und freundlich."
+    },
+    "examples": [
+     {
+      "de": "Wann kann ich anfangen?",
+      "ar": "إمتى نقدر نبدا؟",
+      "fr": "Quand puis-je commencer ?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a2_14",
+  "level": "A2",
+  "kind": "grammar",
+  "title": {
+   "darija": "المستقبل مع werden",
+   "arabic": "المستقبل مع werden",
+   "french": "Le futur avec werden",
+   "german": "Futur mit werden"
+  },
+  "summary": {
+   "darija": "werden + Infinitiv في الآخر: Ich werde morgen lernen. التصري...",
+   "arabic": "werden + المصدر في الآخر: Ich werde morgen lernen....",
+   "french": "werden + infinitif final : Ich werde morgen lernen....",
+   "german": "Futur mit werden"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "werden + Infinitiv في الآخر: Ich werde morgen lernen. التصريف: ich werde، du wirst، er wird، wir werden.",
+     "arabic": "werden + المصدر في الآخر: Ich werde morgen lernen.",
+     "french": "werden + infinitif final : Ich werde morgen lernen.",
+     "german": "Ich werde morgen lernen."
+    },
+    "examples": [
+     {
+      "de": "Es wird morgen regnen.",
+      "ar": "غدا غادي تصب الشتا.",
+      "fr": "Il va pleuvoir demain."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الخطط: Nächstes Jahr werde ich nach Deutschland reisen. والوعد: Ich werde dir helfen.",
+     "arabic": "الخطط: Nächstes Jahr werde ich reisen.",
+     "french": "Nächstes Jahr werde ich nach Deutschland reisen.",
+     "german": "Ich werde dir helfen."
+    },
+    "examples": [
+     {
+      "de": "Was wirst du am Wochenende machen?",
+      "ar": "شنو غادي تدير في الويكاند؟",
+      "fr": "Que feras-tu ce week-end ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "في الكلام اليومي كنستعملو الحاضر + الوقت بزاف: Morgen lerne ich. werden رسمية كتر.",
+     "arabic": "في الكلام اليومي: Morgen lerne ich.",
+     "french": "Morgen lerne ich (présent + temps).",
+     "german": "Morgen lerne ich."
+    },
+    "examples": [
+     {
+      "de": "Wir werden sehen.",
+      "ar": "غادي نشوفو.",
+      "fr": "On verra."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a2_15",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "الهاتف والمواعيد",
+   "arabic": "الهاتف والمواعيد",
+   "french": "Téléphone et rendez-vous",
+   "german": "Telefon und Termine"
+  },
+  "summary": {
+   "darija": "باش تاخد موعد: Ich möchte einen Termin machen. إمتى يناسبك: ...",
+   "arabic": "لأخذ موعد: Ich möchte einen Termin machen. Wann passt es Ihn...",
+   "french": "Ich möchte einen Termin machen. Wann passt es Ihnen ?...",
+   "german": "Telefon und Termine"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "باش تاخد موعد: Ich möchte einen Termin machen. إمتى يناسبك: Wann passt es Ihnen?",
+     "arabic": "لأخذ موعد: Ich möchte einen Termin machen. Wann passt es Ihnen?",
+     "french": "Ich möchte einen Termin machen. Wann passt es Ihnen ?",
+     "german": "Ich möchte einen Termin machen."
+    },
+    "examples": [
+     {
+      "de": "Passt es am Montag um zehn?",
+      "ar": "واش يناسبك الاثنين مع العشرة؟",
+      "fr": "Lundi à dix heures, ça vous va ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "التأجيل: Leider muss ich den Termin verschieben. الإلغاء: Ich muss absagen.",
+     "arabic": "التأجيل: Ich muss den Termin verschieben. الإلغاء: absagen.",
+     "french": "Ich muss den Termin verschieben.",
+     "german": "Ich muss den Termin verschieben."
+    },
+    "examples": [
+     {
+      "de": "Können wir einen neuen Termin machen?",
+      "ar": "نقدرو نديرو موعد جديد؟",
+      "fr": "Pouvons-nous fixer un nouveau rendez-vous ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "في الهاتف: Guten Tag, hier spricht Elhiba. Könnte ich bitte mit Frau Weber sprechen?",
+     "arabic": "في الهاتف: Hier spricht Elhiba. Könnte ich mit Frau Weber sprechen?",
+     "french": "Hier spricht Elhiba. Könnte ich mit Frau Weber sprechen ?",
+     "german": "Hier spricht Elhiba."
+    },
+    "examples": [
+     {
+      "de": "Einen Moment, bitte.",
+      "ar": "لحظة من فضلك.",
+      "fr": "Un instant, s'il vous plaît."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b1_11",
+  "level": "B1",
+  "kind": "grammar",
+  "title": {
+   "darija": "Konjunktiv II: التمني والطلب بأدب",
+   "arabic": "Konjunktiv II",
+   "french": "Konjunktiv II",
+   "german": "Konjunktiv II: Wünsche und höfliche Bitten"
+  },
+  "summary": {
+   "darija": "würde + Infinitiv: Ich würde gern nach Berlin reisen. وبأدب:...",
+   "arabic": "würde + المصدر: Ich würde gern reisen. Könnten Sie mir helfe...",
+   "french": "Ich würde gern reisen. Könnten Sie mir helfen ?...",
+   "german": "Konjunktiv II: Wünsche und höfliche Bitten"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "würde + Infinitiv: Ich würde gern nach Berlin reisen. وبأدب: Könnten Sie mir helfen?",
+     "arabic": "würde + المصدر: Ich würde gern reisen. Könnten Sie mir helfen?",
+     "french": "Ich würde gern reisen. Könnten Sie mir helfen ?",
+     "german": "Ich würde gern reisen. Könnten Sie helfen?"
+    },
+    "examples": [
+     {
+      "de": "Ich hätte gern einen Kaffee.",
+      "ar": "بغيت قهوة من فضلك.",
+      "fr": "Je voudrais un café."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الأشكال الخاصة: wäre (sein)، hätte (haben)، könnte، müsste، sollte.",
+     "arabic": "الأشكال الخاصة: wäre، hätte، könnte، müsste، sollte.",
+     "french": "wäre, hätte, könnte, müsste, sollte.",
+     "german": "wäre, hätte, könnte, müsste."
+    },
+    "examples": [
+     {
+      "de": "Wenn ich Zeit hätte, würde ich reisen.",
+      "ar": "إلا كان عندي الوقت، كنت نسافر.",
+      "fr": "Si j'avais le temps, je voyagerais."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "النصيحة: Du solltest mehr schlafen. والاقتراح: Wir könnten ins Kino gehen.",
+     "arabic": "النصيحة: Du solltest mehr schlafen.",
+     "french": "Du solltest mehr schlafen. Wir könnten ins Kino gehen.",
+     "german": "Du solltest mehr schlafen."
+    },
+    "examples": [
+     {
+      "de": "An deiner Stelle würde ich lernen.",
+      "ar": "في بلاصتك كنت نتعلم.",
+      "fr": "À ta place, j'étudierais."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b1_12",
+  "level": "B1",
+  "kind": "grammar",
+  "title": {
+   "darija": "Passiv: المبني للمجهول",
+   "arabic": "المبني للمجهول Passiv",
+   "french": "Le passif",
+   "german": "Das Passiv"
+  },
+  "summary": {
+   "darija": "werden + Partizip II: Das Auto wird repariert. الفاعل ما مهم...",
+   "arabic": "werden + Partizip II: Das Auto wird repariert....",
+   "french": "Das Auto wird repariert (passif)....",
+   "german": "Das Passiv"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "werden + Partizip II: Das Auto wird repariert. الفاعل ما مهمش ولا ما معروفش.",
+     "arabic": "werden + Partizip II: Das Auto wird repariert.",
+     "french": "Das Auto wird repariert (passif).",
+     "german": "Das Auto wird repariert."
+    },
+    "examples": [
+     {
+      "de": "Die Tür wird geöffnet.",
+      "ar": "الباب كيتحل.",
+      "fr": "La porte est ouverte."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "في الماضي: Das Haus wurde 1990 gebaut. ومع man: Man spricht hier Deutsch.",
+     "arabic": "في الماضي: Das Haus wurde 1990 gebaut.",
+     "french": "Das Haus wurde 1990 gebaut.",
+     "german": "Das Haus wurde 1990 gebaut."
+    },
+    "examples": [
+     {
+      "de": "Hier wird Deutsch gesprochen.",
+      "ar": "هنا كيتهضر بالألمانية.",
+      "fr": "Ici on parle allemand."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "مع von + Dativ إلا بغينا الفاعل: Der Brief wird von der Sekretärin geschrieben.",
+     "arabic": "مع von + Dativ للفاعل: Der Brief wird von ihr geschrieben.",
+     "french": "Der Brief wird von der Sekretärin geschrieben.",
+     "german": "Der Brief wird von ihr geschrieben."
+    },
+    "examples": [
+     {
+      "de": "Das Essen wird frisch gekocht.",
+      "ar": "الماكلة كتطيب طرية.",
+      "fr": "Le repas est préparé frais."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b1_13",
+  "level": "B1",
+  "kind": "grammar",
+  "title": {
+   "darija": "الجمل الموصولة Relativsätze",
+   "arabic": "الجمل الموصولة",
+   "french": "Les relatives",
+   "german": "Relativsätze"
+  },
+  "summary": {
+   "darija": "الضمير كيتبع الاسم: der Mann, der hier wohnt. die Frau, die ...",
+   "arabic": "الضمير يتبع الاسم: der Mann, der hier wohnt....",
+   "french": "der Mann, der hier wohnt; die Frau, die arbeitet....",
+   "german": "Relativsätze"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "الضمير كيتبع الاسم: der Mann, der hier wohnt. die Frau, die arbeitet. das Kind, das spielt.",
+     "arabic": "الضمير يتبع الاسم: der Mann, der hier wohnt.",
+     "french": "der Mann, der hier wohnt; die Frau, die arbeitet.",
+     "german": "der Mann, der hier wohnt."
+    },
+    "examples": [
+     {
+      "de": "Das ist der Lehrer, der uns hilft.",
+      "ar": "هادا الأستاذ اللي كيعاوننا.",
+      "fr": "C'est le professeur qui nous aide."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "في Akkusativ: den, die, das: Das Buch, das ich lese, ist gut. Der Film, den ich sehe...",
+     "arabic": "في Akkusativ: Das Buch, das ich lese, ist gut.",
+     "french": "Das Buch, das ich lese, ist gut.",
+     "german": "Das Buch, das ich lese, ist gut."
+    },
+    "examples": [
+     {
+      "de": "Die Stadt, die ich besuche, ist alt.",
+      "ar": "المدينة اللي كنزور قديمة.",
+      "fr": "La ville que je visite est ancienne."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الفعل في آخر الجملة الموصولة ديما.",
+     "arabic": "الفعل في آخر الجملة الموصولة دائماً.",
+     "french": "Le verbe est toujours en fin de relative.",
+     "german": "Das Verb steht am Ende."
+    },
+    "examples": [
+     {
+      "de": "Ich suche einen Job, der gut bezahlt ist.",
+      "ar": "كنقلب على خدمة مخلصة مزيان.",
+      "fr": "Je cherche un emploi bien payé."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b1_14",
+  "level": "B1",
+  "kind": "lesson",
+  "title": {
+   "darija": "إبداء الرأي والنقاش",
+   "arabic": "إبداء الرأي والنقاش",
+   "french": "Donner son avis",
+   "german": "Meinung äußern und diskutieren"
+  },
+  "summary": {
+   "darija": "الرأي: Meiner Meinung nach... Ich finde, dass... Ich bin der...",
+   "arabic": "الرأي: Meiner Meinung nach... Ich finde, dass......",
+   "french": "Meiner Meinung nach... Ich finde, dass......",
+   "german": "Meinung äußern und diskutieren"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "الرأي: Meiner Meinung nach... Ich finde, dass... Ich bin der Ansicht, dass...",
+     "arabic": "الرأي: Meiner Meinung nach... Ich finde, dass...",
+     "french": "Meiner Meinung nach... Ich finde, dass...",
+     "german": "Meiner Meinung nach ist das wichtig."
+    },
+    "examples": [
+     {
+      "de": "Ich finde, dass Sport gesund ist.",
+      "ar": "كنظن أن الرياضة صحية.",
+      "fr": "Je trouve que le sport est sain."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الموافقة والمخالفة: Da hast du recht. Das sehe ich anders. Einerseits... andererseits...",
+     "arabic": "الموافقة: Da hast du recht. المخالفة: Das sehe ich anders.",
+     "french": "Da hast du recht. Das sehe ich anders.",
+     "german": "Da hast du recht."
+    },
+    "examples": [
+     {
+      "de": "Einerseits ist es teuer, andererseits ist es gut.",
+      "ar": "من جهة غالي، ومن جهة أخرى مزيان.",
+      "fr": "D'un côté c'est cher, de l'autre c'est bien."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الخلاصة: Zusammenfassend kann man sagen, dass...",
+     "arabic": "الخلاصة: Zusammenfassend kann man sagen, dass...",
+     "french": "Zusammenfassend kann man sagen, dass...",
+     "german": "Zusammenfassend kann man sagen..."
+    },
+    "examples": [
+     {
+      "de": "Was denkst du darüber?",
+      "ar": "شنو رأيك في هادا؟",
+      "fr": "Qu'en penses-tu ?"
+     }
+    ]
+   }
+  ]
+ }
+]

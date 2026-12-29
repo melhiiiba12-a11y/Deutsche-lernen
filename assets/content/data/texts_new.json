@@ -1,0 +1,356 @@
+[
+ {
+  "id": "t19",
+  "level": "A1",
+  "title": {
+   "darija": "نهاري في الخدمة",
+   "arabic": "يومي في العمل",
+   "french": "Ma journée de travail",
+   "german": "Mein Arbeitstag"
+  },
+  "de": "Ich stehe um sechs Uhr auf. Ich frühstücke und fahre mit dem Bus zur Arbeit. Ich arbeite von acht bis siebzehn Uhr. Am Abend koche ich und lerne Deutsch.",
+  "ar": "كنفيق مع الستة. كنفطر وكنمشي بالطوبيس للخدمة. كنخدم من الثمنية حتى الخمسة. في العشية كنطيب وكنتعلم الألمانية.",
+  "fr": "Je me lève à six heures. Je prends le petit-déjeuner et le bus pour le travail. Je travaille de huit à dix-sept heures.",
+  "vocab": [
+   {
+    "de": "aufstehen",
+    "ar": "يفيق",
+    "fr": "se lever"
+   },
+   {
+    "de": "frühstücken",
+    "ar": "يفطر",
+    "fr": "prendre le petit-déjeuner"
+   },
+   {
+    "de": "kochen",
+    "ar": "يطيب",
+    "fr": "cuisiner"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wann steht er auf?",
+    "o": [
+     "um sechs Uhr",
+     "um acht Uhr",
+     "um siebzehn Uhr"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wie fährt er zur Arbeit?",
+    "o": [
+     "mit dem Bus",
+     "mit dem Auto",
+     "zu Fuß"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was macht er am Abend?",
+    "o": [
+     "kochen und Deutsch lernen",
+     "arbeiten",
+     "schlafen"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "t20",
+  "level": "A1",
+  "title": {
+   "darija": "في السوق الأسبوعي",
+   "arabic": "في السوق الأسبوعي",
+   "french": "Au marché hebdomadaire",
+   "german": "Auf dem Wochenmarkt"
+  },
+  "de": "Am Samstag gehe ich auf den Markt. Ich kaufe Tomaten, Orangen und Brot. Die Orangen sind süß und billig. Ich bezahle zehn Euro.",
+  "ar": "نهار السبت كنمشي للسوق. كنشري مطيشة والليمون والخبز. الليمون حلو ورخيص. كنخلص عشرة أورو.",
+  "fr": "Le samedi, je vais au marché. J'achète des tomates, des oranges et du pain.",
+  "vocab": [
+   {
+    "de": "der Markt",
+    "ar": "السوق",
+    "fr": "le marché"
+   },
+   {
+    "de": "billig",
+    "ar": "رخيص",
+    "fr": "bon marché"
+   },
+   {
+    "de": "bezahlen",
+    "ar": "يخلص",
+    "fr": "payer"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wann geht er auf den Markt?",
+    "o": [
+     "am Samstag",
+     "am Montag",
+     "am Abend"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was kauft er?",
+    "o": [
+     "Tomaten, Orangen und Brot",
+     "Fleisch",
+     "Käse"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wie viel bezahlt er?",
+    "o": [
+     "zehn Euro",
+     "zwanzig Euro",
+     "fünf Euro"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "t21",
+  "level": "A2",
+  "title": {
+   "darija": "رحلة لمدينة جديدة",
+   "arabic": "رحلة إلى مدينة جديدة",
+   "french": "Voyage dans une nouvelle ville",
+   "german": "Eine Reise in eine neue Stadt"
+  },
+  "de": "Letztes Wochenende bin ich nach Agadir gefahren. Die Stadt ist schön und das Wetter war warm. Ich habe am Strand spazieren gegangen und frischen Fisch gegessen. Nächstes Jahr möchte ich wiederkommen.",
+  "ar": "الويكاند اللي فات مشيت لأكادير. المدينة زوينة والطقس كان سخون. تمشيت في الشاطئ وكليت حوت طري. العام الجاي بغيت نرجع.",
+  "fr": "Le week-end dernier, je suis allé à Agadir. La ville est belle et il faisait chaud.",
+  "vocab": [
+   {
+    "de": "der Strand",
+    "ar": "الشاطئ",
+    "fr": "la plage"
+   },
+   {
+    "de": "frisch",
+    "ar": "طري",
+    "fr": "frais"
+   },
+   {
+    "de": "wiederkommen",
+    "ar": "يرجع",
+    "fr": "revenir"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wohin ist er gefahren?",
+    "o": [
+     "nach Agadir",
+     "nach Berlin",
+     "nach Rabat"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wie war das Wetter?",
+    "o": [
+     "warm",
+     "kalt",
+     "regnerisch"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was hat er gegessen?",
+    "o": [
+     "frischen Fisch",
+     "Pizza",
+     "Kuchen"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "t22",
+  "level": "A2",
+  "title": {
+   "darija": "خدمتي الجديدة",
+   "arabic": "عملي الجديد",
+   "french": "Mon nouveau travail",
+   "german": "Mein neuer Job"
+  },
+  "de": "Seit einem Monat arbeite ich in einem Hotel. Meine Kollegen sind freundlich und helfen mir. Ich spreche jeden Tag mit Gästen aus vielen Ländern. Die Arbeit ist interessant, aber manchmal anstrengend.",
+  "ar": "منذ شهر كنخدم في أوطيل. زملائي لطيفين وكيعاونوني. كل نهار كنهضر مع ضيوف من بلدان كثيرة. الخدمة مثيرة ولكن مرات متعبة.",
+  "fr": "Depuis un mois, je travaille dans un hôtel. Mes collègues sont gentils.",
+  "vocab": [
+   {
+    "de": "der Kollege",
+    "ar": "الزميل",
+    "fr": "le collègue"
+   },
+   {
+    "de": "der Gast",
+    "ar": "الضيف",
+    "fr": "l'invité"
+   },
+   {
+    "de": "anstrengend",
+    "ar": "متعب",
+    "fr": "fatigant"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wo arbeitet er?",
+    "o": [
+     "in einem Hotel",
+     "in einer Schule",
+     "in einem Büro"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wie sind die Kollegen?",
+    "o": [
+     "freundlich",
+     "unfreundlich",
+     "müde"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Die Arbeit ist...",
+    "o": [
+     "interessant, aber anstrengend",
+     "langweilig",
+     "leicht"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "t23",
+  "level": "B1",
+  "title": {
+   "darija": "تعلم لغة جديدة",
+   "arabic": "تعلم لغة جديدة",
+   "french": "Apprendre une langue",
+   "german": "Eine neue Sprache lernen"
+  },
+  "de": "Eine neue Sprache zu lernen braucht Zeit und Geduld. Am Anfang ist alles schwer, aber mit täglicher Übung wird es leichter. Wichtig ist, keine Angst vor Fehlern zu haben. Wer jeden Tag ein bisschen lernt, erreicht sein Ziel.",
+  "ar": "تعلم لغة جديدة خاصو الوقت والصبر. في الأول كلشي صعيب، ولكن بالتمرين اليومي كيولي ساهل. المهم ما تخافش من الأخطاء. اللي كيتعلم شوية كل نهار كيوصل لهدفو.",
+  "fr": "Apprendre une nouvelle langue demande du temps et de la patience.",
+  "vocab": [
+   {
+    "de": "die Geduld",
+    "ar": "الصبر",
+    "fr": "la patience"
+   },
+   {
+    "de": "der Fehler",
+    "ar": "الخطأ",
+    "fr": "l'erreur"
+   },
+   {
+    "de": "das Ziel",
+    "ar": "الهدف",
+    "fr": "l'objectif"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was braucht man zum Lernen?",
+    "o": [
+     "Zeit und Geduld",
+     "viel Geld",
+     "ein Auto"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was ist wichtig?",
+    "o": [
+     "keine Angst vor Fehlern",
+     "perfekt sprechen",
+     "schnell lernen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wer erreicht sein Ziel?",
+    "o": [
+     "wer jeden Tag lernt",
+     "wer wartet",
+     "wer aufgibt"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "t24",
+  "level": "B1",
+  "title": {
+   "darija": "المدينة ولا البادية؟",
+   "arabic": "المدينة أم الريف؟",
+   "french": "Ville ou campagne ?",
+   "german": "Stadt oder Land?"
+  },
+  "de": "Viele Menschen ziehen in die Stadt, weil es dort mehr Arbeit gibt. Das Leben in der Stadt ist aber laut und teuer. Auf dem Land ist es ruhig und die Luft ist sauber, aber es gibt weniger Jobs. Jeder muss selbst entscheiden, was wichtiger ist.",
+  "ar": "ناس كثار كيمشيو للمدينة حيت فيها خدمة كتر. ولكن الحياة في المدينة فيها الصداع وغالية. في البادية هادئة والهواء نقي، ولكن الخدمة قليلة. كل واحد خاصو يقرر شنو أهم.",
+  "fr": "Beaucoup de gens déménagent en ville parce qu'il y a plus de travail.",
+  "vocab": [
+   {
+    "de": "ziehen",
+    "ar": "ينتقل",
+    "fr": "déménager"
+   },
+   {
+    "de": "laut",
+    "ar": "فيه الصداع",
+    "fr": "bruyant"
+   },
+   {
+    "de": "entscheiden",
+    "ar": "يقرر",
+    "fr": "décider"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Warum ziehen Menschen in die Stadt?",
+    "o": [
+     "mehr Arbeit",
+     "ruhiges Leben",
+     "saubere Luft"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Nachteil der Stadt?",
+    "o": [
+     "laut und teuer",
+     "ruhig",
+     "billig"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Vorteil des Landes?",
+    "o": [
+     "ruhig und saubere Luft",
+     "viele Jobs",
+     "laut"
+    ],
+    "a": 0
+   }
+  ]
+ }
+]

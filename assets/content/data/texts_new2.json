@@ -1,0 +1,80 @@
+[
+ {
+  "id": "t2_01",
+  "level": "A1",
+  "title": {
+   "darija": "يومي",
+   "arabic": "يومي",
+   "french": "يومي",
+   "german": "يومي"
+  },
+  "de": "Mein Tag ist einfach. Ich stehe um sechs Uhr auf, frühstücke und gehe zur Arbeit. Am Abend lerne ich Deutsch und sehe fern.",
+  "vocab": [],
+  "questions": []
+ },
+ {
+  "id": "t2_02",
+  "level": "A1",
+  "title": {
+   "darija": "عائلتي",
+   "arabic": "عائلتي",
+   "french": "عائلتي",
+   "german": "عائلتي"
+  },
+  "de": "Meine Familie ist groß. Ich habe zwei Brüder und eine Schwester. Wir wohnen in Casablanca und essen am Freitag zusammen.",
+  "vocab": [],
+  "questions": []
+ },
+ {
+  "id": "t2_03",
+  "level": "A2",
+  "title": {
+   "darija": "رحلتي إلى برلين",
+   "arabic": "رحلتي إلى برلين",
+   "french": "رحلتي إلى برلين",
+   "german": "رحلتي إلى برلين"
+  },
+  "de": "Letztes Jahr bin ich nach Berlin gefahren. Die Stadt war groß und interessant. Ich habe viele Museen besucht und neue Freunde gefunden.",
+  "vocab": [],
+  "questions": []
+ },
+ {
+  "id": "t2_04",
+  "level": "A2",
+  "title": {
+   "darija": "العمل الجديد",
+   "arabic": "العمل الجديد",
+   "french": "العمل الجديد",
+   "german": "العمل الجديد"
+  },
+  "de": "Seit einem Monat habe ich einen neuen Job. Meine Kollegen sind freundlich und die Arbeit macht mir Spaß.",
+  "vocab": [],
+  "questions": []
+ },
+ {
+  "id": "t2_05",
+  "level": "B1",
+  "title": {
+   "darija": "تعلم اللغات",
+   "arabic": "تعلم اللغات",
+   "french": "تعلم اللغات",
+   "german": "تعلم اللغات"
+  },
+  "de": "Eine neue Sprache zu lernen ist nicht leicht, aber es lohnt sich. Man versteht andere Kulturen besser und findet leichter Arbeit.",
+  "vocab": [],
+  "questions": []
+ },
+ {
+  "id": "t2_06",
+  "level": "B1",
+  "title": {
+   "darija": "الحياة في المدينة",
+   "arabic": "الحياة في المدينة",
+   "french": "الحياة في المدينة",
+   "german": "الحياة في المدينة"
+  },
+  "de": "Das Leben in der Stadt hat Vor- und Nachteile. Es gibt viele Möglichkeiten, aber auch viel Lärm und Stress.",
+  "vocab": [],
+  "questions": []
+ }
+]
