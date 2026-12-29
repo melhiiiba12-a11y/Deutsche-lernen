@@ -1,0 +1,131 @@
+=== FILE: pubspec.yaml ===
+name: deutsch_lernen
+description: German learning app A1-B2
+publish_to: 'none'
+version: 0.9.0+10
+
+environment:
+  sdk: ^3.3.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  shared_preferences: ^2.2.3
+  flutter_tts: ^4.0.2
+  http: ^1.2.1
+  path_provider: ^2.1.3
+  url_launcher: ^6.3.0
+  # google_mobile_ads removed: ads will be added after the app is 100% complete.
+  # The old 5.3.x plugin also breaks assembleRelease on current Gradle/AGP.
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content/a1/
+    - assets/content/reading/
+    - assets/content/exercises/
+    - assets/content/data/
+=== FILE: patch_manifest.py ===
+import os
+
+PATH = 'android/app/src/main/AndroidManifest.xml'
+ADS_DART = 'lib/features/ads/ads_config.dart'
+
+PERMISSION = '<uses-permission android:name="android.permission.INTERNET"/>'
+INTENTS = [
+    '<intent><action android:name="android.intent.action.TTS_SERVICE"/></intent>',
+    '<intent><action android:name="android.intent.action.VIEW"/><data android:scheme="https"/></intent>',
+]
+
+# Ads are disabled until the app is 100% complete (no google_mobile_ads
+# dependency, no AdMob APPLICATION_ID meta-data). Test ids kept only so the
+# config shape/tests stay valid; they are never used at runtime.
+os.makedirs(os.path.dirname(ADS_DART), exist_ok=True)
+with open(ADS_DART, 'w', encoding='utf-8') as f:
+    f.write('// Ads disabled until the app is complete.\n')
+    f.write('const bool adsEnabled = false;\n')
+    f.write("const String adsBannerId = 'ca-app-pub-3940256099942544/6300978111';\n")
+    f.write("const String adsInterstitialId = 'ca-app-pub-3940256099942544/1033173712';\n")
+
+if not os.path.exists(PATH):
+    raise SystemExit('Manifest not found: ' + PATH)
+
+with open(PATH, encoding='utf-8') as f:
+    text = f.read()
+
+changed = False
+
+if 'android.permission.INTERNET' not in text:
+    if '<application' not in text:
+        raise SystemExit('No <application> tag found in manifest')
+    text = text.replace('<application', PERMISSION + '\n    <application', 1)
+    changed = True
+    print('Added INTERNET permission')
+
+for intent in INTENTS:
+    if intent in text:
+        continue
+    if '<queries>' in text:
+        text = text.replace('<queries>', '<queries>\n        ' + intent, 1)
+    else:
+        block = '<queries>\n        ' + intent + '\n    </queries>\n    '
+        text = text.replace('<application', block + '<application', 1)
+    changed = True
+    print('Added query')
+
+if changed:
+    with open(PATH, 'w', encoding='utf-8') as f:
+        f.write(text)
+
+print('Done (ads disabled)')
+=== FILE: lib/features/ads/ads_config.dart ===
+// Ads disabled until the app is 100% complete. Test ids kept for config
+// shape only; google_mobile_ads dependency removed.
+const bool adsEnabled = false;
+const String adsBannerId = 'ca-app-pub-3940256099942544/6300978111';
+const String adsInterstitialId = 'ca-app-pub-3940256099942544/1033173712';
+=== FILE: lib/features/ads/ads_service.dart ===
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+/// No-op ads service: ads will be added after the app is 100% complete.
+/// Same API as before so screens keep compiling unchanged.
+class AdsService {
+  bool ready = false;
+
+  Future<bool> init() async => false;
+
+  void maybeShowInterstitial() {}
+}
+
+final adsProvider = Provider<AdsService>((ref) => AdsService());
+
+final adsInitProvider =
+    FutureProvider<bool>((ref) => ref.read(adsProvider).init());
+=== FILE: lib/features/ads/ad_banner.dart ===
+import 'package:flutter/material.dart';
+
+/// No-op banner: ads will be added after the app is 100% complete.
+class AdBanner extends StatelessWidget {
+  const AdBanner({super.key});
+
+  @override
+  Widget build(BuildContext context) => const SizedBox.shrink();
+}
+=== FILE: lib/features/settings/privacy_options_button.dart ===
+import 'package:flutter/material.dart';
+
+/// Hidden while ads are disabled (no consent form to show).
+class PrivacyOptionsButton extends StatelessWidget {
+  const PrivacyOptionsButton({super.key});
+
+  @override
+  Widget build(BuildContext context) => const SizedBox.shrink();
+}
