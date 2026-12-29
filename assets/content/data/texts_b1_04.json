@@ -1,0 +1,28 @@
+[
+ {
+  "id": "t2_05",
+  "level": "B1",
+  "title": {
+   "darija": "تعلم اللغات",
+   "arabic": "تعلم اللغات",
+   "french": "تعلم اللغات",
+   "german": "تعلم اللغات"
+  },
+  "de": "Eine neue Sprache zu lernen ist nicht leicht, aber es lohnt sich. Man versteht andere Kulturen besser und findet leichter Arbeit.",
+  "vocab": [],
+  "questions": []
+ },
+ {
+  "id": "t2_06",
+  "level": "B1",
+  "title": {
+   "darija": "الحياة في المدينة",
+   "arabic": "الحياة في المدينة",
+   "french": "الحياة في المدينة",
+   "german": "الحياة في المدينة"
+  },
+  "de": "Das Leben in der Stadt hat Vor- und Nachteile. Es gibt viele Möglichkeiten, aber auch viel Lärm und Stress.",
+  "vocab": [],
+  "questions": []
+ }
+]

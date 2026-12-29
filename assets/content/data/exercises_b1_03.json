@@ -1,0 +1,489 @@
+[
+ {
+  "id": "konjunktiv_ex",
+  "level": "B1",
+  "title": {
+   "darija": "تمارين Konjunktiv II",
+   "arabic": "تمارين Konjunktiv II",
+   "french": "Exercices Konjunktiv II",
+   "german": "Übungen: Konjunktiv II"
+  },
+  "summary": {
+   "darija": "6 أسئلة تدريبية أصلية",
+   "arabic": "6 أسئلة تدريبية أصلية",
+   "french": "6 questions d'entraînement originales",
+   "german": "6 originale Übungsfragen"
+  },
+  "note": {
+   "darija": "würde + Infinitiv",
+   "arabic": "würde + Infinitiv",
+   "french": "würde + Infinitiv",
+   "german": "würde + Infinitiv"
+  },
+  "questions": [
+   {
+    "q": "Ich ___ gern reisen.",
+    "o": [
+     "würde",
+     "wurde",
+     "werden"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Könnten Sie mir ___?",
+    "o": [
+     "helfen",
+     "hilft",
+     "half"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wenn ich Zeit ___, würde ich lernen.",
+    "o": [
+     "hätte",
+     "habe",
+     "hatte"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Du ___ mehr schlafen.",
+    "o": [
+     "solltest",
+     "sollstet",
+     "soll"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich ___ gern einen Kaffee.",
+    "o": [
+     "hätte",
+     "habe gehabt",
+     "hat"
+    ],
+    "a": 0
+   },
+   {
+    "q": "An deiner Stelle ___ ich lernen.",
+    "o": [
+     "würde",
+     "wurde",
+     "werde"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "passiv_ex",
+  "level": "B1",
+  "title": {
+   "darija": "تمارين Passiv",
+   "arabic": "تمارين Passiv",
+   "french": "Exercices passif",
+   "german": "Übungen: Passiv"
+  },
+  "summary": {
+   "darija": "6 أسئلة تدريبية أصلية",
+   "arabic": "6 أسئلة تدريبية أصلية",
+   "french": "6 questions d'entraînement originales",
+   "german": "6 originale Übungsfragen"
+  },
+  "note": {
+   "darija": "werden + Partizip II",
+   "arabic": "werden + Partizip II",
+   "french": "werden + Partizip II",
+   "german": "werden + Partizip II"
+  },
+  "questions": [
+   {
+    "q": "Das Auto wird ___.",
+    "o": [
+     "repariert",
+     "reparieren",
+     "repariertet"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Das Haus ___ 1990 gebaut.",
+    "o": [
+     "wurde",
+     "wirdet",
+     "werden"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Hier wird Deutsch ___.",
+    "o": [
+     "gesprochen",
+     "sprechen",
+     "spricht"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Die Tür wird ___.",
+    "o": [
+     "geöffnet",
+     "öffnen",
+     "öffnet"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Der Brief wird von ihr ___.",
+    "o": [
+     "geschrieben",
+     "schreiben",
+     "schreibt"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Das Essen wird frisch ___.",
+    "o": [
+     "gekocht",
+     "kochen",
+     "kocht"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "relativ_ex",
+  "level": "B1",
+  "title": {
+   "darija": "تمارين الجمل الموصولة",
+   "arabic": "تمارين الجمل الموصولة",
+   "french": "Exercices relatives",
+   "german": "Übungen: Relativsätze"
+  },
+  "summary": {
+   "darija": "6 أسئلة تدريبية أصلية",
+   "arabic": "6 أسئلة تدريبية أصلية",
+   "french": "6 questions d'entraînement originales",
+   "german": "6 originale Übungsfragen"
+  },
+  "note": {
+   "darija": "der Mann, der...",
+   "arabic": "der Mann, der...",
+   "french": "der Mann, der...",
+   "german": "der Mann, der..."
+  },
+  "questions": [
+   {
+    "q": "Das ist der Mann, ___ hier wohnt.",
+    "o": [
+     "der",
+     "den",
+     "dem"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Das Buch, ___ ich lese, ist gut.",
+    "o": [
+     "das",
+     "der",
+     "den"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Die Frau, ___ arbeitet, ist nett.",
+    "o": [
+     "die",
+     "der",
+     "den"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Der Film, ___ ich sehe, ist alt.",
+    "o": [
+     "den",
+     "der",
+     "das"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich suche einen Job, ___ gut bezahlt ist.",
+    "o": [
+     "der",
+     "den",
+     "das"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Die Stadt, ___ ich besuche, ist schön.",
+    "o": [
+     "die",
+     "der",
+     "das"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "exam_goethe_b1_lesen",
+  "level": "B1",
+  "title": {
+   "darija": "Goethe B1 تدريب: القراءة",
+   "arabic": "Goethe B1 تدريب: القراءة",
+   "french": "Goethe B1 entraînement lecture",
+   "german": "Goethe B1 Training: Lesen"
+  },
+  "summary": {
+   "darija": "4 أسئلة تدريبية أصلية",
+   "arabic": "4 أسئلة تدريبية أصلية",
+   "french": "4 questions d'entraînement originales",
+   "german": "4 originale Übungsfragen"
+  },
+  "note": {
+   "darija": "تدريب أصلي. مقال على العمل من الدار.",
+   "arabic": "تدريب أصلي. مقال على العمل من الدار.",
+   "french": "تدريب أصلي. مقال على العمل من الدار.",
+   "german": "تدريب أصلي. مقال على العمل من الدار."
+  },
+  "questions": [
+   {
+    "q": "نص: 'Viele Firmen erlauben Homeoffice. Mitarbeiter sparen Zeit, vermissen aber ihre Kollegen.' Vorteil von Homeoffice?",
+    "o": [
+     "Zeit sparen",
+     "mehr Kollegen sehen",
+     "länger fahren"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Nachteil?",
+    "o": [
+     "Kollegen vermissen",
+     "Geld sparen",
+     "ruhig arbeiten"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'erlauben' bedeutet:",
+    "o": [
+     "يسمح",
+     "يمنع",
+     "ينسى"
+    ],
+    "a": 0
+   },
+   {
+    "q": "رسالة قارئ: 'Ich finde, Kinder sollten mehr Sport machen, weil sie zu viel am Handy sind.' Meinung des Lesers?",
+    "o": [
+     "Kinder brauchen mehr Sport",
+     "Handys sind gesund",
+     "Sport ist unwichtig"
+    ],
+    "a": 0
+   }
+  ],
+  "exam": true
+ },
+ {
+  "id": "exam_goethe_b1_schreiben",
+  "level": "B1",
+  "title": {
+   "darija": "Goethe B1 تدريب: الكتابة",
+   "arabic": "Goethe B1 تدريب: الكتابة",
+   "french": "Goethe B1 entraînement écrit",
+   "german": "Goethe B1 Training: Schreiben"
+  },
+  "summary": {
+   "darija": "5 أسئلة تدريبية أصلية",
+   "arabic": "5 أسئلة تدريبية أصلية",
+   "french": "5 questions d'entraînement originales",
+   "german": "5 originale Übungsfragen"
+  },
+  "note": {
+   "darija": "اكتب إيميل رسمي: اطلب معلومة على دورة، سقسي على الثمن والوقت. اختار الصيغ الصحيحة.",
+   "arabic": "اكتب إيميل رسمي: اطلب معلومة على دورة، سقسي على الثمن والوقت. اختار الصيغ الصحيحة.",
+   "french": "اكتب إيميل رسمي: اطلب معلومة على دورة، سقسي على الثمن والوقت. اختار الصيغ الصحيحة.",
+   "german": "اكتب إيميل رسمي: اطلب معلومة على دورة، سقسي على الثمن والوقت. اختار الصيغ الصحيحة."
+  },
+  "questions": [
+   {
+    "q": "البداية الرسمية:",
+    "o": [
+     "Sehr geehrte Damen und Herren,",
+     "Hallo Leute,",
+     "Lieber Freund,"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Ich interessiere mich ___ den Kurs.'",
+    "o": [
+     "für",
+     "an",
+     "über"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Könnten Sie mir sagen, ___ der Kurs beginnt?'",
+    "o": [
+     "wann",
+     "als",
+     "wenn"
+    ],
+    "a": 0
+   },
+   {
+    "q": "الخاتمة الرسمية:",
+    "o": [
+     "Mit freundlichen Grüßen",
+     "Viele Grüße an dich",
+     "Bis bald, dein Freund"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Ich freue mich ___ Ihre Antwort.'",
+    "o": [
+     "auf",
+     "über den",
+     "an"
+    ],
+    "a": 0
+   }
+  ],
+  "exam": true
+ },
+ {
+  "id": "exam_telc_b1",
+  "level": "B1",
+  "title": {
+   "darija": "telc B1 تدريب",
+   "arabic": "telc B1 تدريب",
+   "french": "telc B1 entraînement",
+   "german": "telc B1 Training"
+  },
+  "summary": {
+   "darija": "4 أسئلة تدريبية أصلية",
+   "arabic": "4 أسئلة تدريبية أصلية",
+   "french": "4 questions d'entraînement originales",
+   "german": "4 originale Übungsfragen"
+  },
+  "note": {
+   "darija": "تدريب أصلي على صيغة telc B1: قراءة وقواعد.",
+   "arabic": "تدريب أصلي على صيغة telc B1: قراءة وقواعد.",
+   "french": "تدريب أصلي على صيغة telc B1: قراءة وقواعد.",
+   "german": "تدريب أصلي على صيغة telc B1: قراءة وقواعد."
+  },
+  "questions": [
+   {
+    "q": "نص: 'Obwohl das Wetter schlecht war, sind wir spazieren gegangen.' علاش خرجو?",
+    "o": [
+     "رغم الطقس الخايب",
+     "حيت الطقس مزيان",
+     "ما خرجوش"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Obwohl' كتدخل جملة:",
+    "o": [
+     "فرعية والفعل في الآخر",
+     "رئيسية",
+     "استفهامية"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Das ist der Mann, ___ ich gestern gesehen habe.'",
+    "o": [
+     "den",
+     "der",
+     "dem"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Ich lerne Deutsch, ___ ich in Deutschland arbeiten möchte.'",
+    "o": [
+     "weil",
+     "denn",
+     "aber"
+    ],
+    "a": 0
+   }
+  ],
+  "exam": true
+ },
+ {
+  "id": "exam_osd_b1",
+  "level": "B1",
+  "title": {
+   "darija": "ÖSD B1 تدريب",
+   "arabic": "ÖSD B1 تدريب",
+   "french": "ÖSD B1 entraînement",
+   "german": "ÖSD B1 Training"
+  },
+  "summary": {
+   "darija": "4 أسئلة تدريبية أصلية",
+   "arabic": "4 أسئلة تدريبية أصلية",
+   "french": "4 questions d'entraînement originales",
+   "german": "4 originale Übungsfragen"
+  },
+  "note": {
+   "darija": "تدريب أصلي على صيغة ÖSD B1.",
+   "arabic": "تدريب أصلي على صيغة ÖSD B1.",
+   "french": "تدريب أصلي على صيغة ÖSD B1.",
+   "german": "تدريب أصلي على صيغة ÖSD B1."
+  },
+  "questions": [
+   {
+    "q": "نص: 'Die Stadt plant, mehr Fahrradwege zu bauen, damit die Luft sauberer wird.' الهدف?",
+    "o": [
+     "هواء أنقى",
+     "طرق للسيارات",
+     "مباني جديدة"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'damit' كتعبر على:",
+    "o": [
+     "الهدف",
+     "السبب الماضي",
+     "المقارنة"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Je mehr ich übe, ___ besser spreche ich.'",
+    "o": [
+     "desto",
+     "als",
+     "wie"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'planen' bedeutet:",
+    "o": [
+     "يخطط",
+     "ينسى",
+     "يرفض"
+    ],
+    "a": 0
+   }
+  ],
+  "exam": true
+ }
+]

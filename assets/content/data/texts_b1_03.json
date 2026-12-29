@@ -1,0 +1,120 @@
+[
+ {
+  "id": "t23",
+  "level": "B1",
+  "title": {
+   "darija": "تعلم لغة جديدة",
+   "arabic": "تعلم لغة جديدة",
+   "french": "Apprendre une langue",
+   "german": "Eine neue Sprache lernen"
+  },
+  "de": "Eine neue Sprache zu lernen braucht Zeit und Geduld. Am Anfang ist alles schwer, aber mit täglicher Übung wird es leichter. Wichtig ist, keine Angst vor Fehlern zu haben. Wer jeden Tag ein bisschen lernt, erreicht sein Ziel.",
+  "ar": "تعلم لغة جديدة خاصو الوقت والصبر. في الأول كلشي صعيب، ولكن بالتمرين اليومي كيولي ساهل. المهم ما تخافش من الأخطاء. اللي كيتعلم شوية كل نهار كيوصل لهدفو.",
+  "fr": "Apprendre une nouvelle langue demande du temps et de la patience.",
+  "vocab": [
+   {
+    "de": "die Geduld",
+    "ar": "الصبر",
+    "fr": "la patience"
+   },
+   {
+    "de": "der Fehler",
+    "ar": "الخطأ",
+    "fr": "l'erreur"
+   },
+   {
+    "de": "das Ziel",
+    "ar": "الهدف",
+    "fr": "l'objectif"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was braucht man zum Lernen?",
+    "o": [
+     "Zeit und Geduld",
+     "viel Geld",
+     "ein Auto"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was ist wichtig?",
+    "o": [
+     "keine Angst vor Fehlern",
+     "perfekt sprechen",
+     "schnell lernen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wer erreicht sein Ziel?",
+    "o": [
+     "wer jeden Tag lernt",
+     "wer wartet",
+     "wer aufgibt"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "t24",
+  "level": "B1",
+  "title": {
+   "darija": "المدينة ولا البادية؟",
+   "arabic": "المدينة أم الريف؟",
+   "french": "Ville ou campagne ?",
+   "german": "Stadt oder Land?"
+  },
+  "de": "Viele Menschen ziehen in die Stadt, weil es dort mehr Arbeit gibt. Das Leben in der Stadt ist aber laut und teuer. Auf dem Land ist es ruhig und die Luft ist sauber, aber es gibt weniger Jobs. Jeder muss selbst entscheiden, was wichtiger ist.",
+  "ar": "ناس كثار كيمشيو للمدينة حيت فيها خدمة كتر. ولكن الحياة في المدينة فيها الصداع وغالية. في البادية هادئة والهواء نقي، ولكن الخدمة قليلة. كل واحد خاصو يقرر شنو أهم.",
+  "fr": "Beaucoup de gens déménagent en ville parce qu'il y a plus de travail.",
+  "vocab": [
+   {
+    "de": "ziehen",
+    "ar": "ينتقل",
+    "fr": "déménager"
+   },
+   {
+    "de": "laut",
+    "ar": "فيه الصداع",
+    "fr": "bruyant"
+   },
+   {
+    "de": "entscheiden",
+    "ar": "يقرر",
+    "fr": "décider"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Warum ziehen Menschen in die Stadt?",
+    "o": [
+     "mehr Arbeit",
+     "ruhiges Leben",
+     "saubere Luft"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Nachteil der Stadt?",
+    "o": [
+     "laut und teuer",
+     "ruhig",
+     "billig"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Vorteil des Landes?",
+    "o": [
+     "ruhig und saubere Luft",
+     "viele Jobs",
+     "laut"
+    ],
+    "a": 0
+   }
+  ]
+ }
+]

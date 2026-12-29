@@ -1,0 +1,120 @@
+[
+ {
+  "id": "t19",
+  "level": "A1",
+  "title": {
+   "darija": "نهاري في الخدمة",
+   "arabic": "يومي في العمل",
+   "french": "Ma journée de travail",
+   "german": "Mein Arbeitstag"
+  },
+  "de": "Ich stehe um sechs Uhr auf. Ich frühstücke und fahre mit dem Bus zur Arbeit. Ich arbeite von acht bis siebzehn Uhr. Am Abend koche ich und lerne Deutsch.",
+  "ar": "كنفيق مع الستة. كنفطر وكنمشي بالطوبيس للخدمة. كنخدم من الثمنية حتى الخمسة. في العشية كنطيب وكنتعلم الألمانية.",
+  "fr": "Je me lève à six heures. Je prends le petit-déjeuner et le bus pour le travail. Je travaille de huit à dix-sept heures.",
+  "vocab": [
+   {
+    "de": "aufstehen",
+    "ar": "يفيق",
+    "fr": "se lever"
+   },
+   {
+    "de": "frühstücken",
+    "ar": "يفطر",
+    "fr": "prendre le petit-déjeuner"
+   },
+   {
+    "de": "kochen",
+    "ar": "يطيب",
+    "fr": "cuisiner"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wann steht er auf?",
+    "o": [
+     "um sechs Uhr",
+     "um acht Uhr",
+     "um siebzehn Uhr"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wie fährt er zur Arbeit?",
+    "o": [
+     "mit dem Bus",
+     "mit dem Auto",
+     "zu Fuß"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was macht er am Abend?",
+    "o": [
+     "kochen und Deutsch lernen",
+     "arbeiten",
+     "schlafen"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "t20",
+  "level": "A1",
+  "title": {
+   "darija": "في السوق الأسبوعي",
+   "arabic": "في السوق الأسبوعي",
+   "french": "Au marché hebdomadaire",
+   "german": "Auf dem Wochenmarkt"
+  },
+  "de": "Am Samstag gehe ich auf den Markt. Ich kaufe Tomaten, Orangen und Brot. Die Orangen sind süß und billig. Ich bezahle zehn Euro.",
+  "ar": "نهار السبت كنمشي للسوق. كنشري مطيشة والليمون والخبز. الليمون حلو ورخيص. كنخلص عشرة أورو.",
+  "fr": "Le samedi, je vais au marché. J'achète des tomates, des oranges et du pain.",
+  "vocab": [
+   {
+    "de": "der Markt",
+    "ar": "السوق",
+    "fr": "le marché"
+   },
+   {
+    "de": "billig",
+    "ar": "رخيص",
+    "fr": "bon marché"
+   },
+   {
+    "de": "bezahlen",
+    "ar": "يخلص",
+    "fr": "payer"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wann geht er auf den Markt?",
+    "o": [
+     "am Samstag",
+     "am Montag",
+     "am Abend"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was kauft er?",
+    "o": [
+     "Tomaten, Orangen und Brot",
+     "Fleisch",
+     "Käse"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wie viel bezahlt er?",
+    "o": [
+     "zehn Euro",
+     "zwanzig Euro",
+     "fünf Euro"
+    ],
+    "a": 0
+   }
+  ]
+ }
+]

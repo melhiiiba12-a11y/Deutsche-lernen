@@ -1,0 +1,258 @@
+[
+ {
+  "id": "a2_12",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "في الأوطيل والسفر",
+   "arabic": "في الفندق والسفر",
+   "french": "À l'hôtel",
+   "german": "Im Hotel und auf Reisen"
+  },
+  "summary": {
+   "darija": "الحجز: Ich habe ein Zimmer reserviert. الغرفة: das Doppelzim...",
+   "arabic": "الحجز: Ich habe ein Zimmer reserviert. mit Frühstück مع الفط...",
+   "french": "Ich habe ein Zimmer reserviert. mit Frühstück....",
+   "german": "Im Hotel und auf Reisen"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "الحجز: Ich habe ein Zimmer reserviert. الغرفة: das Doppelzimmer، das Einzelzimmer، مع الفطور mit Frühstück.",
+     "arabic": "الحجز: Ich habe ein Zimmer reserviert. mit Frühstück مع الفطور.",
+     "french": "Ich habe ein Zimmer reserviert. mit Frühstück.",
+     "german": "Ich habe ein Zimmer reserviert."
+    },
+    "examples": [
+     {
+      "de": "Haben Sie ein freies Zimmer?",
+      "ar": "عندكم غرفة خاوية؟",
+      "fr": "Avez-vous une chambre libre ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الطلبات: Können Sie mich um sieben Uhr wecken? واش كاين الويفي: Gibt es WLAN?",
+     "arabic": "Können Sie mich um sieben Uhr wecken? Gibt es WLAN?",
+     "french": "Gibt es WLAN ? Können Sie mich wecken ?",
+     "german": "Gibt es WLAN? Können Sie mich wecken?"
+    },
+    "examples": [
+     {
+      "de": "Das Zimmer ist zu laut.",
+      "ar": "الغرفة فيها الصداع بزاف.",
+      "fr": "La chambre est trop bruyante."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الشكوى بأدب: Entschuldigung, die Dusche funktioniert nicht. Können Sie helfen?",
+     "arabic": "الشكوى بأدب: Die Dusche funktioniert nicht.",
+     "french": "Die Dusche funktioniert nicht. Können Sie helfen ?",
+     "german": "Die Dusche funktioniert nicht."
+    },
+    "examples": [
+     {
+      "de": "Vielen Dank für Ihre Hilfe.",
+      "ar": "شكراً على المساعدة.",
+      "fr": "Merci pour votre aide."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a2_13",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "طلب الخدمة والمقابلة",
+   "arabic": "طلب العمل والمقابلة",
+   "french": "Candidature",
+   "german": "Bewerbung und Vorstellungsgespräch"
+  },
+  "summary": {
+   "darija": "السيرة: der Lebenslauf، الرسالة: das Anschreiben، الخبرة: di...",
+   "arabic": "السيرة الذاتية der Lebenslauf، رسالة التقديم das Anschreiben...",
+   "french": "der Lebenslauf le CV, das Anschreiben la lettre, die Erfahru...",
+   "german": "Bewerbung und Vorstellungsgespräch"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "السيرة: der Lebenslauf، الرسالة: das Anschreiben، الخبرة: die Erfahrung.",
+     "arabic": "السيرة الذاتية der Lebenslauf، رسالة التقديم das Anschreiben، الخبرة die Erfahrung.",
+     "french": "der Lebenslauf le CV, das Anschreiben la lettre, die Erfahrung l'expérience.",
+     "german": "der Lebenslauf, das Anschreiben, die Erfahrung."
+    },
+    "examples": [
+     {
+      "de": "Ich habe zwei Jahre Erfahrung.",
+      "ar": "عندي عامين خبرة.",
+      "fr": "J'ai deux ans d'expérience."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "تقدم راسك: Ich habe als Verkäufer gearbeitet. Ich spreche Arabisch, Französisch und Deutsch.",
+     "arabic": "Ich habe als Verkäufer gearbeitet. Ich spreche drei Sprachen.",
+     "french": "Ich habe als Verkäufer gearbeitet.",
+     "german": "Ich habe als Verkäufer gearbeitet."
+    },
+    "examples": [
+     {
+      "de": "Warum möchten Sie hier arbeiten?",
+      "ar": "علاش بغيتي تخدم هنا؟",
+      "fr": "Pourquoi voulez-vous travailler ici ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "نقاط القوة: Ich bin pünktlich, freundlich und arbeite gern im Team.",
+     "arabic": "نقاط القوة: Ich bin pünktlich und freundlich.",
+     "french": "Ich bin pünktlich, freundlich und teamfähig.",
+     "german": "Ich bin pünktlich und freundlich."
+    },
+    "examples": [
+     {
+      "de": "Wann kann ich anfangen?",
+      "ar": "إمتى نقدر نبدا؟",
+      "fr": "Quand puis-je commencer ?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a2_14",
+  "level": "A2",
+  "kind": "grammar",
+  "title": {
+   "darija": "المستقبل مع werden",
+   "arabic": "المستقبل مع werden",
+   "french": "Le futur avec werden",
+   "german": "Futur mit werden"
+  },
+  "summary": {
+   "darija": "werden + Infinitiv في الآخر: Ich werde morgen lernen. التصري...",
+   "arabic": "werden + المصدر في الآخر: Ich werde morgen lernen....",
+   "french": "werden + infinitif final : Ich werde morgen lernen....",
+   "german": "Futur mit werden"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "werden + Infinitiv في الآخر: Ich werde morgen lernen. التصريف: ich werde، du wirst، er wird، wir werden.",
+     "arabic": "werden + المصدر في الآخر: Ich werde morgen lernen.",
+     "french": "werden + infinitif final : Ich werde morgen lernen.",
+     "german": "Ich werde morgen lernen."
+    },
+    "examples": [
+     {
+      "de": "Es wird morgen regnen.",
+      "ar": "غدا غادي تصب الشتا.",
+      "fr": "Il va pleuvoir demain."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الخطط: Nächstes Jahr werde ich nach Deutschland reisen. والوعد: Ich werde dir helfen.",
+     "arabic": "الخطط: Nächstes Jahr werde ich reisen.",
+     "french": "Nächstes Jahr werde ich nach Deutschland reisen.",
+     "german": "Ich werde dir helfen."
+    },
+    "examples": [
+     {
+      "de": "Was wirst du am Wochenende machen?",
+      "ar": "شنو غادي تدير في الويكاند؟",
+      "fr": "Que feras-tu ce week-end ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "في الكلام اليومي كنستعملو الحاضر + الوقت بزاف: Morgen lerne ich. werden رسمية كتر.",
+     "arabic": "في الكلام اليومي: Morgen lerne ich.",
+     "french": "Morgen lerne ich (présent + temps).",
+     "german": "Morgen lerne ich."
+    },
+    "examples": [
+     {
+      "de": "Wir werden sehen.",
+      "ar": "غادي نشوفو.",
+      "fr": "On verra."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a2_15",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "الهاتف والمواعيد",
+   "arabic": "الهاتف والمواعيد",
+   "french": "Téléphone et rendez-vous",
+   "german": "Telefon und Termine"
+  },
+  "summary": {
+   "darija": "باش تاخد موعد: Ich möchte einen Termin machen. إمتى يناسبك: ...",
+   "arabic": "لأخذ موعد: Ich möchte einen Termin machen. Wann passt es Ihn...",
+   "french": "Ich möchte einen Termin machen. Wann passt es Ihnen ?...",
+   "german": "Telefon und Termine"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "باش تاخد موعد: Ich möchte einen Termin machen. إمتى يناسبك: Wann passt es Ihnen?",
+     "arabic": "لأخذ موعد: Ich möchte einen Termin machen. Wann passt es Ihnen?",
+     "french": "Ich möchte einen Termin machen. Wann passt es Ihnen ?",
+     "german": "Ich möchte einen Termin machen."
+    },
+    "examples": [
+     {
+      "de": "Passt es am Montag um zehn?",
+      "ar": "واش يناسبك الاثنين مع العشرة؟",
+      "fr": "Lundi à dix heures, ça vous va ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "التأجيل: Leider muss ich den Termin verschieben. الإلغاء: Ich muss absagen.",
+     "arabic": "التأجيل: Ich muss den Termin verschieben. الإلغاء: absagen.",
+     "french": "Ich muss den Termin verschieben.",
+     "german": "Ich muss den Termin verschieben."
+    },
+    "examples": [
+     {
+      "de": "Können wir einen neuen Termin machen?",
+      "ar": "نقدرو نديرو موعد جديد؟",
+      "fr": "Pouvons-nous fixer un nouveau rendez-vous ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "في الهاتف: Guten Tag, hier spricht Elhiba. Könnte ich bitte mit Frau Weber sprechen?",
+     "arabic": "في الهاتف: Hier spricht Elhiba. Könnte ich mit Frau Weber sprechen?",
+     "french": "Hier spricht Elhiba. Könnte ich mit Frau Weber sprechen ?",
+     "german": "Hier spricht Elhiba."
+    },
+    "examples": [
+     {
+      "de": "Einen Moment, bitte.",
+      "ar": "لحظة من فضلك.",
+      "fr": "Un instant, s'il vous plaît."
+     }
+    ]
+   }
+  ]
+ }
+]

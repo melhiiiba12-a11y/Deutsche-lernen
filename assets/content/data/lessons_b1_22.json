@@ -1,0 +1,605 @@
+[
+ {
+  "id": "b1x_01",
+  "level": "B1",
+  "kind": "lesson",
+  "title": {
+   "darija": "البيئة",
+   "arabic": "البيئة",
+   "french": "L'environnement",
+   "german": "Die Umwelt"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: البيئة",
+   "arabic": "البيئة",
+   "french": "L'environnement",
+   "german": "Die Umwelt"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "خاصنا نحميو البيئة",
+     "arabic": "خاصنا نحميو البيئة",
+     "french": "",
+     "german": "Wir müssen die Umwelt schützen."
+    },
+    "examples": [
+     {
+      "de": "Wir müssen die Umwelt schützen.",
+      "ar": "خاصنا نحميو البيئة",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "البلاستيك مشكلة كبيرة",
+     "arabic": "البلاستيك مشكلة كبيرة",
+     "french": "",
+     "german": "Plastik ist ein großes Problem."
+    },
+    "examples": [
+     {
+      "de": "Plastik ist ein großes Problem.",
+      "ar": "البلاستيك مشكلة كبيرة",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "كنمشي بالدراجة",
+     "arabic": "كنمشي بالدراجة",
+     "french": "",
+     "german": "Ich fahre mit dem Fahrrad."
+    },
+    "examples": [
+     {
+      "de": "Ich fahre mit dem Fahrrad.",
+      "ar": "كنمشي بالدراجة",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "إعادة التدوير مهمة",
+     "arabic": "إعادة التدوير مهمة",
+     "french": "",
+     "german": "Recycling ist wichtig."
+    },
+    "examples": [
+     {
+      "de": "Recycling ist wichtig.",
+      "ar": "إعادة التدوير مهمة",
+      "fr": ""
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Wir müssen die Umwelt schützen.",
+    "darija": "خاصنا نحميو البيئة"
+   },
+   {
+    "de": "Plastik ist ein großes Problem.",
+    "darija": "البلاستيك مشكلة كبيرة"
+   }
+  ]
+ },
+ {
+  "id": "b1x_02",
+  "level": "B1",
+  "kind": "lesson",
+  "title": {
+   "darija": "التكنولوجيا",
+   "arabic": "التكنولوجيا",
+   "french": "La technologie",
+   "german": "Technologie"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: التكنولوجيا",
+   "arabic": "التكنولوجيا",
+   "french": "La technologie",
+   "german": "Technologie"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "الإنترنت كيبدل حياتنا",
+     "arabic": "الإنترنت كيبدل حياتنا",
+     "french": "",
+     "german": "Das Internet verändert unser Leben."
+    },
+    "examples": [
+     {
+      "de": "Das Internet verändert unser Leben.",
+      "ar": "الإنترنت كيبدل حياتنا",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "كنخدم من الدار",
+     "arabic": "كنخدم من الدار",
+     "french": "",
+     "german": "Ich arbeite von zu Hause."
+    },
+    "examples": [
+     {
+      "de": "Ich arbeite von zu Hause.",
+      "ar": "كنخدم من الدار",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الذكاء الاصطناعي كيعاونا",
+     "arabic": "الذكاء الاصطناعي كيعاونا",
+     "french": "",
+     "german": "Künstliche Intelligenz hilft uns."
+    },
+    "examples": [
+     {
+      "de": "Künstliche Intelligenz hilft uns.",
+      "ar": "الذكاء الاصطناعي كيعاونا",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "خاص الواحد يكون حذر",
+     "arabic": "خاص الواحد يكون حذر",
+     "french": "",
+     "german": "Man muss vorsichtig sein."
+    },
+    "examples": [
+     {
+      "de": "Man muss vorsichtig sein.",
+      "ar": "خاص الواحد يكون حذر",
+      "fr": ""
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Das Internet verändert unser Leben.",
+    "darija": "الإنترنت كيبدل حياتنا"
+   },
+   {
+    "de": "Ich arbeite von zu Hause.",
+    "darija": "كنخدم من الدار"
+   }
+  ]
+ },
+ {
+  "id": "b1x_03",
+  "level": "B1",
+  "kind": "lesson",
+  "title": {
+   "darija": "الصحة والرياضة",
+   "arabic": "الصحة والرياضة",
+   "french": "Santé et sport",
+   "german": "Gesundheit und Sport"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: الصحة والرياضة",
+   "arabic": "الصحة والرياضة",
+   "french": "Santé et sport",
+   "german": "Gesundheit und Sport"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "الرياضة صحية",
+     "arabic": "الرياضة صحية",
+     "french": "",
+     "german": "Sport ist gesund."
+    },
+    "examples": [
+     {
+      "de": "Sport ist gesund.",
+      "ar": "الرياضة صحية",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "كنجري كل صباح",
+     "arabic": "كنجري كل صباح",
+     "french": "",
+     "german": "Ich laufe jeden Morgen."
+    },
+    "examples": [
+     {
+      "de": "Ich laufe jeden Morgen.",
+      "ar": "كنجري كل صباح",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "خاص الواحد ينعس بما فيه الكفاية",
+     "arabic": "خاص الواحد ينعس بما فيه الكفاية",
+     "french": "",
+     "german": "Man sollte genug schlafen."
+    },
+    "examples": [
+     {
+      "de": "Man sollte genug schlafen.",
+      "ar": "خاص الواحد ينعس بما فيه الكفاية",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "التغذية المتوازنة مهمة",
+     "arabic": "التغذية المتوازنة مهمة",
+     "french": "",
+     "german": "Eine ausgewogene Ernährung ist wichtig."
+    },
+    "examples": [
+     {
+      "de": "Eine ausgewogene Ernährung ist wichtig.",
+      "ar": "التغذية المتوازنة مهمة",
+      "fr": ""
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Sport ist gesund.",
+    "darija": "الرياضة صحية"
+   },
+   {
+    "de": "Ich laufe jeden Morgen.",
+    "darija": "كنجري كل صباح"
+   }
+  ]
+ },
+ {
+  "id": "b1x_04",
+  "level": "B1",
+  "kind": "lesson",
+  "title": {
+   "darija": "المجتمع والثقافة",
+   "arabic": "المجتمع والثقافة",
+   "french": "Société",
+   "german": "Gesellschaft und Kultur"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: المجتمع والثقافة",
+   "arabic": "المجتمع والثقافة",
+   "french": "Société",
+   "german": "Gesellschaft und Kultur"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "كل ثقافة مختلفة",
+     "arabic": "كل ثقافة مختلفة",
+     "french": "",
+     "german": "Jede Kultur ist anders."
+    },
+    "examples": [
+     {
+      "de": "Jede Kultur ist anders.",
+      "ar": "كل ثقافة مختلفة",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الاحترام مهم بزاف",
+     "arabic": "الاحترام مهم بزاف",
+     "french": "",
+     "german": "Respekt ist sehr wichtig."
+    },
+    "examples": [
+     {
+      "de": "Respekt ist sehr wichtig.",
+      "ar": "الاحترام مهم بزاف",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "كنتعلمو من بعضنا",
+     "arabic": "كنتعلمو من بعضنا",
+     "french": "",
+     "german": "Wir lernen voneinander."
+    },
+    "examples": [
+     {
+      "de": "Wir lernen voneinander.",
+      "ar": "كنتعلمو من بعضنا",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الاندماج خاصو الوقت",
+     "arabic": "الاندماج خاصو الوقت",
+     "french": "",
+     "german": "Integration braucht Zeit."
+    },
+    "examples": [
+     {
+      "de": "Integration braucht Zeit.",
+      "ar": "الاندماج خاصو الوقت",
+      "fr": ""
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Jede Kultur ist anders.",
+    "darija": "كل ثقافة مختلفة"
+   },
+   {
+    "de": "Respekt ist sehr wichtig.",
+    "darija": "الاحترام مهم بزاف"
+   }
+  ]
+ },
+ {
+  "id": "b1x_05",
+  "level": "B1",
+  "kind": "lesson",
+  "title": {
+   "darija": "الأحلام والمستقبل",
+   "arabic": "الأحلام والمستقبل",
+   "french": "L'avenir",
+   "german": "Träume und Zukunft"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: الأحلام والمستقبل",
+   "arabic": "الأحلام والمستقبل",
+   "french": "L'avenir",
+   "german": "Träume und Zukunft"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "بغيت نقرا في ألمانيا",
+     "arabic": "بغيت نقرا في ألمانيا",
+     "french": "",
+     "german": "Ich möchte in Deutschland studieren."
+    },
+    "examples": [
+     {
+      "de": "Ich möchte in Deutschland studieren.",
+      "ar": "بغيت نقرا في ألمانيا",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الهدف ديالي خدمة مزيانة",
+     "arabic": "الهدف ديالي خدمة مزيانة",
+     "french": "",
+     "german": "Mein Ziel ist ein guter Job."
+    },
+    "examples": [
+     {
+      "de": "Mein Ziel ist ein guter Job.",
+      "ar": "الهدف ديالي خدمة مزيانة",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "خاص الواحد يخدم بجد",
+     "arabic": "خاص الواحد يخدم بجد",
+     "french": "",
+     "german": "Man muss hart arbeiten."
+    },
+    "examples": [
+     {
+      "de": "Man muss hart arbeiten.",
+      "ar": "خاص الواحد يخدم بجد",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "كنتيق في راسي",
+     "arabic": "كنتيق في راسي",
+     "french": "",
+     "german": "Ich glaube an mich."
+    },
+    "examples": [
+     {
+      "de": "Ich glaube an mich.",
+      "ar": "كنتيق في راسي",
+      "fr": ""
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Ich möchte in Deutschland studieren.",
+    "darija": "بغيت نقرا في ألمانيا"
+   },
+   {
+    "de": "Mein Ziel ist ein guter Job.",
+    "darija": "الهدف ديالي خدمة مزيانة"
+   }
+  ]
+ },
+ {
+  "id": "g_b1_01",
+  "level": "B1",
+  "kind": "grammar",
+  "title": {
+   "darija": "Konjunktiv II",
+   "arabic": "Konjunktiv II",
+   "french": "Konjunktiv II",
+   "german": "Konjunktiv II"
+  },
+  "summary": {
+   "darija": "للتمني والطلب بأدب.",
+   "arabic": "للتمني والطلب بأدب.",
+   "french": "Konjunktiv II",
+   "german": "Konjunktiv II"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "للتمني والطلب بأدب.",
+     "arabic": "للتمني والطلب بأدب.",
+     "french": "",
+     "german": "Ich würde gern reisen."
+    },
+    "examples": [
+     {
+      "de": "Ich würde gern reisen.",
+      "ar": "للتمني والطلب بأدب.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "للتمني والطلب بأدب.",
+     "arabic": "للتمني والطلب بأدب.",
+     "french": "",
+     "german": "Könnten Sie mir helfen?"
+    },
+    "examples": [
+     {
+      "de": "Könnten Sie mir helfen?",
+      "ar": "للتمني والطلب بأدب.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "للتمني والطلب بأدب.",
+     "arabic": "للتمني والطلب بأدب.",
+     "french": "",
+     "german": "Wenn ich Zeit hätte, würde ich kommen."
+    },
+    "examples": [
+     {
+      "de": "Wenn ich Zeit hätte, würde ich kommen.",
+      "ar": "للتمني والطلب بأدب.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "للتمني والطلب بأدب.",
+     "arabic": "للتمني والطلب بأدب.",
+     "french": "",
+     "german": "Er wäre gern reich."
+    },
+    "examples": [
+     {
+      "de": "Er wäre gern reich.",
+      "ar": "للتمني والطلب بأدب.",
+      "fr": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g_b1_02",
+  "level": "B1",
+  "kind": "grammar",
+  "title": {
+   "darija": "Passiv",
+   "arabic": "Passiv",
+   "french": "Le passif",
+   "german": "Das Passiv"
+  },
+  "summary": {
+   "darija": "المبني للمجهول مع werden.",
+   "arabic": "المبني للمجهول مع werden.",
+   "french": "Le passif",
+   "german": "Das Passiv"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "المبني للمجهول مع werden.",
+     "arabic": "المبني للمجهول مع werden.",
+     "french": "",
+     "german": "Das Haus wird gebaut."
+    },
+    "examples": [
+     {
+      "de": "Das Haus wird gebaut.",
+      "ar": "المبني للمجهول مع werden.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "المبني للمجهول مع werden.",
+     "arabic": "المبني للمجهول مع werden.",
+     "french": "",
+     "german": "Der Brief wurde geschrieben."
+    },
+    "examples": [
+     {
+      "de": "Der Brief wurde geschrieben.",
+      "ar": "المبني للمجهول مع werden.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "المبني للمجهول مع werden.",
+     "arabic": "المبني للمجهول مع werden.",
+     "french": "",
+     "german": "Hier wird Deutsch gesprochen."
+    },
+    "examples": [
+     {
+      "de": "Hier wird Deutsch gesprochen.",
+      "ar": "المبني للمجهول مع werden.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "المبني للمجهول مع werden.",
+     "arabic": "المبني للمجهول مع werden.",
+     "french": "",
+     "german": "Das Auto ist repariert worden."
+    },
+    "examples": [
+     {
+      "de": "Das Auto ist repariert worden.",
+      "ar": "المبني للمجهول مع werden.",
+      "fr": ""
+     }
+    ]
+   }
+  ]
+ }
+]

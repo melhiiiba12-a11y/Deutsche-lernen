@@ -1,0 +1,605 @@
+[
+ {
+  "id": "a1x_01",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "في المقهى",
+   "arabic": "في المقهى",
+   "french": "Au café",
+   "german": "Im Café"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: في المقهى",
+   "arabic": "في المقهى",
+   "french": "Au café",
+   "german": "Im Café"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "بغيت قهوة من فضلك",
+     "arabic": "بغيت قهوة من فضلك",
+     "french": "",
+     "german": "Ich möchte einen Kaffee, bitte."
+    },
+    "examples": [
+     {
+      "de": "Ich möchte einen Kaffee, bitte.",
+      "ar": "بغيت قهوة من فضلك",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الحساب من فضلك",
+     "arabic": "الحساب من فضلك",
+     "french": "",
+     "german": "Die Rechnung, bitte."
+    },
+    "examples": [
+     {
+      "de": "Die Rechnung, bitte.",
+      "ar": "الحساب من فضلك",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "بالحليب والسكر",
+     "arabic": "بالحليب والسكر",
+     "french": "",
+     "german": "Mit Milch und Zucker."
+    },
+    "examples": [
+     {
+      "de": "Mit Milch und Zucker.",
+      "ar": "بالحليب والسكر",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "هادا بنين!",
+     "arabic": "هادا بنين!",
+     "french": "",
+     "german": "Das schmeckt gut!"
+    },
+    "examples": [
+     {
+      "de": "Das schmeckt gut!",
+      "ar": "هادا بنين!",
+      "fr": ""
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Ich möchte einen Kaffee, bitte.",
+    "darija": "بغيت قهوة من فضلك"
+   },
+   {
+    "de": "Die Rechnung, bitte.",
+    "darija": "الحساب من فضلك"
+   }
+  ]
+ },
+ {
+  "id": "a1x_02",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "التسوق والأسعار",
+   "arabic": "التسوق والأسعار",
+   "french": "Les achats",
+   "german": "Einkaufen und Preise"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: التسوق والأسعار",
+   "arabic": "التسوق والأسعار",
+   "french": "Les achats",
+   "german": "Einkaufen und Preise"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "شحال الثمن؟",
+     "arabic": "شحال الثمن؟",
+     "french": "",
+     "german": "Wie viel kostet das?"
+    },
+    "examples": [
+     {
+      "de": "Wie viel kostet das?",
+      "ar": "شحال الثمن؟",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "هادا غالي بزاف",
+     "arabic": "هادا غالي بزاف",
+     "french": "",
+     "german": "Das ist zu teuer."
+    },
+    "examples": [
+     {
+      "de": "Das ist zu teuer.",
+      "ar": "هادا غالي بزاف",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "غادي ناخدو",
+     "arabic": "غادي ناخدو",
+     "french": "",
+     "german": "Ich nehme es."
+    },
+    "examples": [
+     {
+      "de": "Ich nehme es.",
+      "ar": "غادي ناخدو",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "عندك هادا في مقاس M؟",
+     "arabic": "عندك هادا في مقاس M؟",
+     "french": "",
+     "german": "Haben Sie das in Größe M?"
+    },
+    "examples": [
+     {
+      "de": "Haben Sie das in Größe M?",
+      "ar": "عندك هادا في مقاس M؟",
+      "fr": ""
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Wie viel kostet das?",
+    "darija": "شحال الثمن؟"
+   },
+   {
+    "de": "Das ist zu teuer.",
+    "darija": "هادا غالي بزاف"
+   }
+  ]
+ },
+ {
+  "id": "a1x_03",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "الطقس",
+   "arabic": "الطقس",
+   "french": "La météo",
+   "german": "Das Wetter"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: الطقس",
+   "arabic": "الطقس",
+   "french": "La météo",
+   "german": "Das Wetter"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "الجو مشمس",
+     "arabic": "الجو مشمس",
+     "french": "",
+     "german": "Es ist sonnig."
+    },
+    "examples": [
+     {
+      "de": "Es ist sonnig.",
+      "ar": "الجو مشمس",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "اليوم كتصب الشتا",
+     "arabic": "اليوم كتصب الشتا",
+     "french": "",
+     "german": "Es regnet heute."
+    },
+    "examples": [
+     {
+      "de": "Es regnet heute.",
+      "ar": "اليوم كتصب الشتا",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الجو بارد",
+     "arabic": "الجو بارد",
+     "french": "",
+     "german": "Es ist kalt."
+    },
+    "examples": [
+     {
+      "de": "Es ist kalt.",
+      "ar": "الجو بارد",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "غدا غادي يكون الجو دافئ",
+     "arabic": "غدا غادي يكون الجو دافئ",
+     "french": "",
+     "german": "Morgen wird es warm."
+    },
+    "examples": [
+     {
+      "de": "Morgen wird es warm.",
+      "ar": "غدا غادي يكون الجو دافئ",
+      "fr": ""
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Es ist sonnig.",
+    "darija": "الجو مشمس"
+   },
+   {
+    "de": "Es regnet heute.",
+    "darija": "اليوم كتصب الشتا"
+   }
+  ]
+ },
+ {
+  "id": "a1x_04",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "في المدرسة",
+   "arabic": "في المدرسة",
+   "french": "À l'école",
+   "german": "In der Schule"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: في المدرسة",
+   "arabic": "في المدرسة",
+   "french": "À l'école",
+   "german": "In der Schule"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "كنتعلم الألمانية",
+     "arabic": "كنتعلم الألمانية",
+     "french": "",
+     "german": "Ich lerne Deutsch."
+    },
+    "examples": [
+     {
+      "de": "Ich lerne Deutsch.",
+      "ar": "كنتعلم الألمانية",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الأستاذ كيشرح القاعدة",
+     "arabic": "الأستاذ كيشرح القاعدة",
+     "french": "",
+     "german": "Der Lehrer erklärt die Regel."
+    },
+    "examples": [
+     {
+      "de": "Der Lehrer erklärt die Regel.",
+      "ar": "الأستاذ كيشرح القاعدة",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "عندي سؤال",
+     "arabic": "عندي سؤال",
+     "french": "",
+     "german": "Ich habe eine Frage."
+    },
+    "examples": [
+     {
+      "de": "Ich habe eine Frage.",
+      "ar": "عندي سؤال",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "عاود من فضلك",
+     "arabic": "عاود من فضلك",
+     "french": "",
+     "german": "Wiederholen Sie bitte."
+    },
+    "examples": [
+     {
+      "de": "Wiederholen Sie bitte.",
+      "ar": "عاود من فضلك",
+      "fr": ""
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Ich lerne Deutsch.",
+    "darija": "كنتعلم الألمانية"
+   },
+   {
+    "de": "Der Lehrer erklärt die Regel.",
+    "darija": "الأستاذ كيشرح القاعدة"
+   }
+  ]
+ },
+ {
+  "id": "a1x_05",
+  "level": "A1",
+  "kind": "lesson",
+  "title": {
+   "darija": "الألوان والأشكال",
+   "arabic": "الألوان والأشكال",
+   "french": "Couleurs",
+   "german": "Farben und Formen"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: الألوان والأشكال",
+   "arabic": "الألوان والأشكال",
+   "french": "Couleurs",
+   "german": "Farben und Formen"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "السيارة حمراء",
+     "arabic": "السيارة حمراء",
+     "french": "",
+     "german": "Das Auto ist rot."
+    },
+    "examples": [
+     {
+      "de": "Das Auto ist rot.",
+      "ar": "السيارة حمراء",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "السماء زرقاء",
+     "arabic": "السماء زرقاء",
+     "french": "",
+     "german": "Der Himmel ist blau."
+    },
+    "examples": [
+     {
+      "de": "Der Himmel ist blau.",
+      "ar": "السماء زرقاء",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "طاولة مدورة",
+     "arabic": "طاولة مدورة",
+     "french": "",
+     "german": "Ein runder Tisch."
+    },
+    "examples": [
+     {
+      "de": "Ein runder Tisch.",
+      "ar": "طاولة مدورة",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "أسود وأبيض",
+     "arabic": "أسود وأبيض",
+     "french": "",
+     "german": "Schwarz und weiß."
+    },
+    "examples": [
+     {
+      "de": "Schwarz und weiß.",
+      "ar": "أسود وأبيض",
+      "fr": ""
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Das Auto ist rot.",
+    "darija": "السيارة حمراء"
+   },
+   {
+    "de": "Der Himmel ist blau.",
+    "darija": "السماء زرقاء"
+   }
+  ]
+ },
+ {
+  "id": "g_a1_01",
+  "level": "A1",
+  "kind": "grammar",
+  "title": {
+   "darija": "ترتيب الجملة",
+   "arabic": "ترتيب الجملة",
+   "french": "Ordre des mots",
+   "german": "Satzstellung"
+  },
+  "summary": {
+   "darija": "الفعل دائماً في المرتبة الثانية.",
+   "arabic": "الفعل دائماً في المرتبة الثانية.",
+   "french": "Ordre des mots",
+   "german": "Satzstellung"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "الفعل دائماً في المرتبة الثانية.",
+     "arabic": "الفعل دائماً في المرتبة الثانية.",
+     "french": "",
+     "german": "Ich lerne heute Deutsch."
+    },
+    "examples": [
+     {
+      "de": "Ich lerne heute Deutsch.",
+      "ar": "الفعل دائماً في المرتبة الثانية.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الفعل دائماً في المرتبة الثانية.",
+     "arabic": "الفعل دائماً في المرتبة الثانية.",
+     "french": "",
+     "german": "Heute lerne ich Deutsch."
+    },
+    "examples": [
+     {
+      "de": "Heute lerne ich Deutsch.",
+      "ar": "الفعل دائماً في المرتبة الثانية.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الفعل دائماً في المرتبة الثانية.",
+     "arabic": "الفعل دائماً في المرتبة الثانية.",
+     "french": "",
+     "german": "Morgen fahre ich nach Rabat."
+    },
+    "examples": [
+     {
+      "de": "Morgen fahre ich nach Rabat.",
+      "ar": "الفعل دائماً في المرتبة الثانية.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الفعل دائماً في المرتبة الثانية.",
+     "arabic": "الفعل دائماً في المرتبة الثانية.",
+     "french": "",
+     "german": "Am Abend sehe ich fern."
+    },
+    "examples": [
+     {
+      "de": "Am Abend sehe ich fern.",
+      "ar": "الفعل دائماً في المرتبة الثانية.",
+      "fr": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g_a1_02",
+  "level": "A1",
+  "kind": "grammar",
+  "title": {
+   "darija": "أفعال منفصلة",
+   "arabic": "أفعال منفصلة",
+   "french": "Verbes séparables",
+   "german": "Trennbare Verben"
+  },
+  "summary": {
+   "darija": "البادئة كتمشي لآخر الجملة.",
+   "arabic": "البادئة كتمشي لآخر الجملة.",
+   "french": "Verbes séparables",
+   "german": "Trennbare Verben"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "البادئة كتمشي لآخر الجملة.",
+     "arabic": "البادئة كتمشي لآخر الجملة.",
+     "french": "",
+     "german": "Ich stehe um sechs Uhr auf."
+    },
+    "examples": [
+     {
+      "de": "Ich stehe um sechs Uhr auf.",
+      "ar": "البادئة كتمشي لآخر الجملة.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "البادئة كتمشي لآخر الجملة.",
+     "arabic": "البادئة كتمشي لآخر الجملة.",
+     "french": "",
+     "german": "Er ruft mich morgen an."
+    },
+    "examples": [
+     {
+      "de": "Er ruft mich morgen an.",
+      "ar": "البادئة كتمشي لآخر الجملة.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "البادئة كتمشي لآخر الجملة.",
+     "arabic": "البادئة كتمشي لآخر الجملة.",
+     "french": "",
+     "german": "Wir kaufen im Supermarkt ein."
+    },
+    "examples": [
+     {
+      "de": "Wir kaufen im Supermarkt ein.",
+      "ar": "البادئة كتمشي لآخر الجملة.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "البادئة كتمشي لآخر الجملة.",
+     "arabic": "البادئة كتمشي لآخر الجملة.",
+     "french": "",
+     "german": "Sie kommt heute mit."
+    },
+    "examples": [
+     {
+      "de": "Sie kommt heute mit.",
+      "ar": "البادئة كتمشي لآخر الجملة.",
+      "fr": ""
+     }
+    ]
+   }
+  ]
+ }
+]

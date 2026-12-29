@@ -1,0 +1,605 @@
+[
+ {
+  "id": "a2x_01",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "في محطة القطار",
+   "arabic": "في محطة القطار",
+   "french": "À la gare",
+   "german": "Am Bahnhof"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: في محطة القطار",
+   "arabic": "في محطة القطار",
+   "french": "À la gare",
+   "german": "Am Bahnhof"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "إمتى كيمشي القطار؟",
+     "arabic": "إمتى كيمشي القطار؟",
+     "french": "",
+     "german": "Wann fährt der Zug ab?"
+    },
+    "examples": [
+     {
+      "de": "Wann fährt der Zug ab?",
+      "ar": "إمتى كيمشي القطار؟",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "تذكرة لبرلين من فضلك",
+     "arabic": "تذكرة لبرلين من فضلك",
+     "french": "",
+     "german": "Eine Fahrkarte nach Berlin, bitte."
+    },
+    "examples": [
+     {
+      "de": "Eine Fahrkarte nach Berlin, bitte.",
+      "ar": "تذكرة لبرلين من فضلك",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "القطار عندو تأخير",
+     "arabic": "القطار عندو تأخير",
+     "french": "",
+     "german": "Der Zug hat Verspätung."
+    },
+    "examples": [
+     {
+      "de": "Der Zug hat Verspätung.",
+      "ar": "القطار عندو تأخير",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "من أي رصيف؟",
+     "arabic": "من أي رصيف؟",
+     "french": "",
+     "german": "Von welchem Gleis?"
+    },
+    "examples": [
+     {
+      "de": "Von welchem Gleis?",
+      "ar": "من أي رصيف؟",
+      "fr": ""
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Wann fährt der Zug ab?",
+    "darija": "إمتى كيمشي القطار؟"
+   },
+   {
+    "de": "Eine Fahrkarte nach Berlin, bitte.",
+    "darija": "تذكرة لبرلين من فضلك"
+   }
+  ]
+ },
+ {
+  "id": "a2x_02",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "عند الطبيب",
+   "arabic": "عند الطبيب",
+   "french": "Chez le médecin",
+   "german": "Beim Arzt"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: عند الطبيب",
+   "arabic": "عند الطبيب",
+   "french": "Chez le médecin",
+   "german": "Beim Arzt"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "عندي صداع",
+     "arabic": "عندي صداع",
+     "french": "",
+     "german": "Ich habe Kopfschmerzen."
+    },
+    "examples": [
+     {
+      "de": "Ich habe Kopfschmerzen.",
+      "ar": "عندي صداع",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "من إمتى ونتا مريض؟",
+     "arabic": "من إمتى ونتا مريض؟",
+     "french": "",
+     "german": "Seit wann sind Sie krank?"
+    },
+    "examples": [
+     {
+      "de": "Seit wann sind Sie krank?",
+      "ar": "من إمتى ونتا مريض؟",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "خد هاد الحبوب",
+     "arabic": "خد هاد الحبوب",
+     "french": "",
+     "german": "Nehmen Sie diese Tabletten."
+    },
+    "examples": [
+     {
+      "de": "Nehmen Sie diese Tabletten.",
+      "ar": "خد هاد الحبوب",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "بالشفاء!",
+     "arabic": "بالشفاء!",
+     "french": "",
+     "german": "Gute Besserung!"
+    },
+    "examples": [
+     {
+      "de": "Gute Besserung!",
+      "ar": "بالشفاء!",
+      "fr": ""
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Ich habe Kopfschmerzen.",
+    "darija": "عندي صداع"
+   },
+   {
+    "de": "Seit wann sind Sie krank?",
+    "darija": "من إمتى ونتا مريض؟"
+   }
+  ]
+ },
+ {
+  "id": "a2x_03",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "البحث عن سكن",
+   "arabic": "البحث عن سكن",
+   "french": "Chercher un logement",
+   "german": "Wohnungssuche"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: البحث عن سكن",
+   "arabic": "البحث عن سكن",
+   "french": "Chercher un logement",
+   "german": "Wohnungssuche"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "كنقلب على شقة",
+     "arabic": "كنقلب على شقة",
+     "french": "",
+     "german": "Ich suche eine Wohnung."
+    },
+    "examples": [
+     {
+      "de": "Ich suche eine Wohnung.",
+      "ar": "كنقلب على شقة",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "شحال الكراء؟",
+     "arabic": "شحال الكراء؟",
+     "french": "",
+     "german": "Wie hoch ist die Miete?"
+    },
+    "examples": [
+     {
+      "de": "Wie hoch ist die Miete?",
+      "ar": "شحال الكراء؟",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الشقة مضيئة",
+     "arabic": "الشقة مضيئة",
+     "french": "",
+     "german": "Die Wohnung ist hell."
+    },
+    "examples": [
+     {
+      "de": "Die Wohnung ist hell.",
+      "ar": "الشقة مضيئة",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "من إمتى خاوية؟",
+     "arabic": "من إمتى خاوية؟",
+     "french": "",
+     "german": "Ab wann ist sie frei?"
+    },
+    "examples": [
+     {
+      "de": "Ab wann ist sie frei?",
+      "ar": "من إمتى خاوية؟",
+      "fr": ""
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Ich suche eine Wohnung.",
+    "darija": "كنقلب على شقة"
+   },
+   {
+    "de": "Wie hoch ist die Miete?",
+    "darija": "شحال الكراء؟"
+   }
+  ]
+ },
+ {
+  "id": "a2x_04",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "العمل والمقابلة",
+   "arabic": "العمل والمقابلة",
+   "french": "Le travail",
+   "german": "Arbeit und Bewerbung"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: العمل والمقابلة",
+   "arabic": "العمل والمقابلة",
+   "french": "Le travail",
+   "german": "Arbeit und Bewerbung"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "عندي تجربة",
+     "arabic": "عندي تجربة",
+     "french": "",
+     "german": "Ich habe Erfahrung."
+    },
+    "examples": [
+     {
+      "de": "Ich habe Erfahrung.",
+      "ar": "عندي تجربة",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "كنخدم في فريق",
+     "arabic": "كنخدم في فريق",
+     "french": "",
+     "german": "Ich arbeite im Team."
+    },
+    "examples": [
+     {
+      "de": "Ich arbeite im Team.",
+      "ar": "كنخدم في فريق",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "إمتى نقدر نبدا؟",
+     "arabic": "إمتى نقدر نبدا؟",
+     "french": "",
+     "german": "Wann kann ich anfangen?"
+    },
+    "examples": [
+     {
+      "de": "Wann kann ich anfangen?",
+      "ar": "إمتى نقدر نبدا؟",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "السيرة الذاتية ديالي هنا",
+     "arabic": "السيرة الذاتية ديالي هنا",
+     "french": "",
+     "german": "Mein Lebenslauf ist hier."
+    },
+    "examples": [
+     {
+      "de": "Mein Lebenslauf ist hier.",
+      "ar": "السيرة الذاتية ديالي هنا",
+      "fr": ""
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Ich habe Erfahrung.",
+    "darija": "عندي تجربة"
+   },
+   {
+    "de": "Ich arbeite im Team.",
+    "darija": "كنخدم في فريق"
+   }
+  ]
+ },
+ {
+  "id": "a2x_05",
+  "level": "A2",
+  "kind": "lesson",
+  "title": {
+   "darija": "العطل والسفر",
+   "arabic": "العطل والسفر",
+   "french": "Vacances",
+   "german": "Urlaub und Reisen"
+  },
+  "summary": {
+   "darija": "درس غني بالأمثلة: العطل والسفر",
+   "arabic": "العطل والسفر",
+   "french": "Vacances",
+   "german": "Urlaub und Reisen"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "غادي نمشي للبحر",
+     "arabic": "غادي نمشي للبحر",
+     "french": "",
+     "german": "Ich fahre ans Meer."
+    },
+    "examples": [
+     {
+      "de": "Ich fahre ans Meer.",
+      "ar": "غادي نمشي للبحر",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "حجزنا أوطيل",
+     "arabic": "حجزنا أوطيل",
+     "french": "",
+     "german": "Wir haben ein Hotel gebucht."
+    },
+    "examples": [
+     {
+      "de": "Wir haben ein Hotel gebucht.",
+      "ar": "حجزنا أوطيل",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الرحلة كتدوم ثلاث سوايع",
+     "arabic": "الرحلة كتدوم ثلاث سوايع",
+     "french": "",
+     "german": "Der Flug dauert drei Stunden."
+    },
+    "examples": [
+     {
+      "de": "Der Flug dauert drei Stunden.",
+      "ar": "الرحلة كتدوم ثلاث سوايع",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "كنصور بزاف",
+     "arabic": "كنصور بزاف",
+     "french": "",
+     "german": "Ich mache viele Fotos."
+    },
+    "examples": [
+     {
+      "de": "Ich mache viele Fotos.",
+      "ar": "كنصور بزاف",
+      "fr": ""
+     }
+    ]
+   }
+  ],
+  "dialogue": [
+   {
+    "de": "Ich fahre ans Meer.",
+    "darija": "غادي نمشي للبحر"
+   },
+   {
+    "de": "Wir haben ein Hotel gebucht.",
+    "darija": "حجزنا أوطيل"
+   }
+  ]
+ },
+ {
+  "id": "g_a2_01",
+  "level": "A2",
+  "kind": "grammar",
+  "title": {
+   "darija": "Perfekt مع sein",
+   "arabic": "Perfekt مع sein",
+   "french": "Perfekt avec sein",
+   "german": "Perfekt mit sein"
+  },
+  "summary": {
+   "darija": "أفعال الحركة مع sein.",
+   "arabic": "أفعال الحركة مع sein.",
+   "french": "Perfekt avec sein",
+   "german": "Perfekt mit sein"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "أفعال الحركة مع sein.",
+     "arabic": "أفعال الحركة مع sein.",
+     "french": "",
+     "german": "Ich bin nach Berlin gefahren."
+    },
+    "examples": [
+     {
+      "de": "Ich bin nach Berlin gefahren.",
+      "ar": "أفعال الحركة مع sein.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "أفعال الحركة مع sein.",
+     "arabic": "أفعال الحركة مع sein.",
+     "french": "",
+     "german": "Sie ist früh aufgestanden."
+    },
+    "examples": [
+     {
+      "de": "Sie ist früh aufgestanden.",
+      "ar": "أفعال الحركة مع sein.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "أفعال الحركة مع sein.",
+     "arabic": "أفعال الحركة مع sein.",
+     "french": "",
+     "german": "Wir sind zu Hause geblieben."
+    },
+    "examples": [
+     {
+      "de": "Wir sind zu Hause geblieben.",
+      "ar": "أفعال الحركة مع sein.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "أفعال الحركة مع sein.",
+     "arabic": "أفعال الحركة مع sein.",
+     "french": "",
+     "german": "Er ist schnell gelaufen."
+    },
+    "examples": [
+     {
+      "de": "Er ist schnell gelaufen.",
+      "ar": "أفعال الحركة مع sein.",
+      "fr": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g_a2_02",
+  "level": "A2",
+  "kind": "grammar",
+  "title": {
+   "darija": "جمل weil وdass",
+   "arabic": "جمل weil وdass",
+   "french": "weil et dass",
+   "german": "weil und dass"
+  },
+  "summary": {
+   "darija": "الفعل في آخر الجملة الفرعية.",
+   "arabic": "الفعل في آخر الجملة الفرعية.",
+   "french": "weil et dass",
+   "german": "weil und dass"
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "الفعل في آخر الجملة الفرعية.",
+     "arabic": "الفعل في آخر الجملة الفرعية.",
+     "french": "",
+     "german": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte."
+    },
+    "examples": [
+     {
+      "de": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+      "ar": "الفعل في آخر الجملة الفرعية.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الفعل في آخر الجملة الفرعية.",
+     "arabic": "الفعل في آخر الجملة الفرعية.",
+     "french": "",
+     "german": "Er sagt, dass er morgen kommt."
+    },
+    "examples": [
+     {
+      "de": "Er sagt, dass er morgen kommt.",
+      "ar": "الفعل في آخر الجملة الفرعية.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الفعل في آخر الجملة الفرعية.",
+     "arabic": "الفعل في آخر الجملة الفرعية.",
+     "french": "",
+     "german": "Sie bleibt zu Hause, weil sie krank ist."
+    },
+    "examples": [
+     {
+      "de": "Sie bleibt zu Hause, weil sie krank ist.",
+      "ar": "الفعل في آخر الجملة الفرعية.",
+      "fr": ""
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الفعل في آخر الجملة الفرعية.",
+     "arabic": "الفعل في آخر الجملة الفرعية.",
+     "french": "",
+     "german": "Ich hoffe, dass du kommst."
+    },
+    "examples": [
+     {
+      "de": "Ich hoffe, dass du kommst.",
+      "ar": "الفعل في آخر الجملة الفرعية.",
+      "fr": ""
+     }
+    ]
+   }
+  ]
+ }
+]

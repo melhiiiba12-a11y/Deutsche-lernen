@@ -1,0 +1,120 @@
+[
+ {
+  "id": "t21",
+  "level": "A2",
+  "title": {
+   "darija": "رحلة لمدينة جديدة",
+   "arabic": "رحلة إلى مدينة جديدة",
+   "french": "Voyage dans une nouvelle ville",
+   "german": "Eine Reise in eine neue Stadt"
+  },
+  "de": "Letztes Wochenende bin ich nach Agadir gefahren. Die Stadt ist schön und das Wetter war warm. Ich habe am Strand spazieren gegangen und frischen Fisch gegessen. Nächstes Jahr möchte ich wiederkommen.",
+  "ar": "الويكاند اللي فات مشيت لأكادير. المدينة زوينة والطقس كان سخون. تمشيت في الشاطئ وكليت حوت طري. العام الجاي بغيت نرجع.",
+  "fr": "Le week-end dernier, je suis allé à Agadir. La ville est belle et il faisait chaud.",
+  "vocab": [
+   {
+    "de": "der Strand",
+    "ar": "الشاطئ",
+    "fr": "la plage"
+   },
+   {
+    "de": "frisch",
+    "ar": "طري",
+    "fr": "frais"
+   },
+   {
+    "de": "wiederkommen",
+    "ar": "يرجع",
+    "fr": "revenir"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wohin ist er gefahren?",
+    "o": [
+     "nach Agadir",
+     "nach Berlin",
+     "nach Rabat"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wie war das Wetter?",
+    "o": [
+     "warm",
+     "kalt",
+     "regnerisch"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was hat er gegessen?",
+    "o": [
+     "frischen Fisch",
+     "Pizza",
+     "Kuchen"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "t22",
+  "level": "A2",
+  "title": {
+   "darija": "خدمتي الجديدة",
+   "arabic": "عملي الجديد",
+   "french": "Mon nouveau travail",
+   "german": "Mein neuer Job"
+  },
+  "de": "Seit einem Monat arbeite ich in einem Hotel. Meine Kollegen sind freundlich und helfen mir. Ich spreche jeden Tag mit Gästen aus vielen Ländern. Die Arbeit ist interessant, aber manchmal anstrengend.",
+  "ar": "منذ شهر كنخدم في أوطيل. زملائي لطيفين وكيعاونوني. كل نهار كنهضر مع ضيوف من بلدان كثيرة. الخدمة مثيرة ولكن مرات متعبة.",
+  "fr": "Depuis un mois, je travaille dans un hôtel. Mes collègues sont gentils.",
+  "vocab": [
+   {
+    "de": "der Kollege",
+    "ar": "الزميل",
+    "fr": "le collègue"
+   },
+   {
+    "de": "der Gast",
+    "ar": "الضيف",
+    "fr": "l'invité"
+   },
+   {
+    "de": "anstrengend",
+    "ar": "متعب",
+    "fr": "fatigant"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wo arbeitet er?",
+    "o": [
+     "in einem Hotel",
+     "in einer Schule",
+     "in einem Büro"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wie sind die Kollegen?",
+    "o": [
+     "freundlich",
+     "unfreundlich",
+     "müde"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Die Arbeit ist...",
+    "o": [
+     "interessant, aber anstrengend",
+     "langweilig",
+     "leicht"
+    ],
+    "a": 0
+   }
+  ]
+ }
+]

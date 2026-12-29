@@ -1,0 +1,266 @@
+[
+ {
+  "id": "ex2_a1_01",
+  "level": "A1",
+  "title": {
+   "darija": "تمرين A1 رقم 1",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 1"
+  },
+  "summary": {
+   "darija": "اختر الجواب الصحيح",
+   "arabic": "اختر الجواب الصحيح",
+   "french": "Choisis la bonne réponse",
+   "german": "Wähle die richtige Antwort"
+  },
+  "questions": [
+   {
+    "q": "Ich ___ Student.",
+    "o": [
+     "bin",
+     "bist",
+     "ist"
+    ],
+    "a": 0
+   }
+  ],
+  "note": {
+   "darija": "تمرين A1 رقم 1",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 1"
+  }
+ },
+ {
+  "id": "ex2_a1_02",
+  "level": "A1",
+  "title": {
+   "darija": "تمرين A1 رقم 2",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 2"
+  },
+  "summary": {
+   "darija": "اختر الجواب الصحيح",
+   "arabic": "اختر الجواب الصحيح",
+   "french": "Choisis la bonne réponse",
+   "german": "Wähle die richtige Antwort"
+  },
+  "questions": [
+   {
+    "q": "Du ___ aus Marokko.",
+    "o": [
+     "komme",
+     "kommst",
+     "kommt"
+    ],
+    "a": 1
+   }
+  ],
+  "note": {
+   "darija": "تمرين A1 رقم 2",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 2"
+  }
+ },
+ {
+  "id": "ex2_a1_03",
+  "level": "A1",
+  "title": {
+   "darija": "تمرين A1 رقم 3",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 3"
+  },
+  "summary": {
+   "darija": "اختر الجواب الصحيح",
+   "arabic": "اختر الجواب الصحيح",
+   "french": "Choisis la bonne réponse",
+   "german": "Wähle die richtige Antwort"
+  },
+  "questions": [
+   {
+    "q": "___ heißt du?",
+    "o": [
+     "Was",
+     "Wie",
+     "Wo"
+    ],
+    "a": 1
+   }
+  ],
+  "note": {
+   "darija": "تمرين A1 رقم 3",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 3"
+  }
+ },
+ {
+  "id": "ex2_a1_04",
+  "level": "A1",
+  "title": {
+   "darija": "تمرين A1 رقم 4",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 4"
+  },
+  "summary": {
+   "darija": "اختر الجواب الصحيح",
+   "arabic": "اختر الجواب الصحيح",
+   "french": "Choisis la bonne réponse",
+   "german": "Wähle die richtige Antwort"
+  },
+  "questions": [
+   {
+    "q": "Ich habe einen ___.",
+    "o": [
+     "Bruder",
+     "Bruders",
+     "Brüder"
+    ],
+    "a": 0
+   }
+  ],
+  "note": {
+   "darija": "تمرين A1 رقم 4",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 4"
+  }
+ },
+ {
+  "id": "ex2_a1_05",
+  "level": "A1",
+  "title": {
+   "darija": "تمرين A1 رقم 5",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 5"
+  },
+  "summary": {
+   "darija": "اختر الجواب الصحيح",
+   "arabic": "اختر الجواب الصحيح",
+   "french": "Choisis la bonne réponse",
+   "german": "Wähle die richtige Antwort"
+  },
+  "questions": [
+   {
+    "q": "Das ist ___ Buch.",
+    "o": [
+     "mein",
+     "meine",
+     "meinen"
+    ],
+    "a": 0
+   }
+  ],
+  "note": {
+   "darija": "تمرين A1 رقم 5",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 5"
+  }
+ },
+ {
+  "id": "ex2_a1_06",
+  "level": "A1",
+  "title": {
+   "darija": "تمرين A1 رقم 6",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 6"
+  },
+  "summary": {
+   "darija": "اختر الجواب الصحيح",
+   "arabic": "اختر الجواب الصحيح",
+   "french": "Choisis la bonne réponse",
+   "german": "Wähle die richtige Antwort"
+  },
+  "questions": [
+   {
+    "q": "Wir ___ Deutsch.",
+    "o": [
+     "lerne",
+     "lernst",
+     "lernen"
+    ],
+    "a": 2
+   }
+  ],
+  "note": {
+   "darija": "تمرين A1 رقم 6",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 6"
+  }
+ },
+ {
+  "id": "ex2_a1_07",
+  "level": "A1",
+  "title": {
+   "darija": "تمرين A1 رقم 7",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 7"
+  },
+  "summary": {
+   "darija": "اختر الجواب الصحيح",
+   "arabic": "اختر الجواب الصحيح",
+   "french": "Choisis la bonne réponse",
+   "german": "Wähle die richtige Antwort"
+  },
+  "questions": [
+   {
+    "q": "Er ___ um sieben Uhr auf.",
+    "o": [
+     "steht",
+     "stehen",
+     "stehst"
+    ],
+    "a": 0
+   }
+  ],
+  "note": {
+   "darija": "تمرين A1 رقم 7",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 7"
+  }
+ },
+ {
+  "id": "ex2_a1_08",
+  "level": "A1",
+  "title": {
+   "darija": "تمرين A1 رقم 8",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 8"
+  },
+  "summary": {
+   "darija": "اختر الجواب الصحيح",
+   "arabic": "اختر الجواب الصحيح",
+   "french": "Choisis la bonne réponse",
+   "german": "Wähle die richtige Antwort"
+  },
+  "questions": [
+   {
+    "q": "Wie viel ___ das?",
+    "o": [
+     "kostet",
+     "kosten",
+     "kostest"
+    ],
+    "a": 0
+   }
+  ],
+  "note": {
+   "darija": "تمرين A1 رقم 8",
+   "arabic": "تمرين A1",
+   "french": "Exercice A1",
+   "german": "Übung A1 8"
+  }
+ }
+]

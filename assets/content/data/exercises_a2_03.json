@@ -1,0 +1,480 @@
+[
+ {
+  "id": "futur_ex",
+  "level": "A2",
+  "title": {
+   "darija": "تمارين المستقبل werden",
+   "arabic": "تمارين المستقبل",
+   "french": "Exercices futur",
+   "german": "Übungen: Futur mit werden"
+  },
+  "summary": {
+   "darija": "6 أسئلة تدريبية أصلية",
+   "arabic": "6 أسئلة تدريبية أصلية",
+   "french": "6 questions d'entraînement originales",
+   "german": "6 originale Übungsfragen"
+  },
+  "note": {
+   "darija": "ich werde, du wirst, er wird",
+   "arabic": "ich werde, du wirst, er wird",
+   "french": "ich werde, du wirst, er wird",
+   "german": "ich werde, du wirst, er wird"
+  },
+  "questions": [
+   {
+    "q": "Ich ___ morgen lernen.",
+    "o": [
+     "werde",
+     "wirst",
+     "wird"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Du ___ mir helfen.",
+    "o": [
+     "werde",
+     "wirst",
+     "werden"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Es ___ regnen.",
+    "o": [
+     "wird",
+     "werdet",
+     "werden"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wir ___ reisen.",
+    "o": [
+     "wird",
+     "werden",
+     "wirst"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Nächstes Jahr ___ ich Deutsch sprechen.",
+    "o": [
+     "werde",
+     "wirst",
+     "wird"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was ___ du machen?",
+    "o": [
+     "werde",
+     "wirst",
+     "wird"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "hotel_ex",
+  "level": "A2",
+  "title": {
+   "darija": "تمارين الأوطيل",
+   "arabic": "تمارين الفندق",
+   "french": "Exercices hôtel",
+   "german": "Übungen: Hotel"
+  },
+  "summary": {
+   "darija": "6 أسئلة تدريبية أصلية",
+   "arabic": "6 أسئلة تدريبية أصلية",
+   "french": "6 questions d'entraînement originales",
+   "german": "6 originale Übungsfragen"
+  },
+  "note": {
+   "darija": "ein Zimmer reservieren",
+   "arabic": "ein Zimmer reservieren",
+   "french": "ein Zimmer reservieren",
+   "german": "ein Zimmer reservieren"
+  },
+  "questions": [
+   {
+    "q": "Ich habe ein Zimmer ___.",
+    "o": [
+     "reserviert",
+     "reservieren",
+     "reserviertet"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Gibt es ___?",
+    "o": [
+     "WLAN",
+     "WLANS",
+     "ein WLANs"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Können Sie mich um sieben ___?",
+    "o": [
+     "wecken",
+     "weckt",
+     "weckst"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Das Zimmer ist zu ___.",
+    "o": [
+     "laut",
+     "laute",
+     "lauten"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Die Dusche funktioniert ___.",
+    "o": [
+     "nicht",
+     "kein",
+     "nichts"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ein Doppelzimmer mit ___, bitte.",
+    "o": [
+     "Frühstück",
+     "Frühstücks",
+     "Frühstücken"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "bewerbung_ex",
+  "level": "A2",
+  "title": {
+   "darija": "تمارين طلب الخدمة",
+   "arabic": "تمارين طلب العمل",
+   "french": "Exercices candidature",
+   "german": "Übungen: Bewerbung"
+  },
+  "summary": {
+   "darija": "6 أسئلة تدريبية أصلية",
+   "arabic": "6 أسئلة تدريبية أصلية",
+   "french": "6 questions d'entraînement originales",
+   "german": "6 originale Übungsfragen"
+  },
+  "note": {
+   "darija": "der Lebenslauf",
+   "arabic": "der Lebenslauf",
+   "french": "der Lebenslauf",
+   "german": "der Lebenslauf"
+  },
+  "questions": [
+   {
+    "q": "Ich habe zwei Jahre ___.",
+    "o": [
+     "Erfahrung",
+     "Erfahrungenen",
+     "Erfahren"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich habe als Verkäufer ___.",
+    "o": [
+     "gearbeitet",
+     "arbeiten",
+     "arbeitet"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich bin pünktlich ___ freundlich.",
+    "o": [
+     "und",
+     "oder",
+     "aber"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wann kann ich ___?",
+    "o": [
+     "anfangen",
+     "anfängt",
+     "anfangst"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Mein ___ ist aktuell.",
+    "o": [
+     "Lebenslauf",
+     "Lebenslaufs",
+     "Lebensläufe"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich spreche drei ___.",
+    "o": [
+     "Sprachen",
+     "Sprache",
+     "Sprachens"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "exam_goethe_a2_lesen",
+  "level": "A2",
+  "title": {
+   "darija": "Goethe A2 تدريب: القراءة",
+   "arabic": "Goethe A2 تدريب: القراءة",
+   "french": "Goethe A2 entraînement lecture",
+   "german": "Goethe A2 Training: Lesen"
+  },
+  "summary": {
+   "darija": "4 أسئلة تدريبية أصلية",
+   "arabic": "4 أسئلة تدريبية أصلية",
+   "french": "4 questions d'entraînement originales",
+   "german": "4 originale Übungsfragen"
+  },
+  "note": {
+   "darija": "تدريب أصلي. مقال قصير على الرياضة.",
+   "arabic": "تدريب أصلي. مقال قصير على الرياضة.",
+   "french": "تدريب أصلي. مقال قصير على الرياضة.",
+   "german": "تدريب أصلي. مقال قصير على الرياضة."
+  },
+  "questions": [
+   {
+    "q": "نص: 'Immer mehr Menschen fahren mit dem Fahrrad zur Arbeit. Das ist gesund und billig.' Warum fahren sie Fahrrad?",
+    "o": [
+     "Es ist gesund und billig",
+     "Es ist langsam",
+     "Es ist teuer"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wohin fahren sie?",
+    "o": [
+     "zur Arbeit",
+     "in den Urlaub",
+     "zur Schule"
+    ],
+    "a": 0
+   },
+   {
+    "q": "إيميل: 'Der Termin am Freitag muss leider verschoben werden.' Was passiert?",
+    "o": [
+     "Der Termin wird verschoben",
+     "Der Termin ist heute",
+     "Es gibt keinen Termin"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Leider' bedeutet:",
+    "o": [
+     "للأسف",
+     "بفرح",
+     "دائماً"
+    ],
+    "a": 0
+   }
+  ],
+  "exam": true
+ },
+ {
+  "id": "exam_goethe_a2_hoeren",
+  "level": "A2",
+  "title": {
+   "darija": "Goethe A2 تدريب: الاستماع",
+   "arabic": "Goethe A2 تدريب: الاستماع",
+   "french": "Goethe A2 entraînement écoute",
+   "german": "Goethe A2 Training: Hören"
+  },
+  "summary": {
+   "darija": "4 أسئلة تدريبية أصلية",
+   "arabic": "4 أسئلة تدريبية أصلية",
+   "french": "4 questions d'entraînement originales",
+   "german": "4 originale Übungsfragen"
+  },
+  "note": {
+   "darija": "تدريب أصلي: سمع في راسك الحوار: 'Entschuldigung, wann fährt der nächste Zug nach Köln?' 'Um 14:30 von Gleis 5.'",
+   "arabic": "تدريب أصلي: سمع في راسك الحوار: 'Entschuldigung, wann fährt der nächste Zug nach Köln?' 'Um 14:30 von Gleis 5.'",
+   "french": "تدريب أصلي: سمع في راسك الحوار: 'Entschuldigung, wann fährt der nächste Zug nach Köln?' 'Um 14:30 von Gleis 5.'",
+   "german": "تدريب أصلي: سمع في راسك الحوار: 'Entschuldigung, wann fährt der nächste Zug nach Köln?' 'Um 14:30 von Gleis 5.'"
+  },
+  "questions": [
+   {
+    "q": "Wann fährt der Zug?",
+    "o": [
+     "14:30",
+     "15:30",
+     "4:30"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Von welchem Gleis?",
+    "o": [
+     "Gleis 5",
+     "Gleis 15",
+     "Gleis 50"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wohin fährt der Zug?",
+    "o": [
+     "nach Köln",
+     "nach Berlin",
+     "nach München"
+    ],
+    "a": 0
+   },
+   {
+    "q": "حوار: 'Ich möchte einen Termin beim Arzt.' 'Passt es am Dienstag?' Wann ist der Termin?",
+    "o": [
+     "am Dienstag",
+     "am Montag",
+     "heute"
+    ],
+    "a": 0
+   }
+  ],
+  "exam": true
+ },
+ {
+  "id": "exam_telc_a2",
+  "level": "A2",
+  "title": {
+   "darija": "telc A2 تدريب",
+   "arabic": "telc A2 تدريب",
+   "french": "telc A2 entraînement",
+   "german": "telc A2 Training"
+  },
+  "summary": {
+   "darija": "4 أسئلة تدريبية أصلية",
+   "arabic": "4 أسئلة تدريبية أصلية",
+   "french": "4 questions d'entraînement originales",
+   "german": "4 originale Übungsfragen"
+  },
+  "note": {
+   "darija": "تدريب أصلي على صيغة telc A2.",
+   "arabic": "تدريب أصلي على صيغة telc A2.",
+   "french": "تدريب أصلي على صيغة telc A2.",
+   "german": "تدريب أصلي على صيغة telc A2."
+  },
+  "questions": [
+   {
+    "q": "نص: 'Die Bibliothek ist von Montag bis Freitag geöffnet, am Wochenende geschlossen.' Wann ist sie geschlossen?",
+    "o": [
+     "am Wochenende",
+     "am Montag",
+     "nie"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'geöffnet' عكسها:",
+    "o": [
+     "geschlossen",
+     "offen",
+     "frei"
+    ],
+    "a": 0
+   },
+   {
+    "q": "رسالة: 'Vielen Dank für Ihre Bewerbung. Wir laden Sie zum Gespräch ein.' شنو وقع?",
+    "o": [
+     "دعوة لمقابلة",
+     "رفض",
+     "طلب وثائق"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'einladen' bedeutet:",
+    "o": [
+     "يدعو",
+     "يرفض",
+     "ينسى"
+    ],
+    "a": 0
+   }
+  ],
+  "exam": true
+ },
+ {
+  "id": "exam_osd_a2",
+  "level": "A2",
+  "title": {
+   "darija": "ÖSD A2 تدريب",
+   "arabic": "ÖSD A2 تدريب",
+   "french": "ÖSD A2 entraînement",
+   "german": "ÖSD A2 Training"
+  },
+  "summary": {
+   "darija": "4 أسئلة تدريبية أصلية",
+   "arabic": "4 أسئلة تدريبية أصلية",
+   "french": "4 questions d'entraînement originales",
+   "german": "4 originale Übungsfragen"
+  },
+  "note": {
+   "darija": "تدريب أصلي على صيغة ÖSD A2.",
+   "arabic": "تدريب أصلي على صيغة ÖSD A2.",
+   "french": "تدريب أصلي على صيغة ÖSD A2.",
+   "german": "تدريب أصلي على صيغة ÖSD A2."
+  },
+  "questions": [
+   {
+    "q": "نص: 'Der Kurs findet zweimal pro Woche statt.' شحال من مرة?",
+    "o": [
+     "جوج مرات في الأسبوع",
+     "مرة في الشهر",
+     "كل نهار"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'stattfinden' bedeutet:",
+    "o": [
+     "يقع/ينظم",
+     "يتلغى",
+     "يتأجل"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'Ich habe mich für den Kurs ___.'",
+    "o": [
+     "angemeldet",
+     "anmelden",
+     "meldet an"
+    ],
+    "a": 0
+   },
+   {
+    "q": "'sich anmelden' bedeutet:",
+    "o": [
+     "يتسجل",
+     "ينسحب",
+     "يتأخر"
+    ],
+    "a": 0
+   }
+  ],
+  "exam": true
+ }
+]

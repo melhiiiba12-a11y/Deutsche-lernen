@@ -1,0 +1,28 @@
+[
+ {
+  "id": "t2_01",
+  "level": "A1",
+  "title": {
+   "darija": "يومي",
+   "arabic": "يومي",
+   "french": "يومي",
+   "german": "يومي"
+  },
+  "de": "Mein Tag ist einfach. Ich stehe um sechs Uhr auf, frühstücke und gehe zur Arbeit. Am Abend lerne ich Deutsch und sehe fern.",
+  "vocab": [],
+  "questions": []
+ },
+ {
+  "id": "t2_02",
+  "level": "A1",
+  "title": {
+   "darija": "عائلتي",
+   "arabic": "عائلتي",
+   "french": "عائلتي",
+   "german": "عائلتي"
+  },
+  "de": "Meine Familie ist groß. Ich habe zwei Brüder und eine Schwester. Wir wohnen in Casablanca und essen am Freitag zusammen.",
+  "vocab": [],
+  "questions": []
+ }
+]

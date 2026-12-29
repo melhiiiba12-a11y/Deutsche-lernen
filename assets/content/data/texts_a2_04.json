@@ -1,0 +1,28 @@
+[
+ {
+  "id": "t2_03",
+  "level": "A2",
+  "title": {
+   "darija": "رحلتي إلى برلين",
+   "arabic": "رحلتي إلى برلين",
+   "french": "رحلتي إلى برلين",
+   "german": "رحلتي إلى برلين"
+  },
+  "de": "Letztes Jahr bin ich nach Berlin gefahren. Die Stadt war groß und interessant. Ich habe viele Museen besucht und neue Freunde gefunden.",
+  "vocab": [],
+  "questions": []
+ },
+ {
+  "id": "t2_04",
+  "level": "A2",
+  "title": {
+   "darija": "العمل الجديد",
+   "arabic": "العمل الجديد",
+   "french": "العمل الجديد",
+   "german": "العمل الجديد"
+  },
+  "de": "Seit einem Monat habe ich einen neuen Job. Meine Kollegen sind freundlich und die Arbeit macht mir Spaß.",
+  "vocab": [],
+  "questions": []
+ }
+]
