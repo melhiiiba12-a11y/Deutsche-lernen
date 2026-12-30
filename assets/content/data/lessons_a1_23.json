@@ -1,0 +1,1916 @@
+[
+  {
+    "id": "a1y_01",
+    "level": "A1",
+    "kind": "lesson",
+    "title": {
+      "darija": "فالسوق الكبير - السوبرماركت",
+      "arabic": "في السوبرماركت",
+      "french": "Au supermarché",
+      "german": "Im Supermarkt"
+    },
+    "summary": {
+      "darija": "تعلم تشري الماكلة والحوايج اليومية، تسول على الثمن والمكان، وتخلص فالكاسا بلا ما تخاف تهضر.",
+      "arabic": "تعلّم شراء الطعام والأغراض اليومية، والسؤال عن السعر والمكان، والدفع عند الصندوق بثقة.",
+      "french": "Apprenez à acheter de la nourriture et des produits du quotidien, à demander le prix et le rayon, et à payer à la caisse.",
+      "german": "Lernen Sie, Lebensmittel und Alltagsprodukte zu kaufen, nach Preis und Regal zu fragen und an der Kasse zu bezahlen."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "باش تبدا الشراء قول: Ich möchte ... einkaufen. كلمة möchte هي بغيت بطريقة مهذبة، وeinkaufen كتعني نتسوق. عاود الجملة وبدل المنتج.",
+          "arabic": "لبدء التسوق قل: Ich möchte ... einkaufen. كلمة möchte تعني أريد بأدب، وeinkaufen تعني أتسوق. كرر الجملة وغيّر المنتج.",
+          "french": "Pour commencer, dites : Ich möchte ... einkaufen. möchte = je voudrais, einkaufen = faire les courses. Répétez en changeant le produit.",
+          "german": "Zum Anfang sagen Sie: Ich möchte ... einkaufen. möchte ist höflich, einkaufen bedeutet Waren kaufen. Wiederholen Sie mit anderen Produkten."
+        },
+        "examples": [
+          {
+            "de": "Ich möchte Obst einkaufen.",
+            "ar": "أريد شراء الفاكهة.",
+            "fr": "Je voudrais acheter des fruits."
+          },
+          {
+            "de": "Ich möchte Gemüse einkaufen.",
+            "ar": "أريد شراء الخضرة.",
+            "fr": "Je voudrais acheter des légumes."
+          },
+          {
+            "de": "Ich möchte Brot einkaufen.",
+            "ar": "أريد شراء الخبز.",
+            "fr": "Je voudrais acheter du pain."
+          },
+          {
+            "de": "Ich möchte Milch einkaufen.",
+            "ar": "أريد شراء الحليب.",
+            "fr": "Je voudrais acheter du lait."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الفواكه: der Apfel التفاحة، die Banane البنانة، die Orange البرتقالة، die Trauben العنب. فالجمع كنقولو Äpfel بلا أداة غالبا من بعد Ich kaufe.",
+          "arabic": "الفواكه: der Apfel التفاحة، die Banane الموزة، die Orange البرتقالة، die Trauben العنب. في الجمع نقول Äpfel وغالبا بلا أداة بعد Ich kaufe.",
+          "french": "Les fruits : der Apfel la pomme, die Banane la banane, die Orange l'orange, die Trauben les raisins. Au pluriel : Äpfel, souvent sans article après Ich kaufe.",
+          "german": "Obst: der Apfel, die Banane, die Orange, die Trauben. Im Plural heißt es Äpfel, oft ohne Artikel nach Ich kaufe."
+        },
+        "examples": [
+          {
+            "de": "Ich kaufe Äpfel.",
+            "ar": "أشتري تفاحا.",
+            "fr": "J'achète des pommes."
+          },
+          {
+            "de": "Ich kaufe Bananen.",
+            "ar": "أشتري موزا.",
+            "fr": "J'achète des bananes."
+          },
+          {
+            "de": "Ich kaufe Orangen.",
+            "ar": "أشتري برتقالا.",
+            "fr": "J'achète des oranges."
+          },
+          {
+            "de": "Ich kaufe Trauben.",
+            "ar": "أشتري عنبا.",
+            "fr": "J'achète des raisins."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الخضرة مهمة: die Tomate مطيشة، die Kartoffel بطاطا، die Zwiebel البصلة، die Karotte خيزو. قول Ich brauche بمعنى خاصني / محتاج.",
+          "arabic": "الخضروات مهمة: die Tomate الطماطم، die Kartoffel البطاطس، die Zwiebel البصل، die Karotte الجزر. قل Ich brauche بمعنى أحتاج.",
+          "french": "Les légumes : die Tomate la tomate, die Kartoffel la pomme de terre, die Zwiebel l'oignon, die Karotte la carotte. Ich brauche = j'ai besoin de.",
+          "german": "Gemüse: die Tomate, die Kartoffel, die Zwiebel, die Karotte. Ich brauche bedeutet: Es ist nötig für mich."
+        },
+        "examples": [
+          {
+            "de": "Ich brauche Tomaten.",
+            "ar": "أحتاج إلى طماطم.",
+            "fr": "J'ai besoin de tomates."
+          },
+          {
+            "de": "Ich brauche Kartoffeln.",
+            "ar": "أحتاج إلى بطاطس.",
+            "fr": "J'ai besoin de pommes de terre."
+          },
+          {
+            "de": "Ich brauche Zwiebeln.",
+            "ar": "أحتاج إلى بصل.",
+            "fr": "J'ai besoin de oignons."
+          },
+          {
+            "de": "Ich brauche Karotten.",
+            "ar": "أحتاج إلى جزر.",
+            "fr": "J'ai besoin de carottes."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الأساسيات: das Brot الخبز، die Milch الحليب، der Käse الفرماج، das Ei البيضة، der Reis الروز. انتبه: das Ei والجمع die Eier.",
+          "arabic": "الأساسيات: das Brot الخبز، die Milch الحليب، der Käse الجبن، das Ei البيضة، der Reis الأرز. انتبه: الجمع من Ei هو Eier.",
+          "french": "Les bases : das Brot le pain, die Milch le lait, der Käse le fromage, das Ei l'œuf, der Reis le riz. Pluriel de Ei : Eier.",
+          "german": "Grundprodukte: das Brot, die Milch, der Käse, das Ei, der Reis. Achtung: Der Plural von Ei ist Eier."
+        },
+        "examples": [
+          {
+            "de": "Wo finde ich das Brot?",
+            "ar": "أين أجد الخبز؟",
+            "fr": "Où puis-je trouver le pain ?"
+          },
+          {
+            "de": "Wo finde ich die Milch?",
+            "ar": "أين أجد الحليب؟",
+            "fr": "Où puis-je trouver le lait ?"
+          },
+          {
+            "de": "Wo finde ich den Käse?",
+            "ar": "أين أجد الجبن؟",
+            "fr": "Où puis-je trouver le fromage ?"
+          },
+          {
+            "de": "Wo finde ich die Eier?",
+            "ar": "أين أجد البيض؟",
+            "fr": "Où puis-je trouver les œufs ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "المشروبات: das Wasser الماء، der Saft العصير، der Kaffee القهوة، der Tee أتاي. فالألمانية كنقولو eine Flasche Wasser يعني قرعة ديال الماء.",
+          "arabic": "المشروبات: das Wasser الماء، der Saft العصير، der Kaffee القهوة، der Tee الشاي. نقول eine Flasche Wasser أي زجاجة ماء.",
+          "french": "Les boissons : das Wasser l'eau, der Saft le jus, der Kaffee le café, der Tee le thé. Eine Flasche Wasser = une bouteille d'eau.",
+          "german": "Getränke: das Wasser, der Saft, der Kaffee, der Tee. Man sagt: eine Flasche Wasser."
+        },
+        "examples": [
+          {
+            "de": "Ich nehme eine Flasche Wasser.",
+            "ar": "آخذ زجاجة ماء.",
+            "fr": "Je prends une bouteille de eau."
+          },
+          {
+            "de": "Ich nehme eine Flasche Saft.",
+            "ar": "آخذ زجاجة عصير.",
+            "fr": "Je prends une bouteille de jus."
+          },
+          {
+            "de": "Ich nehme eine Flasche Cola.",
+            "ar": "آخذ زجاجة كوكا.",
+            "fr": "Je prends une bouteille de cola."
+          },
+          {
+            "de": "Ich nehme eine Flasche Mineralwasser.",
+            "ar": "آخذ زجاجة ماء معدني.",
+            "fr": "Je prends une bouteille de eau minérale."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الكميات: ein Kilo كيلو، ein Liter لتر، eine Packung علبة/باكية، ein Stück قطعة. من بعد الكمية الاسم كيبقى بلا أداة: ein Kilo Äpfel.",
+          "arabic": "الكميات: ein Kilo كيلوغرام، ein Liter لتر، eine Packung علبة، ein Stück قطعة. بعد الكمية يأتي الاسم بلا أداة: ein Kilo Äpfel.",
+          "french": "Les quantités : ein Kilo un kilo, ein Liter un litre, eine Packung un paquet, ein Stück un morceau. Après la quantité, pas d'article : ein Kilo Äpfel.",
+          "german": "Mengen: ein Kilo, ein Liter, eine Packung, ein Stück. Nach der Menge steht kein Artikel: ein Kilo Äpfel."
+        },
+        "examples": [
+          {
+            "de": "Ich möchte ein Kilo Äpfel, bitte.",
+            "ar": "أريد كيلوغراما من التفاح من فضلك.",
+            "fr": "Je voudrais un kilo de pommes, s'il vous plaît."
+          },
+          {
+            "de": "Ich möchte einen Liter Milch, bitte.",
+            "ar": "أريد لترا من الحليب من فضلك.",
+            "fr": "Je voudrais un litre de lait, s'il vous plaît."
+          },
+          {
+            "de": "Ich möchte eine Packung Reis, bitte.",
+            "ar": "أريد علبة أرز من فضلك.",
+            "fr": "Je voudrais un paquet de riz, s'il vous plaît."
+          },
+          {
+            "de": "Ich möchte ein Stück Käse, bitte.",
+            "ar": "أريد قطعة جبن من فضلك.",
+            "fr": "Je voudrais un morceau de fromage, s'il vous plaît."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "باش تسول على الثمن: Was kostet das? أو Wie viel kostet der Käse? الجواب: Das kostet drei Euro. ما تقولش Wie viel ist das? فهاد السياق، kostet هي الصحيحة.",
+          "arabic": "للسؤال عن السعر: Was kostet das? أو Wie viel kostet der Käse? الجواب: Das kostet drei Euro. لا تقل Wie viel ist das? هنا، الصحيح kostet.",
+          "french": "Pour le prix : Was kostet das ? ou Wie viel kostet der Käse ? Réponse : Das kostet drei Euro. Évitez Wie viel ist das ? ici.",
+          "german": "Nach dem Preis fragen: Was kostet das? oder Wie viel kostet der Käse? Antwort: Das kostet drei Euro."
+        },
+        "examples": [
+          {
+            "de": "Wie viel kostet das Brot?",
+            "ar": "كم ثمن الخبز؟",
+            "fr": "Combien coûte le pain ?"
+          },
+          {
+            "de": "Wie viel kostet die Milch?",
+            "ar": "كم ثمن الحليب؟",
+            "fr": "Combien coûte le lait ?"
+          },
+          {
+            "de": "Wie viel kostet der Käse?",
+            "ar": "كم ثمن الجبن؟",
+            "fr": "Combien coûte le fromage ?"
+          },
+          {
+            "de": "Wie viel kostet ein Kilo Tomaten?",
+            "ar": "كم ثمن كيلوغرام الطماطم؟",
+            "fr": "Combien coûte un kilo de tomates ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "إلا ما لقيتيش شي حاجة سول الموظف: Entschuldigung, wo ist ...? الجواب يقدر يكون: Dort drüben حدا تما، links على اليسار، rechts على اليمين.",
+          "arabic": "إذا لم تجد شيئا اسأل الموظف: Entschuldigung, wo ist ...? الجواب قد يكون: Dort drüben هناك، links يسارا، rechts يمينا.",
+          "french": "Si vous ne trouvez pas : Entschuldigung, wo ist ... ? Réponses : Dort drüben là-bas, links à gauche, rechts à droite.",
+          "german": "Wenn Sie etwas nicht finden: Entschuldigung, wo ist ...? Antworten: Dort drüben, links, rechts."
+        },
+        "examples": [
+          {
+            "de": "Entschuldigung, wo ist der Zucker?",
+            "ar": "عفوا، أين السكر؟",
+            "fr": "Excusez-moi, où est le sucre ?"
+          },
+          {
+            "de": "Entschuldigung, wo ist das Salz?",
+            "ar": "عفوا، أين الملح؟",
+            "fr": "Excusez-moi, où est le sel ?"
+          },
+          {
+            "de": "Entschuldigung, wo ist das Öl?",
+            "ar": "عفوا، أين الزيت؟",
+            "fr": "Excusez-moi, où est l'huile ?"
+          },
+          {
+            "de": "Entschuldigung, wo ist der Kaffee?",
+            "ar": "عفوا، أين القهوة؟",
+            "fr": "Excusez-moi, où est le café ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "فالكاسا: die Kasse هي الصندوق. غادي تسمع: Das macht zehn Euro يعني المجموع عشرة أورو. وتقدر تخلص bar نقدا ولا mit Karte بالبطاقة.",
+          "arabic": "عند الصندوق die Kasse ستسمع: Das macht zehn Euro أي المجموع عشرة يورو. يمكنك الدفع bar نقدا أو mit Karte بالبطاقة.",
+          "french": "À la caisse die Kasse : Das macht zehn Euro = ça fait dix euros. Payez bar en espèces ou mit Karte par carte.",
+          "german": "An der Kasse hören Sie: Das macht zehn Euro. Sie können bar oder mit Karte bezahlen."
+        },
+        "examples": [
+          {
+            "de": "Ich bezahle bar.",
+            "ar": "أدفع نقدا.",
+            "fr": "Je paie en espèces."
+          },
+          {
+            "de": "Ich bezahle mit Karte.",
+            "ar": "أدفع بالبطاقة.",
+            "fr": "Je paie par carte."
+          },
+          {
+            "de": "Ich bezahle mit dem Handy.",
+            "ar": "أدفع بالهاتف.",
+            "fr": "Je paie avec le téléphone."
+          },
+          {
+            "de": "Ich bezahle genau zehn Euro.",
+            "ar": "أدفع عشرة يورو بالضبط.",
+            "fr": "Je paie exactement dix euros."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "أخطاء شائعة ونصائح: ما تقولش Ich kaufe ein Brot und Milch بلا أداة للحليب إلا بغيتي الدقة: und eine Milch. ديما قول bitte وdanke، وسول على die Tüte الصاك إلا احتجتيه: Eine Tüte, bitte.",
+          "arabic": "أخطاء شائعة ونصائح: قل دائما bitte وdanke، واسأل عن die Tüte الكيس عند الحاجة: Eine Tüte, bitte. وانتبه للأدوات der/die/das مع كل اسم جديد.",
+          "french": "Erreurs fréquentes : dites toujours bitte et danke, demandez die Tüte le sac si besoin : Eine Tüte, bitte. Apprenez chaque nom avec der/die/das.",
+          "german": "Häufige Fehler: Sagen Sie immer bitte und danke, fragen Sie bei Bedarf nach einer Tüte: Eine Tüte, bitte. Lernen Sie jedes Wort mit der/die/das."
+        },
+        "examples": [
+          {
+            "de": "Eine Tüte, bitte.",
+            "ar": "كيسا من فضلك.",
+            "fr": "Un sac, s'il vous plaît."
+          },
+          {
+            "de": "Das ist alles, danke.",
+            "ar": "هذا كل شيء، شكرا.",
+            "fr": "C'est tout, merci."
+          },
+          {
+            "de": "Haben Sie frisches Brot?",
+            "ar": "هل عندكم خبز طازج؟",
+            "fr": "Avez-vous du pain frais ?"
+          },
+          {
+            "de": "Ist das im Angebot?",
+            "ar": "هل هذا في التخفيض؟",
+            "fr": "C'est en promotion ?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1y_02",
+    "level": "A1",
+    "kind": "lesson",
+    "title": {
+      "darija": "النهار ديالي - الروتين والساعة",
+      "arabic": "يومي - الروتين والوقت",
+      "french": "Ma journée - routine et heure",
+      "german": "Mein Tag - Tagesablauf und Uhrzeit"
+    },
+    "summary": {
+      "darija": "تعلم تهضر على النهار ديالك من الصباح حتى الليل، وتقول الساعة بالنص والربع، وتربط الأحداث بـ zuerst وdann وdanach.",
+      "arabic": "تعلّم الحديث عن يومك من الصباح إلى الليل، وقول الوقت بالنصف والربع، وربط الأحداث بـ zuerst وdann وdanach.",
+      "french": "Parlez de votre journée du matin au soir, dites l'heure avec halb et viertel, et reliez les actions avec zuerst, dann, danach.",
+      "german": "Sprechen Sie über Ihren Tag vom Morgen bis zum Abend, sagen Sie die Uhrzeit mit halb und viertel und verbinden Sie Ereignisse mit zuerst, dann und danach."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "الصباح كنبداو بـ aufstehen: Ich stehe um sieben Uhr auf. الفعل aufstehen كيتفرق: stehe ... auf. هادي قاعدة الأفعال المنفصلة.",
+          "arabic": "في الصباح نبدأ بـ aufstehen: Ich stehe um sieben Uhr auf. الفعل ينفصل: stehe ... auf، وهذه قاعدة الأفعال المنفصلة.",
+          "french": "Le matin : aufstehen se lever. Ich stehe um sieben Uhr auf. Le verbe se sépare : stehe ... auf.",
+          "german": "Morgens beginnt man mit aufstehen: Ich stehe um sieben Uhr auf. Das Verb trennt sich: stehe ... auf."
+        },
+        "examples": [
+          {
+            "de": "Ich stehe um sechs Uhr auf.",
+            "ar": "أستيقظ في الساعة السادسة.",
+            "fr": "Je me lève à six heures."
+          },
+          {
+            "de": "Ich stehe um sieben Uhr auf.",
+            "ar": "أستيقظ في الساعة السابعة.",
+            "fr": "Je me lève à sept heures."
+          },
+          {
+            "de": "Ich stehe um acht Uhr auf.",
+            "ar": "أستيقظ في الساعة الثامنة.",
+            "fr": "Je me lève à huit heures."
+          },
+          {
+            "de": "Ich stehe um halb sieben Uhr auf.",
+            "ar": "أستيقظ في الساعة السادسة والنصف.",
+            "fr": "Je me lève à six heures et demie heures."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "من بعد كنغسل وجهي وكنلبس: Ich wasche mich, Ich ziehe mich an. كلمة mich كتعني راسي/نفسي فهاد الأفعال الانعكاسية.",
+          "arabic": "بعد ذلك أغسل وجهي وأرتدي ملابسي: Ich wasche mich, Ich ziehe mich an. كلمة mich تعني نفسي في هذه الأفعال الانعكاسية.",
+          "french": "Ensuite : Ich wasche mich je me lave, Ich ziehe mich an je m'habille. mich = me/moi-même dans ces verbes réfléchis.",
+          "german": "Danach: Ich wasche mich, Ich ziehe mich an. mich steht bei reflexiven Verben."
+        },
+        "examples": [
+          {
+            "de": "Ich wasche mein Gesicht.",
+            "ar": "أغسل وجهي.",
+            "fr": "Je me lave le visage."
+          },
+          {
+            "de": "Ich putze meine Zähne.",
+            "ar": "أنظف أسناني.",
+            "fr": "Je me brosse les dents."
+          },
+          {
+            "de": "Ich ziehe mich an.",
+            "ar": "أرتدي ملابسي.",
+            "fr": "Je m'habille."
+          },
+          {
+            "de": "Ich dusche mich.",
+            "ar": "أستحم.",
+            "fr": "Je prends une douche."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الفطور: Ich frühstücke um acht Uhr. تقدر تقول شنو كتاكل وكتشرب، ولكن ركز على الوقت: um + الساعة.",
+          "arabic": "الفطور: Ich frühstücke um acht Uhr. يمكنك قول ما تأكل وتشرب، لكن ركّز على الوقت: um + الساعة.",
+          "french": "Le petit-déjeuner : Ich frühstücke um acht Uhr. Concentrez-vous sur um + l'heure.",
+          "german": "Frühstück: Ich frühstücke um acht Uhr. Wichtig ist um + Uhrzeit."
+        },
+        "examples": [
+          {
+            "de": "Ich frühstücke um sieben Uhr.",
+            "ar": "أتناول الفطور في الساعة السابعة.",
+            "fr": "Je prends le petit-déjeuner à sept heures."
+          },
+          {
+            "de": "Ich frühstücke um halb acht.",
+            "ar": "أتناول الفطور في السابعة والنصف.",
+            "fr": "Je prends le petit-déjeuner à sept heures et demie."
+          },
+          {
+            "de": "Ich frühstücke um acht Uhr.",
+            "ar": "أتناول الفطور في الساعة الثامنة.",
+            "fr": "Je prends le petit-déjeuner à huit heures."
+          },
+          {
+            "de": "Ich frühstücke um Viertel vor neun.",
+            "ar": "أتناول الفطور في التاسعة إلا ربعا.",
+            "fr": "Je prends le petit-déjeuner à neuf heures moins le quart."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الساعة: Es ist drei Uhr. النص: halb vier يعني ثلاثة ونص، ماشي أربعة ونص! الربع: Viertel nach drei = ثلاثة وربع، Viertel vor vier = أربعة إلا ربع.",
+          "arabic": "الساعة: Es ist drei Uhr. النصف: halb vier يعني الثالثة والنصف، لا الرابعة والنصف! الربع: Viertel nach drei الثالثة والربع، Viertel vor vier الرابعة إلا ربعا.",
+          "french": "L'heure : Es ist drei Uhr. halb vier = trois heures et demie, pas quatre et demie ! Viertel nach drei = trois heures et quart, Viertel vor vier = quatre heures moins le quart.",
+          "german": "Uhrzeit: Es ist drei Uhr. halb vier ist 3:30, nicht 4:30! Viertel nach drei ist 3:15, Viertel vor vier ist 3:45."
+        },
+        "examples": [
+          {
+            "de": "Es ist drei Uhr.",
+            "ar": "الساعة الثالثة.",
+            "fr": "Il est trois heures."
+          },
+          {
+            "de": "Es ist halb vier.",
+            "ar": "الساعة الثالثة والنصف.",
+            "fr": "Il est trois heures et demie."
+          },
+          {
+            "de": "Es ist Viertel nach drei.",
+            "ar": "الساعة الثالثة والربع.",
+            "fr": "Il est trois heures et quart."
+          },
+          {
+            "de": "Es ist Viertel vor vier.",
+            "ar": "الساعة الرابعة إلا ربعا.",
+            "fr": "Il est quatre heures moins le quart."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الخروج من الدار: Ich gehe aus dem Haus / Ich fahre zur Arbeit. gehen للمشي، fahren للطوموبيل ولا الطوبيس. zur = zu + der.",
+          "arabic": "الخروج من البيت: Ich gehe aus dem Haus / Ich fahre zur Arbeit. gehen للمشي، fahren للسيارة أو الحافلة. zur = zu + der.",
+          "french": "Sortir : Ich gehe aus dem Haus / Ich fahre zur Arbeit. gehen = à pied, fahren = en voiture/bus. zur = zu + der.",
+          "german": "Aus dem Haus: Ich gehe aus dem Haus / Ich fahre zur Arbeit. gehen zu Fuß, fahren mit Auto oder Bus. zur = zu + der."
+        },
+        "examples": [
+          {
+            "de": "Ich fahre um acht Uhr zur Arbeit.",
+            "ar": "أذهب إلى العمل في الساعة الثامنة.",
+            "fr": "Je pars au travail à huit heures."
+          },
+          {
+            "de": "Ich fahre um halb neun zur Arbeit.",
+            "ar": "أذهب إلى العمل في الثامنة والنصف.",
+            "fr": "Je pars au travail à huit heures et demie."
+          },
+          {
+            "de": "Ich fahre um neun Uhr zur Arbeit.",
+            "ar": "أذهب إلى العمل في الساعة التاسعة.",
+            "fr": "Je pars au travail à neuf heures."
+          },
+          {
+            "de": "Ich fahre um Viertel nach acht zur Arbeit.",
+            "ar": "أذهب إلى العمل في الثامنة والربع.",
+            "fr": "Je pars au travail à huit heures et quart."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "وسط النهار: Am Mittag esse ich zu Mittag. فالعشية Am Nachmittag، فالليل Am Abend / In der Nacht. انتبه: am مع أوقات النهار، in der مع Nacht.",
+          "arabic": "وسط النهار: Am Mittag esse ich zu Mittag. بعد الظهر Am Nachmittag، مساء Am Abend، ليلا In der Nacht. انتبه: am مع أوقات النهار وin der مع Nacht.",
+          "french": "À midi : Am Mittag esse ich zu Mittag. Am Nachmittag l'après-midi, Am Abend le soir, In der Nacht la nuit.",
+          "german": "Mittags: Am Mittag esse ich zu Mittag. Am Nachmittag, Am Abend, aber In der Nacht."
+        },
+        "examples": [
+          {
+            "de": "Am Morgen trinke ich Kaffee.",
+            "ar": "في الصباح أشرب القهوة.",
+            "fr": "Le matin, je bois du café."
+          },
+          {
+            "de": "Am Mittag esse ich Reis.",
+            "ar": "ظهرا آكل الأرز.",
+            "fr": "À midi, je mange du riz."
+          },
+          {
+            "de": "Am Nachmittag arbeite ich.",
+            "ar": "بعد الظهر أعمل.",
+            "fr": "L'après-midi, je travaille."
+          },
+          {
+            "de": "Am Abend sehe ich fern.",
+            "ar": "مساء أشاهد التلفاز.",
+            "fr": "Le soir, je regarde la télévision."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "باش تربط الأحداث: zuerst أولا، dann من بعد، danach بعد ذلك، am Ende فالأخير. من بعد dann الفعل كيجي قبل الفاعل: Dann gehe ich...",
+          "arabic": "لربط الأحداث: zuerst أولا، dann ثم، danach بعد ذلك، am Ende في النهاية. بعد dann يأتي الفعل قبل الفاعل: Dann gehe ich...",
+          "french": "Pour relier : zuerst d'abord, dann ensuite, danach après, am Ende à la fin. Après dann, le verbe vient avant le sujet : Dann gehe ich...",
+          "german": "Ereignisse verbinden: zuerst, dann, danach, am Ende. Nach dann steht das Verb vor dem Subjekt: Dann gehe ich..."
+        },
+        "examples": [
+          {
+            "de": "Zuerst stehe ich auf.",
+            "ar": "أولا أستيقظ.",
+            "fr": "D'abord, je me lève."
+          },
+          {
+            "de": "Dann frühstücke ich.",
+            "ar": "ثم أتناول الفطور.",
+            "fr": "Ensuite, je prends le petit-déjeuner."
+          },
+          {
+            "de": "Danach fahre ich zur Arbeit.",
+            "ar": "بعد ذلك أذهب إلى العمل.",
+            "fr": "Après, je pars au travail."
+          },
+          {
+            "de": "Am Ende gehe ich schlafen.",
+            "ar": "في النهاية أذهب للنوم.",
+            "fr": "À la fin, je vais dormir."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "أيام الأسبوع: Montag الاثنين حتى Sonntag الأحد. كنقولو am Montag نهار الاثنين. واليوم heute، غدا morgen، البارح gestern.",
+          "arabic": "أيام الأسبوع: Montag الاثنين إلى Sonntag الأحد. نقول am Montag يوم الاثنين. اليوم heute، غدا morgen، أمس gestern.",
+          "french": "Les jours : Montag lundi à Sonntag dimanche. On dit am Montag le lundi. heute aujourd'hui, morgen demain, gestern hier.",
+          "german": "Wochentage: Montag bis Sonntag. Man sagt am Montag. heute, morgen, gestern."
+        },
+        "examples": [
+          {
+            "de": "Am Montag arbeite ich.",
+            "ar": "أعمل يوم الاثنين.",
+            "fr": "Le lundi, je travaille."
+          },
+          {
+            "de": "Am Dienstag arbeite ich.",
+            "ar": "أعمل يوم الثلاثاء.",
+            "fr": "Le mardi, je travaille."
+          },
+          {
+            "de": "Am Mittwoch arbeite ich.",
+            "ar": "أعمل يوم الأربعاء.",
+            "fr": "Le mercredi, je travaille."
+          },
+          {
+            "de": "Am Freitag arbeite ich.",
+            "ar": "أعمل يوم الجمعة.",
+            "fr": "Le vendredi, je travaille."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الليل والنوم: Ich gehe um elf Uhr ins Bett / schlafen. الفعل schlafen كيتبدل: du schläfst, er schläft. ما تقولش Ich schlafe um elf Bett.",
+          "arabic": "الليل والنوم: Ich gehe um elf Uhr ins Bett / schlafen. الفعل schlafen يتغير: du schläfst, er schläft.",
+          "french": "Le soir : Ich gehe um elf Uhr ins Bett / schlafen. schlafen change : du schläfst, er schläft.",
+          "german": "Abends: Ich gehe um elf Uhr ins Bett / schlafen. schlafen: du schläfst, er schläft."
+        },
+        "examples": [
+          {
+            "de": "Ich gehe um zehn Uhr ins Bett.",
+            "ar": "أذهب إلى الفراش في الساعة العاشرة.",
+            "fr": "Je vais au lit à dix heures."
+          },
+          {
+            "de": "Ich gehe um elf Uhr ins Bett.",
+            "ar": "أذهب إلى الفراش في الساعة الحادية عشرة.",
+            "fr": "Je vais au lit à onze heures."
+          },
+          {
+            "de": "Ich gehe um halb elf ins Bett.",
+            "ar": "أذهب إلى الفراش في العاشرة والنصف.",
+            "fr": "Je vais au lit à dix heures et demie."
+          },
+          {
+            "de": "Ich gehe um Mitternacht ins Bett.",
+            "ar": "أذهب إلى الفراش في منتصف الليل.",
+            "fr": "Je vais au lit à minuit."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "حوار قصير وأخطاء: - Um wie viel Uhr stehst du auf? - Um sieben. - Und wann frühstückst du? - Um halb acht. الخطأ الكبير هو halb: halb acht = سبعة ونص.",
+          "arabic": "حوار قصير: - Um wie viel Uhr stehst du auf? - Um sieben. - Und wann frühstückst du? - Um halb acht. الخطأ الكبير في halb: halb acht = السابعة والنصف.",
+          "french": "Dialogue : - Um wie viel Uhr stehst du auf ? - Um sieben. - Und wann frühstückst du ? - Um halb acht. Attention : halb acht = sept heures et demie.",
+          "german": "Dialog: - Um wie viel Uhr stehst du auf? - Um sieben. - Und wann frühstückst du? - Um halb acht. Achtung: halb acht ist 7:30."
+        },
+        "examples": [
+          {
+            "de": "Um wie viel Uhr stehst du auf?",
+            "ar": "في أي ساعة تستيقظ؟",
+            "fr": "À quelle heure te lèves-tu ?"
+          },
+          {
+            "de": "Ich stehe um sieben Uhr auf.",
+            "ar": "أستيقظ في الساعة السابعة.",
+            "fr": "Je me lève à sept heures."
+          },
+          {
+            "de": "Wann gehst du schlafen?",
+            "ar": "متى تذهب للنوم؟",
+            "fr": "Quand vas-tu dormir ?"
+          },
+          {
+            "de": "Ich gehe um elf Uhr schlafen.",
+            "ar": "أذهب للنوم في الساعة الحادية عشرة.",
+            "fr": "Je vais dormir à onze heures."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1y_03",
+    "level": "A1",
+    "kind": "lesson",
+    "title": {
+      "darija": "الهوايات ووقت الفراغ",
+      "arabic": "الهوايات ووقت الفراغ",
+      "french": "Loisirs et temps libre",
+      "german": "Hobbys und Freizeit"
+    },
+    "summary": {
+      "darija": "تعلم تهضر على شنو كيعجبك، الرياضة والموسيقى والقراية، وتدعو صحابك وتسولهم على الهوايات ديالهم.",
+      "arabic": "تعلّم الحديث عما تحب: الرياضة والموسيقى والقراءة، ودعوة الأصدقاء والسؤال عن هواياتهم.",
+      "french": "Parlez de ce que vous aimez : sport, musique, lecture, invitez vos amis et demandez leurs loisirs.",
+      "german": "Sprechen Sie über Ihre Hobbys: Sport, Musik und Lesen, laden Sie Freunde ein und fragen Sie nach ihren Hobbys."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "أهم كلمة هي gern: Ich spiele gern Fußball يعني كنحب نلعب الكرة. gern كتجي من بعد الفعل. النفي: Ich spiele nicht gern...",
+          "arabic": "أهم كلمة gern: Ich spiele gern Fußball أي أحب لعب كرة القدم. تأتي gern بعد الفعل، والنفي nicht gern.",
+          "french": "Le mot clé est gern : Ich spiele gern Fußball = j'aime jouer au football. gern vient après le verbe ; négation : nicht gern.",
+          "german": "Das wichtigste Wort ist gern: Ich spiele gern Fußball. gern steht nach dem Verb, Verneinung: nicht gern."
+        },
+        "examples": [
+          {
+            "de": "Ich spiele gern Fußball.",
+            "ar": "أحب لعب كرة القدم.",
+            "fr": "J'aime jouer au football."
+          },
+          {
+            "de": "Ich spiele gern Basketball.",
+            "ar": "أحب لعب كرة السلة.",
+            "fr": "J'aime jouer au basket."
+          },
+          {
+            "de": "Ich spiele gern Tennis.",
+            "ar": "أحب لعب التنس.",
+            "fr": "J'aime jouer au tennis."
+          },
+          {
+            "de": "Ich spiele gern Schach.",
+            "ar": "أحب لعب الشطرنج.",
+            "fr": "J'aime jouer aux échecs."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الرياضة: Sport machen كنعمل الرياضة، laufen كنجري، schwimmen كنعوم، Rad fahren كنركب البيكالا. Rad fahren فعل منفصل: Ich fahre Rad.",
+          "arabic": "الرياضة: Sport machen أمارس الرياضة، laufen أجري، schwimmen أسبح، Rad fahren أركب الدراجة وهو فعل منفصل: Ich fahre Rad.",
+          "french": "Le sport : Sport machen faire du sport, laufen courir, schwimmen nager, Rad fahren faire du vélo (verbe séparable : Ich fahre Rad).",
+          "german": "Sport: Sport machen, laufen, schwimmen, Rad fahren. Rad fahren ist trennbar: Ich fahre Rad."
+        },
+        "examples": [
+          {
+            "de": "Am Wochenende laufe ich im Park.",
+            "ar": "في نهاية الأسبوع أجري في الحديقة.",
+            "fr": "Le week-end, je cours dans le parc."
+          },
+          {
+            "de": "Am Wochenende schwimme ich im Meer.",
+            "ar": "في نهاية الأسبوع أسبح في البحر.",
+            "fr": "Le week-end, je nage dans la mer."
+          },
+          {
+            "de": "Am Wochenende fahre ich Rad.",
+            "ar": "في نهاية الأسبوع أركب الدراجة.",
+            "fr": "Le week-end, je fais du vélo."
+          },
+          {
+            "de": "Am Wochenende mache ich Sport.",
+            "ar": "في نهاية الأسبوع أمارس الرياضة.",
+            "fr": "Le week-end, je fais du sport."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الموسيقى: Musik hören كنسمع الموسيقى، Gitarre spielen كنلعب الغيتار، singen كنغني، tanzen كنشطح. spielen مع الآلات والرياضات الجماعية.",
+          "arabic": "الموسيقى: Musik hören أستمع إلى الموسيقى، Gitarre spielen أعزف الغيتار، singen أغني، tanzen أرقص. spielen مع الآلات والرياضات الجماعية.",
+          "french": "La musique : Musik hören écouter de la musique, Gitarre spielen jouer de la guitare, singen chanter, tanzen danser.",
+          "german": "Musik: Musik hören, Gitarre spielen, singen, tanzen. spielen steht bei Instrumenten und Ballspielen."
+        },
+        "examples": [
+          {
+            "de": "Ich höre gern Musik.",
+            "ar": "أحب الاستماع إلى الموسيقى.",
+            "fr": "J'aime écouter de la musique."
+          },
+          {
+            "de": "Ich höre gern arabische Musik.",
+            "ar": "أحب الاستماع إلى الموسيقى العربية.",
+            "fr": "J'aime écouter de la musique arabe."
+          },
+          {
+            "de": "Ich höre gern deutsche Lieder.",
+            "ar": "أحب الاستماع إلى الأغاني الألمانية.",
+            "fr": "J'aime écouter des chansons allemandes."
+          },
+          {
+            "de": "Ich höre gern Radio.",
+            "ar": "أحب الاستماع إلى الراديو.",
+            "fr": "J'aime écouter la radio."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "القراية والأفلام: ein Buch lesen كنقرا كتاب، einen Film sehen كنشوف فيلم، fernsehen كنتفرج فالتلفزة. lesen كيتبدل: du liest, er liest.",
+          "arabic": "القراءة والأفلام: ein Buch lesen أقرأ كتابا، einen Film sehen أشاهد فيلما، fernsehen أشاهد التلفاز. lesen يتغير: du liest, er liest.",
+          "french": "Lecture et films : ein Buch lesen lire un livre, einen Film sehen voir un film, fernsehen regarder la télé. lesen : du liest, er liest.",
+          "german": "Lesen und Filme: ein Buch lesen, einen Film sehen, fernsehen. lesen: du liest, er liest."
+        },
+        "examples": [
+          {
+            "de": "Ich lese gern Bücher.",
+            "ar": "أحب قراءة الكتب.",
+            "fr": "J'aime lire des livres."
+          },
+          {
+            "de": "Ich lese gern Geschichten.",
+            "ar": "أحب قراءة القصص.",
+            "fr": "J'aime lire des histoires."
+          },
+          {
+            "de": "Ich lese gern Zeitungen.",
+            "ar": "أحب قراءة الجرائد.",
+            "fr": "J'aime lire des journaux."
+          },
+          {
+            "de": "Ich lese gern deutsche Texte.",
+            "ar": "أحب قراءة النصوص الألمانية.",
+            "fr": "J'aime lire des textes allemands."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مع الصحاب: Freunde treffen كنتلاقى مع الصحاب، zusammen مع بعضياتنا، ausgehen كنخرج. treffen كيتبدل: du triffst, er trifft.",
+          "arabic": "مع الأصدقاء: Freunde treffen ألتقي الأصدقاء، zusammen معا، ausgehen أخرج. treffen يتغير: du triffst, er trifft.",
+          "french": "Avec les amis : Freunde treffen rencontrer des amis, zusammen ensemble, ausgehen sortir. treffen : du triffst, er trifft.",
+          "german": "Mit Freunden: Freunde treffen, zusammen, ausgehen. treffen: du triffst, er trifft."
+        },
+        "examples": [
+          {
+            "de": "Ich treffe meine Freunde am Samstag.",
+            "ar": "ألتقي أصدقائي يوم السبت.",
+            "fr": "Je retrouve mes amis samedi."
+          },
+          {
+            "de": "Ich treffe meinen Bruder am Samstag.",
+            "ar": "ألتقي أخي يوم السبت.",
+            "fr": "Je retrouve mon frère samedi."
+          },
+          {
+            "de": "Ich treffe meine Schwester am Samstag.",
+            "ar": "ألتقي أختي يوم السبت.",
+            "fr": "Je retrouve ma sœur samedi."
+          },
+          {
+            "de": "Ich treffe meine Familie am Samstag.",
+            "ar": "ألتقي عائلتي يوم السبت.",
+            "fr": "Je retrouve ma famille samedi."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "شحال من مرة؟ immer ديما، oft بزاف ديال المرات، manchmal مرة مرة، selten قليل، nie أبدا. هاد الكلمات كيجيو من بعد الفعل غالبا.",
+          "arabic": "كم مرة؟ immer دائما، oft غالبا، manchmal أحيانا، selten نادرا، nie أبدا. تأتي هذه الكلمات غالبا بعد الفعل.",
+          "french": "À quelle fréquence ? immer toujours, oft souvent, manchmal parfois, selten rarement, nie jamais. Souvent après le verbe.",
+          "german": "Wie oft? immer, oft, manchmal, selten, nie. Diese Wörter stehen oft nach dem Verb."
+        },
+        "examples": [
+          {
+            "de": "Ich spiele oft Fußball.",
+            "ar": "ألعب كرة القدم غالبا.",
+            "fr": "Je joue au football souvent."
+          },
+          {
+            "de": "Ich spiele manchmal Fußball.",
+            "ar": "ألعب كرة القدم أحيانا.",
+            "fr": "Je joue au football parfois."
+          },
+          {
+            "de": "Ich spiele selten Fußball.",
+            "ar": "ألعب كرة القدم نادرا.",
+            "fr": "Je joue au football rarement."
+          },
+          {
+            "de": "Ich spiele jeden Tag Fußball.",
+            "ar": "ألعب كرة القدم كل يوم.",
+            "fr": "Je joue au football chaque jour."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الدعوة: Hast du Lust? واش عندك الخاطر؟ Kommst du mit? واش غادي تجي معايا؟ الجواب: Ja, gern! ولا Leider nein للأسف لا.",
+          "arabic": "الدعوة: Hast du Lust? هل ترغب؟ Kommst du mit? هل تأتي معي؟ الجواب: Ja, gern! أو Leider nein للأسف لا.",
+          "french": "Invitation : Hast du Lust ? Ça te dit ? Kommst du mit ? Tu viens avec moi ? Réponses : Ja, gern ! ou Leider nein.",
+          "german": "Einladung: Hast du Lust? Kommst du mit? Antworten: Ja, gern! oder Leider nein."
+        },
+        "examples": [
+          {
+            "de": "Hast du Lust auf Fußball?",
+            "ar": "هل ترغب في لعب كرة القدم؟",
+            "fr": "Ça te dit, un football ?"
+          },
+          {
+            "de": "Kommst du am Samstag mit?",
+            "ar": "هل تأتي معي يوم السبت؟",
+            "fr": "Tu viens samedi ?"
+          },
+          {
+            "de": "Ja, sehr gern!",
+            "ar": "نعم، بكل سرور!",
+            "fr": "Oui, avec plaisir !"
+          },
+          {
+            "de": "Leider habe ich keine Zeit.",
+            "ar": "للأسف ليس لدي وقت.",
+            "fr": "Malheureusement, je n'ai pas le temps."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "السؤال على الهواية: Was sind deine Hobbys? / Was machst du in deiner Freizeit? الجواب: Mein Hobby ist... / Meine Hobbys sind...",
+          "arabic": "السؤال عن الهواية: Was sind deine Hobbys? / Was machst du in deiner Freizeit? الجواب: Mein Hobby ist... / Meine Hobbys sind...",
+          "french": "Demander : Was sind deine Hobbys ? / Was machst du in deiner Freizeit ? Réponse : Mein Hobby ist... / Meine Hobbys sind...",
+          "german": "Fragen: Was sind deine Hobbys? / Was machst du in deiner Freizeit? Antwort: Mein Hobby ist... / Meine Hobbys sind..."
+        },
+        "examples": [
+          {
+            "de": "Mein Hobby ist Fußball.",
+            "ar": "هوايتي هي كرة القدم.",
+            "fr": "Mon loisir, c'est le football."
+          },
+          {
+            "de": "Mein Hobby ist Musik.",
+            "ar": "هوايتي هي الموسيقى.",
+            "fr": "Mon loisir, c'est la musique."
+          },
+          {
+            "de": "Mein Hobby ist Lesen.",
+            "ar": "هوايتي هي القراءة.",
+            "fr": "Mon loisir, c'est la lecture."
+          },
+          {
+            "de": "Mein Hobby ist Kochen.",
+            "ar": "هوايتي هي الطبخ.",
+            "fr": "Mon loisir, c'est la cuisine."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الطبيعة والخروج: wandern كنتمشى فالجبل/الطبيعة، spazieren gehen كنتمشى، ein Picknick machen، fotografieren كنصور. spazieren gehen ديما مع gehen.",
+          "arabic": "الطبيعة والخروج: wandern التنزه في الطبيعة، spazieren gehen التمشي، ein Picknick machen نزهة، fotografieren التصوير.",
+          "french": "Nature et sorties : wandern randonner, spazieren gehen se promener, ein Picknick machen pique-niquer, fotografieren photographier.",
+          "german": "Natur und Ausflüge: wandern, spazieren gehen, ein Picknick machen, fotografieren."
+        },
+        "examples": [
+          {
+            "de": "Im Sommer wandere ich gern.",
+            "ar": "في الصيف أحب أن أتنزه في الطبيعة.",
+            "fr": "En été, j'aime randonner."
+          },
+          {
+            "de": "Im Sommer gehe ich spazieren gern.",
+            "ar": "في الصيف أحب أن أتمشى.",
+            "fr": "En été, j'aime me promener."
+          },
+          {
+            "de": "Im Sommer fotografiere ich gern.",
+            "ar": "في الصيف أحب أن أصور.",
+            "fr": "En été, j'aime photographier."
+          },
+          {
+            "de": "Im Sommer schwimme ich gern.",
+            "ar": "في الصيف أحب أن أسبح.",
+            "fr": "En été, j'aime nager."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "أخطاء شائعة: ما تقولش Ich mache Fußball، قول Ich spiele Fußball. وما تقولش Ich höre Musik gern falsch الترتيب: الصحيح Ich höre gern Musik. وlieber كتعني كنفضل: Ich spiele lieber Tennis.",
+          "arabic": "أخطاء شائعة: لا تقل Ich mache Fußball، قل Ich spiele Fußball. والترتيب الصحيح Ich höre gern Musik. وlieber تعني أفضّل.",
+          "french": "Erreurs : pas Ich mache Fußball, mais Ich spiele Fußball. Ordre correct : Ich höre gern Musik. lieber = je préfère.",
+          "german": "Häufige Fehler: Nicht Ich mache Fußball, sondern Ich spiele Fußball. Richtig: Ich höre gern Musik. lieber bedeutet: Ich bevorzuge."
+        },
+        "examples": [
+          {
+            "de": "Ich spiele lieber Tennis.",
+            "ar": "أفضل لعب التنس.",
+            "fr": "Je préfère jouer au tennis."
+          },
+          {
+            "de": "Ich spiele lieber Fußball.",
+            "ar": "أفضل لعب كرة القدم.",
+            "fr": "Je préfère jouer au football."
+          },
+          {
+            "de": "Ich spiele lieber Schach.",
+            "ar": "أفضل لعب الشطرنج.",
+            "fr": "Je préfère jouer aux échecs."
+          },
+          {
+            "de": "Ich spiele lieber Basketball.",
+            "ar": "أفضل لعب كرة السلة.",
+            "fr": "Je préfère jouer au basket."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1y_04",
+    "level": "A1",
+    "kind": "lesson",
+    "title": {
+      "darija": "فالحديقة والحيوانات",
+      "arabic": "في الحديقة والحيوانات",
+      "french": "Au parc et les animaux",
+      "german": "Im Park und Tiere"
+    },
+    "summary": {
+      "darija": "تعلم توصف الحديقة والطبيعة، تهضر على الحيوانات الأليفة والبرية، وتقول شنو كيديرو الناس فالبارك.",
+      "arabic": "تعلّم وصف الحديقة والطبيعة والحديث عن الحيوانات الأليفة والبرية وما يفعله الناس في الحديقة.",
+      "french": "Décrivez le parc et la nature, parlez des animaux domestiques et sauvages et des activités au parc.",
+      "german": "Beschreiben Sie den Park und die Natur, sprechen Sie über Haustiere und wilde Tiere und über Aktivitäten im Park."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "فالحديقة: der Park، der Baum الشجرة، die Blume الوردة، das Gras الربيع/العشب، die Bank الكرسي الطويل. كنقولو im Park = in dem Park.",
+          "arabic": "في الحديقة: der Park، der Baum الشجرة، die Blume الزهرة، das Gras العشب، die Bank المقعد. نقول im Park = in dem Park.",
+          "french": "Au parc : der Park, der Baum l'arbre, die Blume la fleur, das Gras l'herbe, die Bank le banc. im Park = in dem Park.",
+          "german": "Im Park: der Park, der Baum, die Blume, das Gras, die Bank. im Park = in dem Park."
+        },
+        "examples": [
+          {
+            "de": "Im Park gibt es viele Bäume.",
+            "ar": "في الحديقة يوجد كثير من الأشجار.",
+            "fr": "Dans le parc, il y a beaucoup d'arbres."
+          },
+          {
+            "de": "Im Park gibt es schöne Blumen.",
+            "ar": "في الحديقة يوجد زهور جميلة.",
+            "fr": "Dans le parc, il y a de belles fleurs."
+          },
+          {
+            "de": "Im Park gibt es grünes Gras.",
+            "ar": "في الحديقة يوجد عشب أخضر.",
+            "fr": "Dans le parc, il y a de l'herbe verte."
+          },
+          {
+            "de": "Im Park gibt es einen kleinen See.",
+            "ar": "في الحديقة يوجد بحيرة صغيرة.",
+            "fr": "Dans le parc, il y a un petit lac."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الحيوانات الأليفة: der Hund الكلب، die Katze القطة، der Vogel الطائر، der Fisch الحوتة. haben: Ich habe einen Hund / eine Katze.",
+          "arabic": "الحيوانات الأليفة: der Hund الكلب، die Katze القطة، der Vogel الطائر، der Fisch السمكة. Ich habe einen Hund / eine Katze.",
+          "french": "Animaux domestiques : der Hund le chien, die Katze le chat, der Vogel l'oiseau, der Fisch le poisson. Ich habe einen Hund / eine Katze.",
+          "german": "Haustiere: der Hund, die Katze, der Vogel, der Fisch. Ich habe einen Hund / eine Katze."
+        },
+        "examples": [
+          {
+            "de": "Ich habe einen Hund.",
+            "ar": "عندي كلب.",
+            "fr": "J'ai un chien."
+          },
+          {
+            "de": "Ich habe eine Katze.",
+            "ar": "عندي قطة.",
+            "fr": "J'ai un chat."
+          },
+          {
+            "de": "Ich habe einen Vogel.",
+            "ar": "عندي طائر.",
+            "fr": "J'ai un oiseau."
+          },
+          {
+            "de": "Ich habe einen Fisch.",
+            "ar": "عندي سمكة.",
+            "fr": "J'ai un poisson."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الحيوانات البرية: der Löwe السبع، der Elefant الفيل، das Pferd العود، die Kuh البقرة، das Schaf الخروف. الجمع خاصو يتحفظ مع كل حيوان.",
+          "arabic": "الحيوانات البرية: der Löwe الأسد، der Elefant الفيل، das Pferd الحصان، die Kuh البقرة، das Schaf الخروف. احفظ الجمع مع كل حيوان.",
+          "french": "Animaux sauvages : der Löwe le lion, der Elefant l'éléphant, das Pferd le cheval, die Kuh la vache, das Schaf le mouton.",
+          "german": "Wilde Tiere: der Löwe, der Elefant, das Pferd, die Kuh, das Schaf. Lernen Sie den Plural mit."
+        },
+        "examples": [
+          {
+            "de": "Das ist ein Löwe.",
+            "ar": "هذا أسد.",
+            "fr": "C'est un lion."
+          },
+          {
+            "de": "Das ist ein Elefant.",
+            "ar": "هذا فيل.",
+            "fr": "C'est un éléphant."
+          },
+          {
+            "de": "Das ist ein Pferd.",
+            "ar": "هذا حصان.",
+            "fr": "C'est un cheval."
+          },
+          {
+            "de": "Das ist eine Kuh.",
+            "ar": "هذا بقرة.",
+            "fr": "C'est une vache."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الوصف: groß كبير، klein صغير، schnell سريع، langsam بطيء، schön زوين. الصفة من بعد ist ما كتتبدلش: Der Hund ist groß.",
+          "arabic": "الوصف: groß كبير، klein صغير، schnell سريع، langsam بطيء، schön جميل. الصفة بعد ist لا تتغير: Der Hund ist groß.",
+          "french": "Décrire : groß grand, klein petit, schnell rapide, langsam lent, schön beau. Après ist, l'adjectif ne change pas.",
+          "german": "Beschreiben: groß, klein, schnell, langsam, schön. Nach ist ändert sich das Adjektiv nicht."
+        },
+        "examples": [
+          {
+            "de": "Der Hund ist groß.",
+            "ar": "الكلب كبير.",
+            "fr": "Le chien est grand."
+          },
+          {
+            "de": "Der Hund ist klein.",
+            "ar": "الكلب صغير.",
+            "fr": "Le chien est petit."
+          },
+          {
+            "de": "Der Hund ist schnell.",
+            "ar": "الكلب سريع.",
+            "fr": "Le chien est rapide."
+          },
+          {
+            "de": "Der Hund ist schön.",
+            "ar": "الكلب جميل.",
+            "fr": "Le chien est beau."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "شنو كيديرو الحيوانات؟ Der Hund bellt كينبح، die Katze schläft، der Vogel fliegt كيطير، der Fisch schwimmt. كل حيوان عندو فعل ديالو.",
+          "arabic": "ماذا تفعل الحيوانات؟ Der Hund bellt ينبح، die Katze schläft تنام، der Vogel fliegt يطير، der Fisch schwimmt يسبح.",
+          "french": "Que font les animaux ? Der Hund bellt aboie, die Katze schläft dort, der Vogel fliegt vole, der Fisch schwimmt nage.",
+          "german": "Was machen die Tiere? Der Hund bellt, die Katze schläft, der Vogel fliegt, der Fisch schwimmt."
+        },
+        "examples": [
+          {
+            "de": "Der Hund bellt laut.",
+            "ar": "الكلب ينبح بصوت عال.",
+            "fr": "Le chien aboie fort."
+          },
+          {
+            "de": "Die Katze schläft im Haus.",
+            "ar": "القطة تنام في البيت.",
+            "fr": "Le chat dort dans la maison."
+          },
+          {
+            "de": "Der Vogel fliegt im Himmel.",
+            "ar": "الطائر يطير في السماء.",
+            "fr": "L'oiseau vole dans le ciel."
+          },
+          {
+            "de": "Der Fisch schwimmt im Wasser.",
+            "ar": "السمكة تسبح في الماء.",
+            "fr": "Le poisson nage dans l'eau."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الناس فالبارك: Kinder spielen الدراري كيلعبو، Leute sitzen على الكراسي، ein Mann läuft، eine Frau liest ein Buch. الجمع: die Kinder, die Leute.",
+          "arabic": "الناس في الحديقة: Kinder spielen الأطفال يلعبون، Leute sitzen يجلسون، ein Mann läuft يجري، eine Frau liest ein Buch تقرأ.",
+          "french": "Les gens au parc : Kinder spielen les enfants jouent, Leute sitzen les gens sont assis, ein Mann läuft un homme court, eine Frau liest ein Buch.",
+          "german": "Menschen im Park: Kinder spielen, Leute sitzen, ein Mann läuft, eine Frau liest ein Buch."
+        },
+        "examples": [
+          {
+            "de": "Im Park spielen die Kinder.",
+            "ar": "في الحديقة يلعب الأطفال.",
+            "fr": "Au parc, les enfants jouent."
+          },
+          {
+            "de": "Im Park sitzen alte Leute.",
+            "ar": "في الحديقة يجلس كبار السن.",
+            "fr": "Au parc, des personnes âgées sont assises."
+          },
+          {
+            "de": "Im Park laufen viele Menschen.",
+            "ar": "في الحديقة يجري كثير من الناس.",
+            "fr": "Au parc, beaucoup de gens courent."
+          },
+          {
+            "de": "Im Park lesen Frauen Bücher.",
+            "ar": "في الحديقة تقرأ النساء الكتب.",
+            "fr": "Au parc, des femmes lisent des livres."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "البيكنيك واللعب: ein Picknick machen، Ball spielen، Fahrrad fahren، auf dem Gras sitzen. auf dem = فوق، مع Dativ حيت المكان ثابت.",
+          "arabic": "النزهة واللعب: ein Picknick machen، Ball spielen، Fahrrad fahren، auf dem Gras sitzen الجلوس على العشب. auf dem مع Dativ للمكان الثابت.",
+          "french": "Pique-nique et jeux : ein Picknick machen, Ball spielen, Fahrrad fahren, auf dem Gras sitzen assis sur l'herbe (datif, lieu fixe).",
+          "german": "Picknick und Spielen: ein Picknick machen, Ball spielen, Fahrrad fahren, auf dem Gras sitzen (Dativ, fester Ort)."
+        },
+        "examples": [
+          {
+            "de": "Wir machen ein Picknick im Park.",
+            "ar": "نقوم بـنزهة في الحديقة.",
+            "fr": "Nous faisons un pique-nique au parc."
+          },
+          {
+            "de": "Wir machen Sport im Park.",
+            "ar": "نقوم بـالرياضة في الحديقة.",
+            "fr": "Nous faisons du sport au parc."
+          },
+          {
+            "de": "Wir machen Fotos im Park.",
+            "ar": "نقوم بـصورا في الحديقة.",
+            "fr": "Nous faisons des photos au parc."
+          },
+          {
+            "de": "Wir machen eine Pause im Park.",
+            "ar": "نقوم بـاستراحة في الحديقة.",
+            "fr": "Nous faisons une pause au parc."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الألوان فالطبيعة: grün أخضر، rot أحمر، gelb أصفر، blau أزرق، braun بني. قول: Die Blumen sind rot. الجمع مع sind.",
+          "arabic": "الألوان في الطبيعة: grün أخضر، rot أحمر، gelb أصفر، blau أزرق، braun بني. قل: Die Blumen sind rot، الجمع مع sind.",
+          "french": "Couleurs de la nature : grün vert, rot rouge, gelb jaune, blau bleu, braun marron. Die Blumen sind rot (pluriel avec sind).",
+          "german": "Farben in der Natur: grün, rot, gelb, blau, braun. Die Blumen sind rot (Plural mit sind)."
+        },
+        "examples": [
+          {
+            "de": "Die Blumen sind rot.",
+            "ar": "الزهور حمراء.",
+            "fr": "Les fleurs sont rouges."
+          },
+          {
+            "de": "Die Blumen sind gelb.",
+            "ar": "الزهور صفراء.",
+            "fr": "Les fleurs sont jaunes."
+          },
+          {
+            "de": "Die Blumen sind weiß.",
+            "ar": "الزهور بيضاء.",
+            "fr": "Les fleurs sont blanches."
+          },
+          {
+            "de": "Die Blumen sind rosa.",
+            "ar": "الزهور وردية.",
+            "fr": "Les fleurs sont roses."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "القواعد والسلامة: Hunde müssen an der Leine sein الكلاب خاصهم يكونو مربوطين، Müll wegwerfen ترمي الزبل فبلاصتو، nicht auf das Gras gehen. müssen = خاص/يجب.",
+          "arabic": "القواعد والسلامة: Hunde müssen an der Leine sein يجب ربط الكلاب، Müll wegwerfen رمي النفايات في مكانها، nicht auf das Gras gehen. müssen = يجب.",
+          "french": "Règles : Hunde müssen an der Leine sein les chiens doivent être en laisse, Müll wegwerfen jeter les déchets, nicht auf das Gras gehen. müssen = devoir.",
+          "german": "Regeln: Hunde müssen an der Leine sein, Müll wegwerfen, nicht auf das Gras gehen. müssen bedeutet Pflicht."
+        },
+        "examples": [
+          {
+            "de": "Hunde müssen an der Leine sein.",
+            "ar": "يجب أن تكون الكلاب مربوطة.",
+            "fr": "Les chiens doivent être en laisse."
+          },
+          {
+            "de": "Bitte werfen Sie den Müll weg.",
+            "ar": "من فضلك ارم النفايات.",
+            "fr": "Jetez les déchets, s'il vous plaît."
+          },
+          {
+            "de": "Kinder spielen hier sicher.",
+            "ar": "الأطفال يلعبون هنا بأمان.",
+            "fr": "Les enfants jouent ici en sécurité."
+          },
+          {
+            "de": "Der Park ist sauber und ruhig.",
+            "ar": "الحديقة نظيفة وهادئة.",
+            "fr": "Le parc est propre et calme."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "أخطاء ونصائح: ما تقولش Ich habe ein Hund، قول einen Hund حيت der كيولي den/einen فالمفعول به. وحفظ الجمع: Hund-Hunde, Katze-Katzen, Vogel-Vögel, Baum-Bäume.",
+          "arabic": "أخطاء ونصائح: لا تقل Ich habe ein Hund، قل einen Hund لأن der يصبح einen في المفعول به. واحفظ الجمع: Hund-Hunde, Katze-Katzen, Vogel-Vögel, Baum-Bäume.",
+          "french": "Erreurs : pas Ich habe ein Hund, mais einen Hund (accusatif). Pluriels : Hund-Hunde, Katze-Katzen, Vogel-Vögel, Baum-Bäume.",
+          "german": "Häufige Fehler: Nicht Ich habe ein Hund, sondern einen Hund (Akkusativ). Plural: Hund-Hunde, Katze-Katzen, Vogel-Vögel, Baum-Bäume."
+        },
+        "examples": [
+          {
+            "de": "Ich sehe einen Hund im Park.",
+            "ar": "أرى كلبا في الحديقة.",
+            "fr": "Je vois un chien au parc."
+          },
+          {
+            "de": "Ich sehe eine Katze im Park.",
+            "ar": "أرى قطة في الحديقة.",
+            "fr": "Je vois un chat au parc."
+          },
+          {
+            "de": "Ich sehe viele Vögel im Park.",
+            "ar": "أرى كثيرا من الطيور في الحديقة.",
+            "fr": "Je vois beaucoup d'oiseaux au parc."
+          },
+          {
+            "de": "Ich sehe große Bäume im Park.",
+            "ar": "أرى أشجارا كبيرة في الحديقة.",
+            "fr": "Je vois de grands arbres au parc."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1y_05",
+    "level": "A1",
+    "kind": "lesson",
+    "title": {
+      "darija": "التلفون والإنترنت",
+      "arabic": "الهاتف والإنترنت",
+      "french": "Téléphone et Internet",
+      "german": "Telefon und Internet"
+    },
+    "summary": {
+      "darija": "تعلم تعيط، تصيفط ميساج وإيميل، تسول على الويفي وكلمة السر، وتحل المشاكل ديال الشبكة والبطارية.",
+      "arabic": "تعلّم الاتصال وإرسال الرسائل والبريد الإلكتروني والسؤال عن الواي فاي وكلمة السر وحل مشاكل الشبكة والبطارية.",
+      "french": "Apprenez à téléphoner, envoyer des messages et des e-mails, demander le Wi-Fi et le mot de passe, et régler les problèmes de réseau et de batterie.",
+      "german": "Lernen Sie zu telefonieren, Nachrichten und E-Mails zu senden, nach WLAN und Passwort zu fragen und Probleme mit Netz und Akku zu lösen."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "التلفون: das Handy الهاتف، die Nummer الرقم، anrufen يعيط. الفعل anrufen منفصل: Ich rufe dich an. والسؤال: Wie ist deine Nummer?",
+          "arabic": "الهاتف: das Handy، die Nummer الرقم، anrufen يتصل وهو فعل منفصل: Ich rufe dich an. والسؤال: Wie ist deine Nummer?",
+          "french": "Le téléphone : das Handy, die Nummer le numéro, anrufen appeler (séparable : Ich rufe dich an). Wie ist deine Nummer ?",
+          "german": "Telefon: das Handy, die Nummer, anrufen (trennbar: Ich rufe dich an). Wie ist deine Nummer?"
+        },
+        "examples": [
+          {
+            "de": "Ich rufe meine Mutter an.",
+            "ar": "أتصل بـأمي.",
+            "fr": "J'appelle ma mère."
+          },
+          {
+            "de": "Ich rufe meinen Freund an.",
+            "ar": "أتصل بـصديقي.",
+            "fr": "J'appelle mon ami."
+          },
+          {
+            "de": "Ich rufe meine Schwester an.",
+            "ar": "أتصل بـأختي.",
+            "fr": "J'appelle ma sœur."
+          },
+          {
+            "de": "Ich rufe den Arzt an.",
+            "ar": "أتصل بـالطبيب.",
+            "fr": "J'appelle le médecin."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الميساج: eine Nachricht schreiben كنكتب رسالة، senden كنصيفط، bekommen كنتوصل. WhatsApp ولا SMS، نفس الجمل كيخدمو.",
+          "arabic": "الرسائل: eine Nachricht schreiben أكتب رسالة، senden أرسل، bekommen أتلقى. نفس الجمل تصلح لواتساب والرسائل النصية.",
+          "french": "Messages : eine Nachricht schreiben écrire un message, senden envoyer, bekommen recevoir. Même phrases pour WhatsApp et SMS.",
+          "german": "Nachrichten: eine Nachricht schreiben, senden, bekommen. Die Sätze passen für WhatsApp und SMS."
+        },
+        "examples": [
+          {
+            "de": "Ich schreibe dir eine Nachricht.",
+            "ar": "أكتب رسالة إلى لك.",
+            "fr": "J'écris un message à toi."
+          },
+          {
+            "de": "Ich schreibe meinem Bruder eine Nachricht.",
+            "ar": "أكتب رسالة إلى أخي.",
+            "fr": "J'écris un message à mon frère."
+          },
+          {
+            "de": "Ich schreibe meiner Freundin eine Nachricht.",
+            "ar": "أكتب رسالة إلى صديقتي.",
+            "fr": "J'écris un message à mon amie."
+          },
+          {
+            "de": "Ich schreibe meiner Familie eine Nachricht.",
+            "ar": "أكتب رسالة إلى عائلتي.",
+            "fr": "J'écris un message à ma famille."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الإيميل: die E-Mail، die Adresse العنوان، der Betreff الموضوع. البداية المهذبة: Sehr geehrte Damen und Herren، والأخير: Mit freundlichen Grüßen.",
+          "arabic": "البريد الإلكتروني: die E-Mail، die Adresse العنوان، der Betreff الموضوع. البداية المهذبة Sehr geehrte Damen und Herren والخاتمة Mit freundlichen Grüßen.",
+          "french": "L'e-mail : die E-Mail, die Adresse l'adresse, der Betreff l'objet. Début poli : Sehr geehrte Damen und Herren, fin : Mit freundlichen Grüßen.",
+          "german": "E-Mail: die E-Mail, die Adresse, der Betreff. Höflicher Anfang: Sehr geehrte Damen und Herren, Schluss: Mit freundlichen Grüßen."
+        },
+        "examples": [
+          {
+            "de": "Ich sende eine E-Mail an meinen Lehrer.",
+            "ar": "أرسل بريدا إلكترونيا إلى معلمي.",
+            "fr": "J'envoie un e-mail à mon professeur."
+          },
+          {
+            "de": "Ich sende eine E-Mail an die Firma.",
+            "ar": "أرسل بريدا إلكترونيا إلى الشركة.",
+            "fr": "J'envoie un e-mail à l'entreprise."
+          },
+          {
+            "de": "Ich sende eine E-Mail an meinen Freund.",
+            "ar": "أرسل بريدا إلكترونيا إلى صديقي.",
+            "fr": "J'envoie un e-mail à mon ami."
+          },
+          {
+            "de": "Ich sende eine E-Mail an das Büro.",
+            "ar": "أرسل بريدا إلكترونيا إلى المكتب.",
+            "fr": "J'envoie un e-mail à le bureau."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الإنترنت والويفي: das Internet، das WLAN، das Passwort كلمة السر. سول بأدب: Entschuldigung, wie ist das WLAN-Passwort?",
+          "arabic": "الإنترنت والواي فاي: das Internet، das WLAN، das Passwort كلمة السر. اسأل بأدب: Entschuldigung, wie ist das WLAN-Passwort?",
+          "french": "Internet et Wi-Fi : das Internet, das WLAN, das Passwort le mot de passe. Demandez poliment : Entschuldigung, wie ist das WLAN-Passwort ?",
+          "german": "Internet und WLAN: das Internet, das WLAN, das Passwort. Höflich fragen: Entschuldigung, wie ist das WLAN-Passwort?"
+        },
+        "examples": [
+          {
+            "de": "Wie ist das WLAN-Passwort?",
+            "ar": "ما كلمة سر الواي فاي؟",
+            "fr": "Quel est le mot de passe Wi-Fi ?"
+          },
+          {
+            "de": "Gibt es hier Internet?",
+            "ar": "هل يوجد إنترنت هنا؟",
+            "fr": "Y a-t-il Internet ici ?"
+          },
+          {
+            "de": "Das WLAN funktioniert nicht.",
+            "ar": "الواي فاي لا يعمل.",
+            "fr": "Le Wi-Fi ne fonctionne pas."
+          },
+          {
+            "de": "Ich brauche Internet für die Arbeit.",
+            "ar": "أحتاج الإنترنت للعمل.",
+            "fr": "J'ai besoin d'Internet pour le travail."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "التطبيقات: die App، herunterladen كينزل تطبيق، öffnen كنفتح، schließen كنسد. herunterladen منفصل: Ich lade die App herunter.",
+          "arabic": "التطبيقات: die App، herunterladen تنزيل، öffnen فتح، schließen إغلاق. herunterladen فعل منفصل: Ich lade die App herunter.",
+          "french": "Applications : die App, herunterladen télécharger (séparable : Ich lade die App herunter), öffnen ouvrir, schließen fermer.",
+          "german": "Apps: die App, herunterladen (trennbar: Ich lade die App herunter), öffnen, schließen."
+        },
+        "examples": [
+          {
+            "de": "Ich lade eine neue App herunter.",
+            "ar": "أنزل تطبيقا جديدا.",
+            "fr": "Je télécharge une nouvelle application."
+          },
+          {
+            "de": "Ich lade ein deutsches Wörterbuch herunter.",
+            "ar": "أنزل قاموسا ألمانيا.",
+            "fr": "Je télécharge un dictionnaire allemand."
+          },
+          {
+            "de": "Ich lade Musik herunter.",
+            "ar": "أنزل موسيقى.",
+            "fr": "Je télécharge de la musique."
+          },
+          {
+            "de": "Ich lade ein Video herunter.",
+            "ar": "أنزل فيديو.",
+            "fr": "Je télécharge une vidéo."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "التصاور والفيديو: ein Foto machen كنصور، ein Foto senden كنصيفط تصويرة، ein Video sehen. machen مع Foto، ماشي nehmen غالبا.",
+          "arabic": "الصور والفيديو: ein Foto machen ألتقط صورة، ein Foto senden أرسل صورة، ein Video sehen أشاهد فيديو.",
+          "french": "Photos et vidéo : ein Foto machen prendre une photo, ein Foto senden envoyer une photo, ein Video sehen regarder une vidéo.",
+          "german": "Fotos und Video: ein Foto machen, ein Foto senden, ein Video sehen."
+        },
+        "examples": [
+          {
+            "de": "Ich sende dir ein Foto.",
+            "ar": "أرسل لك صورة.",
+            "fr": "Je t'envoie une photo."
+          },
+          {
+            "de": "Ich sende dir ein Video.",
+            "ar": "أرسل لك فيديو.",
+            "fr": "Je t'envoie une vidéo."
+          },
+          {
+            "de": "Ich sende dir eine Nachricht.",
+            "ar": "أرسل لك رسالة.",
+            "fr": "Je t'envoie un message."
+          },
+          {
+            "de": "Ich sende dir meine Nummer.",
+            "ar": "أرسل لك رقمي.",
+            "fr": "Je t'envoie mon numéro."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "المشاكل: kein Netz ما كايناش شبكة، der Akku ist leer البطارية سالات، das Handy ist kaputt خاسر، langsam بطيء. قول المشكل ببساطة وطلب المساعدة: Können Sie mir helfen?",
+          "arabic": "المشاكل: kein Netz لا توجد شبكة، der Akku ist leer البطارية فارغة، das Handy ist kaputt معطل، langsam بطيء. اطلب المساعدة: Können Sie mir helfen?",
+          "french": "Problèmes : kein Netz pas de réseau, der Akku ist leer batterie vide, das Handy ist kaputt en panne, langsam lent. Können Sie mir helfen ?",
+          "german": "Probleme: kein Netz, der Akku ist leer, das Handy ist kaputt, langsam. Hilfe bitten: Können Sie mir helfen?"
+        },
+        "examples": [
+          {
+            "de": "Mein Handy hat kein Netz.",
+            "ar": "هاتفي بلا شبكة.",
+            "fr": "Mon téléphone n'a pas de réseau."
+          },
+          {
+            "de": "Der Akku ist leer.",
+            "ar": "البطارية فارغة.",
+            "fr": "La batterie est vide."
+          },
+          {
+            "de": "Mein Handy ist kaputt.",
+            "ar": "هاتفي معطل.",
+            "fr": "Mon téléphone est en panne."
+          },
+          {
+            "de": "Das Internet ist sehr langsam.",
+            "ar": "الإنترنت بطيء جدا.",
+            "fr": "Internet est très lent."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "فالمكالمة: Hallo, hier ist Elhiba. Einen Moment, bitte صبر شوية. Ich verstehe nicht ما فهمتش، Können Sie langsamer sprechen? واش تقدر تهضر بشوية؟",
+          "arabic": "في المكالمة: Hallo, hier ist Elhiba. Einen Moment, bitte لحظة من فضلك. Ich verstehe nicht لا أفهم، Können Sie langsamer sprechen? هل يمكنك التحدث ببطء؟",
+          "french": "Au téléphone : Hallo, hier ist Elhiba. Einen Moment, bitte un instant. Ich verstehe nicht je ne comprends pas, Können Sie langsamer sprechen ?",
+          "german": "Am Telefon: Hallo, hier ist Elhiba. Einen Moment, bitte. Ich verstehe nicht. Können Sie langsamer sprechen?"
+        },
+        "examples": [
+          {
+            "de": "Hallo, hier ist Elhiba.",
+            "ar": "مرحبا، معك الهبة.",
+            "fr": "Bonjour, c'est Elhiba."
+          },
+          {
+            "de": "Einen Moment, bitte.",
+            "ar": "لحظة من فضلك.",
+            "fr": "Un instant, s'il vous plaît."
+          },
+          {
+            "de": "Ich verstehe nicht.",
+            "ar": "لا أفهم.",
+            "fr": "Je ne comprends pas."
+          },
+          {
+            "de": "Können Sie langsamer sprechen?",
+            "ar": "هل يمكنك التحدث ببطء أكثر؟",
+            "fr": "Pouvez-vous parler plus lentement ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الأمان: das Passwort ما تشاركوش مع حتى واحد، vorsichtig sein يكون حذر، ein Link رابط مشبوه ما تكليكيش عليه. Sicherheit هي الأمان.",
+          "arabic": "الأمان: لا تشارك das Passwort مع أي أحد، كن vorsichtig حذرا، ولا تنقر على رابط مشبوه. Sicherheit تعني الأمان.",
+          "french": "Sécurité : ne partagez jamais das Passwort, soyez vorsichtig prudent, ne cliquez pas sur un lien suspect. Sicherheit = sécurité.",
+          "german": "Sicherheit: Teilen Sie das Passwort mit niemandem, seien Sie vorsichtig, klicken Sie nicht auf verdächtige Links."
+        },
+        "examples": [
+          {
+            "de": "Teilen Sie Ihr Passwort nicht.",
+            "ar": "لا تشارك كلمة السر.",
+            "fr": "Ne partagez pas votre mot de passe."
+          },
+          {
+            "de": "Seien Sie vorsichtig im Internet.",
+            "ar": "كن حذرا في الإنترنت.",
+            "fr": "Soyez prudent sur Internet."
+          },
+          {
+            "de": "Ich ändere mein Passwort.",
+            "ar": "أغير كلمة السر.",
+            "fr": "Je change mon mot de passe."
+          },
+          {
+            "de": "Dieser Link ist gefährlich.",
+            "ar": "هذا الرابط خطير.",
+            "fr": "Ce lien est dangereux."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "أخطاء شائعة: ما تقولش Ich telefoniere dich، قول Ich rufe dich an ولا Ich telefoniere mit dir. وكلمة Handy هي الهاتف المحمول فالألمانية، ماشي صفة.",
+          "arabic": "أخطاء شائعة: لا تقل Ich telefoniere dich، قل Ich rufe dich an أو Ich telefoniere mit dir. وكلمة Handy تعني الهاتف المحمول بالألمانية.",
+          "french": "Erreurs : pas Ich telefoniere dich, mais Ich rufe dich an ou Ich telefoniere mit dir. Handy = téléphone portable en allemand.",
+          "german": "Häufige Fehler: Nicht Ich telefoniere dich, sondern Ich rufe dich an oder Ich telefoniere mit dir. Handy ist das Mobiltelefon."
+        },
+        "examples": [
+          {
+            "de": "Ich telefoniere mit meiner Mutter.",
+            "ar": "أتحدث بالهاتف مع أمي.",
+            "fr": "Je parle au téléphone avec ma mère."
+          },
+          {
+            "de": "Ich telefoniere mit meinem Freund.",
+            "ar": "أتحدث بالهاتف مع صديقي.",
+            "fr": "Je parle au téléphone avec mon ami."
+          },
+          {
+            "de": "Ich telefoniere mit meiner Schwester.",
+            "ar": "أتحدث بالهاتف مع أختي.",
+            "fr": "Je parle au téléphone avec ma sœur."
+          },
+          {
+            "de": "Ich telefoniere mit meiner Familie.",
+            "ar": "أتحدث بالهاتف مع عائلتي.",
+            "fr": "Je parle au téléphone avec ma famille."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1y_06",
+    "level": "A1",
+    "kind": "lesson",
+    "title": {
+      "darija": "الأعياد وعيد الميلاد",
+      "arabic": "الأعياد وعيد الميلاد",
+      "french": "Fêtes et anniversaire",
+      "german": "Feste und Geburtstag"
+    },
+    "summary": {
+      "darija": "تعلم تبارك عيد الميلاد، تدعو الناس لحفلة، تهضر على الهدايا والكيكة، وتعرف الأعياد المهمة والتمنيات.",
+      "arabic": "تعلّم التهنئة بعيد الميلاد ودعوة الناس إلى حفلة والحديث عن الهدايا والكعكة ومعرفة الأعياد المهمة والتمنيات.",
+      "french": "Apprenez à souhaiter un anniversaire, inviter à une fête, parler des cadeaux et du gâteau, et connaître les fêtes et les vœux.",
+      "german": "Lernen Sie, zum Geburtstag zu gratulieren, zu einer Party einzuladen, über Geschenke und Kuchen zu sprechen und Feste und Wünsche zu kennen."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "عيد الميلاد: der Geburtstag. التهنئة: Alles Gute zum Geburtstag! ولا Herzlichen Glückwunsch! والسؤال: Wann hast du Geburtstag?",
+          "arabic": "عيد الميلاد: der Geburtstag. التهنئة: Alles Gute zum Geburtstag! أو Herzlichen Glückwunsch! والسؤال: Wann hast du Geburtstag?",
+          "french": "L'anniversaire : der Geburtstag. Vœux : Alles Gute zum Geburtstag ! ou Herzlichen Glückwunsch ! Question : Wann hast du Geburtstag ?",
+          "german": "Geburtstag: der Geburtstag. Glückwunsch: Alles Gute zum Geburtstag! oder Herzlichen Glückwunsch! Frage: Wann hast du Geburtstag?"
+        },
+        "examples": [
+          {
+            "de": "Alles Gute zum Geburtstag!",
+            "ar": "عيد ميلاد سعيد!",
+            "fr": "Joyeux anniversaire !"
+          },
+          {
+            "de": "Herzlichen Glückwunsch!",
+            "ar": "تهانينا القلبية!",
+            "fr": "Félicitations !"
+          },
+          {
+            "de": "Wann hast du Geburtstag?",
+            "ar": "متى عيد ميلادك؟",
+            "fr": "Quand est ton anniversaire ?"
+          },
+          {
+            "de": "Ich habe im Mai Geburtstag.",
+            "ar": "عيد ميلادي في مايو.",
+            "fr": "Mon anniversaire est en mai."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "التاريخ: am dritten Mai نهار 3 ماي. الأعداد الترتيبية: erste, zweite, dritte, vierte... كنقولو am + العدد الترتيبي + الشهر.",
+          "arabic": "التاريخ: am dritten Mai في الثالث من مايو. الأعداد الترتيبية: erste, zweite, dritte, vierte... نقول am + العدد الترتيبي + الشهر.",
+          "french": "La date : am dritten Mai le 3 mai. Ordinaux : erste, zweite, dritte, vierte... On dit am + ordinal + mois.",
+          "german": "Datum: am dritten Mai. Ordnungszahlen: erste, zweite, dritte, vierte... Man sagt am + Ordnungszahl + Monat."
+        },
+        "examples": [
+          {
+            "de": "Ich habe am dritten Mai Geburtstag.",
+            "ar": "عيد ميلادي في الثالث من مايو.",
+            "fr": "Mon anniversaire est le 3 mai."
+          },
+          {
+            "de": "Ich habe am ersten Januar Geburtstag.",
+            "ar": "عيد ميلادي في الأول من يناير.",
+            "fr": "Mon anniversaire est le 1er janvier."
+          },
+          {
+            "de": "Ich habe am zehnten Juni Geburtstag.",
+            "ar": "عيد ميلادي في العاشر من يونيو.",
+            "fr": "Mon anniversaire est le 10 juin."
+          },
+          {
+            "de": "Ich habe am zwanzigsten Dezember Geburtstag.",
+            "ar": "عيد ميلادي في العشرين من ديسمبر.",
+            "fr": "Mon anniversaire est le 20 décembre."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الدعوة للحفلة: die Party / die Feier الحفلة، einladen يدعو وهو منفصل: Ich lade dich ein. والجواب: Ich komme gern / Leider kann ich nicht.",
+          "arabic": "الدعوة للحفلة: die Party / die Feier، einladen يدعو وهو فعل منفصل: Ich lade dich ein. الجواب: Ich komme gern / Leider kann ich nicht.",
+          "french": "Invitation : die Party / die Feier la fête, einladen inviter (séparable : Ich lade dich ein). Réponses : Ich komme gern / Leider kann ich nicht.",
+          "german": "Einladung: die Party / die Feier, einladen (trennbar: Ich lade dich ein). Antworten: Ich komme gern / Leider kann ich nicht."
+        },
+        "examples": [
+          {
+            "de": "Ich lade dich zu meiner Party ein.",
+            "ar": "أدعو ك إلى حفلتي.",
+            "fr": "J'invite toi à ma fête."
+          },
+          {
+            "de": "Ich lade meine Freunde zu meiner Party ein.",
+            "ar": "أدعو أصدقائي إلى حفلتي.",
+            "fr": "J'invite mes amis à ma fête."
+          },
+          {
+            "de": "Ich lade meine Familie zu meiner Party ein.",
+            "ar": "أدعو عائلتي إلى حفلتي.",
+            "fr": "J'invite ma famille à ma fête."
+          },
+          {
+            "de": "Ich lade meine Nachbarn zu meiner Party ein.",
+            "ar": "أدعو جيراني إلى حفلتي.",
+            "fr": "J'invite mes voisins à ma fête."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الهدية: das Geschenk، schenken يهدي، bekommen يتوصل بهدية. كنقولو: Ich schenke dir ein Buch. dir يعني ليك.",
+          "arabic": "الهدية: das Geschenk، schenken يهدي، bekommen يتلقى هدية. نقول: Ich schenke dir ein Buch، وdir تعني لك.",
+          "french": "Le cadeau : das Geschenk, schenken offrir, bekommen recevoir. Ich schenke dir ein Buch, dir = à toi.",
+          "german": "Geschenk: das Geschenk, schenken, bekommen. Ich schenke dir ein Buch. dir bedeutet: für dich."
+        },
+        "examples": [
+          {
+            "de": "Ich schenke dir ein Buch.",
+            "ar": "أهديك كتابا.",
+            "fr": "Je t'offre un livre."
+          },
+          {
+            "de": "Ich schenke dir Blumen.",
+            "ar": "أهديك زهورا.",
+            "fr": "Je t'offre des fleurs."
+          },
+          {
+            "de": "Ich schenke dir eine Uhr.",
+            "ar": "أهديك ساعة.",
+            "fr": "Je t'offre une montre."
+          },
+          {
+            "de": "Ich schenke dir Schokolade.",
+            "ar": "أهديك شوكولاتة.",
+            "fr": "Je t'offre du chocolat."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الكيكة والشمع: der Kuchen، die Kerze الشمعة، die Kerzen الشمعات. كنطفيو الشمع: die Kerzen auspusten، وكنتمناو أمنية: einen Wunsch machen.",
+          "arabic": "الكعكة والشموع: der Kuchen، die Kerze الشمعة، die Kerzen الشموع. نطفئ الشموع die Kerzen auspusten ونتمنى أمنية einen Wunsch machen.",
+          "french": "Gâteau et bougies : der Kuchen, die Kerze la bougie, die Kerzen les bougies. die Kerzen auspusten souffler les bougies, einen Wunsch machen faire un vœu.",
+          "german": "Kuchen und Kerzen: der Kuchen, die Kerze, die Kerzen. die Kerzen auspusten, einen Wunsch machen."
+        },
+        "examples": [
+          {
+            "de": "Der Kuchen ist lecker.",
+            "ar": "الكعكة لذيذة.",
+            "fr": "Le gâteau est délicieux."
+          },
+          {
+            "de": "Es gibt viele Kerzen.",
+            "ar": "توجد شموع كثيرة.",
+            "fr": "Il y a beaucoup de bougies."
+          },
+          {
+            "de": "Puste die Kerzen aus!",
+            "ar": "أطفئ الشموع!",
+            "fr": "Souffle les bougies !"
+          },
+          {
+            "de": "Mach einen Wunsch!",
+            "ar": "تمن أمنية!",
+            "fr": "Fais un vœu !"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "فالحفلة: Musik hören، tanzen، singen، lachen يضحك، Fotos machen. الجو زوين: Die Stimmung ist toll يعني الأجواء رائعة.",
+          "arabic": "في الحفلة: Musik hören، tanzen، singen، lachen يضحك، Fotos machen. Die Stimmung ist toll تعني الأجواء رائعة.",
+          "french": "À la fête : Musik hören, tanzen, singen, lachen rire, Fotos machen. Die Stimmung ist toll = l'ambiance est super.",
+          "german": "Auf der Party: Musik hören, tanzen, singen, lachen, Fotos machen. Die Stimmung ist toll."
+        },
+        "examples": [
+          {
+            "de": "Auf der Party tanzen wir.",
+            "ar": "في الحفلة نرقص.",
+            "fr": "À la fête, nous dansons."
+          },
+          {
+            "de": "Auf der Party singen wir.",
+            "ar": "في الحفلة نغني.",
+            "fr": "À la fête, nous chantons."
+          },
+          {
+            "de": "Auf der Party lachen wir.",
+            "ar": "في الحفلة نضحك.",
+            "fr": "À la fête, nous rions."
+          },
+          {
+            "de": "Auf der Party essen Kuchen wir.",
+            "ar": "في الحفلة نأكل الكعكة.",
+            "fr": "À la fête, nous mangeons du gâteau."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "أعياد مهمة: Weihnachten عيد الميلاد المسيحي، Neujahr رأس السنة، Ostern عيد الفصح، das Zuckerfest عيد الفطر، das Opferfest عيد الأضحى. كل عيد عندو التهنئة ديالو.",
+          "arabic": "أعياد مهمة: Weihnachten، Neujahr رأس السنة، Ostern عيد الفصح، das Zuckerfest عيد الفطر، das Opferfest عيد الأضحى.",
+          "french": "Fêtes importantes : Weihnachten Noël, Neujahr Nouvel An, Ostern Pâques, das Zuckerfest l'Aïd el-Fitr, das Opferfest l'Aïd el-Adha.",
+          "german": "Wichtige Feste: Weihnachten, Neujahr, Ostern, das Zuckerfest, das Opferfest. Jedes Fest hat seinen Glückwunsch."
+        },
+        "examples": [
+          {
+            "de": "Frohe Weihnachten!",
+            "ar": "عيد ميلاد مجيد!",
+            "fr": "Joyeux Noël !"
+          },
+          {
+            "de": "Frohes neues Jahr!",
+            "ar": "سنة جديدة سعيدة!",
+            "fr": "Bonne année !"
+          },
+          {
+            "de": "Frohe Ostern!",
+            "ar": "عيد فصح سعيد!",
+            "fr": "Joyeuses Pâques !"
+          },
+          {
+            "de": "Alles Gute zum Zuckerfest!",
+            "ar": "عيد فطر سعيد!",
+            "fr": "Bonne fête de l'Aïd el-Fitr !"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "التمنيات: viel Glück حظ سعيد، viel Erfolg نجاح، gute Gesundheit صحة مزيانة، alles Gute كل الخير. كنقولو Ich wünsche dir...",
+          "arabic": "التمنيات: viel Glück حظ سعيد، viel Erfolg نجاح، gute Gesundheit صحة جيدة، alles Gute كل الخير. نقول Ich wünsche dir...",
+          "french": "Vœux : viel Glück bonne chance, viel Erfolg beaucoup de succès, gute Gesundheit bonne santé, alles Gute tout le meilleur. Ich wünsche dir...",
+          "german": "Wünsche: viel Glück, viel Erfolg, gute Gesundheit, alles Gute. Man sagt: Ich wünsche dir..."
+        },
+        "examples": [
+          {
+            "de": "Ich wünsche dir viel Glück.",
+            "ar": "أتمنى لك حظا سعيدا.",
+            "fr": "Je te souhaite bonne chance."
+          },
+          {
+            "de": "Ich wünsche dir viel Erfolg.",
+            "ar": "أتمنى لك نجاحا كبيرا.",
+            "fr": "Je te souhaite beaucoup de succès."
+          },
+          {
+            "de": "Ich wünsche dir gute Gesundheit.",
+            "ar": "أتمنى لك صحة جيدة.",
+            "fr": "Je te souhaite une bonne santé."
+          },
+          {
+            "de": "Ich wünsche dir alles Gute.",
+            "ar": "أتمنى لك كل الخير.",
+            "fr": "Je te souhaite tout le meilleur."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الشكر والجواب: Vielen Dank für das Geschenk شكرا بزاف على الهدية، Das ist sehr nett منك لطف كبير، Ich freue mich sehr فرحان بزاف. sich freuen فعل انعكاسي.",
+          "arabic": "الشكر والجواب: Vielen Dank für das Geschenk شكرا جزيلا على الهدية، Das ist sehr nett هذا لطف كبير، Ich freue mich sehr أنا سعيد جدا.",
+          "french": "Remercier : Vielen Dank für das Geschenk merci beaucoup pour le cadeau, Das ist sehr nett c'est très gentil, Ich freue mich sehr je suis très content.",
+          "german": "Danken: Vielen Dank für das Geschenk, Das ist sehr nett, Ich freue mich sehr. sich freuen ist reflexiv."
+        },
+        "examples": [
+          {
+            "de": "Vielen Dank für das Geschenk!",
+            "ar": "شكرا جزيلا على الهدية!",
+            "fr": "Merci beaucoup pour le cadeau !"
+          },
+          {
+            "de": "Das ist sehr nett von dir.",
+            "ar": "هذا لطف كبير منك.",
+            "fr": "C'est très gentil de ta part."
+          },
+          {
+            "de": "Ich freue mich sehr.",
+            "ar": "أنا سعيد جدا.",
+            "fr": "Je suis très content."
+          },
+          {
+            "de": "Danke für die Einladung!",
+            "ar": "شكرا على الدعوة!",
+            "fr": "Merci pour l'invitation !"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "أخطاء شائعة وحوار: ما تقولش Ich habe Geburtstag am Mai، قول im Mai ولا am dritten Mai. حوار: - Alles Gute! Wie alt wirst du? - Ich werde dreißig. - Viel Glück! werden هنا للمستقبل/التحول.",
+          "arabic": "أخطاء وحوار: لا تقل Ich habe Geburtstag am Mai، قل im Mai أو am dritten Mai. حوار: - Alles Gute! Wie alt wirst du? - Ich werde dreißig.",
+          "french": "Erreurs et dialogue : pas am Mai, mais im Mai ou am dritten Mai. - Alles Gute ! Wie alt wirst du ? - Ich werde dreißig.",
+          "german": "Häufige Fehler und Dialog: Nicht am Mai, sondern im Mai oder am dritten Mai. - Alles Gute! Wie alt wirst du? - Ich werde dreißig."
+        },
+        "examples": [
+          {
+            "de": "Wie alt wirst du?",
+            "ar": "كم سيصبح عمرك؟",
+            "fr": "Quel âge auras-tu ?"
+          },
+          {
+            "de": "Ich werde dreißig Jahre alt.",
+            "ar": "سيصبح عمري ثلاثين سنة.",
+            "fr": "J'aurai trente ans."
+          },
+          {
+            "de": "Feierst du mit deiner Familie?",
+            "ar": "هل تحتفل مع عائلتك؟",
+            "fr": "Tu fêtes avec ta famille ?"
+          },
+          {
+            "de": "Ja, wir feiern zu Hause.",
+            "ar": "نعم، نحتفل في البيت.",
+            "fr": "Oui, nous fêtons à la maison."
+          }
+        ]
+      }
+    ]
+  }
+]

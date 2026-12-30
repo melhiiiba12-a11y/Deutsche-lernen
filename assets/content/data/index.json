@@ -1,0 +1,26 @@
+{
+ "version": 2,
+ "files": [
+  "exercises_a1_03.json",
+  "exercises_a1_04.json",
+  "exercises_a2_03.json",
+  "exercises_a2_04.json",
+  "exercises_b1_03.json",
+  "exercises_b1_04.json",
+  "lessons_a1_21.json",
+  "lessons_a1_22.json",
+  "lessons_a1_23.json",
+  "lessons_a2_21.json",
+  "lessons_a2_22.json",
+  "lessons_a2_23.json",
+  "lessons_b1_21.json",
+  "lessons_b1_22.json",
+  "lessons_b1_23.json",
+  "texts_a1_03.json",
+  "texts_a1_04.json",
+  "texts_a2_03.json",
+  "texts_a2_04.json",
+  "texts_b1_03.json",
+  "texts_b1_04.json"
+ ]
+}
