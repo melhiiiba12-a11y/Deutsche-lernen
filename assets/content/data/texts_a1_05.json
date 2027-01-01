@@ -1,0 +1,112 @@
+[
+ {
+  "id": "kb_t_a1_1",
+  "level": "A1",
+  "title": {
+   "darija": "Kulturbibliothek: في السوق",
+   "arabic": "Kulturbibliothek: في السوق",
+   "french": "Kulturbibliothek : Au marché",
+   "german": "Kulturbibliothek: Auf dem Markt"
+  },
+  "de": "Am Samstag geht Yassine auf den Markt. Er kauft Tomaten, Brot und Käse. Die Verkäuferin ist freundlich. Yassine fragt nach dem Preis und bezahlt mit Bargeld. Zu Hause kocht er ein einfaches Mittagessen für seine Familie.",
+  "vocab": [
+   {
+    "de": "der Markt",
+    "ar": "السوق",
+    "fr": "le marché"
+   },
+   {
+    "de": "kaufen",
+    "ar": "يشري",
+    "fr": "acheter"
+   },
+   {
+    "de": "der Preis",
+    "ar": "الثمن",
+    "fr": "le prix"
+   },
+   {
+    "de": "bezahlen",
+    "ar": "يخلص",
+    "fr": "payer"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was kauft Yassine?",
+    "o": [
+     "Tomaten, Brot und Käse",
+     "Ein Auto",
+     "Ein Buch"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wie bezahlt er?",
+    "o": [
+     "Mit Karte",
+     "Mit Bargeld",
+     "Gar nicht"
+    ],
+    "a": 1
+   }
+  ],
+  "ar": "نهار السبت كيمشي ياسين للسوق. كيشري مطيشة والخبز والفرماج. البائعة لطيفة. كيسول على الثمن وكيخلص نقداً. في الدار كيطيب غداء بسيط لعائلتو.",
+  "fr": "Samedi, Yassine va au marché. Il achète des tomates, du pain et du fromage. La vendeuse est gentille. Il demande le prix et paie en espèces. À la maison, il cuisine un déjeuner simple pour sa famille."
+ },
+ {
+  "id": "kb_t_a1_2",
+  "level": "A1",
+  "title": {
+   "darija": "Kulturbibliothek: مدينتي",
+   "arabic": "Kulturbibliothek: مدينتي",
+   "french": "Kulturbibliothek : Ma ville",
+   "german": "Kulturbibliothek: Meine Stadt"
+  },
+  "de": "Meine Stadt ist nicht groß, aber sie ist schön. Es gibt einen Park, eine Bibliothek und viele kleine Cafés. Am Wochenende treffe ich meine Freunde im Park. Wir trinken Tee und sprechen über unsere Pläne.",
+  "vocab": [
+   {
+    "de": "die Stadt",
+    "ar": "المدينة",
+    "fr": "la ville"
+   },
+   {
+    "de": "der Park",
+    "ar": "الحديقة",
+    "fr": "le parc"
+   },
+   {
+    "de": "die Bibliothek",
+    "ar": "المكتبة",
+    "fr": "la bibliothèque"
+   },
+   {
+    "de": "treffen",
+    "ar": "يتلاقى",
+    "fr": "rencontrer"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was gibt es in der Stadt?",
+    "o": [
+     "Einen Park und eine Bibliothek",
+     "Ein Meer",
+     "Einen Flughafen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wann trifft er Freunde?",
+    "o": [
+     "Am Montag",
+     "Am Wochenende",
+     "Nie"
+    ],
+    "a": 1
+   }
+  ],
+  "ar": "مدينتي ماشي كبيرة ولكن زوينة. فيها حديقة ومكتبة وبزاف القهاوي الصغار. في الويكاند كنتلاقى صحابي في الحديقة. كنشربو أتاي وكنهضرو على خططنا.",
+  "fr": "Ma ville n'est pas grande, mais elle est belle. Il y a un parc, une bibliothèque et beaucoup de petits cafés. Le week-end, je rencontre mes amis au parc."
+ }
+]

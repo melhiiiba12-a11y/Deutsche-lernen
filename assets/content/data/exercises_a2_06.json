@@ -1,0 +1,194 @@
+[
+ {
+  "id": "kb_ex_a2_1",
+  "level": "A2",
+  "title": {
+   "darija": "Kulturbibliothek A2 – Übung: Vergangenheit",
+   "arabic": "Kulturbibliothek A2 – Übung: Vergangenheit",
+   "french": "Kulturbibliothek A2 – Übung: Vergangenheit",
+   "german": "Kulturbibliothek A2 – Übung: Vergangenheit"
+  },
+  "summary": {
+   "darija": "تمارين الكتاب الأصلي Kulturbibliothek مع الأجوبة.",
+   "arabic": "تمارين الكتاب الأصلي Kulturbibliothek مع الإجابات.",
+   "french": "Exercices originaux Kulturbibliothek avec réponses.",
+   "german": "Originale Übungen der Kulturbibliothek mit Antworten."
+  },
+  "note": {
+   "darija": "محتوى أصلي للتمرين، ماشي من كتاب تجاري.",
+   "arabic": "محتوى أصلي للتمرين، ليس من كتاب تجاري.",
+   "french": "Contenu original, pas d'un livre commercial.",
+   "german": "Originalinhalt, nicht aus einem kommerziellen Buch."
+  },
+  "questions": [
+   {
+    "q": "Gestern ___ ich einen Film gesehen.",
+    "o": [
+     "habe",
+     "bin",
+     "hat"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wir sind nach Berlin ___.",
+    "o": [
+     "gefahren",
+     "gefahrt",
+     "fahren"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Als ich Kind war, ___ ich oft Fußball.",
+    "o": [
+     "spielte",
+     "spiele",
+     "gespielt"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Er hat mich angerufen, ___ ich gekocht habe.",
+    "o": [
+     "während",
+     "weil",
+     "obwohl"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich bleibe zu Hause, ___ ich krank bin.",
+    "o": [
+     "weil",
+     "dass",
+     "wenn"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Das ist der Mann, ___ hier arbeitet.",
+    "o": [
+     "der",
+     "den",
+     "dem"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Du solltest mehr Wasser ___.",
+    "o": [
+     "trinken",
+     "trinkst",
+     "getrunken"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wenn ich Zeit ___, besuche ich dich.",
+    "o": [
+     "habe",
+     "hat",
+     "haben"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "kb_ex_a2_2",
+  "level": "A2",
+  "title": {
+   "darija": "Kulturbibliothek A2 – Übung: Arbeit & Reisen",
+   "arabic": "Kulturbibliothek A2 – Übung: Arbeit & Reisen",
+   "french": "Kulturbibliothek A2 – Übung: Arbeit & Reisen",
+   "german": "Kulturbibliothek A2 – Übung: Arbeit & Reisen"
+  },
+  "summary": {
+   "darija": "تمارين الكتاب الأصلي Kulturbibliothek مع الأجوبة.",
+   "arabic": "تمارين الكتاب الأصلي Kulturbibliothek مع الإجابات.",
+   "french": "Exercices originaux Kulturbibliothek avec réponses.",
+   "german": "Originale Übungen der Kulturbibliothek mit Antworten."
+  },
+  "note": {
+   "darija": "محتوى أصلي للتمرين، ماشي من كتاب تجاري.",
+   "arabic": "محتوى أصلي للتمرين، ليس من كتاب تجاري.",
+   "french": "Contenu original, pas d'un livre commercial.",
+   "german": "Originalinhalt, nicht aus einem kommerziellen Buch."
+  },
+  "questions": [
+   {
+    "q": "Ich bewerbe mich ___ die Stelle.",
+    "o": [
+     "um",
+     "für",
+     "an"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Der Flug wurde ___ des Wetters verschoben.",
+    "o": [
+     "wegen",
+     "trotzdem",
+     "damit"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Könnten Sie mir bitte ___?",
+    "o": [
+     "helfen",
+     "hilft",
+     "geholfen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Je mehr ich übe, ___ besser spreche ich.",
+    "o": [
+     "desto",
+     "als",
+     "wie"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Sie interessiert sich ___ Musik.",
+    "o": [
+     "für",
+     "an",
+     "über"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich habe vergessen, das Fenster ___.",
+    "o": [
+     "zu schließen",
+     "schließen",
+     "geschlossen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Das Zimmer ist größer ___ das andere.",
+    "o": [
+     "als",
+     "wie",
+     "so"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Morgen ___ wir früher aufstehen.",
+    "o": [
+     "müssen",
+     "muss",
+     "musst"
+    ],
+    "a": 0
+   }
+  ]
+ }
+]

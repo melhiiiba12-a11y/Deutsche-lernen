@@ -1,0 +1,112 @@
+[
+ {
+  "id": "kb_t_b1_1",
+  "level": "B1",
+  "title": {
+   "darija": "Kulturbibliothek: التعلم مدى الحياة",
+   "arabic": "Kulturbibliothek: التعلم مدى الحياة",
+   "french": "Kulturbibliothek : Apprendre toute la vie",
+   "german": "Kulturbibliothek: Lebenslanges Lernen"
+  },
+  "de": "In der modernen Welt verändert sich die Arbeit sehr schnell. Deshalb reicht es nicht, nur einmal zu lernen. Wer regelmäßig neue Fähigkeiten erwirbt, hat bessere Chancen. Trotzdem bleibt es wichtig, Pausen zu machen und gesund zu leben. Bildung ist also nicht nur ein Ziel, sondern ein Weg.",
+  "vocab": [
+   {
+    "de": "die Fähigkeit",
+    "ar": "المهارة",
+    "fr": "la compétence"
+   },
+   {
+    "de": "die Chance",
+    "ar": "الفرصة",
+    "fr": "la chance"
+   },
+   {
+    "de": "regelmäßig",
+    "ar": "بانتظام",
+    "fr": "régulièrement"
+   },
+   {
+    "de": "die Bildung",
+    "ar": "التعليم",
+    "fr": "l'éducation"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Warum muss man weiter lernen?",
+    "o": [
+     "Die Arbeit verändert sich schnell",
+     "Man hat zu viel Zeit",
+     "Es ist verboten"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was bleibt wichtig?",
+    "o": [
+     "Pausen und Gesundheit",
+     "Nur Arbeit",
+     "Keine Pausen"
+    ],
+    "a": 0
+   }
+  ],
+  "ar": "في العالم الحديث الخدمة كتبدل بسرعة. داكشي علاش ما كافيش تتعلم مرة وحدة. اللي كيكتسب مهارات جداد بانتظام عندو فرص أحسن. ومع ذلك مهم تدير استراحات وتعيش بصحة.",
+  "fr": "Dans le monde moderne, le travail change très vite. Il ne suffit donc pas d'apprendre une seule fois."
+ },
+ {
+  "id": "kb_t_b1_2",
+  "level": "B1",
+  "title": {
+   "darija": "Kulturbibliothek: مدن خضراء",
+   "arabic": "Kulturbibliothek: مدن خضراء",
+   "french": "Kulturbibliothek : Villes vertes",
+   "german": "Kulturbibliothek: Grüne Städte"
+  },
+  "de": "Immer mehr Städte pflanzen Bäume und bauen Fahrradwege. Befürworter sagen, dass die Luft dadurch sauberer wird. Kritiker befürchten jedoch, dass Parkplätze verschwinden. Meiner Meinung nach braucht man einen Kompromiss, damit alle Menschen gut in der Stadt leben können.",
+  "vocab": [
+   {
+    "de": "der Baum",
+    "ar": "الشجرة",
+    "fr": "l'arbre"
+   },
+   {
+    "de": "der Fahrradweg",
+    "ar": "طريق الدراجات",
+    "fr": "la piste cyclable"
+   },
+   {
+    "de": "der Kompromiss",
+    "ar": "الحل الوسط",
+    "fr": "le compromis"
+   },
+   {
+    "de": "befürchten",
+    "ar": "يخاف",
+    "fr": "craindre"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was bauen die Städte?",
+    "o": [
+     "Fahrradwege",
+     "Flughäfen",
+     "Fabriken"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was empfiehlt der Autor?",
+    "o": [
+     "Einen Kompromiss",
+     "Mehr Autos",
+     "Keine Bäume"
+    ],
+    "a": 0
+   }
+  ],
+  "ar": "بزاف المدن ولات كتزرع الشجر وكتصايب طرق الدراجات. المؤيدون كيقولو الهواء كيولي نقي. المنتقدون كيخافو أماكن الوقوف يختفيو. في رأيي خاص حل وسط.",
+  "fr": "De plus en plus de villes plantent des arbres et construisent des pistes cyclables."
+ }
+]

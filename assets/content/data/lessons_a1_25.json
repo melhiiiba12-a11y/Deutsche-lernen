@@ -1,0 +1,1916 @@
+[
+  {
+    "id": "kb_a1_01",
+    "level": "A1",
+    "kind": "library",
+    "title": {
+      "darija": "السلام والتعارف",
+      "arabic": "التحية والتعارف",
+      "french": "Saluer et se présenter",
+      "german": "Hallo und Vorstellung"
+    },
+    "summary": {
+      "darija": "غادي تتعلم تسلم، تقدم راسك، تقول منين جيتي وفين ساكن، وتسول على الاسم والبلد واللغة.",
+      "arabic": "ستتعلم التحية وتقديم نفسك وقول من أين أتيت وأين تسكن، والسؤال عن الاسم والبلد واللغة.",
+      "french": "Vous apprendrez à saluer, à vous présenter, à dire d'où vous venez et où vous habitez, et à poser des questions sur le nom, le pays et la langue.",
+      "german": "Sie lernen, zu grüßen, sich vorzustellen, zu sagen, woher Sie kommen und wo Sie wohnen, und nach Name, Land und Sprache zu fragen."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "أهداف الوحدة: في آخر هاد الدرس غادي تقدر تسلم على الناس، تقدم راسك بجمل قصيرة، وتسول أسئلة بسيطة. ركز على النطق وكرر الجمل بصوت عالي.",
+          "arabic": "أهداف الوحدة: في نهاية هذا الدرس ستستطيع تحية الناس وتقديم نفسك بجمل قصيرة وطرح أسئلة بسيطة. ركّز على النطق وكرّر الجمل بصوت مرتفع.",
+          "french": "Objectifs : à la fin de cette unité, vous pourrez saluer, vous présenter en phrases courtes et poser des questions simples. Concentrez-vous sur la prononciation et répétez à voix haute.",
+          "german": "Lernziele: Am Ende dieser Einheit können Sie grüßen, sich in kurzen Sätzen vorstellen und einfache Fragen stellen. Achten Sie auf die Aussprache und wiederholen Sie laut."
+        },
+        "examples": [
+          {
+            "de": "Guten Morgen! Ich heiße Yassine.",
+            "ar": "صباح الخير! اسمي ياسين.",
+            "fr": "Bonjour ! Je m'appelle Yassine."
+          },
+          {
+            "de": "Ich komme aus Marokko.",
+            "ar": "أنا من المغرب.",
+            "fr": "Je viens du Maroc."
+          },
+          {
+            "de": "Ich wohne in Köln.",
+            "ar": "أسكن في كولونيا.",
+            "fr": "J'habite à Cologne."
+          },
+          {
+            "de": "Wie heißt du?",
+            "ar": "ما اسمك؟",
+            "fr": "Comment t'appelles-tu ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "حوار 1: ياسين كيدخل لمقهى لغات في كولونيا وكيتعرف على لينا. قرا الحوار، ومن بعد عاودو بلا ما تشوف النص.",
+          "arabic": "حوار 1: يدخل ياسين مقهى لغات في كولونيا ويتعرف على لينا. اقرأ الحوار ثم أعده دون النظر إلى النص.",
+          "french": "Dialogue 1 : Yassine entre dans un café de langues à Cologne et fait la connaissance de Lena. Lisez le dialogue, puis répétez-le sans regarder le texte.",
+          "german": "Dialog 1: Yassine kommt in ein Sprachcafé in Köln und lernt Lena kennen. Lesen Sie den Dialog und wiederholen Sie ihn dann ohne Text."
+        },
+        "examples": [
+          {
+            "de": "Yassine: Hallo! Ist hier noch frei?",
+            "ar": "ياسين: مرحباً! هل هذا المكان خالٍ؟",
+            "fr": "Yassine : Bonjour ! Cette place est libre ?"
+          },
+          {
+            "de": "Lena: Ja, gern. Ich bin Lena.",
+            "ar": "لينا: نعم، تفضّل. أنا لينا.",
+            "fr": "Lena : Oui, avec plaisir. Je suis Lena."
+          },
+          {
+            "de": "Yassine: Freut mich. Ich heiße Yassine.",
+            "ar": "ياسين: سعيد بلقائك. اسمي ياسين.",
+            "fr": "Yassine : Enchanté. Je m'appelle Yassine."
+          },
+          {
+            "de": "Lena: Freut mich auch. Willkommen in Köln!",
+            "ar": "لينا: وأنا أيضاً سعيدة. مرحباً بك في كولونيا!",
+            "fr": "Lena : Enchantée aussi. Bienvenue à Cologne !"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "حوار 2: التعارف كيكمل بالأسئلة على الأصل والسكن والخدمة. لاحظ الفرق بين du مع الأصدقاء وSie بصيغة الاحترام.",
+          "arabic": "حوار 2: يستمر التعارف بأسئلة عن الأصل والسكن والعمل. لاحظ الفرق بين du مع الأصدقاء وSie بصيغة الاحترام.",
+          "french": "Dialogue 2 : la conversation continue avec des questions sur l'origine, le logement et le travail. Notez la différence entre du entre amis et Sie, la forme de politesse.",
+          "german": "Dialog 2: Das Kennenlernen geht mit Fragen zu Herkunft, Wohnort und Beruf weiter. Beachten Sie den Unterschied zwischen du bei Freunden und Sie als Höflichkeitsform."
+        },
+        "examples": [
+          {
+            "de": "Lena: Woher kommst du, Yassine?",
+            "ar": "لينا: من أين أنت يا ياسين؟",
+            "fr": "Lena : D'où viens-tu, Yassine ?"
+          },
+          {
+            "de": "Yassine: Ich komme aus Agadir, aber ich wohne jetzt hier.",
+            "ar": "ياسين: أنا من أكادير، لكنني أسكن الآن هنا.",
+            "fr": "Yassine : Je viens d'Agadir, mais j'habite maintenant ici."
+          },
+          {
+            "de": "Lena: Und was machst du beruflich?",
+            "ar": "لينا: وماذا تعمل؟",
+            "fr": "Lena : Et que fais-tu comme travail ?"
+          },
+          {
+            "de": "Yassine: Ich bin Techniker und lerne Deutsch.",
+            "ar": "ياسين: أنا تقني وأتعلم الألمانية.",
+            "fr": "Yassine : Je suis technicien et j'apprends l'allemand."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "كلمات التحية: السلام كيتبدل حسب الوقت والموقف. Guten Morgen في الصباح، Guten Tag في النهار، Guten Abend في العشية، وHallo مع الناس اللي كنعرفوهم.",
+          "arabic": "كلمات التحية: تتغير التحية حسب الوقت والموقف. Guten Morgen في الصباح، وGuten Tag في النهار، وGuten Abend في المساء، وHallo مع من نعرفهم.",
+          "french": "Les salutations changent selon le moment et la situation : Guten Morgen le matin, Guten Tag la journée, Guten Abend le soir, et Hallo avec les personnes que l'on connaît.",
+          "german": "Begrüßungen ändern sich mit Tageszeit und Situation: Guten Morgen am Morgen, Guten Tag am Tag, Guten Abend am Abend und Hallo bei bekannten Personen."
+        },
+        "examples": [
+          {
+            "de": "Guten Morgen, Frau Berger!",
+            "ar": "صباح الخير سيدة بيرغر!",
+            "fr": "Bonjour, Madame Berger !"
+          },
+          {
+            "de": "Guten Tag! Wie geht es Ihnen?",
+            "ar": "نهارك سعيد! كيف حالك؟ (باحترام)",
+            "fr": "Bonjour ! Comment allez-vous ?"
+          },
+          {
+            "de": "Guten Abend, Herr Klein.",
+            "ar": "مساء الخير سيد كلاين.",
+            "fr": "Bonsoir, Monsieur Klein."
+          },
+          {
+            "de": "Auf Wiedersehen und bis bald!",
+            "ar": "إلى اللقاء وقريباً!",
+            "fr": "Au revoir et à bientôt !"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "كلمات البلدان واللغات: من بعد aus كنقولو البلد، ومن بعد in كنقولو المدينة. اللغات كتكتب بحرف كبير: Deutsch, Arabisch, Französisch.",
+          "arabic": "كلمات البلدان واللغات: بعد aus نذكر البلد، وبعد in نذكر المدينة. تُكتب اللغات بحرف كبير: Deutsch وArabisch وFranzösisch.",
+          "french": "Pays et langues : après aus on dit le pays, après in la ville. Les langues prennent une majuscule : Deutsch, Arabisch, Französisch.",
+          "german": "Länder und Sprachen: Nach aus steht das Land, nach in die Stadt. Sprachen schreibt man groß: Deutsch, Arabisch, Französisch."
+        },
+        "examples": [
+          {
+            "de": "Sie kommt aus Frankreich und spricht Französisch.",
+            "ar": "هي من فرنسا وتتكلم الفرنسية.",
+            "fr": "Elle vient de France et parle français."
+          },
+          {
+            "de": "Er wohnt in Berlin und lernt Arabisch.",
+            "ar": "يسكن في برلين ويتعلم العربية.",
+            "fr": "Il habite à Berlin et apprend l'arabe."
+          },
+          {
+            "de": "Wir sprechen Deutsch und Darija.",
+            "ar": "نتكلم الألمانية والدارجة.",
+            "fr": "Nous parlons allemand et darija."
+          },
+          {
+            "de": "Sprichst du auch Englisch?",
+            "ar": "هل تتكلم الإنجليزية أيضاً؟",
+            "fr": "Parles-tu aussi anglais ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "القواعد 1: الفعل sein كيتصرف هكذا: ich bin, du bist, er/sie ist, wir sind, ihr seid, sie/Sie sind. الفعل دائماً في المرتبة الثانية في الجملة الخبرية.",
+          "arabic": "القواعد 1: يُصرَّف فعل sein هكذا: ich bin, du bist, er/sie ist, wir sind, ihr seid, sie/Sie sind. ويأتي الفعل دائماً في المرتبة الثانية في الجملة الخبرية.",
+          "french": "Grammaire 1 : le verbe sein se conjugue ainsi : ich bin, du bist, er/sie ist, wir sind, ihr seid, sie/Sie sind. Le verbe est toujours en deuxième position dans la phrase déclarative.",
+          "german": "Grammatik 1: Das Verb sein heißt: ich bin, du bist, er/sie ist, wir sind, ihr seid, sie/Sie sind. Das Verb steht im Aussagesatz immer an zweiter Stelle."
+        },
+        "examples": [
+          {
+            "de": "Ich bin neu hier.",
+            "ar": "أنا جديد هنا.",
+            "fr": "Je suis nouveau ici."
+          },
+          {
+            "de": "Du bist sehr freundlich.",
+            "ar": "أنت لطيف جداً.",
+            "fr": "Tu es très gentil."
+          },
+          {
+            "de": "Sie ist Lehrerin.",
+            "ar": "هي معلمة.",
+            "fr": "Elle est enseignante."
+          },
+          {
+            "de": "Wir sind bereit.",
+            "ar": "نحن جاهزون.",
+            "fr": "Nous sommes prêts."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "القواعد 2: الأفعال العادية كتاخد نهايات: ich -e, du -st, er/sie -t, wir -en. أسئلة W كتبدا بـ Wie, Woher, Wo, Was والفعل كيجي من بعدها مباشرة.",
+          "arabic": "القواعد 2: تأخذ الأفعال العادية النهايات: ich -e, du -st, er/sie -t, wir -en. وتبدأ أسئلة الاستفهام بـ Wie وWoher وWo وWas ويأتي الفعل بعدها مباشرة.",
+          "french": "Grammaire 2 : les verbes réguliers prennent les terminaisons ich -e, du -st, er/sie -t, wir -en. Les questions en W commencent par Wie, Woher, Wo, Was, suivies directement du verbe.",
+          "german": "Grammatik 2: Regelmäßige Verben haben die Endungen ich -e, du -st, er/sie -t, wir -en. W-Fragen beginnen mit Wie, Woher, Wo oder Was; danach steht sofort das Verb."
+        },
+        "examples": [
+          {
+            "de": "Ich wohne in Bonn. Wo wohnst du?",
+            "ar": "أسكن في بون. أين تسكن؟",
+            "fr": "J'habite à Bonn. Où habites-tu ?"
+          },
+          {
+            "de": "Er lernt Deutsch. Was lernst du?",
+            "ar": "يتعلم الألمانية. ماذا تتعلم؟",
+            "fr": "Il apprend l'allemand. Qu'apprends-tu ?"
+          },
+          {
+            "de": "Wir kommen aus Marokko. Woher kommt ihr?",
+            "ar": "نحن من المغرب. من أين أنتم؟",
+            "fr": "Nous venons du Maroc. D'où venez-vous ?"
+          },
+          {
+            "de": "Sie heißt Sara. Wie heißt er?",
+            "ar": "اسمها سارة. ما اسمه؟",
+            "fr": "Elle s'appelle Sara. Comment s'appelle-t-il ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "تمرين: جاوب على الأسئلة بجمل كاملة، ومن بعد بدل المعلومات بمعلوماتك. الحل مكتوب في الأمثلة باش تقارن.",
+          "arabic": "تمرين: أجب عن الأسئلة بجمل كاملة، ثم استبدل المعلومات بمعلوماتك. الحل مكتوب في الأمثلة لتقارن.",
+          "french": "Exercice : répondez aux questions en phrases complètes, puis remplacez les informations par les vôtres. La solution est dans les exemples pour comparer.",
+          "german": "Übung: Antworten Sie in ganzen Sätzen und ersetzen Sie dann die Informationen durch Ihre eigenen. Die Lösung steht in den Beispielen zum Vergleichen."
+        },
+        "examples": [
+          {
+            "de": "Frage: Wie heißt du? Antwort: Ich heiße Omar.",
+            "ar": "سؤال: ما اسمك؟ جواب: اسمي عمر.",
+            "fr": "Question : Comment t'appelles-tu ? Réponse : Je m'appelle Omar."
+          },
+          {
+            "de": "Frage: Woher kommen Sie? Antwort: Ich komme aus Casablanca.",
+            "ar": "سؤال: من أين أنت؟ جواب: أنا من الدار البيضاء.",
+            "fr": "Question : D'où venez-vous ? Réponse : Je viens de Casablanca."
+          },
+          {
+            "de": "Frage: Wo wohnst du? Antwort: Ich wohne in Hamburg.",
+            "ar": "سؤال: أين تسكن؟ جواب: أسكن في هامبورغ.",
+            "fr": "Question : Où habites-tu ? Réponse : J'habite à Hambourg."
+          },
+          {
+            "de": "Frage: Was sprichst du? Antwort: Ich spreche Arabisch und ein bisschen Deutsch.",
+            "ar": "سؤال: ماذا تتكلم؟ جواب: أتكلم العربية وقليلاً من الألمانية.",
+            "fr": "Question : Que parles-tu ? Réponse : Je parle arabe et un peu allemand."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "ملاحظة ثقافية: في ألمانيا الناس كيسلمو غالباً بالمصافحة في الخدمة، وكيتستعمل Sie مع الكبار والمسؤولين حتى يقولو ليك تستعمل du. الابتسامة وكلمة bitte كيفتحو بزاف ديال الأبواب.",
+          "arabic": "ملاحظة ثقافية: في ألمانيا يتصافح الناس غالباً في العمل، وتُستعمل Sie مع الكبار والمسؤولين حتى يدعوك لاستعمال du. الابتسامة وكلمة bitte تفتحان أبواباً كثيرة.",
+          "french": "Note culturelle : en Allemagne, on se serre souvent la main au travail, et on utilise Sie avec les aînés et les responsables jusqu'à ce qu'ils proposent du. Un sourire et le mot bitte ouvrent beaucoup de portes.",
+          "german": "Kulturnotiz: In Deutschland gibt man sich bei der Arbeit oft die Hand. Man benutzt Sie bei älteren Personen und Vorgesetzten, bis sie das du anbieten. Ein Lächeln und das Wort bitte öffnen viele Türen."
+        },
+        "examples": [
+          {
+            "de": "Guten Tag, Frau Sommer. Freut mich, Sie kennenzulernen.",
+            "ar": "نهارك سعيد سيدة زومر. سعيد بالتعرف عليك.",
+            "fr": "Bonjour, Madame Sommer. Ravi de faire votre connaissance."
+          },
+          {
+            "de": "Können wir du sagen? Ja, gern!",
+            "ar": "هل يمكننا استعمال du؟ نعم بكل سرور!",
+            "fr": "On peut se tutoyer ? Oui, avec plaisir !"
+          },
+          {
+            "de": "Entschuldigung, wie heißen Sie bitte?",
+            "ar": "عفواً، ما اسمك من فضلك؟",
+            "fr": "Excusez-moi, comment vous appelez-vous, s'il vous plaît ?"
+          },
+          {
+            "de": "Vielen Dank und einen schönen Tag!",
+            "ar": "شكراً جزيلاً ويوماً سعيداً!",
+            "fr": "Merci beaucoup et bonne journée !"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مراجعة الوحدة: قدم راسك في 30 ثانية: الاسم، البلد، المدينة، اللغة، والخدمة ولا الدراسة. من بعد سول صاحبك ثلاثة أسئلة وسجل الأجوبة.",
+          "arabic": "مراجعة الوحدة: قدّم نفسك في 30 ثانية: الاسم والبلد والمدينة واللغة والعمل أو الدراسة. ثم اسأل زميلك ثلاثة أسئلة وسجّل الأجوبة.",
+          "french": "Révision : présentez-vous en 30 secondes : nom, pays, ville, langue, travail ou études. Puis posez trois questions à votre partenaire et notez les réponses.",
+          "german": "Wiederholung: Stellen Sie sich in 30 Sekunden vor: Name, Land, Stadt, Sprache und Beruf oder Studium. Stellen Sie dann Ihrem Partner drei Fragen und notieren Sie die Antworten."
+        },
+        "examples": [
+          {
+            "de": "Hallo, ich bin Salma. Ich komme aus Rabat.",
+            "ar": "مرحباً، أنا سلمى. أنا من الرباط.",
+            "fr": "Bonjour, je suis Salma. Je viens de Rabat."
+          },
+          {
+            "de": "Ich wohne in München und studiere Medizin.",
+            "ar": "أسكن في ميونخ وأدرس الطب.",
+            "fr": "J'habite à Munich et j'étudie la médecine."
+          },
+          {
+            "de": "Ich spreche Darija, Französisch und Deutsch.",
+            "ar": "أتكلم الدارجة والفرنسية والألمانية.",
+            "fr": "Je parle darija, français et allemand."
+          },
+          {
+            "de": "Und du? Woher kommst du?",
+            "ar": "وأنت؟ من أين أنت؟",
+            "fr": "Et toi ? D'où viens-tu ?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kb_a1_02",
+    "level": "A1",
+    "kind": "library",
+    "title": {
+      "darija": "العائلة والأصحاب",
+      "arabic": "العائلة والأصدقاء",
+      "french": "La famille et les amis",
+      "german": "Familie und Freunde"
+    },
+    "summary": {
+      "darija": "غادي توصف عائلتك وأصحابك، تقول شكون عندك، وتستعمل mein وdein وhaben والصفات البسيطة.",
+      "arabic": "ستصف عائلتك وأصدقاءك، وتقول من لديك، وتستعمل mein وdein وhaben والصفات البسيطة.",
+      "french": "Vous décrirez votre famille et vos amis, direz qui vous avez, et utiliserez mein, dein, haben et des adjectifs simples.",
+      "german": "Sie beschreiben Ihre Familie und Ihre Freunde, sagen, wen Sie haben, und benutzen mein, dein, haben und einfache Adjektive."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "أهداف الوحدة: غادي تقدر تقدم أفراد العائلة، تقول الأعمار والمهن، وتوصف صديق بجمل قصيرة وواضحة.",
+          "arabic": "أهداف الوحدة: ستستطيع تقديم أفراد العائلة وذكر الأعمار والمهن ووصف صديق بجمل قصيرة وواضحة.",
+          "french": "Objectifs : vous pourrez présenter les membres de votre famille, dire les âges et les métiers, et décrire un ami en phrases courtes et claires.",
+          "german": "Lernziele: Sie können Familienmitglieder vorstellen, Alter und Berufe nennen und einen Freund in kurzen, klaren Sätzen beschreiben."
+        },
+        "examples": [
+          {
+            "de": "Das ist meine Familie.",
+            "ar": "هذه عائلتي.",
+            "fr": "C'est ma famille."
+          },
+          {
+            "de": "Mein Vater heißt Hassan.",
+            "ar": "اسم والدي حسن.",
+            "fr": "Mon père s'appelle Hassan."
+          },
+          {
+            "de": "Meine Schwester ist Ärztin.",
+            "ar": "أختي طبيبة.",
+            "fr": "Ma sœur est médecin."
+          },
+          {
+            "de": "Mein bester Freund heißt Adam.",
+            "ar": "أفضل صديق لي اسمه آدم.",
+            "fr": "Mon meilleur ami s'appelle Adam."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "حوار 1: سلمى كتورّي لينا تصويرة العائلة في التليفون. لاحظ: das ist كتستعمل للتعريف بشخص واحد ولا بزاف.",
+          "arabic": "حوار 1: تُري سلمى لينا صورة العائلة في الهاتف. لاحظ أن das ist تُستعمل للتعريف بشخص واحد أو أكثر.",
+          "french": "Dialogue 1 : Salma montre à Lena une photo de famille sur son téléphone. Notez que das ist sert à présenter une ou plusieurs personnes.",
+          "german": "Dialog 1: Salma zeigt Lena ein Familienfoto auf dem Handy. Beachten Sie: Das ist benutzt man für eine oder mehrere Personen."
+        },
+        "examples": [
+          {
+            "de": "Lena: Wer ist das auf dem Foto?",
+            "ar": "لينا: من هذا في الصورة؟",
+            "fr": "Lena : Qui est-ce sur la photo ?"
+          },
+          {
+            "de": "Salma: Das sind meine Eltern und mein Bruder.",
+            "ar": "سلمى: هؤلاء والداي وأخي.",
+            "fr": "Salma : Ce sont mes parents et mon frère."
+          },
+          {
+            "de": "Lena: Und wer ist die Frau links?",
+            "ar": "لينا: ومن المرأة على اليسار؟",
+            "fr": "Lena : Et qui est la femme à gauche ?"
+          },
+          {
+            "de": "Salma: Das ist meine Tante Nadia.",
+            "ar": "سلمى: هذه عمتي نادية.",
+            "fr": "Salma : C'est ma tante Nadia."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "حوار 2: الحديث كيدور على الإخوة والأعمار. السؤال على العمر: Wie alt bist du? والجواب: Ich bin ... Jahre alt.",
+          "arabic": "حوار 2: يدور الحديث عن الإخوة والأعمار. السؤال عن العمر: Wie alt bist du? والجواب: Ich bin ... Jahre alt.",
+          "french": "Dialogue 2 : la conversation porte sur les frères et sœurs et les âges. Pour demander l'âge : Wie alt bist du ? Réponse : Ich bin ... Jahre alt.",
+          "german": "Dialog 2: Das Gespräch geht um Geschwister und Alter. Nach dem Alter fragt man: Wie alt bist du? Antwort: Ich bin ... Jahre alt."
+        },
+        "examples": [
+          {
+            "de": "Lena: Hast du Geschwister?",
+            "ar": "لينا: هل لديك إخوة؟",
+            "fr": "Lena : Tu as des frères et sœurs ?"
+          },
+          {
+            "de": "Salma: Ja, einen Bruder und zwei Schwestern.",
+            "ar": "سلمى: نعم، أخ وأختان.",
+            "fr": "Salma : Oui, un frère et deux sœurs."
+          },
+          {
+            "de": "Lena: Wie alt ist dein Bruder?",
+            "ar": "لينا: كم عمر أخيك؟",
+            "fr": "Lena : Quel âge a ton frère ?"
+          },
+          {
+            "de": "Salma: Er ist zwanzig Jahre alt.",
+            "ar": "سلمى: عمره عشرون سنة.",
+            "fr": "Salma : Il a vingt ans."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "كلمات العائلة: der Vater, die Mutter, der Bruder, die Schwester, die Eltern, die Kinder. تعلم كل كلمة مع الأداة ديالها من الأول.",
+          "arabic": "كلمات العائلة: der Vater وdie Mutter وder Bruder وdie Schwester وdie Eltern وdie Kinder. تعلّم كل كلمة مع أداتها من البداية.",
+          "french": "Vocabulaire de la famille : der Vater, die Mutter, der Bruder, die Schwester, die Eltern, die Kinder. Apprenez chaque mot avec son article dès le début.",
+          "german": "Familienwörter: der Vater, die Mutter, der Bruder, die Schwester, die Eltern, die Kinder. Lernen Sie jedes Wort von Anfang an mit Artikel."
+        },
+        "examples": [
+          {
+            "de": "Mein Großvater erzählt gern Geschichten.",
+            "ar": "جدي يحب رواية القصص.",
+            "fr": "Mon grand-père aime raconter des histoires."
+          },
+          {
+            "de": "Meine Großmutter kocht sehr gut.",
+            "ar": "جدتي تطبخ جيداً جداً.",
+            "fr": "Ma grand-mère cuisine très bien."
+          },
+          {
+            "de": "Die Kinder spielen im Garten.",
+            "ar": "الأطفال يلعبون في الحديقة.",
+            "fr": "Les enfants jouent dans le jardin."
+          },
+          {
+            "de": "Meine Cousine wohnt in Tanger.",
+            "ar": "ابنة عمي تسكن في طنجة.",
+            "fr": "Ma cousine habite à Tanger."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "كلمات الأصدقاء والصفات: freundlich, lustig, ruhig, sportlich, hilfsbereit. الصفة من بعد sein ما كتتبدلش: Er ist lustig.",
+          "arabic": "كلمات الأصدقاء والصفات: freundlich وlustig وruhig وsportlich وhilfsbereit. الصفة بعد sein لا تتغير: Er ist lustig.",
+          "french": "Amis et adjectifs : freundlich, lustig, ruhig, sportlich, hilfsbereit. L'adjectif après sein ne change pas : Er ist lustig.",
+          "german": "Freunde und Adjektive: freundlich, lustig, ruhig, sportlich, hilfsbereit. Das Adjektiv nach sein ändert sich nicht: Er ist lustig."
+        },
+        "examples": [
+          {
+            "de": "Meine Freundin ist hilfsbereit.",
+            "ar": "صديقتي خدومة.",
+            "fr": "Mon amie est serviable."
+          },
+          {
+            "de": "Er ist ruhig und freundlich.",
+            "ar": "هو هادئ ولطيف.",
+            "fr": "Il est calme et gentil."
+          },
+          {
+            "de": "Wir sind sportlich und aktiv.",
+            "ar": "نحن رياضيون ونشيطون.",
+            "fr": "Nous sommes sportifs et actifs."
+          },
+          {
+            "de": "Sie ist lustig, wir lachen viel.",
+            "ar": "هي مرحة، نضحك كثيراً.",
+            "fr": "Elle est drôle, nous rions beaucoup."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "القواعد 1: mein وdein كيتبدلو حسب الجنس: mein Vater, meine Mutter, mein Kind, meine Eltern. نفس الشي مع dein وsein وihr.",
+          "arabic": "القواعد 1: يتغير mein وdein حسب الجنس: mein Vater وmeine Mutter وmein Kind وmeine Eltern. والأمر نفسه مع dein وsein وihr.",
+          "french": "Grammaire 1 : mein et dein changent selon le genre : mein Vater, meine Mutter, mein Kind, meine Eltern. Il en va de même pour dein, sein et ihr.",
+          "german": "Grammatik 1: mein und dein ändern sich nach dem Genus: mein Vater, meine Mutter, mein Kind, meine Eltern. Genauso funktionieren dein, sein und ihr."
+        },
+        "examples": [
+          {
+            "de": "Mein Bruder ist Lehrer.",
+            "ar": "أخي معلم.",
+            "fr": "Mon frère est enseignant."
+          },
+          {
+            "de": "Meine Mutter arbeitet im Krankenhaus.",
+            "ar": "والدتي تعمل في المستشفى.",
+            "fr": "Ma mère travaille à l'hôpital."
+          },
+          {
+            "de": "Dein Freund ist sehr nett.",
+            "ar": "صديقك لطيف جداً.",
+            "fr": "Ton ami est très gentil."
+          },
+          {
+            "de": "Ihre Schwester studiert in Freiburg.",
+            "ar": "أختها تدرس في فرايبورغ.",
+            "fr": "Sa sœur étudie à Fribourg."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "القواعد 2: الفعل haben: ich habe, du hast, er/sie hat, wir haben. من بعد haben كيجي المفعول به: einen Bruder, eine Schwester, ein Kind.",
+          "arabic": "القواعد 2: فعل haben: ich habe, du hast, er/sie hat, wir haben. وبعد haben يأتي المفعول به: einen Bruder وeine Schwester وein Kind.",
+          "french": "Grammaire 2 : le verbe haben : ich habe, du hast, er/sie hat, wir haben. Après haben vient le complément d'objet : einen Bruder, eine Schwester, ein Kind.",
+          "german": "Grammatik 2: Das Verb haben: ich habe, du hast, er/sie hat, wir haben. Nach haben steht das Objekt: einen Bruder, eine Schwester, ein Kind."
+        },
+        "examples": [
+          {
+            "de": "Ich habe eine große Familie.",
+            "ar": "لدي عائلة كبيرة.",
+            "fr": "J'ai une grande famille."
+          },
+          {
+            "de": "Hast du einen Hund?",
+            "ar": "هل لديك كلب؟",
+            "fr": "As-tu un chien ?"
+          },
+          {
+            "de": "Er hat zwei Kinder.",
+            "ar": "لديه طفلان.",
+            "fr": "Il a deux enfants."
+          },
+          {
+            "de": "Wir haben viele Freunde hier.",
+            "ar": "لدينا أصدقاء كثيرون هنا.",
+            "fr": "Nous avons beaucoup d'amis ici."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "تمرين: كمل الجمل بـ mein ولا meine ولا einen ولا eine، ومن بعد قارن مع الحل. عاود التمرين بمعلومات عائلتك الحقيقية.",
+          "arabic": "تمرين: أكمل الجمل بـ mein أو meine أو einen أو eine، ثم قارن مع الحل. أعد التمرين بمعلومات عائلتك الحقيقية.",
+          "french": "Exercice : complétez avec mein, meine, einen ou eine, puis comparez avec la solution. Refaites l'exercice avec les informations de votre vraie famille.",
+          "german": "Übung: Ergänzen Sie mein, meine, einen oder eine und vergleichen Sie mit der Lösung. Machen Sie die Übung dann mit Ihrer eigenen Familie."
+        },
+        "examples": [
+          {
+            "de": "Das ist mein Vater. Er ist sechzig Jahre alt.",
+            "ar": "هذا والدي. عمره ستون سنة.",
+            "fr": "C'est mon père. Il a soixante ans."
+          },
+          {
+            "de": "Das ist meine Mutter. Sie ist freundlich.",
+            "ar": "هذه والدتي. هي لطيفة.",
+            "fr": "C'est ma mère. Elle est gentille."
+          },
+          {
+            "de": "Ich habe einen Bruder und eine Schwester.",
+            "ar": "لدي أخ وأخت.",
+            "fr": "J'ai un frère et une sœur."
+          },
+          {
+            "de": "Hast du eine Cousine in Deutschland?",
+            "ar": "هل لديك ابنة عم في ألمانيا؟",
+            "fr": "As-tu une cousine en Allemagne ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "ملاحظة ثقافية: بزاف ديال العائلات في ألمانيا صغيرة، والأصدقاء كيتلاقاو في المقاهي ولا في الطبيعة. الزيارة بلا موعد قليلة؛ غالباً كيتفقو قبل بالتليفون.",
+          "arabic": "ملاحظة ثقافية: كثير من العائلات في ألمانيا صغيرة، ويلتقي الأصدقاء في المقاهي أو في الطبيعة. الزيارة دون موعد قليلة؛ غالباً يتفقون قبلها بالهاتف.",
+          "french": "Note culturelle : beaucoup de familles en Allemagne sont petites, et les amis se retrouvent au café ou dans la nature. Les visites sans rendez-vous sont rares ; on s'arrange souvent avant par téléphone.",
+          "german": "Kulturnotiz: Viele Familien in Deutschland sind klein. Freunde treffen sich im Café oder in der Natur. Besuche ohne Termin sind selten; man verabredet sich meist vorher per Handy."
+        },
+        "examples": [
+          {
+            "de": "Am Sonntag besuchen wir meine Eltern.",
+            "ar": "يوم الأحد نزور والديّ.",
+            "fr": "Dimanche, nous rendons visite à mes parents."
+          },
+          {
+            "de": "Wir treffen uns um drei im Café.",
+            "ar": "نلتقي في الثالثة في المقهى.",
+            "fr": "Nous nous retrouvons à trois heures au café."
+          },
+          {
+            "de": "Bring gern deine Schwester mit!",
+            "ar": "أحضر أختك معك بكل سرور!",
+            "fr": "Amène volontiers ta sœur !"
+          },
+          {
+            "de": "Familie und Freunde sind wichtig.",
+            "ar": "العائلة والأصدقاء مهمون.",
+            "fr": "La famille et les amis sont importants."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مراجعة الوحدة: وصف عائلتك في خمس جمل، ومن بعد وصف صديقك المفضل: الاسم، العمر، الخدمة، وشنو كيعجبكم تديرو بجوج.",
+          "arabic": "مراجعة الوحدة: صف عائلتك في خمس جمل، ثم صف صديقك المفضل: الاسم والعمر والعمل وما تحبان فعله معاً.",
+          "french": "Révision : décrivez votre famille en cinq phrases, puis votre meilleur ami : nom, âge, travail et ce que vous aimez faire ensemble.",
+          "german": "Wiederholung: Beschreiben Sie Ihre Familie in fünf Sätzen und dann Ihren besten Freund: Name, Alter, Beruf und was Sie gern zusammen machen."
+        },
+        "examples": [
+          {
+            "de": "Meine Familie ist nicht groß, aber sehr warm.",
+            "ar": "عائلتي ليست كبيرة لكنها دافئة جداً.",
+            "fr": "Ma famille n'est pas grande, mais très chaleureuse."
+          },
+          {
+            "de": "Mein Freund Karim ist 25 Jahre alt.",
+            "ar": "صديقي كريم عمره 25 سنة.",
+            "fr": "Mon ami Karim a 25 ans."
+          },
+          {
+            "de": "Er arbeitet als Koch in einem Restaurant.",
+            "ar": "يعمل طباخاً في مطعم.",
+            "fr": "Il travaille comme cuisinier dans un restaurant."
+          },
+          {
+            "de": "Wir spielen am Wochenende Fußball.",
+            "ar": "نلعب كرة القدم في نهاية الأسبوع.",
+            "fr": "Nous jouons au football le week-end."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kb_a1_03",
+    "level": "A1",
+    "kind": "library",
+    "title": {
+      "darija": "الماكلة والتقدية",
+      "arabic": "الطعام والتسوق",
+      "french": "Nourriture et courses",
+      "german": "Essen und Einkaufen"
+    },
+    "summary": {
+      "darija": "غادي تطلب الماكلة، تسول على الثمن، وتدير التقدية في السوق والمخبزة بكلمات مهذبة وبسيطة.",
+      "arabic": "ستطلب الطعام وتسأل عن الثمن وتتسوق في السوق والمخبزة بكلمات مهذبة وبسيطة.",
+      "french": "Vous commanderez à manger, demanderez les prix et ferez vos courses au marché et à la boulangerie avec des mots polis et simples.",
+      "german": "Sie bestellen Essen, fragen nach Preisen und kaufen auf dem Markt und in der Bäckerei mit höflichen, einfachen Worten ein."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "أهداف الوحدة: غادي تقدر تطلب في مقهى ولا مطعم، تفهم لائحة الأثمنة، وتشري الخضرة والخبز وتخلص.",
+          "arabic": "أهداف الوحدة: ستستطيع الطلب في مقهى أو مطعم وفهم قائمة الأسعار وشراء الخضار والخبز والدفع.",
+          "french": "Objectifs : vous pourrez commander au café ou au restaurant, comprendre une liste de prix, acheter des légumes et du pain et payer.",
+          "german": "Lernziele: Sie können im Café oder Restaurant bestellen, eine Preisliste verstehen, Gemüse und Brot kaufen und bezahlen."
+        },
+        "examples": [
+          {
+            "de": "Ich möchte einen Tee, bitte.",
+            "ar": "أريد شاياً من فضلك.",
+            "fr": "Je voudrais un thé, s'il vous plaît."
+          },
+          {
+            "de": "Was kostet das Brot?",
+            "ar": "كم ثمن الخبز؟",
+            "fr": "Combien coûte le pain ?"
+          },
+          {
+            "de": "Ich nehme ein Kilo Tomaten.",
+            "ar": "آخذ كيلو طماطم.",
+            "fr": "Je prends un kilo de tomates."
+          },
+          {
+            "de": "Die Rechnung, bitte.",
+            "ar": "الحساب من فضلك.",
+            "fr": "L'addition, s'il vous plaît."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "حوار 1: ياسين في المخبزة في الصباح. لاحظ كلمة bitte في الطلب وdanke في الأخير، هما مفتاح الأدب في الشراء.",
+          "arabic": "حوار 1: ياسين في المخبزة صباحاً. لاحظ كلمة bitte في الطلب وdanke في النهاية؛ هما مفتاح الأدب في الشراء.",
+          "french": "Dialogue 1 : Yassine à la boulangerie le matin. Notez bitte dans la demande et danke à la fin : ce sont les clés de la politesse en achetant.",
+          "german": "Dialog 1: Yassine ist morgens in der Bäckerei. Beachten Sie bitte bei der Bestellung und danke am Ende: Das ist der Schlüssel zur Höflichkeit beim Einkaufen."
+        },
+        "examples": [
+          {
+            "de": "Verkäuferin: Guten Morgen! Was darf es sein?",
+            "ar": "البائعة: صباح الخير! ماذا تريد؟",
+            "fr": "Vendeuse : Bonjour ! Que désirez-vous ?"
+          },
+          {
+            "de": "Yassine: Vier Brötchen und ein Brot, bitte.",
+            "ar": "ياسين: أربعة أرغفة صغيرة وخبز واحد من فضلك.",
+            "fr": "Yassine : Quatre petits pains et un pain, s'il vous plaît."
+          },
+          {
+            "de": "Verkäuferin: Gern. Das macht fünf Euro zwanzig.",
+            "ar": "البائعة: بكل سرور. المجموع خمسة يورو وعشرون سنتاً.",
+            "fr": "Vendeuse : Volontiers. Cela fait cinq euros vingt."
+          },
+          {
+            "de": "Yassine: Hier, bitte. Vielen Dank!",
+            "ar": "ياسين: تفضلي. شكراً جزيلاً!",
+            "fr": "Yassine : Voici. Merci beaucoup !"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "حوار 2: في السوق، سلمى كتشري الخضرة وكتسول على الثمن. الأثمنة كتقال: zwei Euro fünfzig يعني 2,50 يورو.",
+          "arabic": "حوار 2: في السوق تشتري سلمى الخضار وتسأل عن الثمن. تُقال الأسعار هكذا: zwei Euro fünfzig أي 2,50 يورو.",
+          "french": "Dialogue 2 : au marché, Salma achète des légumes et demande le prix. Les prix se disent ainsi : zwei Euro fünfzig, c'est-à-dire 2,50 euros.",
+          "german": "Dialog 2: Auf dem Markt kauft Salma Gemüse und fragt nach dem Preis. Preise sagt man so: zwei Euro fünfzig, also 2,50 Euro."
+        },
+        "examples": [
+          {
+            "de": "Salma: Entschuldigung, was kosten die Äpfel?",
+            "ar": "سلمى: عفواً، كم ثمن التفاح؟",
+            "fr": "Salma : Excusez-moi, combien coûtent les pommes ?"
+          },
+          {
+            "de": "Händler: Ein Kilo kostet zwei Euro fünfzig.",
+            "ar": "البائع: الكيلو بثمن يوروين وخمسين سنتاً.",
+            "fr": "Marchand : Le kilo coûte deux euros cinquante."
+          },
+          {
+            "de": "Salma: Dann nehme ich ein Kilo, bitte.",
+            "ar": "سلمى: إذن آخذ كيلو واحداً من فضلك.",
+            "fr": "Salma : Alors je prends un kilo, s'il vous plaît."
+          },
+          {
+            "de": "Händler: Sehr gern. Brauchen Sie noch etwas?",
+            "ar": "البائع: بكل سرور. هل تحتاجين شيئاً آخر؟",
+            "fr": "Marchand : Très volontiers. Vous faut-il autre chose ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "كلمات الماكلة: das Brot, der Käse, die Milch, das Ei, der Reis, das Obst, das Gemüse. تعلم الجمع مع الكلمة: die Eier, die Äpfel.",
+          "arabic": "كلمات الطعام: das Brot وder Käse وdie Milch وdas Ei وder Reis وdas Obst وdas Gemüse. تعلّم الجمع مع الكلمة: die Eier وdie Äpfel.",
+          "french": "Vocabulaire de la nourriture : das Brot, der Käse, die Milch, das Ei, der Reis, das Obst, das Gemüse. Apprenez le pluriel avec le mot : die Eier, die Äpfel.",
+          "german": "Essenswörter: das Brot, der Käse, die Milch, das Ei, der Reis, das Obst, das Gemüse. Lernen Sie den Plural mit: die Eier, die Äpfel."
+        },
+        "examples": [
+          {
+            "de": "Zum Frühstück esse ich Brot mit Käse.",
+            "ar": "في الفطور آكل الخبز مع الجبن.",
+            "fr": "Au petit-déjeuner, je mange du pain avec du fromage."
+          },
+          {
+            "de": "Die Milch steht im Kühlschrank.",
+            "ar": "الحليب في الثلاجة.",
+            "fr": "Le lait est dans le réfrigérateur."
+          },
+          {
+            "de": "Wir brauchen Eier, Reis und Tomaten.",
+            "ar": "نحتاج بيضاً وأرزاً وطماطم.",
+            "fr": "Nous avons besoin d'œufs, de riz et de tomates."
+          },
+          {
+            "de": "Obst ist gesund und lecker.",
+            "ar": "الفاكهة صحية ولذيذة.",
+            "fr": "Les fruits sont sains et délicieux."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "كلمات الشراب والذوق: der Kaffee, der Tee, das Wasser, der Saft. باش تعبر على الذوق: lecker, süß, salzig, scharf، وباش تقول كيعجبك: gern.",
+          "arabic": "كلمات الشراب والذوق: der Kaffee وder Tee وdas Wasser وder Saft. للتعبير عن الذوق: lecker وsüß وsalzig وscharf، ولقول يعجبك: gern.",
+          "french": "Boissons et goût : der Kaffee, der Tee, das Wasser, der Saft. Pour le goût : lecker, süß, salzig, scharf ; pour dire que vous aimez : gern.",
+          "german": "Getränke und Geschmack: der Kaffee, der Tee, das Wasser, der Saft. Für den Geschmack: lecker, süß, salzig, scharf; für Vorlieben: gern."
+        },
+        "examples": [
+          {
+            "de": "Ich trinke gern Tee ohne Zucker.",
+            "ar": "أحب شرب الشاي دون سكر.",
+            "fr": "J'aime boire du thé sans sucre."
+          },
+          {
+            "de": "Der Saft ist süß und frisch.",
+            "ar": "العصير حلو وطازج.",
+            "fr": "Le jus est doux et frais."
+          },
+          {
+            "de": "Die Suppe ist ein bisschen scharf.",
+            "ar": "الحساء حار قليلاً.",
+            "fr": "La soupe est un peu épicée."
+          },
+          {
+            "de": "Ein Glas Wasser, bitte.",
+            "ar": "كأس ماء من فضلك.",
+            "fr": "Un verre d'eau, s'il vous plaît."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "القواعد 1: möchten كتستعمل للطلب المهذب: ich möchte, du möchtest, er/sie möchte, wir möchten. من بعدها كيجي الاسم في المفعول به.",
+          "arabic": "القواعد 1: تُستعمل möchten للطلب المهذب: ich möchte وdu möchtest وer/sie möchte وwir möchten. وبعدها يأتي الاسم مفعولاً به.",
+          "french": "Grammaire 1 : möchten sert à demander poliment : ich möchte, du möchtest, er/sie möchte, wir möchten. Le nom qui suit est à l'accusatif.",
+          "german": "Grammatik 1: möchten benutzt man für höfliche Wünsche: ich möchte, du möchtest, er/sie möchte, wir möchten. Danach steht das Nomen im Akkusativ."
+        },
+        "examples": [
+          {
+            "de": "Ich möchte einen Salat, bitte.",
+            "ar": "أريد سلطة من فضلك.",
+            "fr": "Je voudrais une salade, s'il vous plaît."
+          },
+          {
+            "de": "Möchtest du eine Suppe?",
+            "ar": "هل تريد حساءً؟",
+            "fr": "Veux-tu une soupe ?"
+          },
+          {
+            "de": "Sie möchte ein Wasser.",
+            "ar": "هي تريد ماءً.",
+            "fr": "Elle voudrait une eau."
+          },
+          {
+            "de": "Wir möchten die Rechnung, bitte.",
+            "ar": "نريد الحساب من فضلك.",
+            "fr": "Nous voudrions l'addition, s'il vous plaît."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "القواعد 2: المفعول به كيبدل غير المذكر: ein كتولي einen، وder كتولي den. المؤنث والمحايد كيبقاو كيف هما: eine, ein.",
+          "arabic": "القواعد 2: المفعول به يغيّر المذكر فقط: ein تصبح einen وder تصبح den. ويبقى المؤنث والمحايد كما هما: eine وein.",
+          "french": "Grammaire 2 : l'accusatif ne change que le masculin : ein devient einen, der devient den. Le féminin et le neutre restent : eine, ein.",
+          "german": "Grammatik 2: Im Akkusativ ändert sich nur das Maskulinum: ein wird zu einen, der zu den. Femininum und Neutrum bleiben: eine, ein."
+        },
+        "examples": [
+          {
+            "de": "Ich kaufe einen Apfel.",
+            "ar": "أشتري تفاحة.",
+            "fr": "J'achète une pomme."
+          },
+          {
+            "de": "Sie isst eine Banane.",
+            "ar": "هي تأكل موزة.",
+            "fr": "Elle mange une banane."
+          },
+          {
+            "de": "Er trinkt ein Glas Milch.",
+            "ar": "هو يشرب كأس حليب.",
+            "fr": "Il boit un verre de lait."
+          },
+          {
+            "de": "Nimmst du den Käse oder die Butter?",
+            "ar": "هل تأخذ الجبن أم الزبدة؟",
+            "fr": "Tu prends le fromage ou le beurre ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "تمرين: كون جمل طلب من الكلمات، ومن بعد بدل الماكلة والثمن. الحل في الأمثلة؛ قارن الأداة: einen ولا eine ولا ein.",
+          "arabic": "تمرين: كوّن جمل طلب من الكلمات، ثم غيّر الطعام والثمن. الحل في الأمثلة؛ قارن الأداة: einen أو eine أو ein.",
+          "french": "Exercice : formez des phrases de commande avec les mots, puis changez l'aliment et le prix. Solution dans les exemples ; comparez l'article : einen, eine ou ein.",
+          "german": "Übung: Bilden Sie Bestellsätze aus den Wörtern und ändern Sie dann Essen und Preis. Die Lösung steht in den Beispielen; vergleichen Sie den Artikel: einen, eine oder ein."
+        },
+        "examples": [
+          {
+            "de": "ich / möchten / einen Kaffee: Ich möchte einen Kaffee.",
+            "ar": "أنا / أريد / قهوة: أريد قهوة.",
+            "fr": "je / voudrais / un café : Je voudrais un café."
+          },
+          {
+            "de": "sie / kaufen / eine Orange: Sie kauft eine Orange.",
+            "ar": "هي / تشتري / برتقالة: هي تشتري برتقالة.",
+            "fr": "elle / achète / une orange : Elle achète une orange."
+          },
+          {
+            "de": "wir / brauchen / ein Brot: Wir brauchen ein Brot.",
+            "ar": "نحن / نحتاج / خبزاً: نحتاج خبزاً.",
+            "fr": "nous / avons besoin / d'un pain : Nous avons besoin d'un pain."
+          },
+          {
+            "de": "was / kosten / die Tomaten: Was kosten die Tomaten?",
+            "ar": "كم / يكلف / الطماطم: كم ثمن الطماطم؟",
+            "fr": "combien / coûtent / les tomates : Combien coûtent les tomates ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "ملاحظة ثقافية: في ألمانيا الفطور مهم وغالباً فيه الخبز والجبن والمربى. يوم الأحد بزاف ديال المحلات مسدودة، فالناس كيديرو التقدية نهار السبت. في المطعم كيخلص كل واحد غالباً على راسو.",
+          "arabic": "ملاحظة ثقافية: في ألمانيا الفطور مهم وغالباً فيه الخبز والجبن والمربى. يوم الأحد كثير من المحلات مغلقة، فيتسوق الناس يوم السبت. وفي المطعم يدفع كل واحد غالباً عن نفسه.",
+          "french": "Note culturelle : en Allemagne, le petit-déjeuner est important, souvent avec pain, fromage et confiture. Le dimanche, beaucoup de magasins sont fermés ; on fait donc ses courses le samedi. Au restaurant, chacun paie souvent pour soi.",
+          "german": "Kulturnotiz: In Deutschland ist das Frühstück wichtig, oft mit Brot, Käse und Marmelade. Am Sonntag sind viele Geschäfte geschlossen, deshalb kauft man am Samstag ein. Im Restaurant zahlt oft jeder für sich."
+        },
+        "examples": [
+          {
+            "de": "Am Samstag kaufen wir für das Wochenende ein.",
+            "ar": "يوم السبت نتسوق لنهاية الأسبوع.",
+            "fr": "Le samedi, nous faisons les courses pour le week-end."
+          },
+          {
+            "de": "Zum Frühstück gibt es Brötchen und Marmelade.",
+            "ar": "في الفطور يوجد خبز صغير ومربى.",
+            "fr": "Au petit-déjeuner, il y a des petits pains et de la confiture."
+          },
+          {
+            "de": "Zusammen oder getrennt? Getrennt, bitte.",
+            "ar": "معاً أم منفصلين؟ منفصلين من فضلك.",
+            "fr": "Ensemble ou séparément ? Séparément, s'il vous plaît."
+          },
+          {
+            "de": "Guten Appetit! Danke, gleichfalls!",
+            "ar": "بالهناء! شكراً، ولك أيضاً!",
+            "fr": "Bon appétit ! Merci, pareillement !"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مراجعة الوحدة: كتب لائحة تقدية من خمسة حوايج، ومن بعد مثل حوار الشراء مع صاحبك: السلام، الطلب، الثمن، الخلاص، والشكر.",
+          "arabic": "مراجعة الوحدة: اكتب قائمة تسوق من خمسة أشياء، ثم مثّل حوار الشراء مع زميلك: التحية والطلب والثمن والدفع والشكر.",
+          "french": "Révision : écrivez une liste de courses de cinq choses, puis jouez le dialogue d'achat avec votre partenaire : salutation, demande, prix, paiement et remerciement.",
+          "german": "Wiederholung: Schreiben Sie eine Einkaufsliste mit fünf Dingen und spielen Sie dann den Einkaufsdialog mit Ihrem Partner: Gruß, Bestellung, Preis, Bezahlung und Dank."
+        },
+        "examples": [
+          {
+            "de": "Meine Liste: Brot, Milch, Eier, Käse, Äpfel.",
+            "ar": "قائمتي: خبز وحليب وبيض وجبن وتفاح.",
+            "fr": "Ma liste : pain, lait, œufs, fromage, pommes."
+          },
+          {
+            "de": "Ich möchte ein Kilo Äpfel, bitte.",
+            "ar": "أريد كيلو تفاح من فضلك.",
+            "fr": "Je voudrais un kilo de pommes, s'il vous plaît."
+          },
+          {
+            "de": "Das macht zusammen neun Euro.",
+            "ar": "المجموع تسعة يورو.",
+            "fr": "Cela fait neuf euros en tout."
+          },
+          {
+            "de": "Hier ist das Geld. Auf Wiedersehen!",
+            "ar": "هذا هو المال. إلى اللقاء!",
+            "fr": "Voici l'argent. Au revoir !"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kb_a1_04",
+    "level": "A1",
+    "kind": "library",
+    "title": {
+      "darija": "السكن والمدينة",
+      "arabic": "السكن والمدينة",
+      "french": "Le logement et la ville",
+      "german": "Wohnen und Stadt"
+    },
+    "summary": {
+      "darija": "غادي توصف دارك ولا شقتك، تقول شنو كاين في الحي، وتسول على الطريق في المدينة.",
+      "arabic": "ستصف بيتك أو شقتك، وتقول ما يوجد في الحي، وتسأل عن الطريق في المدينة.",
+      "french": "Vous décrirez votre maison ou appartement, direz ce qu'il y a dans le quartier et demanderez votre chemin en ville.",
+      "german": "Sie beschreiben Ihr Haus oder Ihre Wohnung, sagen, was es im Viertel gibt, und fragen in der Stadt nach dem Weg."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "أهداف الوحدة: غادي تقدر توصف السكن، تسمي البيوت والأثاث، وتقول شنو قريب من دارك وشنو بعيد.",
+          "arabic": "أهداف الوحدة: ستستطيع وصف السكن وتسمية الغرف والأثاث وقول ما هو قريب من بيتك وما هو بعيد.",
+          "french": "Objectifs : vous pourrez décrire votre logement, nommer les pièces et les meubles, et dire ce qui est près ou loin de chez vous.",
+          "german": "Lernziele: Sie können Ihre Wohnung beschreiben, Zimmer und Möbel nennen und sagen, was in der Nähe Ihres Hauses ist und was weit weg ist."
+        },
+        "examples": [
+          {
+            "de": "Ich wohne in einer kleinen Wohnung.",
+            "ar": "أسكن في شقة صغيرة.",
+            "fr": "J'habite dans un petit appartement."
+          },
+          {
+            "de": "Die Wohnung hat drei Zimmer.",
+            "ar": "الشقة فيها ثلاث غرف.",
+            "fr": "L'appartement a trois pièces."
+          },
+          {
+            "de": "Der Markt ist in der Nähe.",
+            "ar": "السوق قريب.",
+            "fr": "Le marché est à proximité."
+          },
+          {
+            "de": "Die Stadt ist groß und schön.",
+            "ar": "المدينة كبيرة وجميلة.",
+            "fr": "La ville est grande et belle."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "حوار 1: لينا كتزور سلمى في شقتها الجديدة. لاحظ كلمات الترحيب: Komm rein! وFühl dich wie zu Hause!",
+          "arabic": "حوار 1: تزور لينا سلمى في شقتها الجديدة. لاحظ كلمات الترحيب: Komm rein! وFühl dich wie zu Hause!",
+          "french": "Dialogue 1 : Lena rend visite à Salma dans son nouvel appartement. Notez les mots d'accueil : Komm rein ! et Fühl dich wie zu Hause !",
+          "german": "Dialog 1: Lena besucht Salma in ihrer neuen Wohnung. Beachten Sie die Willkommensworte: Komm rein! und Fühl dich wie zu Hause!"
+        },
+        "examples": [
+          {
+            "de": "Salma: Hallo Lena, komm rein!",
+            "ar": "سلمى: مرحباً لينا، ادخلي!",
+            "fr": "Salma : Bonjour Lena, entre !"
+          },
+          {
+            "de": "Lena: Danke! Die Wohnung ist hell und gemütlich.",
+            "ar": "لينا: شكراً! الشقة مضيئة ومريحة.",
+            "fr": "Lena : Merci ! L'appartement est lumineux et confortable."
+          },
+          {
+            "de": "Salma: Das ist das Wohnzimmer, und dort ist die Küche.",
+            "ar": "سلمى: هذه غرفة الجلوس، وهناك المطبخ.",
+            "fr": "Salma : Voici le salon, et là-bas la cuisine."
+          },
+          {
+            "de": "Lena: Toll! Und wo ist das Bad?",
+            "ar": "لينا: رائع! وأين الحمام؟",
+            "fr": "Lena : Super ! Et où est la salle de bain ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "حوار 2: ياسين ضاع في المدينة وكيسول على محطة القطار. الجواب فيه الاتجاهات: geradeaus, links, rechts.",
+          "arabic": "حوار 2: تاه ياسين في المدينة ويسأل عن محطة القطار. الجواب فيه الاتجاهات: geradeaus وlinks وrechts.",
+          "french": "Dialogue 2 : Yassine s'est perdu en ville et demande la gare. La réponse donne les directions : geradeaus, links, rechts.",
+          "german": "Dialog 2: Yassine hat sich in der Stadt verlaufen und fragt nach dem Bahnhof. Die Antwort enthält Richtungen: geradeaus, links, rechts."
+        },
+        "examples": [
+          {
+            "de": "Yassine: Entschuldigung, wo ist der Bahnhof?",
+            "ar": "ياسين: عفواً، أين محطة القطار؟",
+            "fr": "Yassine : Excusez-moi, où est la gare ?"
+          },
+          {
+            "de": "Frau: Gehen Sie geradeaus und dann links.",
+            "ar": "المرأة: اذهب مباشرة ثم إلى اليسار.",
+            "fr": "Femme : Allez tout droit, puis à gauche."
+          },
+          {
+            "de": "Yassine: Ist es weit von hier?",
+            "ar": "ياسين: هل هي بعيدة من هنا؟",
+            "fr": "Yassine : C'est loin d'ici ?"
+          },
+          {
+            "de": "Frau: Nein, nur fünf Minuten zu Fuß.",
+            "ar": "المرأة: لا، خمس دقائق فقط مشياً.",
+            "fr": "Femme : Non, seulement cinq minutes à pied."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "كلمات البيوت: das Wohnzimmer, das Schlafzimmer, die Küche, das Bad, der Balkon, der Garten. الكلمة المركبة كتاخد جنس آخر كلمة فيها: das Zimmer.",
+          "arabic": "كلمات الغرف: das Wohnzimmer وdas Schlafzimmer وdie Küche وdas Bad وder Balkon وder Garten. الكلمة المركبة تأخذ جنس آخر كلمة فيها: das Zimmer.",
+          "french": "Les pièces : das Wohnzimmer, das Schlafzimmer, die Küche, das Bad, der Balkon, der Garten. Le mot composé prend le genre de son dernier élément : das Zimmer.",
+          "german": "Zimmerwörter: das Wohnzimmer, das Schlafzimmer, die Küche, das Bad, der Balkon, der Garten. Ein zusammengesetztes Wort hat das Genus des letzten Wortes: das Zimmer."
+        },
+        "examples": [
+          {
+            "de": "Die Küche ist klein, aber praktisch.",
+            "ar": "المطبخ صغير لكنه عملي.",
+            "fr": "La cuisine est petite mais pratique."
+          },
+          {
+            "de": "Mein Schlafzimmer hat ein großes Fenster.",
+            "ar": "غرفة نومي فيها نافذة كبيرة.",
+            "fr": "Ma chambre a une grande fenêtre."
+          },
+          {
+            "de": "Wir sitzen gern auf dem Balkon.",
+            "ar": "نحب الجلوس في الشرفة.",
+            "fr": "Nous aimons nous asseoir sur le balcon."
+          },
+          {
+            "de": "Die Kinder spielen im Garten.",
+            "ar": "الأطفال يلعبون في الحديقة.",
+            "fr": "Les enfants jouent dans le jardin."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "كلمات الأثاث والمدينة: der Tisch, der Stuhl, das Bett, der Schrank, die Straße, der Platz, die Brücke, der Park.",
+          "arabic": "كلمات الأثاث والمدينة: der Tisch وder Stuhl وdas Bett وder Schrank وdie Straße وder Platz وdie Brücke وder Park.",
+          "french": "Meubles et ville : der Tisch, der Stuhl, das Bett, der Schrank, die Straße, der Platz, die Brücke, der Park.",
+          "german": "Möbel und Stadt: der Tisch, der Stuhl, das Bett, der Schrank, die Straße, der Platz, die Brücke, der Park."
+        },
+        "examples": [
+          {
+            "de": "Der Tisch steht neben dem Fenster.",
+            "ar": "الطاولة بجانب النافذة.",
+            "fr": "La table est près de la fenêtre."
+          },
+          {
+            "de": "Das Bett ist neu und bequem.",
+            "ar": "السرير جديد ومريح.",
+            "fr": "Le lit est neuf et confortable."
+          },
+          {
+            "de": "Der Park ist hinter der Brücke.",
+            "ar": "الحديقة خلف الجسر.",
+            "fr": "Le parc est derrière le pont."
+          },
+          {
+            "de": "Auf dem Platz gibt es ein Café.",
+            "ar": "في الساحة يوجد مقهى.",
+            "fr": "Sur la place, il y a un café."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "القواعد 1: es gibt كتعني كاين / يوجد، ومن بعدها المفعول به: Es gibt einen Park, eine Schule, ein Kino. في الجمع: Es gibt viele Geschäfte.",
+          "arabic": "القواعد 1: es gibt تعني يوجد، وبعدها المفعول به: Es gibt einen Park وeine Schule وein Kino. وفي الجمع: Es gibt viele Geschäfte.",
+          "french": "Grammaire 1 : es gibt signifie « il y a », suivi de l'accusatif : Es gibt einen Park, eine Schule, ein Kino. Au pluriel : Es gibt viele Geschäfte.",
+          "german": "Grammatik 1: es gibt bedeutet, etwas ist da; danach steht der Akkusativ: Es gibt einen Park, eine Schule, ein Kino. Im Plural: Es gibt viele Geschäfte."
+        },
+        "examples": [
+          {
+            "de": "In meinem Viertel gibt es einen Markt.",
+            "ar": "في حيي يوجد سوق.",
+            "fr": "Dans mon quartier, il y a un marché."
+          },
+          {
+            "de": "Gibt es hier eine Apotheke?",
+            "ar": "هل توجد صيدلية هنا؟",
+            "fr": "Y a-t-il une pharmacie ici ?"
+          },
+          {
+            "de": "Es gibt ein Kino in der Nähe.",
+            "ar": "يوجد سينما قريبة.",
+            "fr": "Il y a un cinéma à proximité."
+          },
+          {
+            "de": "Es gibt viele Bäume im Park.",
+            "ar": "توجد أشجار كثيرة في الحديقة.",
+            "fr": "Il y a beaucoup d'arbres dans le parc."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "القواعد 2: باش تقول فين كاين الشي: in, auf, neben, hinter, vor مع حالة الجر. أمثلة بسيطة: in der Küche, auf dem Tisch, neben dem Bett.",
+          "arabic": "القواعد 2: لقول أين يوجد الشيء: in وauf وneben وhinter وvor مع حالة الجر. أمثلة بسيطة: in der Küche وauf dem Tisch وneben dem Bett.",
+          "french": "Grammaire 2 : pour dire où se trouve quelque chose : in, auf, neben, hinter, vor avec le datif. Exemples simples : in der Küche, auf dem Tisch, neben dem Bett.",
+          "german": "Grammatik 2: Um zu sagen, wo etwas ist: in, auf, neben, hinter, vor mit Dativ. Einfache Beispiele: in der Küche, auf dem Tisch, neben dem Bett."
+        },
+        "examples": [
+          {
+            "de": "Das Buch liegt auf dem Tisch.",
+            "ar": "الكتاب على الطاولة.",
+            "fr": "Le livre est sur la table."
+          },
+          {
+            "de": "Die Lampe steht neben dem Bett.",
+            "ar": "المصباح بجانب السرير.",
+            "fr": "La lampe est à côté du lit."
+          },
+          {
+            "de": "Wir sind in der Küche.",
+            "ar": "نحن في المطبخ.",
+            "fr": "Nous sommes dans la cuisine."
+          },
+          {
+            "de": "Das Fahrrad steht vor dem Haus.",
+            "ar": "الدراجة أمام البيت.",
+            "fr": "Le vélo est devant la maison."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "تمرين: وصف الغرفة من الصورة في راسك، ومن بعد جاوب: Was gibt es? وWo ist ...؟ قارن مع الحل وبدل الأثاث.",
+          "arabic": "تمرين: صف الغرفة من الصورة في ذهنك، ثم أجب: Was gibt es? وWo ist ...؟ قارن مع الحل وغيّر الأثاث.",
+          "french": "Exercice : décrivez la pièce d'après l'image dans votre tête, puis répondez : Was gibt es ? et Wo ist ... ? Comparez avec la solution et changez les meubles.",
+          "german": "Übung: Beschreiben Sie das Zimmer nach dem Bild in Ihrem Kopf und antworten Sie dann: Was gibt es? und Wo ist ...? Vergleichen Sie mit der Lösung und ändern Sie die Möbel."
+        },
+        "examples": [
+          {
+            "de": "Im Zimmer gibt es ein Bett und einen Schrank.",
+            "ar": "في الغرفة يوجد سرير وخزانة.",
+            "fr": "Dans la pièce, il y a un lit et une armoire."
+          },
+          {
+            "de": "Der Stuhl steht neben dem Tisch.",
+            "ar": "الكرسي بجانب الطاولة.",
+            "fr": "La chaise est à côté de la table."
+          },
+          {
+            "de": "Wo ist die Lampe? Sie ist auf dem Tisch.",
+            "ar": "أين المصباح؟ إنه على الطاولة.",
+            "fr": "Où est la lampe ? Elle est sur la table."
+          },
+          {
+            "de": "Gibt es einen Balkon? Ja, einen kleinen.",
+            "ar": "هل توجد شرفة؟ نعم، صغيرة.",
+            "fr": "Y a-t-il un balcon ? Oui, un petit."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "ملاحظة ثقافية: في ألمانيا بزاف ديال الناس كيكريو الشقق وما كيشريوش. الهدوء في الليل مهم، خصوصاً من بعد العشرة. فرز الأزبال عادة يومية: الورق، الزجاج، وبقايا الماكلة كل واحد في بلاصتو.",
+          "arabic": "ملاحظة ثقافية: في ألمانيا كثير من الناس يستأجرون الشقق ولا يشترونها. الهدوء في الليل مهم، خاصة بعد العاشرة. فرز النفايات عادة يومية: الورق والزجاج وبقايا الطعام كل في مكانه.",
+          "french": "Note culturelle : en Allemagne, beaucoup de gens louent leur appartement au lieu de l'acheter. Le calme la nuit est important, surtout après 22 heures. Trier les déchets est une habitude quotidienne : papier, verre et restes de nourriture, chacun à sa place.",
+          "german": "Kulturnotiz: In Deutschland mieten viele Menschen ihre Wohnung, statt sie zu kaufen. Nachts ist Ruhe wichtig, besonders nach 22 Uhr. Müll trennen ist Alltag: Papier, Glas und Essensreste kommen getrennt weg."
+        },
+        "examples": [
+          {
+            "de": "Die Wohnung ist ruhig und nicht teuer.",
+            "ar": "الشقة هادئة وليست غالية.",
+            "fr": "L'appartement est calme et pas cher."
+          },
+          {
+            "de": "Nach zehn Uhr ist es im Haus ruhig.",
+            "ar": "بعد العاشرة يكون البيت هادئاً.",
+            "fr": "Après dix heures, la maison est calme."
+          },
+          {
+            "de": "Papier und Glas trennen wir.",
+            "ar": "نفرز الورق والزجاج.",
+            "fr": "Nous trions le papier et le verre."
+          },
+          {
+            "de": "Die Nachbarn sind freundlich.",
+            "ar": "الجيران لطفاء.",
+            "fr": "Les voisins sont gentils."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مراجعة الوحدة: وصف حيك في خمس جمل: شنو كاين، شنو قريب، وفين كتمشي في نهاية الأسبوع. من بعد سول صاحبك على الطريق لبلاصة كيعرفها.",
+          "arabic": "مراجعة الوحدة: صف حيك في خمس جمل: ماذا يوجد، وما القريب، وأين تذهب في نهاية الأسبوع. ثم اسأل زميلك عن الطريق إلى مكان يعرفه.",
+          "french": "Révision : décrivez votre quartier en cinq phrases : ce qu'il y a, ce qui est proche, et où vous allez le week-end. Puis demandez à votre partenaire le chemin vers un lieu qu'il connaît.",
+          "german": "Wiederholung: Beschreiben Sie Ihr Viertel in fünf Sätzen: Was gibt es, was ist in der Nähe, und wohin gehen Sie am Wochenende? Fragen Sie dann Ihren Partner nach dem Weg zu einem Ort, den er kennt."
+        },
+        "examples": [
+          {
+            "de": "Mein Viertel ist klein und freundlich.",
+            "ar": "حيي صغير ولطيف.",
+            "fr": "Mon quartier est petit et accueillant."
+          },
+          {
+            "de": "Es gibt eine Schule und einen Park.",
+            "ar": "توجد مدرسة وحديقة.",
+            "fr": "Il y a une école et un parc."
+          },
+          {
+            "de": "Der Supermarkt ist fünf Minuten von hier.",
+            "ar": "السوبرماركت على بعد خمس دقائق من هنا.",
+            "fr": "Le supermarché est à cinq minutes d'ici."
+          },
+          {
+            "de": "Am Wochenende gehe ich in den Park.",
+            "ar": "في نهاية الأسبوع أذهب إلى الحديقة.",
+            "fr": "Le week-end, je vais au parc."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kb_a1_05",
+    "level": "A1",
+    "kind": "library",
+    "title": {
+      "darija": "النهار والوقت",
+      "arabic": "اليوم والوقت",
+      "french": "Le quotidien et le temps",
+      "german": "Alltag und Zeit"
+    },
+    "summary": {
+      "darija": "غادي توصف نهارك، تقول الوقت وأيام الأسبوع، وتستعمل الأفعال المنفصلة بحال aufstehen وeinkaufen.",
+      "arabic": "ستصف يومك، وتقول الوقت وأيام الأسبوع، وتستعمل الأفعال المنفصلة مثل aufstehen وeinkaufen.",
+      "french": "Vous décrirez votre journée, direz l'heure et les jours de la semaine, et utiliserez des verbes à particule séparable comme aufstehen et einkaufen.",
+      "german": "Sie beschreiben Ihren Tag, sagen Uhrzeit und Wochentage und benutzen trennbare Verben wie aufstehen und einkaufen."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "أهداف الوحدة: غادي تقدر تحكي على نهارك من الصباح حتى الليل، وتتفق على موعد بسيط مع صديق.",
+          "arabic": "أهداف الوحدة: ستستطيع الحديث عن يومك من الصباح حتى الليل والاتفاق على موعد بسيط مع صديق.",
+          "french": "Objectifs : vous pourrez raconter votre journée du matin au soir et fixer un rendez-vous simple avec un ami.",
+          "german": "Lernziele: Sie können von Ihrem Tag vom Morgen bis zum Abend erzählen und einen einfachen Termin mit einem Freund ausmachen."
+        },
+        "examples": [
+          {
+            "de": "Ich stehe um sechs Uhr auf.",
+            "ar": "أستيقظ في الساعة السادسة.",
+            "fr": "Je me lève à six heures."
+          },
+          {
+            "de": "Am Vormittag arbeite ich.",
+            "ar": "في الصباح أعمل.",
+            "fr": "Le matin, je travaille."
+          },
+          {
+            "de": "Um sieben Uhr esse ich zu Abend.",
+            "ar": "في السابعة أتناول العشاء.",
+            "fr": "À sept heures, je dîne."
+          },
+          {
+            "de": "Am Wochenende habe ich frei.",
+            "ar": "في نهاية الأسبوع أنا متفرغ.",
+            "fr": "Le week-end, je suis libre."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "حوار 1: ياسين ولينا كيتفقو على موعد للمراجعة. لاحظ: Wann hast du Zeit? وPasst dir ...?",
+          "arabic": "حوار 1: يتفق ياسين ولينا على موعد للمراجعة. لاحظ: Wann hast du Zeit? وPasst dir ...?",
+          "french": "Dialogue 1 : Yassine et Lena fixent un rendez-vous pour réviser. Notez : Wann hast du Zeit ? et Passt dir ... ?",
+          "german": "Dialog 1: Yassine und Lena machen einen Termin zum Lernen aus. Beachten Sie: Wann hast du Zeit? und Passt dir ...?"
+        },
+        "examples": [
+          {
+            "de": "Lena: Wann hast du Zeit zum Lernen?",
+            "ar": "لينا: متى لديك وقت للمراجعة؟",
+            "fr": "Lena : Quand as-tu du temps pour étudier ?"
+          },
+          {
+            "de": "Yassine: Am Donnerstag habe ich Zeit.",
+            "ar": "ياسين: يوم الخميس لدي وقت.",
+            "fr": "Yassine : Jeudi, j'ai du temps."
+          },
+          {
+            "de": "Lena: Passt dir vier Uhr nachmittags?",
+            "ar": "لينا: هل يناسبك الرابعة بعد الظهر؟",
+            "fr": "Lena : Quatre heures de l'après-midi te convient ?"
+          },
+          {
+            "de": "Yassine: Ja, perfekt. Bis Donnerstag!",
+            "ar": "ياسين: نعم، ممتاز. إلى الخميس!",
+            "fr": "Yassine : Oui, parfait. À jeudi !"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "حوار 2: سلمى كتحكي على نهارها في الخدمة. كلمات الترتيب كتعاون: zuerst, dann, danach, am Abend.",
+          "arabic": "حوار 2: تحكي سلمى عن يومها في العمل. كلمات الترتيب تساعد: zuerst وdann وdanach وam Abend.",
+          "french": "Dialogue 2 : Salma raconte sa journée de travail. Les mots d'ordre aident : zuerst, dann, danach, am Abend.",
+          "german": "Dialog 2: Salma erzählt von ihrem Arbeitstag. Ordnungswörter helfen: zuerst, dann, danach, am Abend."
+        },
+        "examples": [
+          {
+            "de": "Salma: Zuerst frühstücke ich zu Hause.",
+            "ar": "سلمى: أولاً أفطر في البيت.",
+            "fr": "Salma : D'abord, je prends le petit-déjeuner à la maison."
+          },
+          {
+            "de": "Dann fahre ich mit dem Bus zur Arbeit.",
+            "ar": "ثم أذهب بالحافلة إلى العمل.",
+            "fr": "Ensuite, je vais au travail en bus."
+          },
+          {
+            "de": "Danach habe ich eine Pause um zwölf.",
+            "ar": "بعد ذلك لدي استراحة في الثانية عشرة.",
+            "fr": "Après, j'ai une pause à midi."
+          },
+          {
+            "de": "Am Abend koche ich und lese ein Buch.",
+            "ar": "في المساء أطبخ وأقرأ كتاباً.",
+            "fr": "Le soir, je cuisine et je lis un livre."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "كلمات أيام الأسبوع والوقت: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. مع الأيام كنقولو am: am Montag.",
+          "arabic": "كلمات أيام الأسبوع والوقت: Montag وDienstag وMittwoch وDonnerstag وFreitag وSamstag وSonntag. مع الأيام نقول am: am Montag.",
+          "french": "Jours et temps : Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. Avec les jours, on dit am : am Montag.",
+          "german": "Wochentage und Zeit: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. Bei Tagen sagt man am: am Montag."
+        },
+        "examples": [
+          {
+            "de": "Am Montag beginnt die Woche.",
+            "ar": "يوم الاثنين يبدأ الأسبوع.",
+            "fr": "Le lundi commence la semaine."
+          },
+          {
+            "de": "Am Freitag habe ich einen Kurs.",
+            "ar": "يوم الجمعة لدي درس.",
+            "fr": "Le vendredi, j'ai un cours."
+          },
+          {
+            "de": "Am Samstag schlafe ich lange.",
+            "ar": "يوم السبت أنام طويلاً.",
+            "fr": "Le samedi, je dors longtemps."
+          },
+          {
+            "de": "Heute ist Mittwoch, morgen ist Donnerstag.",
+            "ar": "اليوم الأربعاء وغداً الخميس.",
+            "fr": "Aujourd'hui, c'est mercredi, demain jeudi."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "كلمات الأنشطة اليومية: aufstehen, frühstücken, arbeiten, lernen, kochen, schlafen. زيد كلمات التكرار: immer, oft, manchmal, nie.",
+          "arabic": "كلمات الأنشطة اليومية: aufstehen وfrühstücken وarbeiten وlernen وkochen وschlafen. أضف كلمات التكرار: immer وoft وmanchmal وnie.",
+          "french": "Activités quotidiennes : aufstehen, frühstücken, arbeiten, lernen, kochen, schlafen. Ajoutez les mots de fréquence : immer, oft, manchmal, nie.",
+          "german": "Alltagstätigkeiten: aufstehen, frühstücken, arbeiten, lernen, kochen, schlafen. Dazu Häufigkeitswörter: immer, oft, manchmal, nie."
+        },
+        "examples": [
+          {
+            "de": "Ich lerne jeden Tag Deutsch.",
+            "ar": "أتعلم الألمانية كل يوم.",
+            "fr": "J'apprends l'allemand chaque jour."
+          },
+          {
+            "de": "Oft koche ich mit meiner Schwester.",
+            "ar": "غالباً أطبخ مع أختي.",
+            "fr": "Souvent, je cuisine avec ma sœur."
+          },
+          {
+            "de": "Manchmal sehe ich einen Film.",
+            "ar": "أحياناً أشاهد فيلماً.",
+            "fr": "Parfois, je regarde un film."
+          },
+          {
+            "de": "Ich trinke nie Kaffee am Abend.",
+            "ar": "لا أشرب القهوة أبداً في المساء.",
+            "fr": "Je ne bois jamais de café le soir."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "القواعد 1: الأفعال المنفصلة: الجزء الأول كيتصرف في المرتبة الثانية والجزء الثاني كيمشي لآخر الجملة: Ich stehe um sechs Uhr auf.",
+          "arabic": "القواعد 1: الأفعال المنفصلة: الجزء الأول يُصرَّف في المرتبة الثانية والجزء الثاني يذهب إلى آخر الجملة: Ich stehe um sechs Uhr auf.",
+          "french": "Grammaire 1 : verbes à particule séparable : la première partie se conjugue en deuxième position, la particule va en fin de phrase : Ich stehe um sechs Uhr auf.",
+          "german": "Grammatik 1: Trennbare Verben: Der erste Teil steht konjugiert an zweiter Stelle, die Vorsilbe am Satzende: Ich stehe um sechs Uhr auf."
+        },
+        "examples": [
+          {
+            "de": "Er kauft am Samstag ein.",
+            "ar": "هو يتسوق يوم السبت.",
+            "fr": "Il fait les courses le samedi."
+          },
+          {
+            "de": "Wir fangen um neun Uhr an.",
+            "ar": "نبدأ في الساعة التاسعة.",
+            "fr": "Nous commençons à neuf heures."
+          },
+          {
+            "de": "Sie ruft ihre Mutter an.",
+            "ar": "هي تتصل بوالدتها.",
+            "fr": "Elle appelle sa mère."
+          },
+          {
+            "de": "Wann kommst du zurück?",
+            "ar": "متى تعود؟",
+            "fr": "Quand reviens-tu ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "القواعد 2: الوقت: um + الساعة للموعد، وvon ... bis ... للمدة. السؤال: Wie viel Uhr ist es? ولا Wann ...?",
+          "arabic": "القواعد 2: الوقت: um + الساعة للموعد، وvon ... bis ... للمدة. السؤال: Wie viel Uhr ist es? أو Wann ...?",
+          "french": "Grammaire 2 : l'heure : um + heure pour un rendez-vous, von ... bis ... pour une durée. Questions : Wie viel Uhr ist es ? ou Wann ... ?",
+          "german": "Grammatik 2: Zeit: um + Uhrzeit für einen Termin, von ... bis ... für eine Dauer. Fragen: Wie viel Uhr ist es? oder Wann ...?"
+        },
+        "examples": [
+          {
+            "de": "Der Kurs ist um zehn Uhr.",
+            "ar": "الدرس في الساعة العاشرة.",
+            "fr": "Le cours est à dix heures."
+          },
+          {
+            "de": "Ich arbeite von acht bis vier.",
+            "ar": "أعمل من الثامنة إلى الرابعة.",
+            "fr": "Je travaille de huit heures à quatre heures."
+          },
+          {
+            "de": "Wie viel Uhr ist es? Es ist halb drei.",
+            "ar": "كم الساعة؟ إنها الثانية والنصف.",
+            "fr": "Quelle heure est-il ? Il est deux heures et demie."
+          },
+          {
+            "de": "Wann beginnt der Film? Um acht.",
+            "ar": "متى يبدأ الفيلم؟ في الثامنة.",
+            "fr": "Quand commence le film ? À huit heures."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "تمرين: رتب نهار آدم بالجمل، ومن بعد كتب نهارك بنفس الترتيب. قارن بلاصة الفعل المنفصل في آخر الجملة.",
+          "arabic": "تمرين: رتّب يوم آدم بالجمل، ثم اكتب يومك بنفس الترتيب. قارن مكان الفعل المنفصل في آخر الجملة.",
+          "french": "Exercice : mettez la journée d'Adam en ordre avec les phrases, puis écrivez votre journée dans le même ordre. Comparez la place de la particule en fin de phrase.",
+          "german": "Übung: Ordnen Sie Adams Tag mit den Sätzen und schreiben Sie dann Ihren Tag in derselben Reihenfolge. Vergleichen Sie die Vorsilbe am Satzende."
+        },
+        "examples": [
+          {
+            "de": "Adam steht um sieben Uhr auf.",
+            "ar": "يستيقظ آدم في السابعة.",
+            "fr": "Adam se lève à sept heures."
+          },
+          {
+            "de": "Dann frühstückt er mit seiner Familie.",
+            "ar": "ثم يفطر مع عائلته.",
+            "fr": "Ensuite, il prend le petit-déjeuner avec sa famille."
+          },
+          {
+            "de": "Am Nachmittag lernt er Deutsch.",
+            "ar": "بعد الظهر يتعلم الألمانية.",
+            "fr": "L'après-midi, il apprend l'allemand."
+          },
+          {
+            "de": "Um elf Uhr geht er schlafen.",
+            "ar": "في الحادية عشرة يذهب للنوم.",
+            "fr": "À onze heures, il va dormir."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "ملاحظة ثقافية: المواعيد في ألمانيا مهمة بزاف؛ الوصول قبل الوقت بخمس دقائق عادة زوينة. يوم الأحد للراحة والعائلة، وبزاف ديال الناس كيمشيو يتمشاو في الطبيعة.",
+          "arabic": "ملاحظة ثقافية: المواعيد في ألمانيا مهمة جداً؛ الوصول قبل الوقت بخمس دقائق عادة طيبة. يوم الأحد للراحة والعائلة، وكثير من الناس يتنزهون في الطبيعة.",
+          "french": "Note culturelle : les rendez-vous comptent beaucoup en Allemagne ; arriver cinq minutes en avance est une bonne habitude. Le dimanche est pour le repos et la famille, et beaucoup de gens se promènent dans la nature.",
+          "german": "Kulturnotiz: Termine sind in Deutschland sehr wichtig; fünf Minuten früher da zu sein ist eine gute Gewohnheit. Der Sonntag ist für Ruhe und Familie da, und viele Menschen gehen in der Natur spazieren."
+        },
+        "examples": [
+          {
+            "de": "Ich komme immer pünktlich zum Kurs.",
+            "ar": "آتي دائماً في الوقت إلى الدرس.",
+            "fr": "J'arrive toujours à l'heure au cours."
+          },
+          {
+            "de": "Am Sonntag machen wir einen Spaziergang.",
+            "ar": "يوم الأحد نتنزه.",
+            "fr": "Le dimanche, nous faisons une promenade."
+          },
+          {
+            "de": "Der Termin ist am Dienstag um neun.",
+            "ar": "الموعد يوم الثلاثاء في التاسعة.",
+            "fr": "Le rendez-vous est mardi à neuf heures."
+          },
+          {
+            "de": "Zeit mit der Familie ist wichtig.",
+            "ar": "الوقت مع العائلة مهم.",
+            "fr": "Le temps en famille est important."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مراجعة الوحدة: احكي نهارك في ست جمل باستعمال zuerst, dann, danach, am Abend، وزيد موعد واحد في الأسبوع الجاي.",
+          "arabic": "مراجعة الوحدة: احكِ يومك في ست جمل باستعمال zuerst وdann وdanach وam Abend، وأضف موعداً واحداً في الأسبوع القادم.",
+          "french": "Révision : racontez votre journée en six phrases avec zuerst, dann, danach, am Abend, et ajoutez un rendez-vous la semaine prochaine.",
+          "german": "Wiederholung: Erzählen Sie Ihren Tag in sechs Sätzen mit zuerst, dann, danach, am Abend und nennen Sie einen Termin in der nächsten Woche."
+        },
+        "examples": [
+          {
+            "de": "Zuerst stehe ich um sechs Uhr auf.",
+            "ar": "أولاً أستيقظ في السادسة.",
+            "fr": "D'abord, je me lève à six heures."
+          },
+          {
+            "de": "Dann arbeite ich bis vier Uhr.",
+            "ar": "ثم أعمل حتى الرابعة.",
+            "fr": "Ensuite, je travaille jusqu'à quatre heures."
+          },
+          {
+            "de": "Danach lerne ich eine Stunde Deutsch.",
+            "ar": "بعد ذلك أتعلم الألمانية ساعة.",
+            "fr": "Après, j'apprends l'allemand une heure."
+          },
+          {
+            "de": "Am Freitag treffe ich meine Freunde.",
+            "ar": "يوم الجمعة ألتقي أصدقائي.",
+            "fr": "Vendredi, je rencontre mes amis."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kb_a1_06",
+    "level": "A1",
+    "kind": "library",
+    "title": {
+      "darija": "الخدمة ووقت الفراغ",
+      "arabic": "العمل ووقت الفراغ",
+      "french": "Le travail et les loisirs",
+      "german": "Arbeit und Freizeit"
+    },
+    "summary": {
+      "darija": "غادي تهضر على الخدمة والهوايات، تقول شنو تقدر تدير وشنو كيعجبك، وتتفق على نشاط مع الأصحاب.",
+      "arabic": "ستتحدث عن العمل والهوايات، وتقول ما تستطيع فعله وما يعجبك، وتتفق على نشاط مع الأصدقاء.",
+      "french": "Vous parlerez du travail et des loisirs, direz ce que vous savez faire et ce que vous aimez, et organiserez une activité avec des amis.",
+      "german": "Sie sprechen über Arbeit und Hobbys, sagen, was Sie können und was Sie gern machen, und verabreden eine Aktivität mit Freunden."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "أهداف الوحدة: غادي تقدر تقدم خدمتك ولا دراستك، تهضر على الهوايات، وتقترح نشاط في نهاية الأسبوع.",
+          "arabic": "أهداف الوحدة: ستستطيع تقديم عملك أو دراستك والحديث عن الهوايات واقتراح نشاط في نهاية الأسبوع.",
+          "french": "Objectifs : vous pourrez présenter votre travail ou vos études, parler de vos loisirs et proposer une activité le week-end.",
+          "german": "Lernziele: Sie können Ihren Beruf oder Ihr Studium vorstellen, über Hobbys sprechen und eine Aktivität am Wochenende vorschlagen."
+        },
+        "examples": [
+          {
+            "de": "Ich arbeite als Verkäufer.",
+            "ar": "أعمل بائعاً.",
+            "fr": "Je travaille comme vendeur."
+          },
+          {
+            "de": "Mein Hobby ist Fußball.",
+            "ar": "هوايتي كرة القدم.",
+            "fr": "Mon loisir, c'est le football."
+          },
+          {
+            "de": "Am Wochenende habe ich Zeit.",
+            "ar": "في نهاية الأسبوع لدي وقت.",
+            "fr": "Le week-end, j'ai du temps."
+          },
+          {
+            "de": "Hast du Lust auf einen Ausflug?",
+            "ar": "هل لديك رغبة في نزهة؟",
+            "fr": "Tu as envie d'une excursion ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "حوار 1: في استراحة الخدمة، ياسين كيتعرف على زميل جديد. السؤال على المهنة: Was sind Sie von Beruf? ولا Was machst du beruflich?",
+          "arabic": "حوار 1: في استراحة العمل يتعرف ياسين على زميل جديد. السؤال عن المهنة: Was sind Sie von Beruf? أو Was machst du beruflich?",
+          "french": "Dialogue 1 : pendant la pause au travail, Yassine fait la connaissance d'un nouveau collègue. Pour demander le métier : Was sind Sie von Beruf ? ou Was machst du beruflich ?",
+          "german": "Dialog 1: In der Arbeitspause lernt Yassine einen neuen Kollegen kennen. Nach dem Beruf fragt man: Was sind Sie von Beruf? oder Was machst du beruflich?"
+        },
+        "examples": [
+          {
+            "de": "Kollege: Hallo, ich bin Jonas, der neue Kollege.",
+            "ar": "الزميل: مرحباً، أنا يوناس، الزميل الجديد.",
+            "fr": "Collègue : Bonjour, je suis Jonas, le nouveau collègue."
+          },
+          {
+            "de": "Yassine: Freut mich! Ich bin Yassine, Techniker.",
+            "ar": "ياسين: سعيد بلقائك! أنا ياسين، تقني.",
+            "fr": "Yassine : Enchanté ! Je suis Yassine, technicien."
+          },
+          {
+            "de": "Jonas: Arbeitest du schon lange hier?",
+            "ar": "يوناس: هل تعمل هنا منذ زمن؟",
+            "fr": "Jonas : Tu travailles ici depuis longtemps ?"
+          },
+          {
+            "de": "Yassine: Seit drei Monaten. Die Arbeit macht Spaß.",
+            "ar": "ياسين: منذ ثلاثة أشهر. العمل ممتع.",
+            "fr": "Yassine : Depuis trois mois. Le travail me plaît."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "حوار 2: الأصحاب كيخططو لنهاية الأسبوع. الاقتراح كيبدا بـ Wollen wir ...? والجواب: Gute Idee! ولا Leider keine Zeit.",
+          "arabic": "حوار 2: يخطط الأصدقاء لنهاية الأسبوع. الاقتراح يبدأ بـ Wollen wir ...? والجواب: Gute Idee! أو Leider keine Zeit.",
+          "french": "Dialogue 2 : les amis préparent le week-end. La proposition commence par Wollen wir ... ? Réponse : Gute Idee ! ou Leider keine Zeit.",
+          "german": "Dialog 2: Die Freunde planen das Wochenende. Ein Vorschlag beginnt mit Wollen wir ...? Antwort: Gute Idee! oder Leider keine Zeit."
+        },
+        "examples": [
+          {
+            "de": "Lena: Wollen wir am Samstag wandern?",
+            "ar": "لينا: هل نتنزه في الجبل يوم السبت؟",
+            "fr": "Lena : On va randonner samedi ?"
+          },
+          {
+            "de": "Salma: Gute Idee! Ich bringe Wasser mit.",
+            "ar": "سلمى: فكرة طيبة! سأحضر الماء.",
+            "fr": "Salma : Bonne idée ! J'apporte de l'eau."
+          },
+          {
+            "de": "Yassine: Ich kann leider nicht, ich arbeite.",
+            "ar": "ياسين: للأسف لا أستطيع، أنا أعمل.",
+            "fr": "Yassine : Malheureusement je ne peux pas, je travaille."
+          },
+          {
+            "de": "Lena: Schade! Dann bis Sonntag im Café.",
+            "ar": "لينا: يا خسارة! إذن إلى الأحد في المقهى.",
+            "fr": "Lena : Dommage ! Alors à dimanche au café."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "كلمات المهن: der Lehrer / die Lehrerin, der Arzt / die Ärztin, der Koch / die Köchin, der Fahrer / die Fahrerin. المؤنث غالباً كيزيد -in.",
+          "arabic": "كلمات المهن: der Lehrer / die Lehrerin وder Arzt / die Ärztin وder Koch / die Köchin وder Fahrer / die Fahrerin. المؤنث غالباً يزيد -in.",
+          "french": "Les métiers : der Lehrer / die Lehrerin, der Arzt / die Ärztin, der Koch / die Köchin, der Fahrer / die Fahrerin. Le féminin ajoute souvent -in.",
+          "german": "Berufe: der Lehrer / die Lehrerin, der Arzt / die Ärztin, der Koch / die Köchin, der Fahrer / die Fahrerin. Die weibliche Form hat oft -in am Ende."
+        },
+        "examples": [
+          {
+            "de": "Meine Schwester ist Ärztin.",
+            "ar": "أختي طبيبة.",
+            "fr": "Ma sœur est médecin."
+          },
+          {
+            "de": "Er arbeitet als Koch im Hotel.",
+            "ar": "يعمل طباخاً في الفندق.",
+            "fr": "Il travaille comme cuisinier à l'hôtel."
+          },
+          {
+            "de": "Die Lehrerin ist sehr geduldig.",
+            "ar": "المعلمة صبورة جداً.",
+            "fr": "L'enseignante est très patiente."
+          },
+          {
+            "de": "Ich suche eine Arbeit als Fahrer.",
+            "ar": "أبحث عن عمل سائقاً.",
+            "fr": "Je cherche un travail de chauffeur."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "كلمات الهوايات: Fußball spielen, Musik hören, Bücher lesen, schwimmen, malen, fotografieren. من بعد gern كيجي الفعل في المصدر ولا الفعل المصرف + gern.",
+          "arabic": "كلمات الهوايات: Fußball spielen وMusik hören وBücher lesen وschwimmen وmalen وfotografieren. بعد gern يأتي الفعل في المصدر أو الفعل المصرّف + gern.",
+          "french": "Les loisirs : Fußball spielen, Musik hören, Bücher lesen, schwimmen, malen, fotografieren. Après gern vient l'infinitif, ou le verbe conjugué + gern.",
+          "german": "Hobbys: Fußball spielen, Musik hören, Bücher lesen, schwimmen, malen, fotografieren. Nach gern steht der Infinitiv, oder das konjugierte Verb + gern."
+        },
+        "examples": [
+          {
+            "de": "Ich höre gern Musik am Abend.",
+            "ar": "أحب سماع الموسيقى في المساء.",
+            "fr": "J'aime écouter de la musique le soir."
+          },
+          {
+            "de": "Sie schwimmt gern im Sommer.",
+            "ar": "تحب السباحة في الصيف.",
+            "fr": "Elle aime nager en été."
+          },
+          {
+            "de": "Wir lesen gern Bücher auf Deutsch.",
+            "ar": "نحب قراءة الكتب بالألمانية.",
+            "fr": "Nous aimons lire des livres en allemand."
+          },
+          {
+            "de": "Er fotografiert gern die Stadt.",
+            "ar": "يحب تصوير المدينة.",
+            "fr": "Il aime photographier la ville."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "القواعد 1: können كتعبر على القدرة: ich kann, du kannst, er/sie kann, wir können. الفعل الثاني كيمشي لآخر الجملة في المصدر.",
+          "arabic": "القواعد 1: können تعبر عن القدرة: ich kann وdu kannst وer/sie kann وwir können. الفعل الثاني يذهب إلى آخر الجملة في المصدر.",
+          "french": "Grammaire 1 : können exprime la capacité : ich kann, du kannst, er/sie kann, wir können. Le deuxième verbe va en fin de phrase à l'infinitif.",
+          "german": "Grammatik 1: können drückt eine Fähigkeit aus: ich kann, du kannst, er/sie kann, wir können. Das zweite Verb steht als Infinitiv am Satzende."
+        },
+        "examples": [
+          {
+            "de": "Ich kann gut kochen.",
+            "ar": "أستطيع الطبخ جيداً.",
+            "fr": "Je sais bien cuisiner."
+          },
+          {
+            "de": "Kannst du Gitarre spielen?",
+            "ar": "هل تستطيع العزف على الغيتار؟",
+            "fr": "Sais-tu jouer de la guitare ?"
+          },
+          {
+            "de": "Sie kann drei Sprachen sprechen.",
+            "ar": "تستطيع تكلم ثلاث لغات.",
+            "fr": "Elle sait parler trois langues."
+          },
+          {
+            "de": "Wir können am Sonntag kommen.",
+            "ar": "نستطيع المجيء يوم الأحد.",
+            "fr": "Nous pouvons venir dimanche."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "القواعد 2: gern وlieber للمقارنة البسيطة: Ich spiele gern Fußball, aber lieber Tennis. الربط بـ und وaber وoder كيبقى الفعل في المرتبة الثانية.",
+          "arabic": "القواعد 2: gern وlieber للمقارنة البسيطة: Ich spiele gern Fußball, aber lieber Tennis. الربط بـ und وaber وoder يبقي الفعل في المرتبة الثانية.",
+          "french": "Grammaire 2 : gern et lieber pour comparer simplement : Ich spiele gern Fußball, aber lieber Tennis. Avec und, aber, oder, le verbe reste en deuxième position.",
+          "german": "Grammatik 2: gern und lieber für einfache Vergleiche: Ich spiele gern Fußball, aber lieber Tennis. Mit und, aber, oder bleibt das Verb an zweiter Stelle."
+        },
+        "examples": [
+          {
+            "de": "Ich trinke gern Tee, aber lieber Kaffee.",
+            "ar": "أحب الشاي لكن أفضل القهوة.",
+            "fr": "J'aime le thé, mais je préfère le café."
+          },
+          {
+            "de": "Er arbeitet viel, aber er ist glücklich.",
+            "ar": "يعمل كثيراً لكنه سعيد.",
+            "fr": "Il travaille beaucoup, mais il est heureux."
+          },
+          {
+            "de": "Willst du ins Kino oder in den Park?",
+            "ar": "هل تريد السينما أم الحديقة؟",
+            "fr": "Tu veux aller au cinéma ou au parc ?"
+          },
+          {
+            "de": "Sie singt gern und spielt Klavier.",
+            "ar": "تحب الغناء وتعزف البيانو.",
+            "fr": "Elle aime chanter et joue du piano."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "تمرين: كمل بـ kann ولا kannst ولا können، ومن بعد كون جملة على هوايتك. الحل في الأمثلة.",
+          "arabic": "تمرين: أكمل بـ kann أو kannst أو können، ثم كوّن جملة عن هوايتك. الحل في الأمثلة.",
+          "french": "Exercice : complétez avec kann, kannst ou können, puis formez une phrase sur votre loisir. Solution dans les exemples.",
+          "german": "Übung: Ergänzen Sie kann, kannst oder können und bilden Sie dann einen Satz über Ihr Hobby. Die Lösung steht in den Beispielen."
+        },
+        "examples": [
+          {
+            "de": "Ich kann sehr gut schwimmen.",
+            "ar": "أستطيع السباحة جيداً جداً.",
+            "fr": "Je sais très bien nager."
+          },
+          {
+            "de": "Kannst du mir helfen, bitte?",
+            "ar": "هل تستطيع مساعدتي من فضلك؟",
+            "fr": "Peux-tu m'aider, s'il te plaît ?"
+          },
+          {
+            "de": "Wir können heute Abend lernen.",
+            "ar": "نستطيع المراجعة هذا المساء.",
+            "fr": "Nous pouvons étudier ce soir."
+          },
+          {
+            "de": "Mein Hobby ist Malen. Ich male gern Bilder.",
+            "ar": "هوايتي الرسم. أحب رسم الصور.",
+            "fr": "Mon loisir est la peinture. J'aime peindre des tableaux."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "ملاحظة ثقافية: النوادي (Vereine) مهمة في ألمانيا: كرة القدم، الموسيقى، والرياضة كيجمعو الناس. في الخدمة، الدقة واحترام الوقت كيعطيو انطباع مزيان، والاستراحة مع الزملاء فرصة للتعارف.",
+          "arabic": "ملاحظة ثقافية: النوادي (Vereine) مهمة في ألمانيا: كرة القدم والموسيقى والرياضة تجمع الناس. في العمل، الدقة واحترام الوقت يعطيان انطباعاً طيباً، والاستراحة مع الزملاء فرصة للتعارف.",
+          "french": "Note culturelle : les clubs (Vereine) sont importants en Allemagne : football, musique et sport rassemblent les gens. Au travail, la précision et la ponctualité font bonne impression, et la pause avec les collègues est une occasion de faire connaissance.",
+          "german": "Kulturnotiz: Vereine sind in Deutschland wichtig: Fußball, Musik und Sport bringen Menschen zusammen. Bei der Arbeit machen Genauigkeit und Pünktlichkeit einen guten Eindruck, und die Pause mit Kollegen ist eine Chance zum Kennenlernen."
+        },
+        "examples": [
+          {
+            "de": "Ich bin in einem Fußballverein.",
+            "ar": "أنا في نادٍ لكرة القدم.",
+            "fr": "Je suis dans un club de football."
+          },
+          {
+            "de": "In der Pause trinken wir zusammen Kaffee.",
+            "ar": "في الاستراحة نشرب القهوة معاً.",
+            "fr": "Pendant la pause, nous buvons un café ensemble."
+          },
+          {
+            "de": "Sport ist gesund und macht Spaß.",
+            "ar": "الرياضة صحية وممتعة.",
+            "fr": "Le sport est sain et amusant."
+          },
+          {
+            "de": "Neue Freunde findet man im Verein.",
+            "ar": "نجد أصدقاء جدداً في النادي.",
+            "fr": "On trouve de nouveaux amis au club."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "مراجعة الكتاب: دابا تقدر تقدم راسك وعائلتك، تطلب الماكلة، توصف دارك وحيك، تحكي نهارك، وتهضر على خدمتك وهواياتك. عاود كل وحدة بصوت عالي وبدل المعلومات بمعلوماتك، ومن بعد كمل للمستوى الجاي بثقة.",
+          "arabic": "مراجعة الكتاب: الآن تستطيع تقديم نفسك وعائلتك وطلب الطعام ووصف بيتك وحيك وحكاية يومك والحديث عن عملك وهواياتك. أعد كل وحدة بصوت مرتفع وغيّر المعلومات بمعلوماتك، ثم تابع إلى المستوى التالي بثقة.",
+          "french": "Révision du livre : vous pouvez maintenant vous présenter, présenter votre famille, commander à manger, décrire votre maison et votre quartier, raconter votre journée et parler de votre travail et de vos loisirs. Relisez chaque unité à voix haute en remplaçant les informations par les vôtres, puis continuez vers le niveau suivant avec confiance.",
+          "german": "Buch-Wiederholung: Sie können sich und Ihre Familie vorstellen, Essen bestellen, Ihr Haus und Ihr Viertel beschreiben, von Ihrem Tag erzählen und über Arbeit und Hobbys sprechen. Wiederholen Sie jede Einheit laut und ersetzen Sie die Informationen durch Ihre eigenen. Dann gehen Sie mit Vertrauen zum nächsten Niveau."
+        },
+        "examples": [
+          {
+            "de": "Ich heiße Yassine und wohne in Köln.",
+            "ar": "اسمي ياسين وأسكن في كولونيا.",
+            "fr": "Je m'appelle Yassine et j'habite à Cologne."
+          },
+          {
+            "de": "Meine Familie ist in Marokko, aber ich habe Freunde hier.",
+            "ar": "عائلتي في المغرب لكن لدي أصدقاء هنا.",
+            "fr": "Ma famille est au Maroc, mais j'ai des amis ici."
+          },
+          {
+            "de": "Ich arbeite als Techniker und lerne jeden Tag Deutsch.",
+            "ar": "أعمل تقنياً وأتعلم الألمانية كل يوم.",
+            "fr": "Je travaille comme technicien et j'apprends l'allemand chaque jour."
+          },
+          {
+            "de": "Am Wochenende spiele ich gern Fußball. Und du?",
+            "ar": "في نهاية الأسبوع أحب لعب كرة القدم. وأنت؟",
+            "fr": "Le week-end, j'aime jouer au football. Et toi ?"
+          }
+        ]
+      }
+    ]
+  }
+]

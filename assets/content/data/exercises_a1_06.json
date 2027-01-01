@@ -1,0 +1,194 @@
+[
+ {
+  "id": "kb_ex_a1_1",
+  "level": "A1",
+  "title": {
+   "darija": "Kulturbibliothek A1 – Übung: Vorstellung",
+   "arabic": "Kulturbibliothek A1 – Übung: Vorstellung",
+   "french": "Kulturbibliothek A1 – Übung: Vorstellung",
+   "german": "Kulturbibliothek A1 – Übung: Vorstellung"
+  },
+  "summary": {
+   "darija": "تمارين الكتاب الأصلي Kulturbibliothek مع الأجوبة.",
+   "arabic": "تمارين الكتاب الأصلي Kulturbibliothek مع الإجابات.",
+   "french": "Exercices originaux Kulturbibliothek avec réponses.",
+   "german": "Originale Übungen der Kulturbibliothek mit Antworten."
+  },
+  "note": {
+   "darija": "محتوى أصلي للتمرين، ماشي من كتاب تجاري.",
+   "arabic": "محتوى أصلي للتمرين، ليس من كتاب تجاري.",
+   "french": "Contenu original, pas d'un livre commercial.",
+   "german": "Originalinhalt, nicht aus einem kommerziellen Buch."
+  },
+  "questions": [
+   {
+    "q": "Wie ___ du? – Ich heiße Sara.",
+    "o": [
+     "heißt",
+     "heiße",
+     "heißen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Woher ___ Sie?",
+    "o": [
+     "kommen",
+     "kommt",
+     "komme"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich ___ in Marokko.",
+    "o": [
+     "wohnt",
+     "wohne",
+     "wohnst"
+    ],
+    "a": 1
+   },
+   {
+    "q": "Das ist ___ Bruder.",
+    "o": [
+     "mein",
+     "meine",
+     "meinen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "___ ist das? – Das ist ein Buch.",
+    "o": [
+     "Was",
+     "Wo",
+     "Wann"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich möchte einen Kaffee, ___.",
+    "o": [
+     "bitte",
+     "danke schön morgen",
+     "gestern"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Der Zug fährt ___ 9 Uhr.",
+    "o": [
+     "um",
+     "am",
+     "im"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Wir ___ Deutsch.",
+    "o": [
+     "lernt",
+     "lernen",
+     "lerne"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "kb_ex_a1_2",
+  "level": "A1",
+  "title": {
+   "darija": "Kulturbibliothek A1 – Übung: Alltag",
+   "arabic": "Kulturbibliothek A1 – Übung: Alltag",
+   "french": "Kulturbibliothek A1 – Übung: Alltag",
+   "german": "Kulturbibliothek A1 – Übung: Alltag"
+  },
+  "summary": {
+   "darija": "تمارين الكتاب الأصلي Kulturbibliothek مع الأجوبة.",
+   "arabic": "تمارين الكتاب الأصلي Kulturbibliothek مع الإجابات.",
+   "french": "Exercices originaux Kulturbibliothek avec réponses.",
+   "german": "Originale Übungen der Kulturbibliothek mit Antworten."
+  },
+  "note": {
+   "darija": "محتوى أصلي للتمرين، ماشي من كتاب تجاري.",
+   "arabic": "محتوى أصلي للتمرين، ليس من كتاب تجاري.",
+   "french": "Contenu original, pas d'un livre commercial.",
+   "german": "Originalinhalt, nicht aus einem kommerziellen Buch."
+  },
+  "questions": [
+   {
+    "q": "Ich stehe um 7 Uhr ___.",
+    "o": [
+     "auf",
+     "an",
+     "aus"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Sie ___ zur Arbeit mit dem Bus.",
+    "o": [
+     "fährt",
+     "fahrt",
+     "fahren"
+    ],
+    "a": 0
+   },
+   {
+    "q": "___ kostet das Brot?",
+    "o": [
+     "Wie viel",
+     "Wie alt",
+     "Woher"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich habe ___ Zeit.",
+    "o": [
+     "keine",
+     "kein",
+     "nicht"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Am Sonntag ___ ich meine Familie.",
+    "o": [
+     "besuche",
+     "besucht",
+     "besuchen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Das Wetter ist heute ___.",
+    "o": [
+     "schön",
+     "schöne",
+     "schönen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Kannst du mir ___?",
+    "o": [
+     "helfen",
+     "hilft",
+     "helfe"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich trinke gern ___.",
+    "o": [
+     "Tee",
+     "Buch",
+     "Stadt"
+    ],
+    "a": 0
+   }
+  ]
+ }
+]

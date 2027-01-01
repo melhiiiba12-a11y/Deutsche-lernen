@@ -1,0 +1,112 @@
+[
+ {
+  "id": "kb_t_a2_1",
+  "level": "A2",
+  "title": {
+   "darija": "Kulturbibliothek: رحلة بالقطار",
+   "arabic": "Kulturbibliothek: رحلة بالقطار",
+   "french": "Kulturbibliothek : Voyage en train",
+   "german": "Kulturbibliothek: Eine Zugreise"
+  },
+  "de": "Letzten Monat ist Salma mit dem Zug nach Fes gefahren. Obwohl der Zug Verspätung hatte, war die Reise angenehm. Sie hat ein Buch gelesen und mit einer netten Frau gesprochen. In Fes hat sie die alte Stadt besucht und viele Fotos gemacht.",
+  "vocab": [
+   {
+    "de": "die Verspätung",
+    "ar": "التأخير",
+    "fr": "le retard"
+   },
+   {
+    "de": "angenehm",
+    "ar": "مريح",
+    "fr": "agréable"
+   },
+   {
+    "de": "besuchen",
+    "ar": "يزور",
+    "fr": "visiter"
+   },
+   {
+    "de": "das Foto",
+    "ar": "الصورة",
+    "fr": "la photo"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wohin ist Salma gefahren?",
+    "o": [
+     "Nach Fes",
+     "Nach Berlin",
+     "Ans Meer"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Was hat sie im Zug gemacht?",
+    "o": [
+     "Geschlafen",
+     "Ein Buch gelesen",
+     "Gearbeitet"
+    ],
+    "a": 1
+   }
+  ],
+  "ar": "الشهر اللي فات سافرات سلمى بالقطار لفاس. وخا القطار تأخر، كانت الرحلة مزيانة. قرات كتاب وهضرات مع مرأة لطيفة. في فاس زارت المدينة القديمة وصورات بزاف.",
+  "fr": "Le mois dernier, Salma est allée à Fès en train. Bien que le train ait eu du retard, le voyage était agréable."
+ },
+ {
+  "id": "kb_t_a2_2",
+  "level": "A2",
+  "title": {
+   "darija": "Kulturbibliothek: خدمة جديدة",
+   "arabic": "Kulturbibliothek: عمل جديد",
+   "french": "Kulturbibliothek : Nouveau travail",
+   "german": "Kulturbibliothek: Ein neuer Job"
+  },
+  "de": "Omar hat eine neue Arbeit in einem Hotel gefunden. Am ersten Tag war er nervös, aber seine Kollegen haben ihm geholfen. Er muss freundlich mit den Gästen sprechen und oft Deutsch benutzen. Deshalb lernt er jeden Abend neue Wörter.",
+  "vocab": [
+   {
+    "de": "die Arbeit",
+    "ar": "الخدمة",
+    "fr": "le travail"
+   },
+   {
+    "de": "nervös",
+    "ar": "متوتر",
+    "fr": "nerveux"
+   },
+   {
+    "de": "der Kollege",
+    "ar": "الزميل",
+    "fr": "le collègue"
+   },
+   {
+    "de": "der Gast",
+    "ar": "الضيف",
+    "fr": "l'invité"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wo arbeitet Omar?",
+    "o": [
+     "In einem Hotel",
+     "In einer Schule",
+     "In einem Büro"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Warum lernt er Deutsch?",
+    "o": [
+     "Für die Gäste",
+     "Für den Sport",
+     "Gar nicht"
+    ],
+    "a": 0
+   }
+  ],
+  "ar": "عمر لقى خدمة جديدة في فندق. النهار الأول كان متوتر ولكن زملاؤه عاونوه. خاصو يهضر بلطف مع الضيوف ويستعمل الألمانية بزاف. داكشي علاش كيتعلم كلمات جداد كل عشية.",
+  "fr": "Omar a trouvé un nouveau travail dans un hôtel. Le premier jour, il était nerveux, mais ses collègues l'ont aidé."
+ }
+]

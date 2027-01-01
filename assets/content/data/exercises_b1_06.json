@@ -1,0 +1,194 @@
+[
+ {
+  "id": "kb_ex_b1_1",
+  "level": "B1",
+  "title": {
+   "darija": "Kulturbibliothek B1 – Übung: Meinung & Gesellschaft",
+   "arabic": "Kulturbibliothek B1 – Übung: Meinung & Gesellschaft",
+   "french": "Kulturbibliothek B1 – Übung: Meinung & Gesellschaft",
+   "german": "Kulturbibliothek B1 – Übung: Meinung & Gesellschaft"
+  },
+  "summary": {
+   "darija": "تمارين الكتاب الأصلي Kulturbibliothek مع الأجوبة.",
+   "arabic": "تمارين الكتاب الأصلي Kulturbibliothek مع الإجابات.",
+   "french": "Exercices originaux Kulturbibliothek avec réponses.",
+   "german": "Originale Übungen der Kulturbibliothek mit Antworten."
+  },
+  "note": {
+   "darija": "محتوى أصلي للتمرين، ماشي من كتاب تجاري.",
+   "arabic": "محتوى أصلي للتمرين، ليس من كتاب تجاري.",
+   "french": "Contenu original, pas d'un livre commercial.",
+   "german": "Originalinhalt, nicht aus einem kommerziellen Buch."
+  },
+  "questions": [
+   {
+    "q": "Meiner Meinung nach ___ man mehr für die Umwelt tun.",
+    "o": [
+     "sollte",
+     "solltest",
+     "sollen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Obwohl es regnete, ___ wir spazieren.",
+    "o": [
+     "gingen",
+     "gehen",
+     "gegangen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Das Problem, ___ wir gesprochen haben, ist wichtig.",
+    "o": [
+     "über das",
+     "das",
+     "dem"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Er tut so, als ___ er alles wüsste.",
+    "o": [
+     "ob",
+     "wenn",
+     "dass"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Je länger man wartet, ___ schwieriger wird es.",
+    "o": [
+     "desto",
+     "als",
+     "wie"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Die Stadt wurde 1900 ___.",
+    "o": [
+     "gegründet",
+     "gründen",
+     "gründet"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ich bin der Ansicht, ___ Bildung wichtig ist.",
+    "o": [
+     "dass",
+     "ob",
+     "weil"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Trotz des Regens ___ das Fest statt.",
+    "o": [
+     "fand",
+     "findet",
+     "gefunden"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "kb_ex_b1_2",
+  "level": "B1",
+  "title": {
+   "darija": "Kulturbibliothek B1 – Übung: Prüfung",
+   "arabic": "Kulturbibliothek B1 – Übung: Prüfung",
+   "french": "Kulturbibliothek B1 – Übung: Prüfung",
+   "german": "Kulturbibliothek B1 – Übung: Prüfung"
+  },
+  "summary": {
+   "darija": "تمارين الكتاب الأصلي Kulturbibliothek مع الأجوبة.",
+   "arabic": "تمارين الكتاب الأصلي Kulturbibliothek مع الإجابات.",
+   "french": "Exercices originaux Kulturbibliothek avec réponses.",
+   "german": "Originale Übungen der Kulturbibliothek mit Antworten."
+  },
+  "note": {
+   "darija": "محتوى أصلي للتمرين، ماشي من كتاب تجاري.",
+   "arabic": "محتوى أصلي للتمرين، ليس من كتاب تجاري.",
+   "french": "Contenu original, pas d'un livre commercial.",
+   "german": "Originalinhalt, nicht aus einem kommerziellen Buch."
+  },
+  "questions": [
+   {
+    "q": "Zuerst möchte ich ___ , dass ...",
+    "o": [
+     "betonen",
+     "betont",
+     "betone"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Ein Vorteil ist, ___ man Zeit spart.",
+    "o": [
+     "dass",
+     "ob",
+     "als"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Im Gegensatz dazu ___ andere, dass ...",
+    "o": [
+     "meinen",
+     "meint",
+     "gemeint"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Zusammenfassend lässt sich ___, dass ...",
+    "o": [
+     "sagen",
+     "sagt",
+     "gesagt"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Man sollte die Vor- und Nachteile ___.",
+    "o": [
+     "abwägen",
+     "abwägt",
+     "abgewogen"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Es kommt darauf ___, wie man lernt.",
+    "o": [
+     "an",
+     "auf",
+     "in"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Die Zahl der Nutzer ist stark ___.",
+    "o": [
+     "gestiegen",
+     "steigen",
+     "steigt"
+    ],
+    "a": 0
+   },
+   {
+    "q": "Um erfolgreich zu sein, ___ man regelmäßig üben.",
+    "o": [
+     "muss",
+     "musst",
+     "müssen"
+    ],
+    "a": 0
+   }
+  ]
+ }
+]

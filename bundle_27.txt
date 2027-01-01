@@ -1,0 +1,547 @@
+=== FILE: lib/core/l10n/app_strings_p3.dart ===
+import '../settings/settings_provider.dart';
+import 'app_strings.dart';
+
+const Map<String, Map<AppLang, String>> appStringsPhase3 = {
+  'tileLessons': {
+    AppLang.darija: 'الدروس',
+    AppLang.arabic: 'الدروس',
+    AppLang.french: 'Leçons',
+    AppLang.german: 'Lektionen',
+  },
+  'tileLibrary': {
+    AppLang.darija: 'Kulturbibliothek 📚',
+    AppLang.arabic: 'المكتبة الثقافية 📚',
+    AppLang.french: 'Kulturbibliothek 📚',
+    AppLang.german: 'Kulturbibliothek 📚',
+  },
+  'tileGrammar': {
+    AppLang.darija: 'القواعد',
+    AppLang.arabic: 'القواعد',
+    AppLang.french: 'Grammaire',
+    AppLang.german: 'Grammatik',
+  },
+  'tileTexts': {
+    AppLang.darija: 'النصوص',
+    AppLang.arabic: 'النصوص',
+    AppLang.french: 'Textes',
+    AppLang.german: 'Texte',
+  },
+  'tileExercises': {
+    AppLang.darija: 'التمارين',
+    AppLang.arabic: 'التمارين',
+    AppLang.french: 'Exercices',
+    AppLang.german: 'Übungen',
+  },
+  'unitTexts': {
+    AppLang.darija: 'نصوص',
+    AppLang.arabic: 'نصوص',
+    AppLang.french: 'textes',
+    AppLang.german: 'Texte',
+  },
+  'unitSets': {
+    AppLang.darija: 'مجموعات',
+    AppLang.arabic: 'مجموعات',
+    AppLang.french: 'séries',
+    AppLang.german: 'Serien',
+  },
+  'translation': {
+    AppLang.darija: 'الترجمة',
+    AppLang.arabic: 'الترجمة',
+    AppLang.french: 'Traduction',
+    AppLang.german: 'Übersetzung',
+  },
+  'vocabulary': {
+    AppLang.darija: 'المفردات',
+    AppLang.arabic: 'المفردات',
+    AppLang.french: 'Vocabulaire',
+    AppLang.german: 'Wortschatz',
+  },
+  'listenText': {
+    AppLang.darija: 'سمع النص',
+    AppLang.arabic: 'استمع إلى النص',
+    AppLang.french: 'Écouter le texte',
+    AppLang.german: 'Text anhören',
+  },
+  'testMe': {
+    AppLang.darija: 'اختبر فهمك',
+    AppLang.arabic: 'اختبر فهمك',
+    AppLang.french: 'Testez votre compréhension',
+    AppLang.german: 'Teste dein Verständnis',
+  },
+  'chooseAnswer': {
+    AppLang.darija: 'اختار الجواب الصحيح',
+    AppLang.arabic: 'اختر الإجابة الصحيحة',
+    AppLang.french: 'Choisissez la bonne réponse',
+    AppLang.german: 'Wähle die richtige Antwort',
+  },
+  'correct': {
+    AppLang.darija: 'صحيح! 🎉',
+    AppLang.arabic: 'صحيح! 🎉',
+    AppLang.french: 'Correct ! 🎉',
+    AppLang.german: 'Richtig! 🎉',
+  },
+  'wrong': {
+    AppLang.darija: 'ماشي صحيح',
+    AppLang.arabic: 'إجابة خاطئة',
+    AppLang.french: 'Incorrect',
+    AppLang.german: 'Falsch',
+  },
+  'rightAnswer': {
+    AppLang.darija: 'الجواب الصحيح',
+    AppLang.arabic: 'الإجابة الصحيحة',
+    AppLang.french: 'Bonne réponse',
+    AppLang.german: 'Richtige Antwort',
+  },
+  'finish': {
+    AppLang.darija: 'إنهاء',
+    AppLang.arabic: 'إنهاء',
+    AppLang.french: 'Terminer',
+    AppLang.german: 'Beenden',
+  },
+  'yourScore': {
+    AppLang.darija: 'نتيجتك',
+    AppLang.arabic: 'نتيجتك',
+    AppLang.french: 'Votre score',
+    AppLang.german: 'Dein Ergebnis',
+  },
+  'bestScore': {
+    AppLang.darija: 'أحسن نتيجة',
+    AppLang.arabic: 'أفضل نتيجة',
+    AppLang.french: 'Meilleur score',
+    AppLang.german: 'Beste Punktzahl',
+  },
+  'tryAgain': {
+    AppLang.darija: 'عاود',
+    AppLang.arabic: 'أعد المحاولة',
+    AppLang.french: 'Réessayer',
+    AppLang.german: 'Nochmal',
+  },
+  'back': {
+    AppLang.darija: 'رجوع',
+    AppLang.arabic: 'رجوع',
+    AppLang.french: 'Retour',
+    AppLang.german: 'Zurück',
+  },
+  'question': {
+    AppLang.darija: 'السؤال',
+    AppLang.arabic: 'السؤال',
+    AppLang.french: 'Question',
+    AppLang.german: 'Frage',
+  },
+  'noteText': {
+    AppLang.darija: 'الجواب كاين فالنص، عاود قراه مزيان.',
+    AppLang.arabic: 'الإجابة موجودة في النص، أعد قراءته جيداً.',
+    AppLang.french: 'La réponse est dans le texte, relisez-le bien.',
+    AppLang.german: 'Die Antwort steht im Text. Lies ihn noch einmal.',
+  },
+};
+
+extension S3 on S {
+  String t3(String key) => appStringsPhase3[key]?[lang] ?? t(key);
+}
+
+=== FILE: lib/features/home/home_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/app_strings_p10.dart';
+import '../../core/l10n/app_strings_p3.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/content_repository.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/level_provider.dart';
+import '../../data/progress/progress_provider.dart';
+import '../course/lesson_list_screen.dart';
+import '../exercises/exercises_screen.dart';
+import '../grammar/lesson_screen.dart';
+import '../reading/reading_list_screen.dart';
+import '../settings/settings_screen.dart';
+import '../videos/videos_screen.dart';
+
+class HomeScreen extends ConsumerWidget {
+  const HomeScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final level = ref.watch(levelProvider);
+    final progress = ref.watch(progressProvider);
+    final lessons = ref.watch(lessonsProvider);
+    final textCount = (ref.watch(textsProvider).valueOrNull ?? [])
+        .where((t) => t.level == level)
+        .length;
+    final setCount = (ref.watch(exercisesProvider).valueOrNull ?? [])
+        .where((e) => e.level == level)
+        .length;
+    final videoCount = (ref.watch(videosProvider).valueOrNull ?? [])
+        .where((v) => v.level == level)
+        .length;
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(s.t('appName')),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.settings),
+            tooltip: s.t('settings'),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const SettingsScreen()),
+            ),
+          ),
+        ],
+      ),
+      body: lessons.when(
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (e, _) => Center(child: Text('$e')),
+        data: (list) => _Dashboard(
+          s: s,
+          lang: lang,
+          level: level,
+          progress: progress,
+          lessons: list,
+          textCount: textCount,
+          setCount: setCount,
+          videoCount: videoCount,
+          onLevel: (lv) => ref.read(levelProvider.notifier).set(lv),
+        ),
+      ),
+    );
+  }
+}
+
+class _Dashboard extends StatelessWidget {
+  final S s;
+  final String lang;
+  final String level;
+  final Progress progress;
+  final List<Lesson> allLessons;
+  final int textCount;
+  final int setCount;
+  final int videoCount;
+  final void Function(String) onLevel;
+
+  _Dashboard({
+    required this.s,
+    required this.lang,
+    required this.level,
+    required this.progress,
+    required List<Lesson> lessons,
+    required this.textCount,
+    required this.setCount,
+    required this.videoCount,
+    required this.onLevel,
+  }) : allLessons = lessons;
+
+  @override
+  Widget build(BuildContext context) {
+    final now = DateTime.now();
+    final theme = Theme.of(context);
+    final levels = allLevels
+        .where((lv) => allLessons.any((l) => l.level == lv))
+        .toList();
+    final lessons = allLessons.where((l) => l.level == level).toList();
+    final total = lessons.length;
+    final done =
+        lessons.where((l) => progress.completed.contains(l.id)).length;
+    final ratio = total == 0 ? 0.0 : done / total;
+    final basic = lessons.where((l) => l.kind == 'lesson').toList();
+    final library = lessons.where((l) => l.kind == 'library').toList();
+    final grammar = lessons.where((l) => l.kind == 'grammar').toList();
+    final pending =
+        lessons.where((l) => !progress.completed.contains(l.id)).toList();
+    final next = pending.isEmpty ? null : pending.first;
+
+    int doneIn(List<Lesson> l) =>
+        l.where((x) => progress.completed.contains(x.id)).length;
+
+    final recent = <Lesson>[];
+    for (final id in progress.recent) {
+      for (final l in allLessons) {
+        if (l.id == id) recent.add(l);
+      }
+    }
+
+    final goalReached = progress.todayDone(now) >= 1;
+    final streak = progress.currentStreak(now);
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    final arrow = rtl ? Icons.chevron_left : Icons.chevron_right;
+
+    void go(Widget w) {
+      Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
+    }
+
+    return ListView(
+      padding: const EdgeInsets.all(12),
+      children: [
+        if (levels.length > 1)
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 4),
+            child: Wrap(
+              spacing: 8,
+              children: [
+                for (final lv in levels)
+                  ChoiceChip(
+                    label: Text(lv),
+                    selected: lv == level,
+                    onSelected: (_) => onLevel(lv),
+                  ),
+              ],
+            ),
+          ),
+        Row(
+          children: [
+            Expanded(
+              child: _Tile(
+                icon: Icons.school,
+                color: const Color(0xFFB71C1C),
+                title: s.t3('tileLessons'),
+                subtitle: '${doneIn(basic)} / ${basic.length}',
+                onTap: () => go(const LessonListScreen(
+                    kind: 'lesson', titleKey: 'tileLessons')),
+              ),
+            ),
+            Expanded(
+              child: _Tile(
+                icon: Icons.spellcheck,
+                color: const Color(0xFF1565C0),
+                title: s.t3('tileGrammar'),
+                subtitle: '${doneIn(grammar)} / ${grammar.length}',
+                onTap: () => go(const LessonListScreen(
+                    kind: 'grammar', titleKey: 'tileGrammar')),
+              ),
+            ),
+          ],
+        ),
+        Row(
+          children: [
+            Expanded(
+              child: _Tile(
+                icon: Icons.auto_stories,
+                color: const Color(0xFF2E7D32),
+                title: s.t3('tileTexts'),
+                subtitle: '$textCount ${s.t3('unitTexts')}',
+                onTap: () => go(const ReadingListScreen()),
+              ),
+            ),
+            Expanded(
+              child: _Tile(
+                icon: Icons.quiz,
+                color: const Color(0xFFEF6C00),
+                title: s.t3('tileExercises'),
+                subtitle: '$setCount ${s.t3('unitSets')}',
+                onTap: () => go(const ExercisesScreen()),
+              ),
+            ),
+          ],
+        ),
+        Row(
+          children: [
+            Expanded(
+              child: _Tile(
+                icon: Icons.play_circle_fill,
+                color: const Color(0xFF6A1B9A),
+                title: s.t10('tileVideos'),
+                subtitle: '$videoCount ${s.t10('unitVideos')}',
+                onTap: () => go(const VideosScreen()),
+              ),
+            ),
+            Expanded(
+              child: _Tile(
+                icon: Icons.local_library,
+                color: const Color(0xFF4E342E),
+                title: 'Kulturbibliothek',
+                subtitle: '${doneIn(library)} / ${library.length}',
+                onTap: () => go(const LessonListScreen(
+                    kind: 'library', titleKey: 'tileLibrary')),
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 8),
+        Card(
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text('${s.t('currentLevel')}: $level',
+                    style: theme.textTheme.titleLarge),
+                const SizedBox(height: 12),
+                LinearProgressIndicator(
+                  value: ratio,
+                  minHeight: 10,
+                  borderRadius: BorderRadius.circular(8),
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  '${s.t('completedLessons')}: $done / $total  •  ${(ratio * 100).round()}%',
+                ),
+              ],
+            ),
+          ),
+        ),
+        IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Expanded(
+                child: Card(
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(Icons.local_fire_department,
+                            size: 32, color: theme.colorScheme.secondary),
+                        Text('$streak',
+                            style: theme.textTheme.headlineMedium),
+                        Text(s.t('streak'), textAlign: TextAlign.center),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+              Expanded(
+                child: Card(
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(
+                          goalReached ? Icons.check_circle : Icons.flag,
+                          size: 32,
+                          color: theme.colorScheme.primary,
+                        ),
+                        const SizedBox(height: 8),
+                        Text(
+                          s.t(goalReached ? 'goalDone' : 'dailyGoal'),
+                          textAlign: TextAlign.center,
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 8),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 4),
+          child: Text(s.t('nextLesson'), style: theme.textTheme.titleMedium),
+        ),
+        const SizedBox(height: 4),
+        if (next != null)
+          Card(
+            child: ListTile(
+              title: Text(pickLang(next.title, lang)),
+              subtitle: Text(pickLang(next.summary, lang)),
+              trailing: Icon(arrow),
+              onTap: () => go(LessonScreen(lesson: next)),
+            ),
+          )
+        else
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Text(s.t('allDone')),
+            ),
+          ),
+        const SizedBox(height: 8),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 4),
+          child: Text(s.t('recent'), style: theme.textTheme.titleMedium),
+        ),
+        const SizedBox(height: 4),
+        if (recent.isEmpty)
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 4),
+            child: Text(s.t('noRecent')),
+          )
+        else
+          for (final l in recent)
+            Card(
+              child: ListTile(
+                leading: const Icon(Icons.check_circle),
+                title: Text(pickLang(l.title, lang)),
+                trailing: Icon(arrow),
+                onTap: () => go(LessonScreen(lesson: l)),
+              ),
+            ),
+      ],
+    );
+  }
+}
+
+class _Tile extends StatelessWidget {
+  final IconData icon;
+  final Color color;
+  final String title;
+  final String subtitle;
+  final VoidCallback onTap;
+
+  const _Tile({
+    required this.icon,
+    required this.color,
+    required this.title,
+    required this.subtitle,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Card(
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: onTap,
+        child: SizedBox(
+          height: 140,
+          child: Padding(
+            padding: const EdgeInsets.all(12),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                CircleAvatar(
+                  radius: 26,
+                  backgroundColor: color.withAlpha(40),
+                  child: Icon(icon, color: color, size: 30),
+                ),
+                const SizedBox(height: 10),
+                Text(
+                  title,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.titleMedium
+                      ?.copyWith(fontWeight: FontWeight.bold),
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  subtitle,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.bodySmall,
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+=== FILE: test/phase18_test.dart ===
+import 'dart:io';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test('Kulturbibliothek section exists', () {
+    final home = File('lib/features/home/home_screen.dart').readAsStringSync();
+    expect(home.contains('Kulturbibliothek'), isTrue);
+    expect(home.contains("kind: 'library'"), isTrue);
+    final strings = File('lib/core/l10n/app_strings_p3.dart').readAsStringSync();
+    expect(strings.contains('tileLibrary'), isTrue);
+  });
+}

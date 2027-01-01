@@ -1,0 +1,1916 @@
+[
+ {
+  "id": "kb_a2_01",
+  "level": "A2",
+  "kind": "library",
+  "title": {
+   "darija": "السفر والمواصلات: من المحطة حتى الوصول",
+   "arabic": "السفر والمواصلات: من المحطة إلى الوصول",
+   "french": "Voyages et transports : de la gare à l'arrivée",
+   "german": "Reisen und Verkehr: Vom Bahnhof bis zur Ankunft"
+  },
+  "summary": {
+   "darija": "وحدة كاملة على السفر: تحجز التيكي، تسول على الطريق، تفهم التأخير، وتطلب المساعدة في المحطة والمطار والفندق. فيها حوار، كلمات مهمة، قواعد بحال weil و dass والمقارنة، ومعلومات على الثقافة الألمانية في السفر، ومراجعة في الأخير.",
+   "arabic": "وحدة كاملة عن السفر: حجز التذكرة، والسؤال عن الطريق، وفهم التأخير، وطلب المساعدة في المحطة والمطار والفندق. تتضمن حواراً ومفردات وقواعد مثل weil وdass والمقارنة، ومعلومات ثقافية ومراجعة ختامية.",
+   "french": "Une unité complète sur le voyage : réserver un billet, demander son chemin, comprendre un retard et demander de l'aide à la gare, à l'aéroport et à l'hôtel, avec dialogue, vocabulaire, grammaire, culture et récapitulatif.",
+   "german": "Eine komplette Einheit zum Reisen: Fahrkarte kaufen, nach dem Weg fragen, Verspätungen verstehen und am Bahnhof, am Flughafen und im Hotel um Hilfe bitten – mit Dialog, Wortschatz, Grammatik, Kultur und Wiederholung."
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "حوار في المحطة: قبل ما تسافر، سول على التيكي والثمن والوقت. قول بأدب: Ich hätte gern eine Fahrkarte nach... وزيد واش بغيتي ذهاب فقط ولا ذهاب وإياب، وواش عندك تخفيض.",
+     "arabic": "حوار في المحطة: قبل السفر اسأل عن التذكرة والسعر والوقت. قل بأدب: Ich hätte gern eine Fahrkarte nach... وحدّد هل تريد ذهاباً فقط أم ذهاباً وإياباً، وهل لديك تخفيض.",
+     "french": "Dialogue à la gare : avant de partir, demandez le billet, le prix et l'heure. Dites poliment : Ich hätte gern eine Fahrkarte nach... Précisez aller simple ou aller-retour et une éventuelle réduction.",
+     "german": "Dialog am Bahnhof: Fragen Sie vor der Reise nach Fahrkarte, Preis und Abfahrt. Höflich: Ich hätte gern eine Fahrkarte nach ... Sagen Sie auch: einfach oder hin und zurück, und ob Sie eine Ermäßigung haben."
+    },
+    "examples": [
+     {
+      "de": "Guten Tag, ich hätte gern eine Fahrkarte nach Hamburg, bitte.",
+      "ar": "مرحباً، أود تذكرة إلى هامبورغ من فضلك.",
+      "fr": "Bonjour, je voudrais un billet pour Hambourg, s'il vous plaît."
+     },
+     {
+      "de": "Einfach oder hin und zurück? – Hin und zurück, bitte.",
+      "ar": "ذهاب فقط أم ذهاب وإياب؟ – ذهاب وإياب من فضلك.",
+      "fr": "Aller simple ou aller-retour ? – Aller-retour, s'il vous plaît."
+     },
+     {
+      "de": "Wann fährt der nächste Zug ab? – Um halb zehn, Gleis vier.",
+      "ar": "متى يغادر القطار التالي؟ – في التاسعة والنصف، الرصيف أربعة.",
+      "fr": "Quand part le prochain train ? – À neuf heures et demie, voie quatre."
+     },
+     {
+      "de": "Gibt es eine Ermäßigung für Studenten?",
+      "ar": "هل يوجد تخفيض للطلاب؟",
+      "fr": "Y a-t-il une réduction pour les étudiants ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "كلمات السفر الأساسية: der Bahnhof المحطة، der Zug القطار، das Gleis الرصيف، die Abfahrt المغادرة، die Ankunft الوصول، umsteigen تبديل القطار، die Verspätung التأخير. حفظهم مع الأداة der/die/das.",
+     "arabic": "مفردات السفر الأساسية: der Bahnhof المحطة، der Zug القطار، das Gleis الرصيف، die Abfahrt المغادرة، die Ankunft الوصول، umsteigen تغيير القطار، die Verspätung التأخير. احفظها مع الأداة.",
+     "french": "Vocabulaire de base : der Bahnhof la gare, der Zug le train, das Gleis le quai, die Abfahrt le départ, die Ankunft l'arrivée, umsteigen changer, die Verspätung le retard. Apprenez l'article avec le mot.",
+     "german": "Grundwortschatz: der Bahnhof, der Zug, das Gleis, die Abfahrt, die Ankunft, umsteigen, die Verspätung. Lernen Sie jedes Wort immer mit seinem Artikel."
+    },
+    "examples": [
+     {
+      "de": "Der Zug kommt mit zehn Minuten Verspätung an.",
+      "ar": "يصل القطار متأخراً عشر دقائق.",
+      "fr": "Le train arrive avec dix minutes de retard."
+     },
+     {
+      "de": "Muss ich in Köln umsteigen?",
+      "ar": "هل يجب أن أغيّر القطار في كولونيا؟",
+      "fr": "Dois-je changer de train à Cologne ?"
+     },
+     {
+      "de": "Die Abfahrt ist um acht Uhr fünfzehn.",
+      "ar": "المغادرة في الثامنة والربع.",
+      "fr": "Le départ est à huit heures quinze."
+     },
+     {
+      "de": "Wo ist Gleis sieben, bitte?",
+      "ar": "أين الرصيف سبعة من فضلك؟",
+      "fr": "Où est la voie sept, s'il vous plaît ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "في الطريق: إلا تلفّتي، سول بأدب Entschuldigung, wie komme ich zum...؟ واستعمل geradeaus نيشان، links على اليسار، rechts على اليمين، gegenüber قبالة. سمع الجواب مزيان وعاود الاتجاهات.",
+     "arabic": "في الطريق: إذا ضللت، اسأل بأدب Entschuldigung, wie komme ich zum...؟ واستخدم geradeaus مباشرة، links يساراً، rechts يميناً، gegenüber مقابل. استمع جيداً وكرّر الاتجاهات.",
+     "french": "En chemin : si vous êtes perdu, demandez Entschuldigung, wie komme ich zum...? Retenez geradeaus tout droit, links à gauche, rechts à droite, gegenüber en face.",
+     "german": "Unterwegs: Wenn Sie sich verlaufen, fragen Sie höflich: Entschuldigung, wie komme ich zum ...? Wichtig: geradeaus, links, rechts, gegenüber. Hören Sie gut zu und wiederholen Sie den Weg."
+    },
+    "examples": [
+     {
+      "de": "Entschuldigung, wie komme ich zum Museum?",
+      "ar": "عفواً، كيف أصل إلى المتحف؟",
+      "fr": "Excusez-moi, comment aller au musée ?"
+     },
+     {
+      "de": "Gehen Sie geradeaus und dann links.",
+      "ar": "امشِ مباشرة ثم إلى اليسار.",
+      "fr": "Allez tout droit, puis à gauche."
+     },
+     {
+      "de": "Die Apotheke ist gegenüber dem Bahnhof.",
+      "ar": "الصيدلية مقابل المحطة.",
+      "fr": "La pharmacie est en face de la gare."
+     },
+     {
+      "de": "Ist es weit von hier? – Nein, nur fünf Minuten zu Fuß.",
+      "ar": "هل هو بعيد من هنا؟ – لا، خمس دقائق مشياً فقط.",
+      "fr": "C'est loin d'ici ? – Non, seulement cinq minutes à pied."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "حوار في الفندق: ملي توصل، قول عندي حجز بسميتي، وسول على الفطور، الواي فاي، وساعة الخروج. إلا كانت الغرفة فيها مشكل، قولها بأدب وطلب غرفة أخرى.",
+     "arabic": "حوار في الفندق: عند الوصول قل إن لديك حجزاً باسمك، واسأل عن الفطور والواي فاي ووقت المغادرة. وإذا كانت في الغرفة مشكلة، اذكرها بأدب واطلب غرفة أخرى.",
+     "french": "Dialogue à l'hôtel : à l'arrivée, dites que vous avez une réservation à votre nom et demandez le petit-déjeuner, le wifi et l'heure de départ. Signalez poliment tout problème de chambre.",
+     "german": "Dialog im Hotel: Sagen Sie bei der Ankunft, dass Sie ein Zimmer auf Ihren Namen reserviert haben. Fragen Sie nach Frühstück, WLAN und Abreisezeit. Melden Sie Probleme höflich an der Rezeption."
+    },
+    "examples": [
+     {
+      "de": "Guten Abend, ich habe ein Zimmer auf den Namen Elhiba reserviert.",
+      "ar": "مساء الخير، حجزت غرفة باسم Elhiba.",
+      "fr": "Bonsoir, j'ai réservé une chambre au nom d'Elhiba."
+     },
+     {
+      "de": "Um wie viel Uhr gibt es Frühstück?",
+      "ar": "في أي ساعة يُقدَّم الفطور؟",
+      "fr": "À quelle heure est le petit-déjeuner ?"
+     },
+     {
+      "de": "Das Zimmer ist sehr laut. Haben Sie ein ruhigeres Zimmer?",
+      "ar": "الغرفة صاخبة جداً. هل لديكم غرفة أهدأ؟",
+      "fr": "La chambre est très bruyante. Avez-vous une chambre plus calme ?"
+     },
+     {
+      "de": "Bis wann muss ich auschecken?",
+      "ar": "إلى أي وقت يجب أن أغادر الغرفة؟",
+      "fr": "Jusqu'à quelle heure dois-je libérer la chambre ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "القواعد: weil و dass كيدخلو الفعل المصرف لآخر الجملة. مثال: Ich fahre mit dem Zug, weil er bequem ist. راقب ترتيب الكلمات: weil + فاعل + ... + فعل في الأخير.",
+     "arabic": "القواعد: weil وdass يضعان الفعل المصرّف في آخر الجملة. مثال: Ich fahre mit dem Zug, weil er bequem ist. انتبه للترتيب: weil + فاعل + ... + فعل في النهاية.",
+     "french": "Grammaire : weil et dass envoient le verbe conjugué à la fin. Exemple : Ich fahre mit dem Zug, weil er bequem ist. Ordre : weil + sujet + ... + verbe à la fin.",
+     "german": "Grammatik: Bei weil und dass steht das konjugierte Verb am Satzende. Beispiel: Ich fahre mit dem Zug, weil er bequem ist. Reihenfolge: weil + Subjekt + ... + Verb am Ende."
+    },
+    "examples": [
+     {
+      "de": "Ich nehme den Bus, weil er billiger ist.",
+      "ar": "آخذ الحافلة لأنها أرخص.",
+      "fr": "Je prends le bus parce qu'il est moins cher."
+     },
+     {
+      "de": "Er sagt, dass der Zug heute Verspätung hat.",
+      "ar": "يقول إن القطار متأخر اليوم.",
+      "fr": "Il dit que le train a du retard aujourd'hui."
+     },
+     {
+      "de": "Wir bleiben zu Hause, weil es stark regnet.",
+      "ar": "نبقى في البيت لأن المطر غزير.",
+      "fr": "Nous restons à la maison parce qu'il pleut fort."
+     },
+     {
+      "de": "Ich weiß, dass du morgen nach Berlin fährst.",
+      "ar": "أعلم أنك تسافر غداً إلى برلين.",
+      "fr": "Je sais que tu pars demain à Berlin."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "القواعد: المقارنة بـ -er و als، والأفضلية بـ am ...-sten. schnell → schneller als → am schnellsten. وكاينين كلمات شاذة: gut → besser → am besten، viel → mehr → am meisten.",
+     "arabic": "القواعد: المقارنة بـ-er وals، والتفضيل بـam ...-sten. schnell أسرع، الأسرع. وكلمات شاذة: gut → besser → am besten، viel → mehr → am meisten.",
+     "french": "Grammaire : comparatif en -er + als, superlatif en am ...-sten. schnell, schneller als, am schnellsten. Irréguliers : gut, besser, am besten ; viel, mehr, am meisten.",
+     "german": "Grammatik: Komparativ mit -er und als, Superlativ mit am ...-sten: schnell, schneller als, am schnellsten. Unregelmäßig: gut, besser, am besten; viel, mehr, am meisten."
+    },
+    "examples": [
+     {
+      "de": "Der Zug ist schneller als der Bus.",
+      "ar": "القطار أسرع من الحافلة.",
+      "fr": "Le train est plus rapide que le bus."
+     },
+     {
+      "de": "Dieses Hotel ist teurer als das andere.",
+      "ar": "هذا الفندق أغلى من الآخر.",
+      "fr": "Cet hôtel est plus cher que l'autre."
+     },
+     {
+      "de": "Im Sommer ist es hier am schönsten.",
+      "ar": "في الصيف يكون الجو هنا الأجمل.",
+      "fr": "En été, c'est ici le plus beau."
+     },
+     {
+      "de": "Mit dem Fahrrad bin ich am schnellsten in der Stadt.",
+      "ar": "بالدراجة أكون الأسرع في المدينة.",
+      "fr": "À vélo, je suis le plus rapide en ville."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "المطار والأمتعة: der Flug الرحلة، der Koffer الحقيبة، das Gepäck الأمتعة، der Ausweis بطاقة الهوية، die Kontrolle المراقبة. وصل بكري، وخلي الأوراق قريبة، وسول إلا ما فهمتيش الإعلان.",
+     "arabic": "المطار والأمتعة: der Flug الرحلة، der Koffer الحقيبة، das Gepäck الأمتعة، der Ausweis بطاقة الهوية، die Kontrolle المراقبة. اصل مبكراً واحتفظ بأوراقك قريبة واسأل إن لم تفهم الإعلان.",
+     "french": "Aéroport et bagages : der Flug le vol, der Koffer la valise, das Gepäck les bagages, der Ausweis la pièce d'identité, die Kontrolle le contrôle. Arrivez tôt et gardez vos papiers à portée de main.",
+     "german": "Flughafen und Gepäck: der Flug, der Koffer, das Gepäck, der Ausweis, die Kontrolle. Kommen Sie früh, halten Sie Ihre Papiere bereit und fragen Sie nach, wenn Sie eine Durchsage nicht verstehen."
+    },
+    "examples": [
+     {
+      "de": "Mein Flug geht um sechs Uhr morgens.",
+      "ar": "رحلتي في السادسة صباحاً.",
+      "fr": "Mon vol part à six heures du matin."
+     },
+     {
+      "de": "Wo kann ich mein Gepäck abholen?",
+      "ar": "أين يمكنني استلام أمتعتي؟",
+      "fr": "Où puis-je récupérer mes bagages ?"
+     },
+     {
+      "de": "Ihr Ausweis und Ihre Bordkarte, bitte.",
+      "ar": "بطاقة هويتك وبطاقة الصعود من فضلك.",
+      "fr": "Votre pièce d'identité et votre carte d'embarquement, s'il vous plaît."
+     },
+     {
+      "de": "Mein Koffer ist leider nicht angekommen.",
+      "ar": "للأسف لم تصل حقيبتي.",
+      "fr": "Ma valise n'est malheureusement pas arrivée."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "ثقافة: في ألمانيا الناس كيحترمو الوقت بزاف، والقطارات والحافلات عندهم جداول دقيقة. التيكي خاصو يكون صالح قبل ما تركب، وفي بزاف ديال المدن خاصك تطبعو/تفعّلو. وخلي بلاصتك للكبار والحوامل.",
+     "arabic": "ثقافة: في ألمانيا يحترم الناس الوقت كثيراً، وللقطارات والحافلات جداول دقيقة. يجب أن تكون التذكرة صالحة قبل الركوب، وفي مدن كثيرة يجب ختمها أو تفعيلها. واترك مقعدك لكبار السن والحوامل.",
+     "french": "Culture : en Allemagne, la ponctualité compte beaucoup et les horaires sont précis. Le billet doit être valide avant de monter ; dans beaucoup de villes, il faut le composter. Laissez votre place aux personnes âgées.",
+     "german": "Kultur: In Deutschland ist Pünktlichkeit wichtig, Züge und Busse fahren nach genauen Fahrplänen. Die Fahrkarte muss vor der Fahrt gültig sein; in vielen Städten muss man sie entwerten. Überlassen Sie älteren Menschen Ihren Sitzplatz."
+    },
+    "examples": [
+     {
+      "de": "Entschuldigung, ist dieser Platz noch frei?",
+      "ar": "عفواً، هل هذا المقعد ما زال فارغاً؟",
+      "fr": "Excusez-moi, cette place est-elle encore libre ?"
+     },
+     {
+      "de": "Bitte steigen Sie hinten ein und vorne aus.",
+      "ar": "من فضلكم اصعدوا من الخلف وانزلوا من الأمام.",
+      "fr": "Veuillez monter à l'arrière et descendre à l'avant."
+     },
+     {
+      "de": "Die Fahrkarten werden im Zug kontrolliert.",
+      "ar": "تُراقَب التذاكر داخل القطار.",
+      "fr": "Les billets sont contrôlés dans le train."
+     },
+     {
+      "de": "Wir müssen pünktlich am Bahnhof sein.",
+      "ar": "يجب أن نكون في المحطة في الوقت المحدد.",
+      "fr": "Nous devons être à la gare à l'heure."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "مشاكل في السفر: إلا ضاع ليك التيكي ولا تأخر القطار ولا سديتي الطريق، بقى هادئ وطلب المساعدة: Können Sie mir bitte helfen? شرح المشكل بجملة قصيرة وسول على الحل البديل.",
+     "arabic": "مشاكل السفر: إذا ضاعت تذكرتك أو تأخر القطار أو أُغلق الطريق، ابقَ هادئاً واطلب المساعدة: Können Sie mir bitte helfen? اشرح المشكلة بجملة قصيرة واسأل عن الحل البديل.",
+     "french": "Problèmes de voyage : billet perdu, train en retard ou route fermée, restez calme et demandez : Können Sie mir bitte helfen ? Expliquez brièvement et demandez une alternative.",
+     "german": "Probleme unterwegs: Fahrkarte verloren, Zug verspätet oder Straße gesperrt – bleiben Sie ruhig und bitten Sie um Hilfe: Können Sie mir bitte helfen? Erklären Sie kurz das Problem und fragen Sie nach einer Alternative."
+    },
+    "examples": [
+     {
+      "de": "Können Sie mir bitte helfen? Ich habe mich verlaufen.",
+      "ar": "هل يمكنك مساعدتي من فضلك؟ لقد ضللت الطريق.",
+      "fr": "Pouvez-vous m'aider, s'il vous plaît ? Je me suis perdu."
+     },
+     {
+      "de": "Der Zug fällt aus. Gibt es einen anderen Zug?",
+      "ar": "أُلغي القطار. هل يوجد قطار آخر؟",
+      "fr": "Le train est supprimé. Y a-t-il un autre train ?"
+     },
+     {
+      "de": "Ich habe meine Fahrkarte verloren. Was kann ich tun?",
+      "ar": "فقدت تذكرتي. ماذا يمكنني أن أفعل؟",
+      "fr": "J'ai perdu mon billet. Que puis-je faire ?"
+     },
+     {
+      "de": "Die Straße ist gesperrt, wir müssen einen Umweg fahren.",
+      "ar": "الطريق مغلق، يجب أن نسلك طريقاً بديلاً.",
+      "fr": "La route est fermée, nous devons faire un détour."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "مراجعة الوحدة: دابا تقدر تشري التيكي، تسول على الطريق، تفهم التأخير، وتتكلم في الفندق والمطار. عاود الكلمات بصوت عالي، وكتب خمسة جمل بـ weil، وقارن بين جوج وسائل نقل بـ als.",
+     "arabic": "مراجعة الوحدة: الآن تستطيع شراء التذكرة والسؤال عن الطريق وفهم التأخير والتحدث في الفندق والمطار. كرّر المفردات بصوت مرتفع، واكتب خمس جمل بـweil، وقارن بين وسيلتي نقل بـals.",
+     "french": "Récapitulatif : vous savez acheter un billet, demander votre chemin, comprendre un retard et parler à l'hôtel et à l'aéroport. Répétez le vocabulaire, écrivez cinq phrases avec weil et comparez deux transports avec als.",
+     "german": "Wiederholung: Sie können jetzt eine Fahrkarte kaufen, nach dem Weg fragen, Verspätungen verstehen und im Hotel und am Flughafen sprechen. Wiederholen Sie die Wörter laut, schreiben Sie fünf Sätze mit weil und vergleichen Sie zwei Verkehrsmittel mit als."
+    },
+    "examples": [
+     {
+      "de": "Ich fahre lieber mit dem Zug, weil ich dort lesen kann.",
+      "ar": "أفضّل السفر بالقطار لأنني أستطيع القراءة فيه.",
+      "fr": "Je préfère le train parce que je peux y lire."
+     },
+     {
+      "de": "Der nächste Bus ist schneller als dieser.",
+      "ar": "الحافلة التالية أسرع من هذه.",
+      "fr": "Le prochain bus est plus rapide que celui-ci."
+     },
+     {
+      "de": "Weißt du, dass wir morgen umsteigen müssen?",
+      "ar": "هل تعلم أننا يجب أن نغيّر القطار غداً؟",
+      "fr": "Sais-tu que nous devons changer de train demain ?"
+     },
+     {
+      "de": "Gute Reise und kommen Sie gut an!",
+      "ar": "رحلة سعيدة ووصولاً سالماً!",
+      "fr": "Bon voyage et bonne arrivée !"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kb_a2_02",
+  "level": "A2",
+  "kind": "library",
+  "title": {
+   "darija": "الصحة والجسم: عند الطبيب وفي الصيدلية",
+   "arabic": "الصحة والجسم: عند الطبيب وفي الصيدلية",
+   "french": "Santé et corps : chez le médecin et à la pharmacie",
+   "german": "Gesundheit und Körper: Beim Arzt und in der Apotheke"
+  },
+  "summary": {
+   "darija": "وحدة على الصحة: توصف الألم والأعراض، تحجز موعد، تفهم نصائح الطبيب، وتشري الدواء من الصيدلية. فيها حوار وكلمات الجسم وقواعد بحال sollen و dürfen و seit، وثقافة النظام الصحي، ومراجعة.",
+   "arabic": "وحدة عن الصحة: وصف الألم والأعراض، حجز موعد، فهم نصائح الطبيب، وشراء الدواء من الصيدلية. تتضمن حواراً ومفردات الجسم وقواعد sollen وdürfen وseit، وثقافة النظام الصحي ومراجعة.",
+   "french": "Une unité sur la santé : décrire douleurs et symptômes, prendre rendez-vous, comprendre les conseils du médecin et acheter des médicaments, avec dialogue, vocabulaire du corps, grammaire, culture et récapitulatif.",
+   "german": "Eine Einheit zur Gesundheit: Schmerzen und Symptome beschreiben, einen Termin machen, den Rat des Arztes verstehen und Medikamente in der Apotheke kaufen – mit Dialog, Körperwortschatz, Grammatik, Kultur und Wiederholung."
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "حوار حجز الموعد: اتصل بالعيادة، قول سميتك وشنو عندك، وسول على أقرب موعد. إلا كانت الحالة مستعجلة قول dringend، وخد معاك بطاقة التأمين الصحي.",
+     "arabic": "حوار حجز الموعد: اتصل بالعيادة، اذكر اسمك وشكواك، واسأل عن أقرب موعد. إن كانت الحالة مستعجلة قل dringend، وخذ معك بطاقة التأمين الصحي.",
+     "french": "Dialogue pour un rendez-vous : appelez le cabinet, donnez votre nom et vos symptômes, demandez le rendez-vous le plus proche. Si c'est urgent, dites dringend et apportez votre carte d'assurance.",
+     "german": "Dialog Termin: Rufen Sie in der Praxis an, nennen Sie Ihren Namen und Ihre Beschwerden und fragen Sie nach dem nächsten Termin. Wenn es dringend ist, sagen Sie das und bringen Sie Ihre Versichertenkarte mit."
+    },
+    "examples": [
+     {
+      "de": "Guten Tag, ich hätte gern einen Termin bei Frau Doktor Sommer.",
+      "ar": "مرحباً، أود موعداً عند الدكتورة زومر.",
+      "fr": "Bonjour, je voudrais un rendez-vous chez la docteure Sommer."
+     },
+     {
+      "de": "Ich habe seit zwei Tagen Fieber. Geht es heute noch?",
+      "ar": "عندي حمى منذ يومين. هل يمكن اليوم؟",
+      "fr": "J'ai de la fièvre depuis deux jours. Est-ce possible aujourd'hui ?"
+     },
+     {
+      "de": "Bringen Sie bitte Ihre Versichertenkarte mit.",
+      "ar": "أحضر بطاقة التأمين من فضلك.",
+      "fr": "Apportez votre carte d'assurance, s'il vous plaît."
+     },
+     {
+      "de": "Passt Ihnen morgen um neun Uhr? – Ja, das passt gut.",
+      "ar": "هل يناسبك غداً في التاسعة؟ – نعم، يناسبني جيداً.",
+      "fr": "Demain à neuf heures vous convient-il ? – Oui, très bien."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "كلمات الجسم: der Kopf الرأس، der Hals الحلق/العنق، der Rücken الظهر، der Bauch البطن، das Bein الساق، der Arm الذراع، das Auge العين، der Zahn السن. الألم كيتقال بـ -schmerzen: Kopfschmerzen صداع.",
+     "arabic": "مفردات الجسم: der Kopf الرأس، der Hals الحلق، der Rücken الظهر، der Bauch البطن، das Bein الساق، der Arm الذراع، das Auge العين، der Zahn السن. الألم يُقال بـ-schmerzen مثل Kopfschmerzen صداع.",
+     "french": "Le corps : der Kopf la tête, der Hals la gorge, der Rücken le dos, der Bauch le ventre, das Bein la jambe, der Arm le bras, das Auge l'œil, der Zahn la dent. La douleur se dit avec -schmerzen : Kopfschmerzen.",
+     "german": "Der Körper: der Kopf, der Hals, der Rücken, der Bauch, das Bein, der Arm, das Auge, der Zahn. Schmerzen bildet man mit -schmerzen, zum Beispiel Kopfschmerzen oder Rückenschmerzen."
+    },
+    "examples": [
+     {
+      "de": "Ich habe starke Kopfschmerzen.",
+      "ar": "عندي صداع شديد.",
+      "fr": "J'ai de forts maux de tête."
+     },
+     {
+      "de": "Mein Rücken tut seit gestern weh.",
+      "ar": "ظهري يؤلمني منذ أمس.",
+      "fr": "J'ai mal au dos depuis hier."
+     },
+     {
+      "de": "Sie hat Halsschmerzen und Husten.",
+      "ar": "عندها ألم في الحلق وسعال.",
+      "fr": "Elle a mal à la gorge et elle tousse."
+     },
+     {
+      "de": "Der Zahnarzt untersucht meine Zähne.",
+      "ar": "طبيب الأسنان يفحص أسناني.",
+      "fr": "Le dentiste examine mes dents."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "وصف الأعراض: قول من إمتى، فين كيوجعك، وشحال قوي الألم. استعمل seit + مدة: seit gestern، seit einer Woche. وزيد أعراض أخرى بحال Fieber حمى، Husten سعال، müde عيّان.",
+     "arabic": "وصف الأعراض: قل منذ متى، وأين يؤلمك، ومدى قوة الألم. استخدم seit مع المدة: seit gestern، seit einer Woche. وأضف أعراضاً أخرى مثل Fieber حمى وHusten سعال.",
+     "french": "Décrire les symptômes : depuis quand, où et à quel point ça fait mal. Utilisez seit + durée : seit gestern, seit einer Woche. Ajoutez Fieber fièvre, Husten toux, müde fatigué.",
+     "german": "Symptome beschreiben: Sagen Sie, seit wann, wo und wie stark es wehtut. Mit seit plus Zeitangabe: seit gestern, seit einer Woche. Weitere Wörter: das Fieber, der Husten, müde."
+    },
+    "examples": [
+     {
+      "de": "Ich bin seit drei Tagen erkältet.",
+      "ar": "أنا مصاب بالزكام منذ ثلاثة أيام.",
+      "fr": "Je suis enrhumé depuis trois jours."
+     },
+     {
+      "de": "Mir ist schwindelig und ich fühle mich schwach.",
+      "ar": "أشعر بالدوار والضعف.",
+      "fr": "J'ai des vertiges et je me sens faible."
+     },
+     {
+      "de": "Der Schmerz ist hier, im linken Bein.",
+      "ar": "الألم هنا، في الساق اليسرى.",
+      "fr": "La douleur est ici, dans la jambe gauche."
+     },
+     {
+      "de": "Nachts kann ich wegen des Hustens nicht schlafen.",
+      "ar": "ليلاً لا أستطيع النوم بسبب السعال.",
+      "fr": "La nuit, je ne peux pas dormir à cause de la toux."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "حوار عند الطبيب: الطبيب غادي يسولك Was fehlt Ihnen? و Seit wann? و Haben Sie Allergien? جاوب بجمل قصيرة وواضحة، وسول إلا ما فهمتيش: Können Sie das bitte wiederholen?",
+     "arabic": "حوار عند الطبيب: سيسألك الطبيب Was fehlt Ihnen? وSeit wann? وHaben Sie Allergien? أجب بجمل قصيرة واضحة، واسأل إن لم تفهم: Können Sie das bitte wiederholen?",
+     "french": "Dialogue chez le médecin : il demandera Was fehlt Ihnen ?, Seit wann ?, Haben Sie Allergien ? Répondez brièvement et demandez : Können Sie das bitte wiederholen ?",
+     "german": "Dialog beim Arzt: Der Arzt fragt: Was fehlt Ihnen? Seit wann? Haben Sie Allergien? Antworten Sie kurz und klar. Wenn Sie etwas nicht verstehen: Können Sie das bitte wiederholen?"
+    },
+    "examples": [
+     {
+      "de": "Was fehlt Ihnen? – Ich habe Bauchschmerzen.",
+      "ar": "ما الذي يؤلمك؟ – عندي ألم في البطن.",
+      "fr": "Qu'est-ce qui ne va pas ? – J'ai mal au ventre."
+     },
+     {
+      "de": "Haben Sie eine Allergie gegen Medikamente?",
+      "ar": "هل لديك حساسية من الأدوية؟",
+      "fr": "Avez-vous une allergie aux médicaments ?"
+     },
+     {
+      "de": "Machen Sie bitte den Mund auf und sagen Sie A.",
+      "ar": "افتح فمك من فضلك وقل آ.",
+      "fr": "Ouvrez la bouche et dites A, s'il vous plaît."
+     },
+     {
+      "de": "Können Sie das bitte langsam wiederholen?",
+      "ar": "هل يمكنك تكرار ذلك ببطء من فضلك؟",
+      "fr": "Pouvez-vous répéter lentement, s'il vous plaît ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "القواعد: sollen للنصيحة والواجب من عند الطبيب، و dürfen للإذن والمنع. Sie sollen viel Wasser trinken. Sie dürfen keinen Sport machen. الفعل الثاني كيبقى في المصدر في آخر الجملة.",
+     "arabic": "القواعد: sollen للنصيحة والواجب من الطبيب، وdürfen للإذن والمنع. Sie sollen viel Wasser trinken. Sie dürfen keinen Sport machen. الفعل الثاني يبقى مصدراً في آخر الجملة.",
+     "french": "Grammaire : sollen pour le conseil du médecin, dürfen pour la permission et l'interdiction. Sie sollen viel Wasser trinken. Sie dürfen keinen Sport machen. Le second verbe reste à l'infinitif à la fin.",
+     "german": "Grammatik: sollen für den Rat des Arztes, dürfen für Erlaubnis und Verbot. Sie sollen viel Wasser trinken. Sie dürfen keinen Sport machen. Das zweite Verb steht als Infinitiv am Ende."
+    },
+    "examples": [
+     {
+      "de": "Sie sollen drei Tage im Bett bleiben.",
+      "ar": "يجب أن تبقى في السرير ثلاثة أيام.",
+      "fr": "Vous devez rester au lit trois jours."
+     },
+     {
+      "de": "Darf ich mit diesem Medikament Auto fahren?",
+      "ar": "هل يمكنني قيادة السيارة مع هذا الدواء؟",
+      "fr": "Puis-je conduire avec ce médicament ?"
+     },
+     {
+      "de": "Du sollst weniger Zucker essen.",
+      "ar": "ينبغي أن تأكل سكراً أقل.",
+      "fr": "Tu devrais manger moins de sucre."
+     },
+     {
+      "de": "Kinder dürfen hier nicht rauchen.",
+      "ar": "لا يُسمح للأطفال بالتدخين هنا.",
+      "fr": "Les enfants ne doivent pas fumer ici."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "القواعد: seit كتستعمل مع الحاضر لشي حاجة بدات في الماضي وباقية دابا، وكتاخد Dativ: seit einem Monat، seit letzter Woche. ما تقولش الماضي البسيط مع seit في هاد المعنى.",
+     "arabic": "القواعد: seit تُستخدم مع الحاضر لشيء بدأ في الماضي وما زال مستمراً، وتأخذ حالة الجر Dativ: seit einem Monat، seit letzter Woche.",
+     "french": "Grammaire : seit s'utilise au présent pour une situation commencée dans le passé et qui continue, avec le datif : seit einem Monat, seit letzter Woche.",
+     "german": "Grammatik: seit steht mit Präsens für etwas, das in der Vergangenheit begann und noch dauert, und verlangt den Dativ: seit einem Monat, seit letzter Woche."
+    },
+    "examples": [
+     {
+      "de": "Ich lerne seit einem Jahr Deutsch.",
+      "ar": "أتعلم الألمانية منذ سنة.",
+      "fr": "J'apprends l'allemand depuis un an."
+     },
+     {
+      "de": "Sie wohnt seit letzter Woche in München.",
+      "ar": "تسكن في ميونيخ منذ الأسبوع الماضي.",
+      "fr": "Elle habite à Munich depuis la semaine dernière."
+     },
+     {
+      "de": "Wir warten seit einer Stunde auf den Arzt.",
+      "ar": "ننتظر الطبيب منذ ساعة.",
+      "fr": "Nous attendons le médecin depuis une heure."
+     },
+     {
+      "de": "Seit wann hast du diese Schmerzen?",
+      "ar": "منذ متى عندك هذه الآلام؟",
+      "fr": "Depuis quand as-tu ces douleurs ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "في الصيدلية: عطي الوصفة das Rezept، وسول كيفاش تاخد الدواء: شحال من مرة في النهار، قبل ولا بعد الماكلة. إلا ما عندكش وصفة، شرح الأعراض وطلب نصيحة.",
+     "arabic": "في الصيدلية: قدّم الوصفة das Rezept واسأل كيف تأخذ الدواء: كم مرة في اليوم، قبل الأكل أم بعده. وإن لم تكن لديك وصفة، اشرح الأعراض واطلب النصيحة.",
+     "french": "À la pharmacie : donnez l'ordonnance, das Rezept, et demandez comment prendre le médicament : combien de fois par jour, avant ou après les repas.",
+     "german": "In der Apotheke: Geben Sie das Rezept ab und fragen Sie, wie Sie das Medikament nehmen sollen: wie oft am Tag, vor oder nach dem Essen. Ohne Rezept erklären Sie Ihre Symptome und bitten um Rat."
+    },
+    "examples": [
+     {
+      "de": "Hier ist mein Rezept, bitte.",
+      "ar": "هذه وصفتي من فضلك.",
+      "fr": "Voici mon ordonnance, s'il vous plaît."
+     },
+     {
+      "de": "Wie oft muss ich die Tabletten nehmen?",
+      "ar": "كم مرة يجب أن آخذ الأقراص؟",
+      "fr": "Combien de fois dois-je prendre les comprimés ?"
+     },
+     {
+      "de": "Nehmen Sie eine Tablette nach dem Essen.",
+      "ar": "خذ قرصاً واحداً بعد الأكل.",
+      "fr": "Prenez un comprimé après le repas."
+     },
+     {
+      "de": "Haben Sie etwas gegen Halsschmerzen?",
+      "ar": "هل لديكم شيء ضد ألم الحلق؟",
+      "fr": "Avez-vous quelque chose contre le mal de gorge ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "ثقافة: في ألمانيا التأمين الصحي إجباري، وكل واحد عندو بطاقة تأمين. الطبيب العام Hausarzt هو أول واحد كتمشي عندو، وهو كيصيفطك عند المختص إلا احتاجيتي. في الطوارئ اتصل بـ 112.",
+     "arabic": "ثقافة: في ألمانيا التأمين الصحي إلزامي ولكل شخص بطاقة تأمين. طبيب الأسرة Hausarzt هو أول من تزوره، وهو يحوّلك إلى المختص عند الحاجة. في الطوارئ اتصل بـ112.",
+     "french": "Culture : en Allemagne, l'assurance maladie est obligatoire et chacun a sa carte. Le Hausarzt, médecin généraliste, est le premier contact ; il vous envoie chez le spécialiste si besoin. Urgences : 112.",
+     "german": "Kultur: In Deutschland ist die Krankenversicherung Pflicht, jeder hat eine Versichertenkarte. Der Hausarzt ist die erste Anlaufstelle und überweist Sie bei Bedarf an einen Facharzt. Im Notfall wählen Sie 112."
+    },
+    "examples": [
+     {
+      "de": "Mein Hausarzt hat mich zum Facharzt überwiesen.",
+      "ar": "حوّلني طبيب الأسرة إلى الطبيب المختص.",
+      "fr": "Mon médecin généraliste m'a envoyé chez le spécialiste."
+     },
+     {
+      "de": "Im Notfall rufen Sie die 112 an.",
+      "ar": "في حالة الطوارئ اتصل بـ112.",
+      "fr": "En cas d'urgence, appelez le 112."
+     },
+     {
+      "de": "Die Krankenkasse bezahlt einen Teil der Kosten.",
+      "ar": "يدفع صندوق التأمين جزءاً من التكاليف.",
+      "fr": "La caisse d'assurance paie une partie des frais."
+     },
+     {
+      "de": "Ich brauche eine Krankschreibung für die Arbeit.",
+      "ar": "أحتاج شهادة مرضية للعمل.",
+      "fr": "J'ai besoin d'un arrêt maladie pour le travail."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "حياة صحية: النوم الكافي، الحركة كل نهار، والماكلة المتوازنة كيعاونو الجسم. تكلم على عاداتك بـ jeden Tag و zweimal pro Woche، وعلى النصائح بـ man soll.",
+     "arabic": "حياة صحية: النوم الكافي والحركة اليومية والأكل المتوازن تساعد الجسم. تحدث عن عاداتك بـjeden Tag وzweimal pro Woche، وعن النصائح بـman soll.",
+     "french": "Vie saine : bien dormir, bouger chaque jour et manger équilibré aident le corps. Parlez de vos habitudes avec jeden Tag et zweimal pro Woche, des conseils avec man soll.",
+     "german": "Gesund leben: Genug Schlaf, Bewegung jeden Tag und ausgewogenes Essen helfen dem Körper. Über Gewohnheiten sprechen Sie mit jeden Tag und zweimal pro Woche, über Ratschläge mit man soll."
+    },
+    "examples": [
+     {
+      "de": "Ich gehe jeden Tag eine halbe Stunde spazieren.",
+      "ar": "أتمشى كل يوم نصف ساعة.",
+      "fr": "Je me promène une demi-heure chaque jour."
+     },
+     {
+      "de": "Man soll genug Wasser trinken.",
+      "ar": "ينبغي شرب ماء كافٍ.",
+      "fr": "Il faut boire assez d'eau."
+     },
+     {
+      "de": "Sie macht zweimal pro Woche Yoga.",
+      "ar": "تمارس اليوغا مرتين في الأسبوع.",
+      "fr": "Elle fait du yoga deux fois par semaine."
+     },
+     {
+      "de": "Zu wenig Schlaf macht müde und krank.",
+      "ar": "قلة النوم تُتعب وتُمرض.",
+      "fr": "Trop peu de sommeil fatigue et rend malade."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "مراجعة الوحدة: دابا تقدر تحجز موعد، توصف الألم بـ seit، تفهم نصائح sollen و dürfen، وتشري الدواء. كتب حوار قصير عند الطبيب وعاودو بصوت عالي مع صاحبك.",
+     "arabic": "مراجعة الوحدة: الآن تستطيع حجز موعد ووصف الألم بـseit وفهم نصائح sollen وdürfen وشراء الدواء. اكتب حواراً قصيراً عند الطبيب وكرّره بصوت مرتفع.",
+     "french": "Récapitulatif : vous savez prendre rendez-vous, décrire une douleur avec seit, comprendre sollen et dürfen et acheter des médicaments. Écrivez un court dialogue chez le médecin et jouez-le à voix haute.",
+     "german": "Wiederholung: Sie können jetzt einen Termin machen, Schmerzen mit seit beschreiben, sollen und dürfen verstehen und Medikamente kaufen. Schreiben Sie einen kurzen Dialog beim Arzt und sprechen Sie ihn laut nach."
+    },
+    "examples": [
+     {
+      "de": "Ich habe seit Montag Husten und soll zu Hause bleiben.",
+      "ar": "عندي سعال منذ الاثنين ويجب أن أبقى في البيت.",
+      "fr": "Je tousse depuis lundi et je dois rester à la maison."
+     },
+     {
+      "de": "Darf ich morgen wieder arbeiten?",
+      "ar": "هل يمكنني العمل غداً من جديد؟",
+      "fr": "Puis-je retravailler demain ?"
+     },
+     {
+      "de": "Gute Besserung! Ruhen Sie sich gut aus.",
+      "ar": "بالشفاء العاجل! استرح جيداً.",
+      "fr": "Bon rétablissement ! Reposez-vous bien."
+     },
+     {
+      "de": "Vielen Dank, Herr Doktor. Auf Wiedersehen!",
+      "ar": "شكراً جزيلاً يا دكتور. إلى اللقاء!",
+      "fr": "Merci beaucoup, docteur. Au revoir !"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kb_a2_03",
+  "level": "A2",
+  "kind": "library",
+  "title": {
+   "darija": "السكن والانتقال: شقة جديدة وحياة جديدة",
+   "arabic": "السكن والانتقال: شقة جديدة وحياة جديدة",
+   "french": "Logement et déménagement : un nouvel appartement",
+   "german": "Wohnung und Umzug: Neue Wohnung, neues Leben"
+  },
+  "summary": {
+   "darija": "وحدة على السكن: تقلب على شقة، تفهم الإعلان والعقد، تنتقل وتنظم الدار، وتتكلم مع الجيران ومول الدار. فيها حوار وكلمات الدار وقواعد بحال حروف الجر مع Dativ و Akkusativ و weil، وثقافة السكن في ألمانيا، ومراجعة.",
+   "arabic": "وحدة عن السكن: البحث عن شقة، فهم الإعلان والعقد، الانتقال وتنظيم البيت، والتحدث مع الجيران والمؤجّر. تتضمن حواراً ومفردات المنزل وقواعد حروف الجر مع حالتي الجر والنصب، وثقافة السكن ومراجعة.",
+   "french": "Une unité sur le logement : chercher un appartement, comprendre l'annonce et le contrat, déménager, s'installer et parler aux voisins et au propriétaire, avec dialogue, vocabulaire, grammaire, culture et récapitulatif.",
+   "german": "Eine Einheit zum Wohnen: Wohnung suchen, Anzeige und Vertrag verstehen, umziehen, sich einrichten und mit Nachbarn und Vermieter sprechen – mit Dialog, Wortschatz, Grammatik, Kultur und Wiederholung."
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "حوار زيارة شقة: سول على عدد الغرف، الطابق، الكراء، والمصاريف الإضافية Nebenkosten. شوف المطبخ والحمام والنوافذ، وسول واش الحي هادئ وقريب من المواصلات.",
+     "arabic": "حوار زيارة شقة: اسأل عن عدد الغرف والطابق والإيجار والمصاريف الإضافية Nebenkosten. انظر إلى المطبخ والحمام والنوافذ، واسأل إن كان الحي هادئاً وقريباً من المواصلات.",
+     "french": "Dialogue visite d'appartement : demandez le nombre de pièces, l'étage, le loyer et les charges, Nebenkosten. Regardez cuisine, salle de bain et fenêtres, et demandez si le quartier est calme.",
+     "german": "Dialog Wohnungsbesichtigung: Fragen Sie nach Zimmerzahl, Stockwerk, Miete und Nebenkosten. Sehen Sie sich Küche, Bad und Fenster an und fragen Sie, ob die Gegend ruhig und gut angebunden ist."
+    },
+    "examples": [
+     {
+      "de": "Guten Tag, ich interessiere mich für die Wohnung.",
+      "ar": "مرحباً، أنا مهتم بالشقة.",
+      "fr": "Bonjour, je suis intéressé par l'appartement."
+     },
+     {
+      "de": "Wie hoch ist die Miete mit Nebenkosten?",
+      "ar": "كم الإيجار مع المصاريف الإضافية؟",
+      "fr": "Quel est le loyer charges comprises ?"
+     },
+     {
+      "de": "In welchem Stock liegt die Wohnung?",
+      "ar": "في أي طابق تقع الشقة؟",
+      "fr": "À quel étage se trouve l'appartement ?"
+     },
+     {
+      "de": "Ist die Gegend ruhig? Gibt es einen Supermarkt in der Nähe?",
+      "ar": "هل المنطقة هادئة؟ هل يوجد سوبر ماركت قريب؟",
+      "fr": "Le quartier est-il calme ? Y a-t-il un supermarché près d'ici ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "كلمات الدار: die Küche المطبخ، das Wohnzimmer الصالون، das Schlafzimmer غرفة النوم، das Badezimmer الحمام، der Balkon الشرفة، der Keller القبو، die Treppe الدرج، der Aufzug المصعد.",
+     "arabic": "مفردات المنزل: die Küche المطبخ، das Wohnzimmer غرفة المعيشة، das Schlafzimmer غرفة النوم، das Badezimmer الحمام، der Balkon الشرفة، der Keller القبو، die Treppe الدرج، der Aufzug المصعد.",
+     "french": "La maison : die Küche la cuisine, das Wohnzimmer le salon, das Schlafzimmer la chambre, das Badezimmer la salle de bain, der Balkon le balcon, der Keller la cave, die Treppe l'escalier, der Aufzug l'ascenseur.",
+     "german": "Wortschatz Wohnen: die Küche, das Wohnzimmer, das Schlafzimmer, das Badezimmer, der Balkon, der Keller, die Treppe, der Aufzug. Beschreiben Sie damit Ihre eigene Wohnung."
+    },
+    "examples": [
+     {
+      "de": "Die Küche ist hell und groß.",
+      "ar": "المطبخ مضيء وكبير.",
+      "fr": "La cuisine est claire et grande."
+     },
+     {
+      "de": "Unser Wohnzimmer hat einen Balkon.",
+      "ar": "غرفة معيشتنا فيها شرفة.",
+      "fr": "Notre salon a un balcon."
+     },
+     {
+      "de": "Das Badezimmer ist neben dem Schlafzimmer.",
+      "ar": "الحمام بجانب غرفة النوم.",
+      "fr": "La salle de bain est à côté de la chambre."
+     },
+     {
+      "de": "Gibt es einen Aufzug im Haus?",
+      "ar": "هل يوجد مصعد في المبنى؟",
+      "fr": "Y a-t-il un ascenseur dans l'immeuble ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "إعلان الشقة: في الإعلانات كتلقى اختصارات بحال Zi. غرفة، qm متر مربع، EG الطابق الأرضي، KM الكراء بلا مصاريف، WM الكراء بالمصاريف. قرا الإعلان بشوية وعلّم على المعلومات المهمة.",
+     "arabic": "إعلان الشقة: في الإعلانات تجد اختصارات مثل Zi. غرفة، qm متر مربع، EG الطابق الأرضي، KM الإيجار بدون مصاريف، WM الإيجار مع المصاريف. اقرأ ببطء وعلّم المعلومات المهمة.",
+     "french": "L'annonce : vous y trouverez des abréviations comme Zi. pièce, qm mètre carré, EG rez-de-chaussée, KM loyer hors charges, WM loyer charges comprises. Lisez lentement et notez l'essentiel.",
+     "german": "Die Wohnungsanzeige: Dort finden Sie Abkürzungen wie Zi. für Zimmer, qm für Quadratmeter, EG für Erdgeschoss, KM für Kaltmiete und WM für Warmmiete. Lesen Sie langsam und markieren Sie die wichtigen Informationen."
+    },
+    "examples": [
+     {
+      "de": "Die Wohnung hat drei Zimmer und siebzig Quadratmeter.",
+      "ar": "الشقة فيها ثلاث غرف وسبعون متراً مربعاً.",
+      "fr": "L'appartement a trois pièces et soixante-dix mètres carrés."
+     },
+     {
+      "de": "Die Warmmiete beträgt achthundert Euro.",
+      "ar": "الإيجار مع المصاريف ثمانمئة يورو.",
+      "fr": "Le loyer charges comprises est de huit cents euros."
+     },
+     {
+      "de": "Ab wann ist die Wohnung frei?",
+      "ar": "من متى تكون الشقة متاحة؟",
+      "fr": "À partir de quand l'appartement est-il libre ?"
+     },
+     {
+      "de": "Haustiere sind in diesem Haus nicht erlaubt.",
+      "ar": "الحيوانات الأليفة غير مسموحة في هذا المبنى.",
+      "fr": "Les animaux ne sont pas autorisés dans cet immeuble."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "حوار مع مول الدار: قبل ما توقع العقد، سول على الكفالة Kaution، مدة الإشعار Kündigungsfrist، وشنو داخل في المصاريف. ما توقع حتى تفهم كلشي، وطلب نسخة من العقد.",
+     "arabic": "حوار مع المؤجّر: قبل توقيع العقد اسأل عن الكفالة Kaution ومدة الإشعار Kündigungsfrist وما تشمله المصاريف. لا توقّع حتى تفهم كل شيء واطلب نسخة من العقد.",
+     "french": "Dialogue avec le propriétaire : avant de signer, demandez la caution Kaution, le préavis Kündigungsfrist et ce que couvrent les charges. Ne signez que si vous comprenez tout et demandez une copie.",
+     "german": "Dialog mit dem Vermieter: Fragen Sie vor der Unterschrift nach Kaution, Kündigungsfrist und dem, was die Nebenkosten enthalten. Unterschreiben Sie erst, wenn Sie alles verstehen, und bitten Sie um eine Kopie des Vertrags."
+    },
+    "examples": [
+     {
+      "de": "Wie hoch ist die Kaution?",
+      "ar": "كم تبلغ الكفالة؟",
+      "fr": "Quel est le montant de la caution ?"
+     },
+     {
+      "de": "Was ist in den Nebenkosten enthalten?",
+      "ar": "ماذا تشمل المصاريف الإضافية؟",
+      "fr": "Que comprennent les charges ?"
+     },
+     {
+      "de": "Kann ich den Vertrag zu Hause in Ruhe lesen?",
+      "ar": "هل يمكنني قراءة العقد في البيت بهدوء؟",
+      "fr": "Puis-je lire le contrat tranquillement à la maison ?"
+     },
+     {
+      "de": "Wann bekomme ich die Schlüssel?",
+      "ar": "متى سأستلم المفاتيح؟",
+      "fr": "Quand recevrai-je les clés ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "القواعد: حروف جر المكان بحال in و an و auf و unter و neben كتاخد Dativ إلا كانت الحالة ثابتة (فين؟)، و Akkusativ إلا كانت حركة لجهة (لفين؟). Das Buch liegt auf dem Tisch. Ich lege es auf den Tisch.",
+     "arabic": "القواعد: حروف جر المكان مثل in وan وauf وunter وneben تأخذ حالة الجر عند الثبات (أين؟) وحالة النصب عند الحركة نحو مكان (إلى أين؟). Das Buch liegt auf dem Tisch.",
+     "french": "Grammaire : les prépositions de lieu in, an, auf, unter, neben prennent le datif pour la position (où ?) et l'accusatif pour le mouvement (vers où ?). Das Buch liegt auf dem Tisch.",
+     "german": "Grammatik: Wechselpräpositionen wie in, an, auf, unter, neben stehen mit Dativ bei Ruhe (Wo?) und mit Akkusativ bei Bewegung (Wohin?). Das Buch liegt auf dem Tisch. Ich lege es auf den Tisch."
+    },
+    "examples": [
+     {
+      "de": "Die Lampe steht neben dem Bett.",
+      "ar": "المصباح بجانب السرير.",
+      "fr": "La lampe est à côté du lit."
+     },
+     {
+      "de": "Ich stelle die Lampe neben das Bett.",
+      "ar": "أضع المصباح بجانب السرير.",
+      "fr": "Je mets la lampe à côté du lit."
+     },
+     {
+      "de": "Das Bild hängt an der Wand.",
+      "ar": "الصورة معلّقة على الحائط.",
+      "fr": "Le tableau est accroché au mur."
+     },
+     {
+      "de": "Wir hängen das Bild über das Sofa.",
+      "ar": "نعلّق الصورة فوق الأريكة.",
+      "fr": "Nous accrochons le tableau au-dessus du canapé."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "القواعد: أفعال الوضع والحركة: liegen/legen، stehen/stellen، sitzen/setzen، hängen. liegen و stehen كيوصفو الحالة مع Dativ، و legen و stellen كيوصفو الحركة مع Akkusativ.",
+     "arabic": "القواعد: أفعال الوضع والحركة: liegen/legen، stehen/stellen، sitzen/setzen، hängen. أفعال الحالة مع الجر، وأفعال الحركة مع النصب.",
+     "french": "Grammaire : verbes de position et de mouvement : liegen/legen, stehen/stellen, sitzen/setzen, hängen. La position prend le datif, le mouvement l'accusatif.",
+     "german": "Grammatik: Lage- und Bewegungsverben: liegen/legen, stehen/stellen, sitzen/setzen, hängen. Die Lage steht mit Dativ, die Bewegung mit Akkusativ."
+    },
+    "examples": [
+     {
+      "de": "Der Teppich liegt im Wohnzimmer.",
+      "ar": "السجادة في غرفة المعيشة.",
+      "fr": "Le tapis est dans le salon."
+     },
+     {
+      "de": "Sie legt die Bücher auf den Schreibtisch.",
+      "ar": "تضع الكتب على المكتب.",
+      "fr": "Elle pose les livres sur le bureau."
+     },
+     {
+      "de": "Das Kind sitzt auf dem Stuhl.",
+      "ar": "الطفل جالس على الكرسي.",
+      "fr": "L'enfant est assis sur la chaise."
+     },
+     {
+      "de": "Setz dich bitte an den Tisch!",
+      "ar": "اجلس إلى الطاولة من فضلك!",
+      "fr": "Assieds-toi à table, s'il te plaît !"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "يوم الانتقال: حضر الصناديق، علّم كل صندوق باسم الغرفة، وطلب المساعدة من صحابك. قول: Kannst du mir am Samstag helfen? وشكرهم بماكلة ولا قهوة من بعد.",
+     "arabic": "يوم الانتقال: حضّر الصناديق وعلّم كل صندوق باسم الغرفة واطلب مساعدة أصدقائك. قل: Kannst du mir am Samstag helfen? واشكرهم بطعام أو قهوة بعد ذلك.",
+     "french": "Jour du déménagement : préparez les cartons, étiquetez chaque carton par pièce et demandez l'aide d'amis : Kannst du mir am Samstag helfen ? Remerciez-les ensuite.",
+     "german": "Der Umzugstag: Packen Sie die Kartons, beschriften Sie jeden Karton mit dem Zimmer und bitten Sie Freunde um Hilfe: Kannst du mir am Samstag helfen? Bedanken Sie sich danach mit Essen oder Kaffee."
+    },
+    "examples": [
+     {
+      "de": "Wir ziehen nächsten Monat in eine größere Wohnung um.",
+      "ar": "ننتقل الشهر القادم إلى شقة أكبر.",
+      "fr": "Nous déménageons le mois prochain dans un plus grand appartement."
+     },
+     {
+      "de": "Die Kartons stehen schon im Flur.",
+      "ar": "الصناديق موجودة في الممر.",
+      "fr": "Les cartons sont déjà dans le couloir."
+     },
+     {
+      "de": "Kannst du mir beim Tragen helfen? Das Sofa ist schwer.",
+      "ar": "هل يمكنك مساعدتي في الحمل؟ الأريكة ثقيلة.",
+      "fr": "Peux-tu m'aider à porter ? Le canapé est lourd."
+     },
+     {
+      "de": "Nach dem Umzug essen wir zusammen Pizza.",
+      "ar": "بعد الانتقال نأكل البيتزا معاً.",
+      "fr": "Après le déménagement, nous mangeons une pizza ensemble."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "ثقافة: في ألمانيا بزاف ديال الناس كيكريو وما كيشريوش، والعقد كيحمي الكاري. خاصك تسجل عنوانك عند البلدية Anmeldung من بعد الانتقال، وتحترم الهدوء في الليل ونهار الأحد.",
+     "arabic": "ثقافة: في ألمانيا كثير من الناس يستأجرون ولا يشترون، والعقد يحمي المستأجر. يجب تسجيل عنوانك عند البلدية Anmeldung بعد الانتقال، واحترام الهدوء ليلاً ويوم الأحد.",
+     "french": "Culture : en Allemagne, beaucoup de gens louent au lieu d'acheter, et le contrat protège le locataire. Après le déménagement, il faut déclarer son adresse, Anmeldung, et respecter le calme la nuit et le dimanche.",
+     "german": "Kultur: In Deutschland mieten viele Menschen, statt zu kaufen, und der Mietvertrag schützt die Mieter. Nach dem Umzug melden Sie Ihre Adresse beim Amt an (Anmeldung) und respektieren die Nachtruhe und den Sonntag."
+    },
+    "examples": [
+     {
+      "de": "Ich muss mich beim Bürgeramt anmelden.",
+      "ar": "يجب أن أسجّل نفسي في مكتب المواطنين.",
+      "fr": "Je dois m'inscrire au bureau des citoyens."
+     },
+     {
+      "de": "Bitte seien Sie nach zehn Uhr leise.",
+      "ar": "من فضلكم كونوا هادئين بعد العاشرة.",
+      "fr": "Soyez silencieux après dix heures, s'il vous plaît."
+     },
+     {
+      "de": "Der Müll wird hier getrennt: Papier, Glas und Restmüll.",
+      "ar": "تُفرز النفايات هنا: ورق وزجاج وبقايا.",
+      "fr": "Ici, on trie les déchets : papier, verre et reste."
+     },
+     {
+      "de": "Unsere Nachbarn sind freundlich und hilfsbereit.",
+      "ar": "جيراننا ودودون ومتعاونون.",
+      "fr": "Nos voisins sont gentils et serviables."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "مشاكل في الدار: إلا خسر شي حاجة بحال الحنفية ولا التدفئة، خبر مول الدار بكري وبأدب، وكتب المشكل بوضوح: Seit gestern funktioniert die Heizung nicht. طلب موعد للإصلاح.",
+     "arabic": "مشاكل في البيت: إذا تعطّل شيء كالحنفية أو التدفئة، أخبر المؤجّر مبكراً وبأدب واكتب المشكلة بوضوح: Seit gestern funktioniert die Heizung nicht. واطلب موعداً للإصلاح.",
+     "french": "Problèmes à la maison : si le robinet ou le chauffage tombe en panne, prévenez vite et poliment le propriétaire : Seit gestern funktioniert die Heizung nicht. Demandez un rendez-vous de réparation.",
+     "german": "Probleme in der Wohnung: Wenn Wasserhahn oder Heizung kaputt sind, informieren Sie den Vermieter früh und höflich und beschreiben Sie das Problem klar: Seit gestern funktioniert die Heizung nicht. Bitten Sie um einen Reparaturtermin."
+    },
+    "examples": [
+     {
+      "de": "Die Heizung funktioniert seit gestern nicht.",
+      "ar": "التدفئة لا تعمل منذ أمس.",
+      "fr": "Le chauffage ne fonctionne pas depuis hier."
+     },
+     {
+      "de": "Im Badezimmer tropft der Wasserhahn.",
+      "ar": "الحنفية تقطر في الحمام.",
+      "fr": "Le robinet goutte dans la salle de bain."
+     },
+     {
+      "de": "Können Sie bitte einen Handwerker schicken?",
+      "ar": "هل يمكنك إرسال عامل صيانة من فضلك؟",
+      "fr": "Pouvez-vous envoyer un artisan, s'il vous plaît ?"
+     },
+     {
+      "de": "Das Fenster schließt nicht richtig.",
+      "ar": "النافذة لا تُغلق جيداً.",
+      "fr": "La fenêtre ne ferme pas bien."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "مراجعة الوحدة: دابا تقدر تقلب على شقة، تفهم العقد، توصف دارك بحروف الجر، وتطلب الإصلاح. وصف غرفتك في خمسة جمل: فين كاين السرير والمكتب والمصباح.",
+     "arabic": "مراجعة الوحدة: الآن تستطيع البحث عن شقة وفهم العقد ووصف بيتك بحروف الجر وطلب الإصلاح. صِف غرفتك في خمس جمل: أين السرير والمكتب والمصباح.",
+     "french": "Récapitulatif : vous savez chercher un appartement, comprendre le contrat, décrire votre logement avec les prépositions et demander une réparation. Décrivez votre chambre en cinq phrases.",
+     "german": "Wiederholung: Sie können jetzt eine Wohnung suchen, den Vertrag verstehen, Ihre Wohnung mit Präpositionen beschreiben und eine Reparatur verlangen. Beschreiben Sie Ihr Zimmer in fünf Sätzen."
+    },
+    "examples": [
+     {
+      "de": "Mein Bett steht neben dem Fenster.",
+      "ar": "سريري بجانب النافذة.",
+      "fr": "Mon lit est à côté de la fenêtre."
+     },
+     {
+      "de": "Ich hänge ein Foto über den Schreibtisch.",
+      "ar": "أعلّق صورة فوق المكتب.",
+      "fr": "J'accroche une photo au-dessus du bureau."
+     },
+     {
+      "de": "Wir fühlen uns in der neuen Wohnung sehr wohl.",
+      "ar": "نشعر بالراحة في الشقة الجديدة.",
+      "fr": "Nous nous sentons très bien dans le nouvel appartement."
+     },
+     {
+      "de": "Herzlich willkommen in deinem neuen Zuhause!",
+      "ar": "مرحباً بك في بيتك الجديد!",
+      "fr": "Bienvenue dans ton nouveau chez-toi !"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kb_a2_04",
+  "level": "A2",
+  "kind": "library",
+  "title": {
+   "darija": "الخدمة والترشيح: من الإعلان حتى أول نهار",
+   "arabic": "العمل والترشيح: من الإعلان إلى أول يوم",
+   "french": "Travail et candidature : de l'annonce au premier jour",
+   "german": "Arbeit und Bewerbung: Von der Anzeige bis zum ersten Tag"
+  },
+  "summary": {
+   "darija": "وحدة على الخدمة: تقرا إعلان خدمة، تكتب ترشيح وسيرة ذاتية، تدوز مقابلة، وتفهم العقد والخلاص. فيها حوار وكلمات المهن وقواعد بحال الماضي Perfekt و um...zu، وثقافة الخدمة في ألمانيا، ومراجعة.",
+   "arabic": "وحدة عن العمل: قراءة إعلان وظيفة، كتابة طلب ترشيح وسيرة ذاتية، اجتياز مقابلة، وفهم العقد والأجر. تتضمن حواراً ومفردات المهن وقواعد الماضي Perfekt وum...zu، وثقافة العمل ومراجعة.",
+   "french": "Une unité sur le travail : lire une offre d'emploi, écrire une candidature et un CV, passer un entretien et comprendre contrat et salaire, avec dialogue, vocabulaire des métiers, grammaire, culture et récapitulatif.",
+   "german": "Eine Einheit zur Arbeit: Stellenanzeige lesen, Bewerbung und Lebenslauf schreiben, ein Vorstellungsgespräch führen und Vertrag und Gehalt verstehen – mit Dialog, Berufs Wortschatz, Grammatik, Kultur und Wiederholung."
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "حوار على إعلان خدمة: شوف شنو كيطلبو: الخبرة Erfahrung، اللغة، وساعات الخدمة. سول راسك: واش هاد الخدمة مناسبة ليا؟ وعلّم على الكلمات اللي ما فهمتيش وقلب عليها.",
+     "arabic": "حوار حول إعلان وظيفة: انظر ما يطلبونه: الخبرة Erfahrung واللغة وساعات العمل. اسأل نفسك: هل تناسبني هذه الوظيفة؟ وعلّم الكلمات التي لم تفهمها وابحث عنها.",
+     "french": "Dialogue sur une offre d'emploi : regardez ce qui est demandé : expérience Erfahrung, langue, horaires. Demandez-vous si le poste vous convient et cherchez les mots inconnus.",
+     "german": "Dialog zur Stellenanzeige: Sehen Sie sich an, was verlangt wird: Erfahrung, Sprache und Arbeitszeiten. Fragen Sie sich: Passt diese Stelle zu mir? Markieren Sie unbekannte Wörter und schlagen Sie sie nach."
+    },
+    "examples": [
+     {
+      "de": "Ich habe eine interessante Stellenanzeige gefunden.",
+      "ar": "وجدت إعلان وظيفة مثيراً للاهتمام.",
+      "fr": "J'ai trouvé une offre d'emploi intéressante."
+     },
+     {
+      "de": "Die Firma sucht einen Verkäufer mit Erfahrung.",
+      "ar": "الشركة تبحث عن بائع ذي خبرة.",
+      "fr": "L'entreprise cherche un vendeur avec expérience."
+     },
+     {
+      "de": "Gute Deutschkenntnisse sind wichtig für diese Stelle.",
+      "ar": "معرفة جيدة بالألمانية مهمة لهذه الوظيفة.",
+      "fr": "De bonnes connaissances d'allemand sont importantes pour ce poste."
+     },
+     {
+      "de": "Die Arbeitszeit ist von Montag bis Freitag.",
+      "ar": "وقت العمل من الاثنين إلى الجمعة.",
+      "fr": "Le temps de travail va du lundi au vendredi."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "كلمات المهن: der Lehrer الأستاذ، die Ärztin الطبيبة، der Verkäufer البائع، der Fahrer السائق، die Krankenschwester الممرضة، der Koch الطباخ، der Handwerker الحرفي. المؤنث غالباً بـ -in.",
+     "arabic": "مفردات المهن: der Lehrer الأستاذ، die Ärztin الطبيبة، der Verkäufer البائع، der Fahrer السائق، die Krankenschwester الممرضة، der Koch الطباخ، der Handwerker الحرفي. المؤنث غالباً بـ-in.",
+     "french": "Les métiers : der Lehrer l'enseignant, die Ärztin la médecin, der Verkäufer le vendeur, der Fahrer le chauffeur, die Krankenschwester l'infirmière, der Koch le cuisinier. Le féminin se forme souvent en -in.",
+     "german": "Berufe: der Lehrer, die Ärztin, der Verkäufer, der Fahrer, die Krankenschwester, der Koch, der Handwerker. Die weibliche Form endet oft auf -in: die Lehrerin, die Verkäuferin."
+    },
+    "examples": [
+     {
+      "de": "Meine Schwester arbeitet als Krankenschwester.",
+      "ar": "أختي تعمل ممرضة.",
+      "fr": "Ma sœur travaille comme infirmière."
+     },
+     {
+      "de": "Er ist Koch in einem kleinen Restaurant.",
+      "ar": "هو طباخ في مطعم صغير.",
+      "fr": "Il est cuisinier dans un petit restaurant."
+     },
+     {
+      "de": "Die Lehrerin erklärt die Aufgabe noch einmal.",
+      "ar": "الأستاذة تشرح التمرين مرة أخرى.",
+      "fr": "L'enseignante explique encore une fois l'exercice."
+     },
+     {
+      "de": "Was sind Sie von Beruf? – Ich bin Fahrer.",
+      "ar": "ما مهنتك؟ – أنا سائق.",
+      "fr": "Quelle est votre profession ? – Je suis chauffeur."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "السيرة الذاتية Lebenslauf: كتب الاسم، العنوان، التلفون، الإيميل، التعليم، الخبرة، واللغات بترتيب واضح وتواريخ. خليها قصيرة وصحيحة، وما تكذبش في المعلومات.",
+     "arabic": "السيرة الذاتية Lebenslauf: اكتب الاسم والعنوان والهاتف والبريد والتعليم والخبرة واللغات بترتيب واضح وتواريخ. اجعلها قصيرة وصحيحة ولا تكذب في المعلومات.",
+     "french": "Le CV, Lebenslauf : nom, adresse, téléphone, e-mail, formation, expérience et langues, dans un ordre clair avec les dates. Court, correct et honnête.",
+     "german": "Der Lebenslauf: Name, Adresse, Telefon, E-Mail, Ausbildung, Erfahrung und Sprachen in klarer Reihenfolge mit Daten. Halten Sie ihn kurz und korrekt und schreiben Sie nur die Wahrheit."
+    },
+    "examples": [
+     {
+      "de": "In meinem Lebenslauf stehen meine Ausbildung und meine Erfahrung.",
+      "ar": "في سيرتي الذاتية يوجد تعليمي وخبرتي.",
+      "fr": "Mon CV contient ma formation et mon expérience."
+     },
+     {
+      "de": "Ich spreche Arabisch, Französisch und ein bisschen Deutsch.",
+      "ar": "أتحدث العربية والفرنسية وقليلاً من الألمانية.",
+      "fr": "Je parle arabe, français et un peu allemand."
+     },
+     {
+      "de": "Von 2020 bis 2023 habe ich in einem Geschäft gearbeitet.",
+      "ar": "من 2020 إلى 2023 عملت في متجر.",
+      "fr": "De 2020 à 2023, j'ai travaillé dans un magasin."
+     },
+     {
+      "de": "Bitte schicken Sie Ihren Lebenslauf per E-Mail.",
+      "ar": "أرسل سيرتك الذاتية بالبريد الإلكتروني من فضلك.",
+      "fr": "Envoyez votre CV par e-mail, s'il vous plaît."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "رسالة الترشيح: بدا بـ Sehr geehrte Damen und Herren، قول علاش كترشح، شنو تقدر تدير، وسالي بـ Mit freundlichen Grüßen. كتب قصير وواضح وراجع الأخطاء قبل ما تصيفط.",
+     "arabic": "رسالة الترشيح: ابدأ بـSehr geehrte Damen und Herren، قل لماذا تترشح وماذا تستطيع أن تفعل، واختم بـMit freundlichen Grüßen. اكتب باختصار ووضوح وراجع الأخطاء قبل الإرسال.",
+     "french": "Lettre de candidature : commencez par Sehr geehrte Damen und Herren, dites pourquoi vous postulez et ce que vous savez faire, terminez par Mit freundlichen Grüßen. Relisez avant d'envoyer.",
+     "german": "Das Bewerbungsschreiben: Beginnen Sie mit Sehr geehrte Damen und Herren, schreiben Sie, warum Sie sich bewerben und was Sie können, und schließen Sie mit Mit freundlichen Grüßen. Lesen Sie den Text vor dem Senden noch einmal."
+    },
+    "examples": [
+     {
+      "de": "Sehr geehrte Damen und Herren, ich bewerbe mich um die Stelle als Verkäufer.",
+      "ar": "السيدات والسادة، أترشح لوظيفة بائع.",
+      "fr": "Mesdames et Messieurs, je postule au poste de vendeur."
+     },
+     {
+      "de": "Ich arbeite gern mit Menschen und bin sehr zuverlässig.",
+      "ar": "أحب العمل مع الناس وأنا موثوق جداً.",
+      "fr": "J'aime travailler avec les gens et je suis très fiable."
+     },
+     {
+      "de": "Über eine Einladung zum Gespräch freue ich mich sehr.",
+      "ar": "سأكون سعيداً جداً بدعوة للمقابلة.",
+      "fr": "Je serais très heureux d'être invité à un entretien."
+     },
+     {
+      "de": "Mit freundlichen Grüßen, Elhiba",
+      "ar": "مع أطيب التحيات، Elhiba",
+      "fr": "Cordialement, Elhiba"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "القواعد: الماضي Perfekt بـ haben/sein + Partizip II في آخر الجملة: Ich habe gearbeitet. Ich bin gefahren. أفعال الحركة وتغير الحالة كتاخد sein، والباقي غالباً haben.",
+     "arabic": "القواعد: الماضي Perfekt بـhaben/sein مع اسم المفعول في آخر الجملة: Ich habe gearbeitet. Ich bin gefahren. أفعال الحركة وتغيّر الحالة تأخذ sein والباقي غالباً haben.",
+     "french": "Grammaire : le passé Perfekt avec haben/sein + participe passé à la fin : Ich habe gearbeitet. Ich bin gefahren. Les verbes de mouvement prennent sein, les autres surtout haben.",
+     "german": "Grammatik: Das Perfekt mit haben/sein und Partizip II am Satzende: Ich habe gearbeitet. Ich bin gefahren. Bewegungsverben nehmen sein, die meisten anderen Verben haben."
+    },
+    "examples": [
+     {
+      "de": "Ich habe drei Jahre in einem Hotel gearbeitet.",
+      "ar": "عملت ثلاث سنوات في فندق.",
+      "fr": "J'ai travaillé trois ans dans un hôtel."
+     },
+     {
+      "de": "Wir sind gestern nach Berlin gefahren.",
+      "ar": "سافرنا أمس إلى برلين.",
+      "fr": "Nous sommes allés hier à Berlin."
+     },
+     {
+      "de": "Sie hat ihre Ausbildung letztes Jahr beendet.",
+      "ar": "أنهت تكوينها السنة الماضية.",
+      "fr": "Elle a terminé sa formation l'année dernière."
+     },
+     {
+      "de": "Hast du schon einmal im Verkauf gearbeitet?",
+      "ar": "هل عملت من قبل في البيع؟",
+      "fr": "As-tu déjà travaillé dans la vente ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "القواعد: um...zu للهدف: Ich lerne Deutsch, um eine gute Arbeit zu finden. الفعل كيمشي لآخر الجملة مع zu. إلا تبدل الفاعل، استعمل damit + جملة كاملة.",
+     "arabic": "القواعد: um...zu للهدف: Ich lerne Deutsch, um eine gute Arbeit zu finden. الفعل يذهب إلى آخر الجملة مع zu. وإذا تغيّر الفاعل استخدم damit مع جملة كاملة.",
+     "french": "Grammaire : um...zu pour le but : Ich lerne Deutsch, um eine gute Arbeit zu finden. Le verbe va à la fin avec zu. Si le sujet change, utilisez damit.",
+     "german": "Grammatik: um ... zu für ein Ziel: Ich lerne Deutsch, um eine gute Arbeit zu finden. Das Verb steht mit zu am Ende. Bei anderem Subjekt benutzt man damit mit einem ganzen Satz."
+    },
+    "examples": [
+     {
+      "de": "Ich spare Geld, um ein Auto zu kaufen.",
+      "ar": "أدّخر المال لشراء سيارة.",
+      "fr": "J'économise pour acheter une voiture."
+     },
+     {
+      "de": "Sie macht einen Kurs, um besser Deutsch zu sprechen.",
+      "ar": "تأخذ دورة لتتحدث الألمانية أفضل.",
+      "fr": "Elle suit un cours pour mieux parler allemand."
+     },
+     {
+      "de": "Wir stehen früh auf, um pünktlich zu sein.",
+      "ar": "نستيقظ باكراً لنكون في الوقت.",
+      "fr": "Nous nous levons tôt pour être à l'heure."
+     },
+     {
+      "de": "Er erklärt es langsam, damit alle es verstehen.",
+      "ar": "يشرح ببطء ليفهم الجميع.",
+      "fr": "Il explique lentement pour que tous comprennent."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "حوار المقابلة: وصل قبل الوقت، سلم بأدب، وجاوب على أسئلة بحال Erzählen Sie etwas über sich و Warum möchten Sie hier arbeiten? حضر أمثلة قصيرة من خبرتك وسول حتى نتا أسئلة.",
+     "arabic": "حوار المقابلة: اصل قبل الوقت، سلّم بأدب، وأجب عن أسئلة مثل Erzählen Sie etwas über sich وWarum möchten Sie hier arbeiten? حضّر أمثلة قصيرة من خبرتك واسأل أنت أيضاً.",
+     "french": "Dialogue d'entretien : arrivez en avance, saluez poliment et répondez à Erzählen Sie etwas über sich et Warum möchten Sie hier arbeiten ? Préparez des exemples courts et posez aussi des questions.",
+     "german": "Dialog Vorstellungsgespräch: Kommen Sie etwas früher, grüßen Sie höflich und antworten Sie auf Fragen wie Erzählen Sie etwas über sich und Warum möchten Sie hier arbeiten? Bereiten Sie kurze Beispiele vor und stellen Sie auch selbst Fragen."
+    },
+    "examples": [
+     {
+      "de": "Guten Tag, mein Name ist Elhiba. Vielen Dank für die Einladung.",
+      "ar": "مرحباً، اسمي Elhiba. شكراً على الدعوة.",
+      "fr": "Bonjour, je m'appelle Elhiba. Merci pour l'invitation."
+     },
+     {
+      "de": "Ich habe Erfahrung im Verkauf und arbeite gern im Team.",
+      "ar": "عندي خبرة في البيع وأحب العمل في فريق.",
+      "fr": "J'ai de l'expérience dans la vente et j'aime travailler en équipe."
+     },
+     {
+      "de": "Wann könnte ich mit der Arbeit beginnen? – Sofort.",
+      "ar": "متى يمكنني بدء العمل؟ – فوراً.",
+      "fr": "Quand pourrais-je commencer ? – Tout de suite."
+     },
+     {
+      "de": "Haben Sie noch Fragen an uns?",
+      "ar": "هل لديك أسئلة أخرى لنا؟",
+      "fr": "Avez-vous encore des questions pour nous ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "ثقافة: في ألمانيا الدقة والاحترام مهمين في الخدمة. الوصل في الوقت، اللباس النظيف، والكلام الواضح كيعطيو انطباع مزيان. العقد مكتوب، والخلاص غالباً مرة في الشهر، وكاين حق في العطلة.",
+     "arabic": "ثقافة: في ألمانيا الدقة والاحترام مهمان في العمل. الوصول في الوقت واللباس النظيف والكلام الواضح يعطون انطباعاً جيداً. العقد مكتوب والأجر غالباً مرة في الشهر وهناك حق في العطلة.",
+     "french": "Culture : en Allemagne, ponctualité et respect comptent au travail. Arriver à l'heure, être soigné et parler clairement donnent une bonne impression. Le contrat est écrit, le salaire mensuel, avec droit aux congés.",
+     "german": "Kultur: In Deutschland sind Pünktlichkeit und Respekt bei der Arbeit wichtig. Pünktlich kommen, gepflegte Kleidung und klares Sprechen machen einen guten Eindruck. Der Vertrag ist schriftlich, das Gehalt kommt meist monatlich, und es gibt Urlaubsanspruch."
+    },
+    "examples": [
+     {
+      "de": "Pünktlichkeit ist in unserer Firma sehr wichtig.",
+      "ar": "الدقة في الوقت مهمة جداً في شركتنا.",
+      "fr": "La ponctualité est très importante dans notre entreprise."
+     },
+     {
+      "de": "Der Arbeitsvertrag regelt Gehalt und Urlaub.",
+      "ar": "عقد العمل ينظم الأجر والعطلة.",
+      "fr": "Le contrat de travail règle le salaire et les congés."
+     },
+     {
+      "de": "Ich bekomme mein Gehalt am Ende des Monats.",
+      "ar": "أستلم أجري في نهاية الشهر.",
+      "fr": "Je reçois mon salaire à la fin du mois."
+     },
+     {
+      "de": "Im Team helfen wir uns gegenseitig.",
+      "ar": "في الفريق نساعد بعضنا بعضاً.",
+      "fr": "Dans l'équipe, nous nous entraidons."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "أول نهار في الخدمة: تعرف على الزملاء، سول على المهام، وكتب المعلومات المهمة. إلا ما فهمتيش، قول: Können Sie mir das bitte zeigen? التعلم في البداية عادي، ما تخافش تسول.",
+     "arabic": "أول يوم في العمل: تعرّف على الزملاء، اسأل عن المهام، واكتب المعلومات المهمة. إن لم تفهم قل: Können Sie mir das bitte zeigen? التعلم في البداية طبيعي، لا تخف من السؤال.",
+     "french": "Premier jour de travail : faites connaissance avec les collègues, demandez vos tâches et notez l'important. Si vous ne comprenez pas : Können Sie mir das bitte zeigen ? Apprendre au début est normal.",
+     "german": "Erster Arbeitstag: Lernen Sie die Kollegen kennen, fragen Sie nach Ihren Aufgaben und schreiben Sie Wichtiges auf. Wenn Sie etwas nicht verstehen: Können Sie mir das bitte zeigen? Am Anfang zu lernen ist ganz normal."
+    },
+    "examples": [
+     {
+      "de": "Guten Morgen, ich bin neu hier. Ich heiße Elhiba.",
+      "ar": "صباح الخير، أنا جديد هنا. اسمي Elhiba.",
+      "fr": "Bonjour, je suis nouveau ici. Je m'appelle Elhiba."
+     },
+     {
+      "de": "Was ist heute meine erste Aufgabe?",
+      "ar": "ما مهمتي الأولى اليوم؟",
+      "fr": "Quelle est ma première tâche aujourd'hui ?"
+     },
+     {
+      "de": "Können Sie mir bitte zeigen, wie das geht?",
+      "ar": "هل يمكنك أن تريني كيف يعمل هذا؟",
+      "fr": "Pouvez-vous me montrer comment ça marche ?"
+     },
+     {
+      "de": "Wo finde ich die Pause und die Toiletten?",
+      "ar": "أين أجد الاستراحة والمراحيض؟",
+      "fr": "Où sont la pause et les toilettes ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "مراجعة الوحدة: دابا تقدر تقرا إعلان، تكتب سيرة وترشيح، تجاوب في المقابلة بـ Perfekt، وتقول الهدف بـ um...zu. حضر تقديم قصير على راسك في دقيقة وحدة.",
+     "arabic": "مراجعة الوحدة: الآن تستطيع قراءة إعلان وكتابة سيرة وطلب ترشيح والإجابة في المقابلة بالماضي وقول الهدف بـum...zu. حضّر تقديماً قصيراً عن نفسك في دقيقة.",
+     "french": "Récapitulatif : vous savez lire une annonce, écrire CV et candidature, répondre en entretien au Perfekt et exprimer un but avec um...zu. Préparez une présentation d'une minute.",
+     "german": "Wiederholung: Sie können jetzt eine Anzeige lesen, Lebenslauf und Bewerbung schreiben, im Gespräch im Perfekt antworten und ein Ziel mit um ... zu sagen. Bereiten Sie eine kurze Vorstellung von einer Minute vor."
+    },
+    "examples": [
+     {
+      "de": "Ich habe in Marokko als Verkäufer gearbeitet.",
+      "ar": "عملت في المغرب بائعاً.",
+      "fr": "J'ai travaillé au Maroc comme vendeur."
+     },
+     {
+      "de": "Ich lerne Deutsch, um hier eine gute Stelle zu finden.",
+      "ar": "أتعلم الألمانية لأجد وظيفة جيدة هنا.",
+      "fr": "J'apprends l'allemand pour trouver un bon poste ici."
+     },
+     {
+      "de": "Ich bin zuverlässig, freundlich und lerne schnell.",
+      "ar": "أنا موثوق وودود وأتعلم بسرعة.",
+      "fr": "Je suis fiable, aimable et j'apprends vite."
+     },
+     {
+      "de": "Vielen Dank für Ihre Zeit. Auf Wiedersehen!",
+      "ar": "شكراً على وقتكم. إلى اللقاء!",
+      "fr": "Merci pour votre temps. Au revoir !"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kb_a2_05",
+  "level": "A2",
+  "kind": "library",
+  "title": {
+   "darija": "الإعلام والهاتف: متصل بذكاء وأمان",
+   "arabic": "الإعلام والهاتف: الاتصال بذكاء وأمان",
+   "french": "Médias et téléphone : connecté avec prudence",
+   "german": "Medien und Handy: Klug und sicher verbunden"
+  },
+  "summary": {
+   "darija": "وحدة على الإعلام والهاتف: تستعمل الهاتف والتطبيقات، تكتب رسائل وإيميلات، تفهم الأخبار، وتحمي راسك في الإنترنت. فيها حوار وكلمات رقمية وقواعد بحال الجمل النسبية و wenn، وثقافة الإعلام، ومراجعة.",
+   "arabic": "وحدة عن الإعلام والهاتف: استخدام الهاتف والتطبيقات، كتابة الرسائل والبريد، فهم الأخبار، وحماية النفس على الإنترنت. تتضمن حواراً ومفردات رقمية وقواعد الجمل النسبية وwenn، وثقافة الإعلام ومراجعة.",
+   "french": "Une unité sur les médias et le téléphone : utiliser le portable et les applis, écrire messages et e-mails, comprendre les infos et se protéger en ligne, avec dialogue, vocabulaire, grammaire, culture et récapitulatif.",
+   "german": "Eine Einheit zu Medien und Handy: Handy und Apps benutzen, Nachrichten und E-Mails schreiben, Nachrichten verstehen und sich im Internet schützen – mit Dialog, Wortschatz, Grammatik, Kultur und Wiederholung."
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "حوار في محل الهواتف: سول على الثمن، البطارية، الكاميرا، والاشتراك الشهري. قول شنو مهم عندك: تصاور مزيانة، بطارية قوية، ولا ثمن رخيص، وقارن بين جوج هواتف.",
+     "arabic": "حوار في متجر الهواتف: اسأل عن السعر والبطارية والكاميرا والاشتراك الشهري. قل ما يهمك: صور جيدة أو بطارية قوية أو سعر رخيص، وقارن بين هاتفين.",
+     "french": "Dialogue au magasin de téléphones : demandez prix, batterie, appareil photo et abonnement. Dites ce qui compte pour vous et comparez deux téléphones.",
+     "german": "Dialog im Handyladen: Fragen Sie nach Preis, Akku, Kamera und Vertrag. Sagen Sie, was Ihnen wichtig ist: gute Fotos, starker Akku oder niedriger Preis, und vergleichen Sie zwei Handys."
+    },
+    "examples": [
+     {
+      "de": "Guten Tag, ich suche ein neues Handy mit guter Kamera.",
+      "ar": "مرحباً، أبحث عن هاتف جديد بكاميرا جيدة.",
+      "fr": "Bonjour, je cherche un nouveau téléphone avec un bon appareil photo."
+     },
+     {
+      "de": "Wie lange hält der Akku?",
+      "ar": "كم تدوم البطارية؟",
+      "fr": "Combien de temps tient la batterie ?"
+     },
+     {
+      "de": "Was kostet der Vertrag pro Monat?",
+      "ar": "كم يكلف الاشتراك في الشهر؟",
+      "fr": "Combien coûte l'abonnement par mois ?"
+     },
+     {
+      "de": "Dieses Handy ist günstiger als das andere.",
+      "ar": "هذا الهاتف أرخص من الآخر.",
+      "fr": "Ce téléphone est moins cher que l'autre."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "كلمات رقمية: das Handy الهاتف، die Nachricht الرسالة، die App التطبيق، das Passwort كلمة السر، herunterladen يحمّل، löschen يحذف، speichern يحفظ، der Bildschirm الشاشة، aufladen يشحن.",
+     "arabic": "مفردات رقمية: das Handy الهاتف، die Nachricht الرسالة، die App التطبيق، das Passwort كلمة السر، herunterladen التحميل، löschen الحذف، speichern الحفظ، der Bildschirm الشاشة، aufladen الشحن.",
+     "french": "Vocabulaire numérique : das Handy le portable, die Nachricht le message, die App l'application, das Passwort le mot de passe, herunterladen télécharger, löschen effacer, speichern enregistrer, der Bildschirm l'écran.",
+     "german": "Digitaler Wortschatz: das Handy, die Nachricht, die App, das Passwort, herunterladen, löschen, speichern, der Bildschirm, aufladen. Viele Verben sind trennbar: Ich lade die App herunter."
+    },
+    "examples": [
+     {
+      "de": "Ich lade eine neue App herunter.",
+      "ar": "أحمّل تطبيقاً جديداً.",
+      "fr": "Je télécharge une nouvelle application."
+     },
+     {
+      "de": "Hast du meine Nachricht gelesen?",
+      "ar": "هل قرأت رسالتي؟",
+      "fr": "As-tu lu mon message ?"
+     },
+     {
+      "de": "Ich muss mein Handy aufladen, der Akku ist leer.",
+      "ar": "يجب أن أشحن هاتفي، البطارية فارغة.",
+      "fr": "Je dois charger mon téléphone, la batterie est vide."
+     },
+     {
+      "de": "Vergiss dein Passwort nicht!",
+      "ar": "لا تنسَ كلمة السر!",
+      "fr": "N'oublie pas ton mot de passe !"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "رسائل قصيرة: في الرسائل كنقصرو الكلام، ولكن مع الأستاذ ولا المدير كتب بأدب وكلمات كاملة. بدا بالسلام، قول شنو بغيتي، وسالي بالشكر. راجع قبل ما تصيفط.",
+     "arabic": "رسائل قصيرة: في الرسائل نختصر الكلام، لكن مع الأستاذ أو المدير اكتب بأدب وكلمات كاملة. ابدأ بالتحية، قل ما تريد، واختم بالشكر. راجع قبل الإرسال.",
+     "french": "Messages courts : on abrège entre amis, mais avec un professeur ou un chef, écrivez poliment en phrases complètes. Salutation, demande claire, merci, et relisez avant d'envoyer.",
+     "german": "Kurze Nachrichten: Unter Freunden schreibt man kurz, aber an Lehrer oder Chefs höflich und in ganzen Sätzen. Beginnen Sie mit einer Begrüßung, sagen Sie klar, was Sie möchten, und danken Sie am Ende."
+    },
+    "examples": [
+     {
+      "de": "Hallo Sara, kommst du heute Abend mit?",
+      "ar": "مرحباً سارة، هل تأتين هذا المساء معنا؟",
+      "fr": "Salut Sara, tu viens ce soir avec nous ?"
+     },
+     {
+      "de": "Sehr geehrte Frau Müller, ich bin heute leider krank.",
+      "ar": "السيدة مولر المحترمة، أنا مريض اليوم للأسف.",
+      "fr": "Madame Müller, je suis malheureusement malade aujourd'hui."
+     },
+     {
+      "de": "Kannst du mir bitte die Hausaufgaben schicken?",
+      "ar": "هل يمكنك إرسال الواجبات لي من فضلك؟",
+      "fr": "Peux-tu m'envoyer les devoirs, s'il te plaît ?"
+     },
+     {
+      "de": "Vielen Dank für Ihre Hilfe!",
+      "ar": "شكراً جزيلاً على مساعدتك!",
+      "fr": "Merci beaucoup pour votre aide !"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "حوار مكالمة: ملي تتصل، عرف براسك، قول علاش كتتصل، وسول واش الوقت مناسب. إلا ما جاوبش، خلي رسالة صوتية قصيرة فيها سميتك ورقمك وسبب الاتصال.",
+     "arabic": "حوار مكالمة: عند الاتصال عرّف بنفسك وقل سبب الاتصال واسأل إن كان الوقت مناسباً. إن لم يجب، اترك رسالة صوتية قصيرة فيها اسمك ورقمك وسبب الاتصال.",
+     "french": "Dialogue d'appel : présentez-vous, dites pourquoi vous appelez et demandez si le moment convient. Sans réponse, laissez un message vocal court avec nom, numéro et raison.",
+     "german": "Dialog Telefonat: Stellen Sie sich vor, sagen Sie, warum Sie anrufen, und fragen Sie, ob der Moment passt. Wenn niemand antwortet, hinterlassen Sie eine kurze Nachricht mit Name, Nummer und Grund."
+    },
+    "examples": [
+     {
+      "de": "Guten Tag, hier spricht Elhiba. Störe ich gerade?",
+      "ar": "مرحباً، معك Elhiba. هل أزعجك الآن؟",
+      "fr": "Bonjour, c'est Elhiba. Je vous dérange ?"
+     },
+     {
+      "de": "Kann ich bitte mit Herrn Braun sprechen?",
+      "ar": "هل يمكنني التحدث مع السيد براون؟",
+      "fr": "Puis-je parler à monsieur Braun, s'il vous plaît ?"
+     },
+     {
+      "de": "Er ist gerade nicht da. Soll ich etwas ausrichten?",
+      "ar": "هو غير موجود الآن. هل أبلغه شيئاً؟",
+      "fr": "Il n'est pas là. Dois-je lui transmettre un message ?"
+     },
+     {
+      "de": "Bitte rufen Sie mich später zurück.",
+      "ar": "اتصل بي لاحقاً من فضلك.",
+      "fr": "Rappelez-moi plus tard, s'il vous plaît."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "القواعد: الجملة النسبية بـ der/die/das كتوصف اسم، والفعل كيمشي للآخر: Das ist das Handy, das ich gestern gekauft habe. الضمير كيتبع جنس الاسم وحالة الجملة.",
+     "arabic": "القواعد: الجملة النسبية بـder/die/das تصف اسماً والفعل يذهب إلى الآخر: Das ist das Handy, das ich gestern gekauft habe. الضمير يتبع جنس الاسم وحالته.",
+     "french": "Grammaire : la proposition relative en der/die/das décrit un nom et le verbe va à la fin : Das ist das Handy, das ich gestern gekauft habe. Le pronom suit le genre du nom.",
+     "german": "Grammatik: Der Relativsatz mit der, die, das beschreibt ein Nomen, das Verb steht am Ende: Das ist das Handy, das ich gestern gekauft habe. Das Pronomen richtet sich nach dem Genus des Nomens."
+    },
+    "examples": [
+     {
+      "de": "Das ist die App, die ich jeden Tag benutze.",
+      "ar": "هذا هو التطبيق الذي أستخدمه كل يوم.",
+      "fr": "C'est l'application que j'utilise chaque jour."
+     },
+     {
+      "de": "Der Mann, der dort steht, ist mein Lehrer.",
+      "ar": "الرجل الذي يقف هناك هو أستاذي.",
+      "fr": "L'homme qui est là-bas est mon professeur."
+     },
+     {
+      "de": "Ich lese ein Buch, das sehr spannend ist.",
+      "ar": "أقرأ كتاباً مشوقاً جداً.",
+      "fr": "Je lis un livre très passionnant."
+     },
+     {
+      "de": "Die Fotos, die du geschickt hast, sind schön.",
+      "ar": "الصور التي أرسلتها جميلة.",
+      "fr": "Les photos que tu as envoyées sont belles."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "القواعد: wenn للشرط والوقت المتكرر، والفعل في آخر الجملة: Wenn ich Zeit habe, lese ich Nachrichten. إلا بدات الجملة بـ wenn، الجملة الرئيسية كتبدا بالفعل.",
+     "arabic": "القواعد: wenn للشرط والوقت المتكرر والفعل في آخر الجملة: Wenn ich Zeit habe, lese ich Nachrichten. وإذا بدأت الجملة بـwenn تبدأ الرئيسية بالفعل.",
+     "french": "Grammaire : wenn pour la condition et le temps répété, verbe à la fin : Wenn ich Zeit habe, lese ich Nachrichten. La proposition principale commence alors par le verbe.",
+     "german": "Grammatik: wenn für Bedingung und wiederholte Zeit, das Verb steht am Ende: Wenn ich Zeit habe, lese ich Nachrichten. Beginnt der Satz mit wenn, beginnt der Hauptsatz mit dem Verb."
+    },
+    "examples": [
+     {
+      "de": "Wenn es regnet, bleiben wir zu Hause.",
+      "ar": "عندما تمطر نبقى في البيت.",
+      "fr": "Quand il pleut, nous restons à la maison."
+     },
+     {
+      "de": "Ich rufe dich an, wenn ich fertig bin.",
+      "ar": "سأتصل بك عندما أنتهي.",
+      "fr": "Je t'appelle quand j'aurai fini."
+     },
+     {
+      "de": "Wenn du Hilfe brauchst, schreib mir eine Nachricht.",
+      "ar": "إذا احتجت مساعدة اكتب لي رسالة.",
+      "fr": "Si tu as besoin d'aide, écris-moi un message."
+     },
+     {
+      "de": "Sie hört Musik, wenn sie zur Arbeit fährt.",
+      "ar": "تسمع الموسيقى عندما تذهب إلى العمل.",
+      "fr": "Elle écoute de la musique quand elle va au travail."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الأخبار والإعلام: die Zeitung الجريدة، die Nachrichten الأخبار، das Radio الراديو، das Fernsehen التلفزة، der Bericht التقرير. قارن بين مصادر مختلفة وما تصدقش كلشي بلا ما تتحقق.",
+     "arabic": "الأخبار والإعلام: die Zeitung الجريدة، die Nachrichten الأخبار، das Radio الراديو، das Fernsehen التلفاز، der Bericht التقرير. قارن بين مصادر مختلفة ولا تصدق كل شيء دون تحقق.",
+     "french": "Infos et médias : die Zeitung le journal, die Nachrichten les informations, das Radio la radio, das Fernsehen la télévision, der Bericht le reportage. Comparez les sources et vérifiez avant de croire.",
+     "german": "Nachrichten und Medien: die Zeitung, die Nachrichten, das Radio, das Fernsehen, der Bericht. Vergleichen Sie verschiedene Quellen und glauben Sie nicht alles ohne Prüfung."
+    },
+    "examples": [
+     {
+      "de": "Ich lese jeden Morgen die Nachrichten auf dem Handy.",
+      "ar": "أقرأ الأخبار كل صباح على الهاتف.",
+      "fr": "Je lis les infos chaque matin sur mon téléphone."
+     },
+     {
+      "de": "Hast du den Bericht über das Wetter gesehen?",
+      "ar": "هل رأيت تقرير الطقس؟",
+      "fr": "As-tu vu le reportage sur la météo ?"
+     },
+     {
+      "de": "Im Radio läuft gerade ein interessantes Interview.",
+      "ar": "في الراديو تجري الآن مقابلة مثيرة.",
+      "fr": "À la radio passe une interview intéressante."
+     },
+     {
+      "de": "Nicht alles im Internet ist wahr.",
+      "ar": "ليس كل ما في الإنترنت صحيحاً.",
+      "fr": "Tout ce qui est sur Internet n'est pas vrai."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "ثقافة: في ألمانيا حماية المعلومات الشخصية Datenschutz مهمة بزاف. الناس كيحذرو يشاركو صور ومعلومات خاصة، والقانون كيحمي الخصوصية. سول قبل ما تصور ولا تنشر صورة ديال شي واحد.",
+     "arabic": "ثقافة: في ألمانيا حماية البيانات الشخصية Datenschutz مهمة جداً. يحذر الناس مشاركة الصور والمعلومات الخاصة والقانون يحمي الخصوصية. اسأل قبل تصوير أو نشر صورة شخص.",
+     "french": "Culture : en Allemagne, la protection des données, Datenschutz, compte beaucoup. On partage prudemment photos et informations privées, et la loi protège la vie privée. Demandez avant de photographier ou publier.",
+     "german": "Kultur: In Deutschland ist Datenschutz sehr wichtig. Menschen teilen Fotos und private Informationen vorsichtig, und das Gesetz schützt die Privatsphäre. Fragen Sie, bevor Sie jemanden fotografieren oder ein Foto veröffentlichen."
+    },
+    "examples": [
+     {
+      "de": "Darf ich ein Foto von dir machen?",
+      "ar": "هل يمكنني التقاط صورة لك؟",
+      "fr": "Puis-je prendre une photo de toi ?"
+     },
+     {
+      "de": "Teile dein Passwort mit niemandem.",
+      "ar": "لا تشارك كلمة السر مع أحد.",
+      "fr": "Ne partage ton mot de passe avec personne."
+     },
+     {
+      "de": "Meine privaten Daten bleiben privat.",
+      "ar": "بياناتي الخاصة تبقى خاصة.",
+      "fr": "Mes données privées restent privées."
+     },
+     {
+      "de": "Bitte löschen Sie dieses Foto.",
+      "ar": "احذف هذه الصورة من فضلك.",
+      "fr": "Supprimez cette photo, s'il vous plaît."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "الأمان في الإنترنت: استعمل كلمة سر قوية ومختلفة لكل حساب، ما تضغطش على روابط مشبوهة، وحذر من الرسائل اللي كتطلب الفلوس ولا المعلومات البنكية. إلا شكيتي، سول شخص كتثق فيه.",
+     "arabic": "الأمان على الإنترنت: استخدم كلمة سر قوية مختلفة لكل حساب، لا تضغط على روابط مشبوهة، واحذر الرسائل التي تطلب المال أو المعلومات البنكية. إن شككت اسأل شخصاً تثق به.",
+     "french": "Sécurité en ligne : mot de passe fort et différent pour chaque compte, ne cliquez pas sur les liens suspects et méfiez-vous des messages demandant argent ou données bancaires.",
+     "german": "Sicherheit im Internet: Benutzen Sie ein starkes, anderes Passwort für jedes Konto, klicken Sie nicht auf verdächtige Links und seien Sie vorsichtig bei Nachrichten, die Geld oder Bankdaten verlangen."
+    },
+    "examples": [
+     {
+      "de": "Diese E-Mail sieht verdächtig aus. Ich öffne sie nicht.",
+      "ar": "هذا البريد يبدو مشبوهاً. لن أفتحه.",
+      "fr": "Cet e-mail semble suspect. Je ne l'ouvre pas."
+     },
+     {
+      "de": "Ein sicheres Passwort hat Buchstaben und Zahlen.",
+      "ar": "كلمة السر الآمنة فيها حروف وأرقام.",
+      "fr": "Un mot de passe sûr contient lettres et chiffres."
+     },
+     {
+      "de": "Die Bank fragt niemals per E-Mail nach deinem Passwort.",
+      "ar": "البنك لا يطلب كلمة السر بالبريد أبداً.",
+      "fr": "La banque ne demande jamais ton mot de passe par e-mail."
+     },
+     {
+      "de": "Wenn du unsicher bist, frag eine Person, der du vertraust.",
+      "ar": "إذا لم تكن متأكداً اسأل شخصاً تثق به.",
+      "fr": "Si tu n'es pas sûr, demande à une personne de confiance."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "مراجعة الوحدة: دابا تقدر تشري هاتف، تكتب رسالة بأدب، توصف بـ der/die/das، وتقول الشرط بـ wenn، وتحمي راسك في الإنترنت. كتب خمسة جمل على استعمالك اليومي للهاتف.",
+     "arabic": "مراجعة الوحدة: الآن تستطيع شراء هاتف وكتابة رسالة بأدب والوصف بالجمل النسبية وقول الشرط بـwenn وحماية نفسك على الإنترنت. اكتب خمس جمل عن استعمالك اليومي للهاتف.",
+     "french": "Récapitulatif : vous savez acheter un téléphone, écrire poliment, décrire avec les relatives, exprimer une condition avec wenn et vous protéger en ligne. Écrivez cinq phrases sur votre usage quotidien.",
+     "german": "Wiederholung: Sie können jetzt ein Handy kaufen, höflich schreiben, mit Relativsätzen beschreiben, eine Bedingung mit wenn sagen und sich im Internet schützen. Schreiben Sie fünf Sätze über Ihren Handyalltag."
+    },
+    "examples": [
+     {
+      "de": "Das Handy, das ich habe, ist schon alt.",
+      "ar": "الهاتف الذي عندي قديم.",
+      "fr": "Le téléphone que j'ai est déjà vieux."
+     },
+     {
+      "de": "Wenn ich lerne, lege ich das Handy weg.",
+      "ar": "عندما أدرس أضع الهاتف جانباً.",
+      "fr": "Quand j'étudie, je pose mon téléphone."
+     },
+     {
+      "de": "Ich benutze eine App, die mir beim Deutschlernen hilft.",
+      "ar": "أستخدم تطبيقاً يساعدني في تعلم الألمانية.",
+      "fr": "J'utilise une application qui m'aide à apprendre l'allemand."
+     },
+     {
+      "de": "Bleib sicher und freundlich im Internet!",
+      "ar": "ابقَ آمناً وودوداً على الإنترنت!",
+      "fr": "Reste prudent et aimable sur Internet !"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kb_a2_06",
+  "level": "A2",
+  "kind": "library",
+  "title": {
+   "darija": "الأعياد والثقافة: نحتفل ونتعرف على الناس",
+   "arabic": "الأعياد والثقافة: الاحتفال والتعرّف على الناس",
+   "french": "Fêtes et culture : célébrer et rencontrer les gens",
+   "german": "Feste und Kultur: Feiern und Menschen kennenlernen"
+  },
+  "summary": {
+   "darija": "وحدة على الأعياد والثقافة: تدعو صحابك، تهنئ في عيد الميلاد والأعياد، تتكلم على العادات في ألمانيا والمغرب، وتقدم هدية. فيها حوار وكلمات الاحتفال وقواعد بحال الماضي Präteritum ديال sein/haben و weil، وثقافة، ومراجعة.",
+   "arabic": "وحدة عن الأعياد والثقافة: دعوة الأصدقاء، التهنئة في عيد الميلاد والأعياد، الحديث عن العادات في ألمانيا والمغرب، وتقديم هدية. تتضمن حواراً ومفردات الاحتفال وقواعد الماضي لsein/haben وweil، وثقافة ومراجعة.",
+   "french": "Une unité sur les fêtes et la culture : inviter des amis, féliciter pour un anniversaire, parler des coutumes en Allemagne et au Maroc et offrir un cadeau, avec dialogue, vocabulaire, grammaire, culture et récapitulatif.",
+   "german": "Eine Einheit zu Festen und Kultur: Freunde einladen, zum Geburtstag gratulieren, über Bräuche in Deutschland und Marokko sprechen und ein Geschenk überreichen – mit Dialog, Wortschatz, Grammatik, Kultur und Wiederholung."
+  },
+  "points": [
+   {
+    "text": {
+     "darija": "حوار دعوة: ادعُ صحابك بأدب وقول الوقت والبلاصة وشنو غادي يكون. جاوب على الدعوة بالشكر، وإلا ما قدرتيش تجي اعتذر وشرح السبب باختصار.",
+     "arabic": "حوار دعوة: ادعُ أصدقاءك بأدب وقل الوقت والمكان وما سيكون. أجب عن الدعوة بالشكر، وإن لم تستطع المجيء اعتذر واشرح السبب باختصار.",
+     "french": "Dialogue d'invitation : invitez poliment avec heure, lieu et programme. Répondez en remerciant ; si vous ne pouvez pas venir, excusez-vous brièvement.",
+     "german": "Dialog Einladung: Laden Sie höflich ein und nennen Sie Zeit, Ort und Programm. Antworten Sie mit Dank; wenn Sie nicht kommen können, entschuldigen Sie sich kurz und nennen Sie den Grund."
+    },
+    "examples": [
+     {
+      "de": "Ich lade dich am Samstag zu meiner Geburtstagsparty ein.",
+      "ar": "أدعوك يوم السبت إلى حفلة عيد ميلادي.",
+      "fr": "Je t'invite samedi à ma fête d'anniversaire."
+     },
+     {
+      "de": "Vielen Dank für die Einladung! Ich komme gern.",
+      "ar": "شكراً على الدعوة! سآتي بسرور.",
+      "fr": "Merci pour l'invitation ! Je viendrai avec plaisir."
+     },
+     {
+      "de": "Leider kann ich nicht kommen, weil ich arbeiten muss.",
+      "ar": "للأسف لا أستطيع المجيء لأنني يجب أن أعمل.",
+      "fr": "Malheureusement, je ne peux pas venir parce que je dois travailler."
+     },
+     {
+      "de": "Soll ich etwas zu essen mitbringen?",
+      "ar": "هل أحضر شيئاً للأكل؟",
+      "fr": "Dois-je apporter quelque chose à manger ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "كلمات الاحتفال: das Fest الحفل/العيد، der Geburtstag عيد الميلاد، das Geschenk الهدية، die Einladung الدعوة، der Gast الضيف، feiern يحتفل، gratulieren يهنئ، der Kuchen الحلوى.",
+     "arabic": "مفردات الاحتفال: das Fest الحفل، der Geburtstag عيد الميلاد، das Geschenk الهدية، die Einladung الدعوة، der Gast الضيف، feiern يحتفل، gratulieren يهنئ، der Kuchen الحلوى.",
+     "french": "Vocabulaire de la fête : das Fest la fête, der Geburtstag l'anniversaire, das Geschenk le cadeau, die Einladung l'invitation, der Gast l'invité, feiern célébrer, gratulieren féliciter, der Kuchen le gâteau.",
+     "german": "Wortschatz Feiern: das Fest, der Geburtstag, das Geschenk, die Einladung, der Gast, feiern, gratulieren, der Kuchen. Gratulieren steht mit Dativ: Ich gratuliere dir."
+    },
+    "examples": [
+     {
+      "de": "Alles Gute zum Geburtstag!",
+      "ar": "عيد ميلاد سعيد!",
+      "fr": "Joyeux anniversaire !"
+     },
+     {
+      "de": "Ich gratuliere dir herzlich zu deinem Erfolg.",
+      "ar": "أهنئك من القلب على نجاحك.",
+      "fr": "Je te félicite chaleureusement pour ton succès."
+     },
+     {
+      "de": "Die Gäste bringen Blumen und Geschenke mit.",
+      "ar": "الضيوف يحضرون الزهور والهدايا.",
+      "fr": "Les invités apportent des fleurs et des cadeaux."
+     },
+     {
+      "de": "Wir feiern das Fest mit Familie und Freunden.",
+      "ar": "نحتفل بالعيد مع العائلة والأصدقاء.",
+      "fr": "Nous célébrons la fête en famille et entre amis."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "التهنئة والتمنيات: تعلم عبارات جاهزة: Herzlichen Glückwunsch! Viel Glück! Gute Besserung! Frohes neues Jahr! اختار العبارة المناسبة للمناسبة وقولها بابتسامة.",
+     "arabic": "التهنئة والتمنيات: تعلّم عبارات جاهزة: Herzlichen Glückwunsch! Viel Glück! Gute Besserung! Frohes neues Jahr! اختر العبارة المناسبة للمناسبة وقلها بابتسامة.",
+     "french": "Félicitations et vœux : apprenez les formules Herzlichen Glückwunsch !, Viel Glück !, Gute Besserung !, Frohes neues Jahr ! Choisissez selon l'occasion.",
+     "german": "Glückwünsche: Lernen Sie feste Ausdrücke: Herzlichen Glückwunsch! Viel Glück! Gute Besserung! Frohes neues Jahr! Wählen Sie den passenden Ausdruck für jeden Anlass."
+    },
+    "examples": [
+     {
+      "de": "Herzlichen Glückwunsch zur Hochzeit!",
+      "ar": "تهانينا القلبية بالزواج!",
+      "fr": "Félicitations pour votre mariage !"
+     },
+     {
+      "de": "Viel Glück bei deiner Prüfung!",
+      "ar": "حظاً سعيداً في امتحانك!",
+      "fr": "Bonne chance pour ton examen !"
+     },
+     {
+      "de": "Frohes neues Jahr und viel Gesundheit!",
+      "ar": "سنة جديدة سعيدة وصحة وفيرة!",
+      "fr": "Bonne année et bonne santé !"
+     },
+     {
+      "de": "Gute Besserung! Werd schnell wieder gesund.",
+      "ar": "بالشفاء العاجل! تعافَ بسرعة.",
+      "fr": "Bon rétablissement ! Guéris vite."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "حوار تقديم هدية: قدم الهدية بكلمات بسيطة: Das ist für dich. Ich hoffe, es gefällt dir. واللي كياخد الهدية كيشكر ويفتحها قدامك غالباً في ألمانيا.",
+     "arabic": "حوار تقديم هدية: قدّم الهدية بكلمات بسيطة: Das ist für dich. Ich hoffe, es gefällt dir. ومن يأخذ الهدية يشكر ويفتحها أمامك غالباً في ألمانيا.",
+     "french": "Dialogue offrir un cadeau : dites simplement Das ist für dich. Ich hoffe, es gefällt dir. En Allemagne, on remercie et on ouvre souvent le cadeau devant l'invité.",
+     "german": "Dialog Geschenk überreichen: Sagen Sie einfach: Das ist für dich. Ich hoffe, es gefällt dir. In Deutschland bedankt man sich und öffnet das Geschenk oft gleich vor dem Gast."
+    },
+    "examples": [
+     {
+      "de": "Das ist ein kleines Geschenk für dich.",
+      "ar": "هذه هدية صغيرة لك.",
+      "fr": "C'est un petit cadeau pour toi."
+     },
+     {
+      "de": "Ich hoffe, das Buch gefällt dir.",
+      "ar": "آمل أن يعجبك الكتاب.",
+      "fr": "J'espère que le livre te plaira."
+     },
+     {
+      "de": "Vielen Dank! Das ist sehr lieb von dir.",
+      "ar": "شكراً جزيلاً! هذا لطف كبير منك.",
+      "fr": "Merci beaucoup ! C'est très gentil de ta part."
+     },
+     {
+      "de": "Woher wusstest du, dass ich Musik liebe?",
+      "ar": "كيف عرفت أنني أحب الموسيقى؟",
+      "fr": "Comment savais-tu que j'aime la musique ?"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "القواعد: ماضي sein و haben في Präteritum كيستعمل بزاف في الحكايات والكتابة: war كان، hatte كان عندو. Gestern war die Party schön. Wir hatten viel Spaß.",
+     "arabic": "القواعد: ماضي sein وhaben في Präteritum يُستخدم كثيراً في الحكايات والكتابة: war كان، hatte كان لديه. Gestern war die Party schön.",
+     "french": "Grammaire : le prétérit de sein et haben, war et hatte, s'utilise souvent dans les récits : Gestern war die Party schön. Wir hatten viel Spaß.",
+     "german": "Grammatik: Das Präteritum von sein und haben heißt war und hatte und ist in Erzählungen sehr häufig: Gestern war die Party schön. Wir hatten viel Spaß."
+    },
+    "examples": [
+     {
+      "de": "Gestern war mein Geburtstag.",
+      "ar": "أمس كان عيد ميلادي.",
+      "fr": "Hier, c'était mon anniversaire."
+     },
+     {
+      "de": "Wir hatten viele Gäste und gutes Essen.",
+      "ar": "كان عندنا ضيوف كثيرون وطعام جيد.",
+      "fr": "Nous avions beaucoup d'invités et de la bonne nourriture."
+     },
+     {
+      "de": "Das Wetter war sonnig und warm.",
+      "ar": "كان الطقس مشمساً ودافئاً.",
+      "fr": "Le temps était ensoleillé et chaud."
+     },
+     {
+      "de": "Als Kind hatte ich ein rotes Fahrrad.",
+      "ar": "عندما كنت طفلاً كانت عندي دراجة حمراء.",
+      "fr": "Enfant, j'avais un vélo rouge."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "القواعد: ترتيب الكلمات مع الوقت والمكان: الوقت قبل المكان غالباً: Wir feiern am Samstag im Garten. وإلا بدات الجملة بالوقت، الفعل كيجي ثانياً: Am Samstag feiern wir.",
+     "arabic": "القواعد: ترتيب الكلمات مع الوقت والمكان: الوقت قبل المكان غالباً: Wir feiern am Samstag im Garten. وإذا بدأت الجملة بالوقت يأتي الفعل ثانياً.",
+     "french": "Grammaire : ordre des mots, le temps avant le lieu : Wir feiern am Samstag im Garten. Si la phrase commence par le temps, le verbe reste en deuxième position.",
+     "german": "Grammatik: Wortstellung mit Zeit und Ort: Die Zeit steht meist vor dem Ort: Wir feiern am Samstag im Garten. Beginnt der Satz mit der Zeit, bleibt das Verb an zweiter Stelle: Am Samstag feiern wir im Garten."
+    },
+    "examples": [
+     {
+      "de": "Am Abend essen wir zusammen im Restaurant.",
+      "ar": "في المساء نأكل معاً في المطعم.",
+      "fr": "Le soir, nous mangeons ensemble au restaurant."
+     },
+     {
+      "de": "Wir treffen uns morgen um zehn Uhr am Bahnhof.",
+      "ar": "نلتقي غداً في العاشرة في المحطة.",
+      "fr": "Nous nous retrouvons demain à dix heures à la gare."
+     },
+     {
+      "de": "Im Sommer fahren viele Familien ans Meer.",
+      "ar": "في الصيف تسافر عائلات كثيرة إلى البحر.",
+      "fr": "En été, beaucoup de familles vont à la mer."
+     },
+     {
+      "de": "Heute Abend kommt meine Familie zu Besuch.",
+      "ar": "هذا المساء تأتي عائلتي للزيارة.",
+      "fr": "Ce soir, ma famille vient en visite."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "أعياد في ألمانيا: Weihnachten في دجنبر، Ostern في الربيع، Neujahr في يناير، و Karneval في بعض المدن. الناس كيجتمعو مع العائلة، كياكلو ماكلة خاصة، وكيتبادلو الهدايا والتهاني.",
+     "arabic": "أعياد في ألمانيا: Weihnachten في ديسمبر، Ostern في الربيع، Neujahr في يناير، وKarneval في بعض المدن. يجتمع الناس مع العائلة ويأكلون طعاماً خاصاً ويتبادلون الهدايا والتهاني.",
+     "french": "Fêtes en Allemagne : Weihnachten en décembre, Ostern au printemps, Neujahr en janvier et Karneval dans certaines villes. On se réunit en famille, on mange des plats spéciaux et on échange cadeaux et vœux.",
+     "german": "Feste in Deutschland: Weihnachten im Dezember, Ostern im Frühling, Neujahr im Januar und Karneval in einigen Städten. Familien kommen zusammen, essen besondere Speisen und tauschen Geschenke und Glückwünsche aus."
+    },
+    "examples": [
+     {
+      "de": "Zu Weihnachten besuchen wir unsere Eltern.",
+      "ar": "في عيد الميلاد نزور والدينا.",
+      "fr": "À Noël, nous rendons visite à nos parents."
+     },
+     {
+      "de": "An Ostern suchen die Kinder bunte Eier im Garten.",
+      "ar": "في عيد الفصح يبحث الأطفال عن بيض ملون في الحديقة.",
+      "fr": "À Pâques, les enfants cherchent des œufs colorés dans le jardin."
+     },
+     {
+      "de": "Zum neuen Jahr wünschen wir uns Gesundheit und Glück.",
+      "ar": "للسنة الجديدة نتمنى الصحة والسعادة.",
+      "fr": "Pour la nouvelle année, nous nous souhaitons santé et bonheur."
+     },
+     {
+      "de": "Beim Karneval tragen viele Menschen bunte Kostüme.",
+      "ar": "في الكرنفال يلبس كثير من الناس أزياء ملونة.",
+      "fr": "Au carnaval, beaucoup de gens portent des costumes colorés."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "ثقافة: العادات كتختلف من بلاد لبلاد، وهذا مزيان. في ألمانيا الوصول في الوقت للعزومة مهم، وكيجيبو هدية صغيرة ولا ورد. احترم عادات الناس واسول بأدب إلا ما فهمتيش شي حاجة.",
+     "arabic": "ثقافة: العادات تختلف من بلد إلى بلد وهذا جميل. في ألمانيا الوصول في الوقت للدعوة مهم ويُحضرون هدية صغيرة أو ورداً. احترم عادات الناس واسأل بأدب إن لم تفهم شيئاً.",
+     "french": "Culture : les coutumes varient d'un pays à l'autre, et c'est une richesse. En Allemagne, arriver à l'heure à une invitation compte, avec un petit cadeau ou des fleurs. Respectez les usages et demandez poliment.",
+     "german": "Kultur: Bräuche sind von Land zu Land verschieden, und das ist gut so. In Deutschland kommt man zu einer Einladung pünktlich und bringt ein kleines Geschenk oder Blumen mit. Respektieren Sie die Bräuche anderer und fragen Sie höflich nach."
+    },
+    "examples": [
+     {
+      "de": "In Marokko trinken wir gern Minztee mit Gästen.",
+      "ar": "في المغرب نحب شرب الشاي بالنعناع مع الضيوف.",
+      "fr": "Au Maroc, nous aimons boire du thé à la menthe avec les invités."
+     },
+     {
+      "de": "Darf ich fragen, was dieser Brauch bedeutet?",
+      "ar": "هل يمكنني السؤال عن معنى هذا التقليد؟",
+      "fr": "Puis-je demander ce que signifie cette coutume ?"
+     },
+     {
+      "de": "Ich bringe Blumen für die Gastgeberin mit.",
+      "ar": "أحضر زهوراً لصاحبة البيت.",
+      "fr": "J'apporte des fleurs pour l'hôtesse."
+     },
+     {
+      "de": "Jede Kultur hat schöne Feste und Traditionen.",
+      "ar": "كل ثقافة فيها أعياد وتقاليد جميلة.",
+      "fr": "Chaque culture a de belles fêtes et traditions."
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "حوار تعارف في حفلة: عرف براسك، سول منين جا الشخص وشنو كيدير، وتكلم على هواياتك. أسئلة خفيفة ومحترمة كتفتح الباب لصداقات جديدة بلا ما تدخل في الخصوصيات.",
+     "arabic": "حوار تعارف في حفلة: عرّف بنفسك واسأل من أين جاء الشخص وماذا يعمل وتحدث عن هواياتك. الأسئلة الخفيفة المحترمة تفتح باب صداقات جديدة دون دخول في الخصوصيات.",
+     "french": "Dialogue faire connaissance à une fête : présentez-vous, demandez d'où vient la personne et ce qu'elle fait, parlez de vos loisirs. Des questions légères et respectueuses ouvrent des amitiés.",
+     "german": "Dialog Kennenlernen auf einer Party: Stellen Sie sich vor, fragen Sie, woher die Person kommt und was sie macht, und sprechen Sie über Ihre Hobbys. Leichte, respektvolle Fragen öffnen die Tür zu neuen Freundschaften."
+    },
+    "examples": [
+     {
+      "de": "Hallo, ich heiße Elhiba. Und wie heißt du?",
+      "ar": "مرحباً، اسمي Elhiba. وما اسمك؟",
+      "fr": "Bonjour, je m'appelle Elhiba. Et toi ?"
+     },
+     {
+      "de": "Woher kommst du? – Ich komme aus Marokko.",
+      "ar": "من أين أنت؟ – أنا من المغرب.",
+      "fr": "D'où viens-tu ? – Je viens du Maroc."
+     },
+     {
+      "de": "Was machst du in deiner Freizeit? – Ich spiele Fußball.",
+      "ar": "ماذا تفعل في وقت فراغك؟ – ألعب كرة القدم.",
+      "fr": "Que fais-tu pendant ton temps libre ? – Je joue au football."
+     },
+     {
+      "de": "Es war schön, dich kennenzulernen!",
+      "ar": "كان جميلاً التعرف عليك!",
+      "fr": "C'était un plaisir de faire ta connaissance !"
+     }
+    ]
+   },
+   {
+    "text": {
+     "darija": "مراجعة الوحدة والكتاب: دابا تقدر تدعو، تهنئ، تقدم هدية، تحكي بـ war و hatte، وتتكلم على الأعياد والعادات. كتب دعوة قصيرة وتهنئة، وقدم عيداً من بلادك بالألمانية في خمسة جمل.",
+     "arabic": "مراجعة الوحدة والكتاب: الآن تستطيع الدعوة والتهنئة وتقديم هدية والحكي بـwar وhatte والحديث عن الأعياد والعادات. اكتب دعوة قصيرة وتهنئة وقدّم عيداً من بلدك بالألمانية في خمس جمل.",
+     "french": "Récapitulatif de l'unité et du livre : vous savez inviter, féliciter, offrir un cadeau, raconter avec war et hatte et parler des fêtes. Écrivez une invitation et présentez une fête de votre pays en cinq phrases.",
+     "german": "Wiederholung Einheit und Buch: Sie können jetzt einladen, gratulieren, ein Geschenk überreichen, mit war und hatte erzählen und über Feste sprechen. Schreiben Sie eine kurze Einladung und stellen Sie ein Fest aus Ihrem Land in fünf Sätzen vor."
+    },
+    "examples": [
+     {
+      "de": "Die Party war toll, weil alle Freunde da waren.",
+      "ar": "كانت الحفلة رائعة لأن كل الأصدقاء كانوا حاضرين.",
+      "fr": "La fête était super parce que tous les amis étaient là."
+     },
+     {
+      "de": "Ich lade euch am Freitag zum Essen ein.",
+      "ar": "أدعوكم يوم الجمعة للعشاء.",
+      "fr": "Je vous invite vendredi à dîner."
+     },
+     {
+      "de": "Herzlichen Glückwunsch und alles Gute für dich!",
+      "ar": "تهانينا القلبية وكل الخير لك!",
+      "fr": "Félicitations et tous mes vœux !"
+     },
+     {
+      "de": "Gemeinsam feiern macht das Leben schöner.",
+      "ar": "الاحتفال معاً يجعل الحياة أجمل.",
+      "fr": "Célébrer ensemble rend la vie plus belle."
+     }
+    ]
+   }
+  ]
+ }
+]
