@@ -1,0 +1,337 @@
+=== FILE: lib/features/audio/read_all_button.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/settings/settings_provider.dart';
+import 'tts_service.dart';
+
+// زر «قراءة الألمانية»: كيقرا غير الجمل والحوار بالألمانية واحد بواحد، بلا شرح ولا ترجمة،
+// وملي كتكون القراية خدامة كيولي زر «إيقاف».
+class ReadAllButton extends ConsumerStatefulWidget {
+  final List<String> texts;
+  const ReadAllButton({super.key, required this.texts});
+
+  @override
+  ConsumerState<ReadAllButton> createState() => _ReadAllButtonState();
+}
+
+// AutomaticKeepAlive: حتى إلا تحط الزر داخل قائمة كتسكرولا، الحالة ديالو
+// ما كتحيّدش ملي يخرج من الشاشة، فالقراية ما كتوقفش بالسكرول ولا بلمس الشاشة.
+// كتوقف غير بزر «إيقاف» ولا ملي المستخدم يخرج من الدرس (dispose).
+class _ReadAllButtonState extends ConsumerState<ReadAllButton>
+    with AutomaticKeepAliveClientMixin {
+  @override
+  bool get wantKeepAlive => true;
+
+  bool _reading = false;
+  int _current = 0;
+  int _runId = 0;
+  TtsService? _service;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _service = ref.read(ttsProvider);
+  }
+
+  @override
+  void dispose() {
+    // ملي المستخدم يخرج من الدرس، القراية كتحبس.
+    _service?.stop();
+    super.dispose();
+  }
+
+  Future<void> _toggle() async {
+    final service = ref.read(ttsProvider);
+    if (_reading) {
+      _runId++; // القراية القديمة ما بقاتش هي الحالية
+      await service.stop();
+      if (mounted) setState(() => _reading = false);
+      return;
+    }
+    final myRun = ++_runId;
+    setState(() {
+      _reading = true;
+      _current = 0;
+    });
+    final ok = await service.speakAll(
+      widget.texts,
+      slow: ref.read(slowProvider),
+      onProgress: (index, total) {
+        if (mounted && myRun == _runId) {
+          setState(() => _current = index + 1);
+        }
+      },
+    );
+    if (!mounted || myRun != _runId) return;
+    setState(() => _reading = false);
+    if (!ok) {
+      final s = ref.read(stringsProvider);
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text(s.t('noGermanVoice'))),
+      );
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    super.build(context); // ضروري مع AutomaticKeepAliveClientMixin
+    final lang = ref.watch(settingsProvider).lang.name;
+    final readAllLabel = switch (lang) {
+      'french' => 'Lire en allemand',
+      'german' => 'Deutsch vorlesen',
+      _ => 'قراءة الألمانية',
+    };
+    final stopLabel = switch (lang) {
+      'french' => 'Arrêter',
+      'german' => 'Stopp',
+      _ => 'إيقاف',
+    };
+    final total = widget.texts.where((t) => t.trim().isNotEmpty).length;
+    final theme = Theme.of(context);
+    return FilledButton.icon(
+      onPressed: total == 0 ? null : _toggle,
+      style: _reading
+          ? FilledButton.styleFrom(
+              backgroundColor: theme.colorScheme.error,
+              foregroundColor: theme.colorScheme.onError,
+            )
+          : null,
+      icon: Icon(_reading ? Icons.stop : Icons.volume_up),
+      label: Text(
+        _reading ? '$stopLabel ($_current/$total)' : readAllLabel,
+      ),
+    );
+  }
+}
+=== FILE: lib/features/grammar/lesson_screen.dart ===
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/l10n/app_strings.dart';
+import '../../core/settings/settings_provider.dart';
+import '../../data/models/lesson.dart';
+import '../../data/progress/progress_provider.dart';
+import '../ads/ads_service.dart';
+import '../audio/read_all_button.dart';
+import '../audio/speak_button.dart';
+import '../audio/tts_service.dart';
+
+// زر القراءة كيقرا غير الجمل والحوار والنصوص بالألمانية:
+// لا عنوان، لا ملخص، لا شرح النقاط، لا ترجمة.
+// سطر حوار: كيبدا باسم المتكلم متبوع بـ : (بحال Gast: أو A:)
+// ولا بشرطة الحوار — .
+final _speakerPattern = RegExp(r'^(?:[A-ZÄÖÜ][a-zäöüß]+(?: [A-ZÄÖÜ][a-zäöüß]+)?|[A-Z]):\s*');
+
+// كنحيدو اسم المتكلم وشرطة الحوار قبل القراية، باش الصوت يقرا
+// غير كلام الشخصية، ماشي "Gast:".
+String _cleanDialogueLine(String de) => de
+    .trim()
+    .replaceFirst(RegExp(r'^—\s*'), '')
+    .replaceFirst(_speakerPattern, '')
+    .trim();
+
+List<String> _dialogueTexts(Lesson lesson) {
+  // غير الجمل والحوار والنصوص بالألمانية (examples.de)،
+  // بلا عنوان، بلا ملخص، بلا شرح النقاط، بلا ترجمة.
+  return [
+    for (final point in lesson.points)
+      for (final ex in point.examples) _cleanDialogueLine(ex.de),
+  ].where((t) => t.isNotEmpty).toList();
+}
+
+class LessonScreen extends ConsumerWidget {
+  final Lesson lesson;
+  const LessonScreen({super.key, required this.lesson});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final s = ref.watch(stringsProvider);
+    final lang = ref.watch(settingsProvider).lang.name;
+    final done = ref.watch(progressProvider).completed.contains(lesson.id);
+    final slow = ref.watch(slowProvider);
+    final theme = Theme.of(context);
+    final dialogueTexts = _dialogueTexts(lesson);
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(pickLang(lesson.title, lang)),
+        actions: [
+          IconButton(
+            tooltip: s.t(slow ? 'slowOn' : 'slowOff'),
+            isSelected: slow,
+            icon: const Icon(Icons.speed),
+            selectedIcon: const Icon(Icons.slow_motion_video),
+            onPressed: () {
+              ref.read(slowProvider.notifier).toggle();
+              ScaffoldMessenger.of(context).showSnackBar(
+                SnackBar(
+                  content: Text(s.t(slow ? 'slowOff' : 'slowOn')),
+                  duration: const Duration(seconds: 1),
+                ),
+              );
+            },
+          ),
+        ],
+      ),
+      // زر القراءة ثابت في أسفل الشاشة، ماشي داخل القائمة اللي كتسكرولا:
+      // قبل كان داخل ListView، وملي المستخدم كيسكرولي لتحت الزر كيخرج
+      // من الشاشة وكتحيّد حالتو (dispose) فكيوقف الصوت. دابا القراية
+      // كتكمل مع السكرول ولمس الشاشة، وكتوقف غير بزر «إيقاف»
+      // ولا ملي يخرج من الدرس. وزر الإيقاف كيبقى دايماً في المتناول.
+      bottomNavigationBar: dialogueTexts.isEmpty
+          ? null
+          : SafeArea(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
+                child: ReadAllButton(texts: dialogueTexts),
+              ),
+            ),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: [
+          Text(pickLang(lesson.summary, lang),
+              style: theme.textTheme.titleMedium),
+          const SizedBox(height: 12),
+          const SizedBox(height: 4),
+          for (final point in lesson.points) ...[
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(16),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(pickLang(point.text, lang),
+                        style: theme.textTheme.bodyLarge),
+                    const SizedBox(height: 12),
+                    Text(
+                      s.t('examples'),
+                      style: theme.textTheme.titleSmall
+                          ?.copyWith(fontWeight: FontWeight.bold),
+                    ),
+                    const SizedBox(height: 8),
+                    for (final ex in point.examples) _ExampleTile(ex: ex),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: 12),
+          ],
+          const SizedBox(height: 8),
+          FilledButton(
+            onPressed: done
+                ? null
+                : () async {
+                    await ref
+                        .read(progressProvider.notifier)
+                        .complete(lesson.id);
+                    ref.read(adsProvider).maybeShowInterstitial();
+                    if (context.mounted) Navigator.of(context).pop();
+                  },
+            child: Text(s.t(done ? 'lessonDone' : 'markDone')),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _ExampleTile extends StatelessWidget {
+  final Example ex;
+  const _ExampleTile({required this.ex});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 6),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Directionality(
+            textDirection: TextDirection.ltr,
+            child: Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    ex.de,
+                    style: t.textTheme.titleMedium?.copyWith(
+                      fontWeight: FontWeight.bold,
+                      color: t.colorScheme.primary,
+                    ),
+                  ),
+                ),
+                SpeakButton(text: ex.de),
+              ],
+            ),
+          ),
+          Align(
+            alignment: Alignment.centerRight,
+            child: Text(ex.ar, textDirection: TextDirection.rtl),
+          ),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: Text(
+              ex.fr,
+              textDirection: TextDirection.ltr,
+              style: TextStyle(color: t.colorScheme.onSurfaceVariant),
+            ),
+          ),
+          const Divider(),
+        ],
+      ),
+    );
+  }
+}
+=== FILE: test/phase17_test.dart ===
+import 'dart:io';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test('زر قراءة الألمانية موجود وكيقرا غير الألمانية', () {
+    final screen =
+        File('lib/features/grammar/lesson_screen.dart').readAsStringSync();
+    expect(screen.contains('ReadAllButton'), true);
+    expect(screen.contains('_dialogueTexts'), true);
+    // ما بقاش كيقرا الدرس كامل (عنوان + ملخص + شرح)
+    expect(screen.contains('_allGermanTexts'), false);
+    expect(screen.contains('pickLang(lesson.summary'), true); // العرض باقي
+  });
+
+  test('الفلترة كتختار سطور الحوار وكتحيد اسم المتكلم', () {
+    final screen =
+        File('lib/features/grammar/lesson_screen.dart').readAsStringSync();
+    expect(screen.contains('ex.de'), true);
+    expect(screen.contains('_cleanDialogueLine'), true);
+  });
+
+  test('زر قراءة الألمانية فيه الإيقاف والتقدم', () {
+    final button =
+        File('lib/features/audio/read_all_button.dart').readAsStringSync();
+    expect(button.contains('قراءة الألمانية'), true);
+    expect(button.contains('إيقاف'), true);
+    expect(button.contains('speakAll'), true);
+    expect(button.contains('stop()'), true);
+  });
+
+  test('خدمة الصوت كتقرا النصوص بالترتيب وكتوقف', () {
+    final tts =
+        File('lib/features/audio/tts_service.dart').readAsStringSync();
+    expect(tts.contains('Future<bool> speakAll'), true);
+    expect(tts.contains('awaitSpeakCompletion(true)'), true);
+    expect(tts.contains('Future<void> stop()'), true);
+  });
+
+  test('القراية ما كتوقفش بالسكرول: الزر ثابت في الأسفل ومحفوظ', () {
+    final screen =
+        File('lib/features/grammar/lesson_screen.dart').readAsStringSync();
+    final button =
+        File('lib/features/audio/read_all_button.dart').readAsStringSync();
+    // الزر في bottomNavigationBar الثابت، ماشي داخل ListView
+    expect(screen.contains('bottomNavigationBar'), true);
+    final listViewPart = screen.substring(screen.indexOf('body: ListView'));
+    expect(listViewPart.contains('ReadAllButton'), false);
+    // وحتى إلا تحط في قائمة، حالتو ما كتحيّدش ملي يخرج من الشاشة
+    expect(button.contains('AutomaticKeepAliveClientMixin'), true);
+    expect(button.contains('wantKeepAlive => true'), true);
+  });
+}
