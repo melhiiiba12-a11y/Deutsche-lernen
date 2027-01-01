@@ -1,0 +1,584 @@
+[
+  {
+    "id": "exam2_goethe_b1_lesen",
+    "level": "B1",
+    "title": {
+      "darija": "غوته B1 – القراءة: امتحان تدريبي أصلي 2",
+      "arabic": "غوته B1 – القراءة: اختبار تدريبي أصلي 2",
+      "french": "Goethe B1 – Lecture : examen d'entraînement original 2",
+      "german": "Goethe B1 – Lesen: Original-Übungsprüfung 2"
+    },
+    "summary": {
+      "darija": "امتحان تدريبي أصلي فمستوى B1 على طراز غوته فـالقراءة، فيه 8 أسئلة على موضوع: Gesellschaft, Umwelt und Bildung.",
+      "arabic": "اختبار تدريبي أصلي في مستوى B1 على طراز غوته في القراءة، يضم 8 أسئلة حول: Gesellschaft, Umwelt und Bildung.",
+      "french": "Examen d'entraînement original de niveau B1, dans le style Goethe, en lecture : 8 questions sur le thème « Gesellschaft, Umwelt und Bildung ».",
+      "german": "Originale Übungsprüfung auf Niveau B1 im Stil von Goethe (Lesen) mit 8 Fragen zum Thema: Gesellschaft, Umwelt und Bildung."
+    },
+    "note": {
+      "darija": "هادا امتحان تدريبي أصلي للتمرين فقط، ماشي امتحان رسمي وماشي من عند غوته.",
+      "arabic": "هذا اختبار تدريبي أصلي للتمرين فقط، وليس اختبارًا رسميًا ولا صادرًا عن غوته.",
+      "french": "Ceci est un examen d'entraînement original, uniquement pour s'exercer ; ce n'est pas un examen officiel de Goethe.",
+      "german": "Dies ist eine originale Übungsprüfung nur zum Üben und keine offizielle Prüfung von Goethe."
+    },
+    "questions": [
+      {
+        "q": "Text: «Immer mehr Städte schaffen autofreie Zonen in der Innenstadt. Befürworter sagen, die Luft werde sauberer; Kritiker befürchten Nachteile für Geschäfte.» Was befürchten die Kritiker?",
+        "o": [
+          "Schlechtere Luft",
+          "Nachteile für Geschäfte",
+          "Mehr Touristen"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Text: «Wer eine Fremdsprache lernt, sollte sie regelmäßig sprechen, statt nur Vokabeln auswendig zu lernen.» Was empfiehlt der Text?",
+        "o": [
+          "Regelmäßig sprechen",
+          "Nur Vokabeln lernen",
+          "Keine Fehler machen"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Bericht: «Die Zahl der Menschen, die von zu Hause arbeiten, ist seit 2020 stark gestiegen. Viele sparen dadurch Zeit, vermissen aber den Kontakt zu Kollegen.» Was vermissen viele?",
+        "o": [
+          "Den Weg zur Arbeit",
+          "Ihr Büro zu Hause",
+          "Den Kontakt zu Kollegen"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Text: «Obwohl das neue Schwimmbad teurer war als geplant, sind die Besucherzahlen höher als erwartet.» Was ist richtig?",
+        "o": [
+          "Das Bad war billiger als geplant.",
+          "Es kommen mehr Besucher als erwartet.",
+          "Niemand besucht das Bad."
+        ],
+        "a": 1
+      },
+      {
+        "q": "Kommentar: «Bildung sollte nicht vom Geld der Eltern abhängen. Deshalb müssen Bücher und Kurse für alle Kinder bezahlbar sein.» Was fordert der Autor?",
+        "o": [
+          "Teurere Kurse",
+          "Weniger Schulen",
+          "Bezahlbare Bildung für alle Kinder"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Text: «Plastikflaschen werden in Deutschland oft zurückgegeben, weil man dafür Pfand bekommt. So wird weniger Müll produziert.» Warum geben viele Flaschen zurück?",
+        "o": [
+          "Weil sie Pfand bekommen",
+          "Weil Flaschen verboten sind",
+          "Weil sie kein Wasser trinken"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Anzeige: «Ehrenamtliche gesucht: Helfen Sie einmal pro Woche älteren Menschen beim Einkaufen. Fahrtkosten werden erstattet.» Was bekommen die Helfer erstattet?",
+        "o": [
+          "Das Essen",
+          "Ein Gehalt",
+          "Die Fahrtkosten"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Text: «Nachdem die Firma die Arbeitszeiten flexibler gemacht hatte, waren die Mitarbeiter zufriedener und seltener krank.» Was war eine Folge der flexiblen Zeiten?",
+        "o": [
+          "Mehr Krankheit",
+          "Zufriedenere Mitarbeiter",
+          "Weniger Arbeit"
+        ],
+        "a": 1
+      }
+    ],
+    "exam": true
+  },
+  {
+    "id": "exam2_goethe_b1_schreiben_hoeren",
+    "level": "B1",
+    "title": {
+      "darija": "غوته B1 – الكتابة والسماع (بالنص): امتحان تدريبي أصلي 2",
+      "arabic": "غوته B1 – الكتابة والاستماع (نصي): اختبار تدريبي أصلي 2",
+      "french": "Goethe B1 – Écrit et compréhension orale (texte) : examen d'entraînement original 2",
+      "german": "Goethe B1 – Schreiben und Hören (Text): Original-Übungsprüfung 2"
+    },
+    "summary": {
+      "darija": "امتحان تدريبي أصلي فمستوى B1 على طراز غوته فـالكتابة والسماع (بالنص)، فيه 8 أسئلة على موضوع: Meinungen, Beschwerden und Gespräche.",
+      "arabic": "اختبار تدريبي أصلي في مستوى B1 على طراز غوته في الكتابة والاستماع (نصي)، يضم 8 أسئلة حول: Meinungen, Beschwerden und Gespräche.",
+      "french": "Examen d'entraînement original de niveau B1, dans le style Goethe, en écrit et compréhension orale (texte) : 8 questions sur le thème « Meinungen, Beschwerden und Gespräche ».",
+      "german": "Originale Übungsprüfung auf Niveau B1 im Stil von Goethe (Schreiben und Hören (Text)) mit 8 Fragen zum Thema: Meinungen, Beschwerden und Gespräche."
+    },
+    "note": {
+      "darija": "هادا امتحان تدريبي أصلي للتمرين فقط، ماشي امتحان رسمي وماشي من عند غوته.",
+      "arabic": "هذا اختبار تدريبي أصلي للتمرين فقط، وليس اختبارًا رسميًا ولا صادرًا عن غوته.",
+      "french": "Ceci est un examen d'entraînement original, uniquement pour s'exercer ; ce n'est pas un examen officiel de Goethe.",
+      "german": "Dies ist eine originale Übungsprüfung nur zum Üben und keine offizielle Prüfung von Goethe."
+    },
+    "questions": [
+      {
+        "q": "Hören (Text): «– Ich finde, man sollte mehr Radwege bauen. – Da bin ich anderer Meinung: Die Straßen sind schon zu eng.» Was denkt die zweite Person?",
+        "o": [
+          "Sie ist gegen mehr Radwege.",
+          "Sie ist für mehr Radwege.",
+          "Sie fährt nie Fahrrad."
+        ],
+        "a": 0
+      },
+      {
+        "q": "Schreiben: Sie beschweren sich über ein kaputtes Handy. Welcher Satz passt?",
+        "o": [
+          "Ihr Handy ist schön.",
+          "Ich kaufe nie wieder ein Handy.",
+          "Das Handy, das ich vor einer Woche gekauft habe, funktioniert nicht mehr. Ich bitte um Reparatur oder Ersatz."
+        ],
+        "a": 2
+      },
+      {
+        "q": "Hören (Text): «– Wenn ich mehr Zeit hätte, würde ich einen Sprachkurs machen. – Warum fängst du nicht mit zehn Minuten am Tag an?» Was schlägt die zweite Person vor?",
+        "o": [
+          "Gar nicht zu lernen",
+          "Jeden Tag zehn Minuten zu lernen",
+          "Einen Monat Urlaub zu nehmen"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Schreiben: Welcher Satz ist richtig?",
+        "o": [
+          "Es ist wichtig, dass man seine Meinung höflich äußern.",
+          "Es ist wichtig, seine Meinung höflich äußert man.",
+          "Es ist wichtig, dass man seine Meinung höflich äußert."
+        ],
+        "a": 2
+      },
+      {
+        "q": "Dialog: «– Könnten wir den Termin verschieben? Mir ist etwas dazwischengekommen. – Kein Problem, passt Ihnen Freitag?» Was möchte die erste Person?",
+        "o": [
+          "Den Termin verschieben",
+          "Den Termin absagen ohne neuen Termin",
+          "Einen früheren Termin"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Schreiben: Sie geben Ihre Meinung zum Thema Handy in der Schule. Welcher Anfang passt?",
+        "o": [
+          "Handys sind Dinge.",
+          "Ich habe ein Handy.",
+          "Meiner Meinung nach sollten Handys im Unterricht ausgeschaltet sein, weil sie ablenken."
+        ],
+        "a": 2
+      },
+      {
+        "q": "Hören (Text): «Interview: – Was war Ihr größter Erfolg? – Dass unser Team trotz weniger Geld das Projekt rechtzeitig beendet hat.» Was war der Erfolg?",
+        "o": [
+          "Mehr Geld",
+          "Das Projekt rechtzeitig zu beenden",
+          "Ein größeres Team"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Schreiben: Welcher Satz ist richtig?",
+        "o": [
+          "Je mehr man übt, desto man besser wird.",
+          "Je mehr man übt, desto besser wird man.",
+          "Mehr man übt, besser man wird."
+        ],
+        "a": 1
+      }
+    ],
+    "exam": true
+  },
+  {
+    "id": "exam2_telc_b1_lesen",
+    "level": "B1",
+    "title": {
+      "darija": "تيلك B1 – القراءة: امتحان تدريبي أصلي 2",
+      "arabic": "تيلك B1 – القراءة: اختبار تدريبي أصلي 2",
+      "french": "telc B1 – Lecture : examen d'entraînement original 2",
+      "german": "telc B1 – Lesen: Original-Übungsprüfung 2"
+    },
+    "summary": {
+      "darija": "امتحان تدريبي أصلي فمستوى B1 على طراز تيلك فـالقراءة، فيه 8 أسئلة على موضوع: Beruf, Technik und Gesundheit.",
+      "arabic": "اختبار تدريبي أصلي في مستوى B1 على طراز تيلك في القراءة، يضم 8 أسئلة حول: Beruf, Technik und Gesundheit.",
+      "french": "Examen d'entraînement original de niveau B1, dans le style telc, en lecture : 8 questions sur le thème « Beruf, Technik und Gesundheit ».",
+      "german": "Originale Übungsprüfung auf Niveau B1 im Stil von telc (Lesen) mit 8 Fragen zum Thema: Beruf, Technik und Gesundheit."
+    },
+    "note": {
+      "darija": "هادا امتحان تدريبي أصلي للتمرين فقط، ماشي امتحان رسمي وماشي من عند تيلك.",
+      "arabic": "هذا اختبار تدريبي أصلي للتمرين فقط، وليس اختبارًا رسميًا ولا صادرًا عن تيلك.",
+      "french": "Ceci est un examen d'entraînement original, uniquement pour s'exercer ; ce n'est pas un examen officiel de telc.",
+      "german": "Dies ist eine originale Übungsprüfung nur zum Üben und keine offizielle Prüfung von telc."
+    },
+    "questions": [
+      {
+        "q": "Text: «Künstliche Intelligenz kann Ärzte unterstützen, indem sie Bilder schneller auswertet. Die Entscheidung über die Behandlung bleibt jedoch beim Arzt.» Wer entscheidet über die Behandlung?",
+        "o": [
+          "Die Maschine",
+          "Der Patient allein",
+          "Der Arzt"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Bericht: «Viele junge Menschen wählen eine Ausbildung statt eines Studiums, weil sie früher eigenes Geld verdienen möchten.» Warum wählen viele eine Ausbildung?",
+        "o": [
+          "Studieren ist verboten.",
+          "Sie möchten früher Geld verdienen.",
+          "Ausbildungen sind kürzer als ein Monat."
+        ],
+        "a": 1
+      },
+      {
+        "q": "Text: «Regelmäßige Bewegung senkt das Risiko für Herzkrankheiten. Schon 30 Minuten Spazierengehen am Tag helfen.» Wie viel Bewegung hilft schon?",
+        "o": [
+          "Nur Marathonlauf",
+          "Gar keine",
+          "30 Minuten Spazierengehen am Tag"
+        ],
+        "a": 2
+      },
+      {
+        "q": "E-Mail: «Sehr geehrte Frau Sommer, leider müssen wir Ihre Bewerbung ablehnen, weil wir uns für eine andere Person entschieden haben.» Was ist das Ergebnis der Bewerbung?",
+        "o": [
+          "Sie wird abgelehnt.",
+          "Sie bekommt die Stelle.",
+          "Sie soll sich erneut bewerben."
+        ],
+        "a": 0
+      },
+      {
+        "q": "Text: «Während früher Briefe Tage brauchten, erreichen Nachrichten heute in Sekunden die ganze Welt.» Was hat sich verändert?",
+        "o": [
+          "Nachrichten sind langsamer geworden.",
+          "Briefe sind verboten.",
+          "Nachrichten sind viel schneller geworden."
+        ],
+        "a": 2
+      },
+      {
+        "q": "Anzeige: «Weiterbildung für Pflegekräfte: Kurs am Wochenende, Zertifikat inklusive, Kosten werden vom Arbeitgeber übernommen.» Wer bezahlt den Kurs?",
+        "o": [
+          "Die Teilnehmer",
+          "Der Arbeitgeber",
+          "Die Stadt"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Text: «Wer schlecht schläft, kann sich am nächsten Tag schlechter konzentrieren und macht mehr Fehler.» Was ist eine Folge von schlechtem Schlaf?",
+        "o": [
+          "Bessere Konzentration",
+          "Mehr Fehler",
+          "Weniger Hunger"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Bericht: «Die Firma stellt nur noch Mitarbeiter ein, die bereit sind, im Team zu arbeiten und Verantwortung zu übernehmen.» Was erwartet die Firma?",
+        "o": [
+          "Teamarbeit und Verantwortung",
+          "Einzelarbeit ohne Verantwortung",
+          "Keine Erfahrung"
+        ],
+        "a": 0
+      }
+    ],
+    "exam": true
+  },
+  {
+    "id": "exam2_telc_b1_schreiben_hoeren",
+    "level": "B1",
+    "title": {
+      "darija": "تيلك B1 – الكتابة والسماع (بالنص): امتحان تدريبي أصلي 2",
+      "arabic": "تيلك B1 – الكتابة والاستماع (نصي): اختبار تدريبي أصلي 2",
+      "french": "telc B1 – Écrit et compréhension orale (texte) : examen d'entraînement original 2",
+      "german": "telc B1 – Schreiben und Hören (Text): Original-Übungsprüfung 2"
+    },
+    "summary": {
+      "darija": "امتحان تدريبي أصلي فمستوى B1 على طراز تيلك فـالكتابة والسماع (بالنص)، فيه 8 أسئلة على موضوع: Berufsgespräche und formelle Texte.",
+      "arabic": "اختبار تدريبي أصلي في مستوى B1 على طراز تيلك في الكتابة والاستماع (نصي)، يضم 8 أسئلة حول: Berufsgespräche und formelle Texte.",
+      "french": "Examen d'entraînement original de niveau B1, dans le style telc, en écrit et compréhension orale (texte) : 8 questions sur le thème « Berufsgespräche und formelle Texte ».",
+      "german": "Originale Übungsprüfung auf Niveau B1 im Stil von telc (Schreiben und Hören (Text)) mit 8 Fragen zum Thema: Berufsgespräche und formelle Texte."
+    },
+    "note": {
+      "darija": "هادا امتحان تدريبي أصلي للتمرين فقط، ماشي امتحان رسمي وماشي من عند تيلك.",
+      "arabic": "هذا اختبار تدريبي أصلي للتمرين فقط، وليس اختبارًا رسميًا ولا صادرًا عن تيلك.",
+      "french": "Ceci est un examen d'entraînement original, uniquement pour s'exercer ; ce n'est pas un examen officiel de telc.",
+      "german": "Dies ist eine originale Übungsprüfung nur zum Üben und keine offizielle Prüfung von telc."
+    },
+    "questions": [
+      {
+        "q": "Hören (Text): «– Warum möchten Sie bei uns arbeiten? – Weil Ihre Firma bekannt für gute Weiterbildung ist und ich mich entwickeln möchte.» Warum möchte die Person dort arbeiten?",
+        "o": [
+          "Wegen des kurzen Weges",
+          "Wegen der Weiterbildung und Entwicklung",
+          "Wegen des hohen Gehalts allein"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Schreiben: Sie bitten um Informationen zu einem Kurs. Welcher Satz ist formell richtig?",
+        "o": [
+          "Schick mir mal Infos.",
+          "Ich will Infos, sofort.",
+          "Könnten Sie mir bitte nähere Informationen zum Kurs zusenden?"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Hören (Text): «– Wir müssen die Kosten senken, ohne die Qualität zu verschlechtern. – Dann sollten wir zuerst prüfen, wo wir Energie sparen können.» Was schlägt die zweite Person vor?",
+        "o": [
+          "Zu prüfen, wo man Energie sparen kann",
+          "Die Qualität zu senken",
+          "Mitarbeiter zu entlassen"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Schreiben: Welcher Satz ist richtig?",
+        "o": [
+          "Ich freue mich darauf, von Ihnen hören.",
+          "Ich freue mich darauf, Ihnen zu hören von.",
+          "Ich freue mich darauf, von Ihnen zu hören."
+        ],
+        "a": 2
+      },
+      {
+        "q": "Dialog: «– Ich bin mit dem Vorschlag einverstanden, allerdings nur, wenn wir mehr Zeit bekommen. – Gut, dann verlängern wir die Frist um eine Woche.» Unter welcher Bedingung stimmt die Person zu?",
+        "o": [
+          "Wenn es billiger wird",
+          "Wenn es mehr Zeit gibt",
+          "Ohne Bedingung"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Schreiben: Sie sagen einen Termin aus beruflichen Gründen ab. Was schreiben Sie?",
+        "o": [
+          "Ich habe keine Lust.",
+          "Leider muss ich den Termin aus beruflichen Gründen absagen. Ich bitte um einen neuen Termin.",
+          "Der Termin ist langweilig."
+        ],
+        "a": 1
+      },
+      {
+        "q": "Hören (Text): «Durchsage: Aufgrund einer technischen Störung verspäten sich alle Züge um etwa 30 Minuten. Wir bitten um Ihr Verständnis.» Warum verspäten sich die Züge?",
+        "o": [
+          "Wegen einer technischen Störung",
+          "Wegen Wetter",
+          "Wegen eines Festes"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Schreiben: Welcher Satz ist richtig?",
+        "o": [
+          "Das Projekt wurde von unserem Team erfolgreich abschließen.",
+          "Das Projekt ist von unserem Team erfolgreich abgeschlossen worden sein.",
+          "Das Projekt wurde von unserem Team erfolgreich abgeschlossen."
+        ],
+        "a": 2
+      }
+    ],
+    "exam": true
+  },
+  {
+    "id": "exam2_osd_b1_lesen",
+    "level": "B1",
+    "title": {
+      "darija": "ÖSD النمساوية B1 – القراءة: امتحان تدريبي أصلي 2",
+      "arabic": "ÖSD النمساوية B1 – القراءة: اختبار تدريبي أصلي 2",
+      "french": "ÖSD B1 – Lecture : examen d'entraînement original 2",
+      "german": "ÖSD B1 – Lesen: Original-Übungsprüfung 2"
+    },
+    "summary": {
+      "darija": "امتحان تدريبي أصلي فمستوى B1 على طراز ÖSD النمساوية فـالقراءة، فيه 8 أسئلة على موضوع: Österreich: Kultur, Natur und Gesellschaft.",
+      "arabic": "اختبار تدريبي أصلي في مستوى B1 على طراز ÖSD النمساوية في القراءة، يضم 8 أسئلة حول: Österreich: Kultur, Natur und Gesellschaft.",
+      "french": "Examen d'entraînement original de niveau B1, dans le style ÖSD, en lecture : 8 questions sur le thème « Österreich: Kultur, Natur und Gesellschaft ».",
+      "german": "Originale Übungsprüfung auf Niveau B1 im Stil von ÖSD (Lesen) mit 8 Fragen zum Thema: Österreich: Kultur, Natur und Gesellschaft."
+    },
+    "note": {
+      "darija": "هادا امتحان تدريبي أصلي للتمرين فقط، ماشي امتحان رسمي وماشي من عند ÖSD النمساوية.",
+      "arabic": "هذا اختبار تدريبي أصلي للتمرين فقط، وليس اختبارًا رسميًا ولا صادرًا عن ÖSD النمساوية.",
+      "french": "Ceci est un examen d'entraînement original, uniquement pour s'exercer ; ce n'est pas un examen officiel de ÖSD.",
+      "german": "Dies ist eine originale Übungsprüfung nur zum Üben und keine offizielle Prüfung von ÖSD."
+    },
+    "questions": [
+      {
+        "q": "Text: «Wien gilt als eine der lebenswertesten Städte der Welt, unter anderem wegen des guten öffentlichen Verkehrs und der vielen Grünflächen.» Warum gilt Wien als lebenswert?",
+        "o": [
+          "Wegen der vielen Autos",
+          "Wegen des Meeres",
+          "Wegen Verkehr und Grünflächen"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Bericht: «In Österreich wird viel Wert auf regionale Lebensmittel gelegt. Viele Konsumenten kaufen lieber Produkte von Bauern aus der Umgebung.» Was kaufen viele lieber?",
+        "o": [
+          "Regionale Produkte",
+          "Importierte Produkte",
+          "Fertiggerichte"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Text: «Der Klimawandel führt dazu, dass die Gletscher in den Alpen jedes Jahr kleiner werden.» Was passiert mit den Gletschern?",
+        "o": [
+          "Sie wachsen.",
+          "Sie bleiben gleich.",
+          "Sie werden kleiner."
+        ],
+        "a": 2
+      },
+      {
+        "q": "Anzeige: «Freiwillige für das Stadtfest gesucht: Sie helfen beim Aufbau und erhalten freien Eintritt sowie Verpflegung.» Was erhalten die Freiwilligen?",
+        "o": [
+          "Ein Gehalt",
+          "Freien Eintritt und Verpflegung",
+          "Ein Auto"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Text: «Obwohl Österreich ein kleines Land ist, hat es eine reiche kulturelle Geschichte mit berühmten Komponisten und Schriftstellern.» Was ist richtig?",
+        "o": [
+          "Österreich ist groß und ohne Kultur.",
+          "Österreich ist klein, aber kulturell reich.",
+          "Österreich hat keine Schriftsteller."
+        ],
+        "a": 1
+      },
+      {
+        "q": "Bericht: «Immer mehr Gemeinden bieten kostenlose Deutschkurse an, damit Zuwanderer schneller Arbeit finden und am Leben teilnehmen können.» Warum gibt es die Kurse?",
+        "o": [
+          "Damit Zuwanderer Arbeit finden und teilnehmen können",
+          "Damit sie weniger sprechen",
+          "Für Touristen"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Text: «Wer in den Bergen wandert, sollte das Wetter prüfen und genügend Wasser mitnehmen, auch wenn die Tour kurz ist.» Was sollte man mitnehmen?",
+        "o": [
+          "Nur ein Handy",
+          "Schwere Bücher",
+          "Genügend Wasser"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Kommentar: «Öffentliche Bibliotheken sind mehr als Orte für Bücher: Sie sind Treffpunkte, an denen Menschen lernen und sich austauschen.» Was sind Bibliotheken laut Text?",
+        "o": [
+          "Nur Buchlager",
+          "Auch Treffpunkte zum Lernen und Austausch",
+          "Cafés"
+        ],
+        "a": 1
+      }
+    ],
+    "exam": true
+  },
+  {
+    "id": "exam2_osd_b1_schreiben_hoeren",
+    "level": "B1",
+    "title": {
+      "darija": "ÖSD النمساوية B1 – الكتابة والسماع (بالنص): امتحان تدريبي أصلي 2",
+      "arabic": "ÖSD النمساوية B1 – الكتابة والاستماع (نصي): اختبار تدريبي أصلي 2",
+      "french": "ÖSD B1 – Écrit et compréhension orale (texte) : examen d'entraînement original 2",
+      "german": "ÖSD B1 – Schreiben und Hören (Text): Original-Übungsprüfung 2"
+    },
+    "summary": {
+      "darija": "امتحان تدريبي أصلي فمستوى B1 على طراز ÖSD النمساوية فـالكتابة والسماع (بالنص)، فيه 8 أسئلة على موضوع: Diskussionen und formelles Schreiben.",
+      "arabic": "اختبار تدريبي أصلي في مستوى B1 على طراز ÖSD النمساوية في الكتابة والاستماع (نصي)، يضم 8 أسئلة حول: Diskussionen und formelles Schreiben.",
+      "french": "Examen d'entraînement original de niveau B1, dans le style ÖSD, en écrit et compréhension orale (texte) : 8 questions sur le thème « Diskussionen und formelles Schreiben ».",
+      "german": "Originale Übungsprüfung auf Niveau B1 im Stil von ÖSD (Schreiben und Hören (Text)) mit 8 Fragen zum Thema: Diskussionen und formelles Schreiben."
+    },
+    "note": {
+      "darija": "هادا امتحان تدريبي أصلي للتمرين فقط، ماشي امتحان رسمي وماشي من عند ÖSD النمساوية.",
+      "arabic": "هذا اختبار تدريبي أصلي للتمرين فقط، وليس اختبارًا رسميًا ولا صادرًا عن ÖSD النمساوية.",
+      "french": "Ceci est un examen d'entraînement original, uniquement pour s'exercer ; ce n'est pas un examen officiel de ÖSD.",
+      "german": "Dies ist eine originale Übungsprüfung nur zum Üben und keine offizielle Prüfung von ÖSD."
+    },
+    "questions": [
+      {
+        "q": "Hören (Text): «– Sollten Geschäfte auch sonntags öffnen? – Ich bin dagegen, weil die Mitarbeiter einen Ruhetag brauchen.» Was denkt die zweite Person?",
+        "o": [
+          "Sie ist dagegen, wegen des Ruhetags.",
+          "Sie ist für Sonntagsöffnung.",
+          "Sie arbeitet sonntags gern."
+        ],
+        "a": 0
+      },
+      {
+        "q": "Schreiben: Sie beantragen eine Verlängerung einer Frist. Was schreiben Sie?",
+        "o": [
+          "Ich brauche mehr Zeit, egal.",
+          "Die Frist ist mir egal.",
+          "Ich bitte um eine Verlängerung der Frist um zwei Wochen, da ich krank war."
+        ],
+        "a": 2
+      },
+      {
+        "q": "Hören (Text): «– Hätten wir früher begonnen, wären wir jetzt schon fertig. – Stimmt, beim nächsten Mal planen wir besser.» Was ist richtig?",
+        "o": [
+          "Sie sind schon fertig.",
+          "Sie haben zu spät begonnen.",
+          "Sie planen nie."
+        ],
+        "a": 1
+      },
+      {
+        "q": "Schreiben: Welcher Satz ist richtig?",
+        "o": [
+          "Trotz das schlechte Wetter fand die Veranstaltung statt.",
+          "Trotz des schlechten Wetters fand die Veranstaltung statt.",
+          "Trotz schlechtem Wetter die Veranstaltung fand statt."
+        ],
+        "a": 1
+      },
+      {
+        "q": "Dialog: «– Ich schlage vor, dass wir die Aufgaben fair verteilen. – Einverstanden, jeder übernimmt einen Teil.» Was wird beschlossen?",
+        "o": [
+          "Die Aufgaben werden fair verteilt.",
+          "Eine Person macht alles.",
+          "Es gibt keine Aufgaben."
+        ],
+        "a": 0
+      },
+      {
+        "q": "Schreiben: Sie bedanken sich formell für eine Einladung. Was schreiben Sie?",
+        "o": [
+          "Danke, war nett.",
+          "Einladung erhalten.",
+          "Vielen Dank für Ihre Einladung. Ich freue mich sehr darauf."
+        ],
+        "a": 2
+      },
+      {
+        "q": "Hören (Text): «Interview: – Was wünschen Sie sich für die Zukunft? – Dass junge Menschen mehr Chancen bekommen, unabhängig von ihrer Herkunft.» Was wünscht sich die Person?",
+        "o": [
+          "Weniger Bildung",
+          "Mehr Chancen für junge Menschen",
+          "Mehr Herkunftsregeln"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Schreiben: Welcher Satz ist richtig?",
+        "o": [
+          "Die Entscheidung, die gestern getroffen worden, betrifft alle Mitarbeiter.",
+          "Die Entscheidung, gestern die getroffen wurde, betrifft alle Mitarbeiter.",
+          "Die Entscheidung, die gestern getroffen wurde, betrifft alle Mitarbeiter."
+        ],
+        "a": 2
+      }
+    ],
+    "exam": true
+  }
+]

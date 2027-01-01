@@ -1,0 +1,1916 @@
+[
+  {
+    "id": "a1d_01",
+    "level": "A1",
+    "kind": "lesson",
+    "title": {
+      "darija": "حوار في القهوة: كنطلب وكنخلص",
+      "arabic": "حوار في المقهى: الطلب والدفع",
+      "french": "Dialogue au café : commander et payer",
+      "german": "Dialog im Café: Bestellen und Bezahlen"
+    },
+    "summary": {
+      "darija": "حوار طويل في قهوة ألمانية: كتدخل، كتقلب على بلاصة، كتطلب قهوة وحلوى، كتسول على الثمن وكتخلص وكتشكر. غادي تتعلم عبارات مهذبة بـ bitte و gern و ich möchte.",
+      "arabic": "حوار طويل في مقهى ألماني: الدخول، إيجاد طاولة، طلب القهوة والحلوى، السؤال عن الثمن، الدفع والشكر. ستتعلم عبارات مهذبة مثل bitte وgern وich möchte.",
+      "french": "Long dialogue dans un café allemand : entrer, trouver une table, commander un café et un gâteau, demander le prix, payer et remercier. Vous apprendrez bitte, gern et ich möchte.",
+      "german": "Ein langer Dialog in einem deutschen Café: Sie kommen herein, finden einen Tisch, bestellen Kaffee und Kuchen, fragen nach dem Preis, bezahlen und bedanken sich."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "منين كتدخل للقهوة، سلّم بأدب وقول شحال ديال الناس معاك. Guten Tag هي التحية الرسمية في النهار، و wir sind zwei كتعني حنا جوج.",
+          "arabic": "عند دخول المقهى، حيِّ بأدب واذكر عدد الأشخاص. Guten Tag تحية رسمية نهارية، وwir sind zwei تعني نحن اثنان.",
+          "french": "En entrant au café, saluez poliment et dites combien vous êtes. Guten Tag est la salutation formelle de jour, wir sind zwei signifie nous sommes deux.",
+          "german": "Beim Betreten des Cafés grüßen Sie höflich und sagen, wie viele Personen Sie sind. Guten Tag ist die formelle Begrüßung am Tag."
+        },
+        "examples": [
+          {
+            "de": "Gast: Guten Tag! Wir sind zwei Personen.",
+            "ar": "الضيف: مرحباً! نحن شخصان.",
+            "fr": "Client : Bonjour ! Nous sommes deux personnes."
+          },
+          {
+            "de": "Kellnerin: Guten Tag! Herzlich willkommen.",
+            "ar": "النادلـة: مرحباً! أهلاً وسهلاً بكم.",
+            "fr": "Serveuse : Bonjour ! Bienvenue."
+          },
+          {
+            "de": "Gast: Guten Morgen! Ich bin allein.",
+            "ar": "الضيف: صباح الخير! أنا وحدي.",
+            "fr": "Client : Bonjour ! Je suis seul."
+          },
+          {
+            "de": "Kellnerin: Guten Morgen! Kommen Sie bitte herein.",
+            "ar": "النادلـة: صباح الخير! تفضلوا بالدخول من فضلكم.",
+            "fr": "Serveuse : Bonjour ! Entrez, s'il vous plaît."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "باش تسول واش كاينة بلاصة خاوية، قول Ist hier noch frei؟ وإلا بغيتي حدا الشرجم، زيد am Fenster. النادل غادي يوريك الطابلة.",
+          "arabic": "للسؤال عن مكان شاغر قل Ist hier noch frei؟ وإذا أردت قرب النافذة أضف am Fenster. سيدلك النادل على الطاولة.",
+          "french": "Pour demander une place libre, dites Ist hier noch frei ? Pour près de la fenêtre, ajoutez am Fenster. Le serveur vous montrera la table.",
+          "german": "Um nach einem freien Platz zu fragen, sagen Sie: Ist hier noch frei? Am Fenster bedeutet neben dem Fenster."
+        },
+        "examples": [
+          {
+            "de": "Gast: Entschuldigung, ist hier noch frei?",
+            "ar": "الضيف: عفواً، هل هذا المكان شاغر؟",
+            "fr": "Client : Pardon, cette place est-elle libre ?"
+          },
+          {
+            "de": "Kellner: Ja, dieser Tisch ist frei.",
+            "ar": "النادل: نعم، هذه الطاولة شاغرة.",
+            "fr": "Serveur : Oui, cette table est libre."
+          },
+          {
+            "de": "Gast: Haben Sie einen Tisch am Fenster?",
+            "ar": "الضيف: هل لديكم طاولة قرب النافذة؟",
+            "fr": "Client : Avez-vous une table près de la fenêtre ?"
+          },
+          {
+            "de": "Kellner: Ja, gern. Bitte folgen Sie mir.",
+            "ar": "النادل: نعم، بكل سرور. اتبعوني من فضلكم.",
+            "fr": "Serveur : Oui, volontiers. Suivez-moi, s'il vous plaît."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "باش تطلب، استعمل ich möchte حيت مهذبة بزاف، ولا ich hätte gern. ما تنساش bitte في آخر الجملة باش تبان مؤدب.",
+          "arabic": "للطلب استعمل ich möchte لأنها مهذبة جداً، أو ich hätte gern. لا تنسَ bitte في نهاية الجملة لتكون مؤدباً.",
+          "french": "Pour commander, utilisez ich möchte, très poli, ou ich hätte gern. N'oubliez pas bitte en fin de phrase.",
+          "german": "Zum Bestellen sagen Sie ich möchte oder ich hätte gern. Das ist höflich. Bitte am Ende macht den Satz freundlich."
+        },
+        "examples": [
+          {
+            "de": "Kellnerin: Was möchten Sie trinken?",
+            "ar": "النادلـة: ماذا تريدون أن تشربوا؟",
+            "fr": "Serveuse : Que souhaitez-vous boire ?"
+          },
+          {
+            "de": "Gast: Ich möchte einen Kaffee, bitte.",
+            "ar": "الضيف: أريد قهوة، من فضلك.",
+            "fr": "Client : Je voudrais un café, s'il vous plaît."
+          },
+          {
+            "de": "Gast: Ich hätte gern einen Tee mit Zitrone.",
+            "ar": "الضيف: أود شاياً بالليمون.",
+            "fr": "Client : Je prendrais un thé au citron."
+          },
+          {
+            "de": "Kellnerin: Sehr gern. Kommt sofort.",
+            "ar": "النادلـة: بكل سرور. سيأتي فوراً.",
+            "fr": "Serveuse : Très volontiers. Cela arrive tout de suite."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "النادل غادي يسولك على الحليب والسكر. Mit Milch كتعني بالحليب، ohne Zucker بلا سكر. جاوب بـ ja, gern ولا nein, danke.",
+          "arabic": "سيسألك النادل عن الحليب والسكر. Mit Milch تعني بالحليب، وohne Zucker بلا سكر. أجب بـ ja, gern أو nein, danke.",
+          "french": "Le serveur demandera pour le lait et le sucre. Mit Milch signifie avec du lait, ohne Zucker sans sucre. Répondez ja, gern ou nein, danke.",
+          "german": "Der Kellner fragt nach Milch und Zucker. Mit Milch heißt mit Milch, ohne Zucker heißt ohne Zucker."
+        },
+        "examples": [
+          {
+            "de": "Kellner: Mit Milch und Zucker?",
+            "ar": "النادل: بالحليب والسكر؟",
+            "fr": "Serveur : Avec du lait et du sucre ?"
+          },
+          {
+            "de": "Gast: Mit Milch, aber ohne Zucker, bitte.",
+            "ar": "الضيف: بالحليب، لكن بلا سكر من فضلك.",
+            "fr": "Client : Avec du lait, mais sans sucre, s'il vous plaît."
+          },
+          {
+            "de": "Gast: Schwarz, bitte. Nur ein bisschen Zucker.",
+            "ar": "الضيف: سوداء من فضلك، وقليل من السكر فقط.",
+            "fr": "Client : Noir, s'il vous plaît. Juste un peu de sucre."
+          },
+          {
+            "de": "Kellner: Alles klar. Ein Kaffee mit Milch, ohne Zucker.",
+            "ar": "النادل: حسناً. قهوة بالحليب بلا سكر.",
+            "fr": "Serveur : D'accord. Un café au lait sans sucre."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "إلا بغيتي شي حاجة حلوة، سول على الحلوى ديال النهار. Ein Stück Kuchen كتعني طرف ديال الحلوى، و frisch كتعني طازجة.",
+          "arabic": "إذا أردت شيئاً حلواً، اسأل عن حلوى اليوم. Ein Stück Kuchen تعني قطعة حلوى، وfrisch تعني طازجة.",
+          "french": "Si vous voulez quelque chose de sucré, demandez le gâteau du jour. Ein Stück Kuchen signifie une part de gâteau, frisch signifie frais.",
+          "german": "Wenn Sie etwas Süßes möchten, fragen Sie nach dem Kuchen des Tages. Ein Stück Kuchen ist ein Teil vom Kuchen."
+        },
+        "examples": [
+          {
+            "de": "Gast: Haben Sie heute Kuchen?",
+            "ar": "الضيف: هل لديكم حلوى اليوم؟",
+            "fr": "Client : Avez-vous du gâteau aujourd'hui ?"
+          },
+          {
+            "de": "Kellnerin: Ja, Apfelkuchen und Schokoladenkuchen.",
+            "ar": "النادلـة: نعم، حلوى التفاح وحلوى الشوكولاتة.",
+            "fr": "Serveuse : Oui, gâteau aux pommes et gâteau au chocolat."
+          },
+          {
+            "de": "Gast: Dann ein Stück Apfelkuchen, bitte.",
+            "ar": "الضيف: إذن قطعة حلوى تفاح من فضلك.",
+            "fr": "Client : Alors une part de gâteau aux pommes, s'il vous plaît."
+          },
+          {
+            "de": "Kellnerin: Der ist frisch und sehr lecker.",
+            "ar": "النادلـة: إنها طازجة ولذيذة جداً.",
+            "fr": "Serveuse : Il est frais et très bon."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "تقدر تسول على الما ولا على الواي فاي ولا على الطواليط. Wo ist...؟ هي الصيغة ديال فين كاين...؟، و Leitungswasser هو ما الروبيني.",
+          "arabic": "يمكنك السؤال عن الماء أو الواي فاي أو المرحاض. Wo ist...؟ تعني أين يوجد...؟ وLeitungswasser هو ماء الصنبور.",
+          "french": "Vous pouvez demander de l'eau, le wifi ou les toilettes. Wo ist... ? signifie où se trouve... ?, Leitungswasser est l'eau du robinet.",
+          "german": "Sie können nach Wasser, WLAN oder der Toilette fragen. Wo ist ...? fragt nach einem Ort."
+        },
+        "examples": [
+          {
+            "de": "Gast: Kann ich bitte ein Glas Wasser haben?",
+            "ar": "الضيف: هل يمكنني الحصول على كوب ماء من فضلك؟",
+            "fr": "Client : Puis-je avoir un verre d'eau, s'il vous plaît ?"
+          },
+          {
+            "de": "Kellner: Natürlich. Leitungswasser oder Mineralwasser?",
+            "ar": "النادل: طبعاً. ماء صنبور أم ماء معدني؟",
+            "fr": "Serveur : Bien sûr. Eau du robinet ou eau minérale ?"
+          },
+          {
+            "de": "Gast: Haben Sie WLAN hier?",
+            "ar": "الضيف: هل لديكم واي فاي هنا؟",
+            "fr": "Client : Avez-vous le wifi ici ?"
+          },
+          {
+            "de": "Kellner: Ja, das Passwort steht auf dem Tisch.",
+            "ar": "النادل: نعم، كلمة السر مكتوبة على الطاولة.",
+            "fr": "Serveur : Oui, le mot de passe est sur la table."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "منين يجيب ليك الطلب، قول شكراً، وإلا عجباتك القهوة قول Sie schmeckt sehr gut. هاد المجاملة كتفرّح النادل وكتخلي الحوار زوين.",
+          "arabic": "عندما يأتيك الطلب قل شكراً، وإذا أعجبتك القهوة قل Sie schmeckt sehr gut. هذه المجاملة تسعد النادل وتجعل الحوار لطيفاً.",
+          "french": "Quand la commande arrive, remerciez, et si le café est bon, dites Sie schmeckt sehr gut. Ce compliment fait plaisir au serveur.",
+          "german": "Wenn die Bestellung kommt, bedanken Sie sich. Sie schmeckt sehr gut ist ein nettes Kompliment für den Kaffee."
+        },
+        "examples": [
+          {
+            "de": "Kellnerin: So, hier ist Ihr Kaffee und Ihr Kuchen.",
+            "ar": "النادلـة: تفضلوا، هذه قهوتكم وحلواكم.",
+            "fr": "Serveuse : Voici votre café et votre gâteau."
+          },
+          {
+            "de": "Gast: Vielen Dank! Das sieht gut aus.",
+            "ar": "الضيف: شكراً جزيلاً! يبدو شهياً.",
+            "fr": "Client : Merci beaucoup ! Cela a l'air bon."
+          },
+          {
+            "de": "Gast: Der Kaffee schmeckt sehr gut.",
+            "ar": "الضيف: القهوة لذيذة جداً.",
+            "fr": "Client : Le café est très bon."
+          },
+          {
+            "de": "Kellnerin: Das freut mich. Guten Appetit!",
+            "ar": "النادلـة: يسعدني ذلك. بالهناء والشفاء!",
+            "fr": "Serveuse : J'en suis ravie. Bon appétit !"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "باش تطلب الحساب، عيّط للنادل بأدب وقول Die Rechnung, bitte ولا Zahlen, bitte. ما تصفّرش وما تغوّتش، غير ارفع يدك شوية.",
+          "arabic": "لطلب الحساب، نادِ النادل بأدب وقل Die Rechnung, bitte أو Zahlen, bitte. لا تصفّر ولا تصرخ، فقط ارفع يدك قليلاً.",
+          "french": "Pour demander l'addition, appelez poliment le serveur et dites Die Rechnung, bitte ou Zahlen, bitte. Levez simplement un peu la main.",
+          "german": "Für die Rechnung sagen Sie höflich: Die Rechnung, bitte oder Zahlen, bitte. Heben Sie nur kurz die Hand."
+        },
+        "examples": [
+          {
+            "de": "Gast: Entschuldigung, die Rechnung, bitte.",
+            "ar": "الضيف: عفواً، الحساب من فضلك.",
+            "fr": "Client : Pardon, l'addition, s'il vous plaît."
+          },
+          {
+            "de": "Kellner: Zusammen oder getrennt?",
+            "ar": "النادل: معاً أم كلٌّ على حدة؟",
+            "fr": "Serveur : Ensemble ou séparément ?"
+          },
+          {
+            "de": "Gast: Zusammen, bitte. Ich zahle für beide.",
+            "ar": "الضيف: معاً من فضلك. سأدفع عن الاثنين.",
+            "fr": "Client : Ensemble, s'il vous plaît. Je paie pour les deux."
+          },
+          {
+            "de": "Kellner: Das macht zwölf Euro fünfzig.",
+            "ar": "النادل: المجموع اثنا عشر يورو وخمسون سنتاً.",
+            "fr": "Serveur : Cela fait douze euros cinquante."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "النادل غادي يسولك واش غادي تخلص بالكارطة ولا بالكاش. Mit Karte كتعني بالبطاقة، bar كتعني نقداً. البقشيش في ألمانيا غالباً كتقرّب الثمن للفوق.",
+          "arabic": "سيسألك النادل إن كنت ستدفع بالبطاقة أو نقداً. Mit Karte تعني بالبطاقة، وbar تعني نقداً. الإكرامية في ألمانيا غالباً بتقريب المبلغ للأعلى.",
+          "french": "Le serveur demandera si vous payez par carte ou en espèces. Mit Karte signifie par carte, bar en espèces. Le pourboire consiste souvent à arrondir.",
+          "german": "Der Kellner fragt: mit Karte oder bar? Mit Karte ist mit der Bankkarte, bar ist mit Geldscheinen und Münzen."
+        },
+        "examples": [
+          {
+            "de": "Kellner: Zahlen Sie mit Karte oder bar?",
+            "ar": "النادل: هل تدفعون بالبطاقة أم نقداً؟",
+            "fr": "Serveur : Payez-vous par carte ou en espèces ?"
+          },
+          {
+            "de": "Gast: Mit Karte, bitte.",
+            "ar": "الضيف: بالبطاقة من فضلك.",
+            "fr": "Client : Par carte, s'il vous plaît."
+          },
+          {
+            "de": "Gast: Bar. Dreizehn Euro, stimmt so.",
+            "ar": "الضيف: نقداً. ثلاثة عشر يورو، والباقي لكم.",
+            "fr": "Client : En espèces. Treize euros, gardez la monnaie."
+          },
+          {
+            "de": "Kellner: Vielen Dank für das Trinkgeld!",
+            "ar": "النادل: شكراً جزيلاً على الإكرامية!",
+            "fr": "Serveur : Merci beaucoup pour le pourboire !"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "في الأخير، شكر وقول Auf Wiedersehen. إلا بغيتي ترجع مرة أخرى، قول Ich komme gern wieder، غادي تخلّي انطباع زوين.",
+          "arabic": "في النهاية اشكر وقل Auf Wiedersehen. وإذا أردت العودة قل Ich komme gern wieder، ستترك انطباعاً جميلاً.",
+          "french": "À la fin, remerciez et dites Auf Wiedersehen. Si vous voulez revenir, dites Ich komme gern wieder, cela laisse une bonne impression.",
+          "german": "Am Ende bedanken Sie sich und sagen Auf Wiedersehen. Ich komme gern wieder ist ein freundlicher Satz."
+        },
+        "examples": [
+          {
+            "de": "Gast: Vielen Dank für den guten Service.",
+            "ar": "الضيف: شكراً جزيلاً على الخدمة الجيدة.",
+            "fr": "Client : Merci beaucoup pour le bon service."
+          },
+          {
+            "de": "Kellnerin: Gern geschehen. Auf Wiedersehen!",
+            "ar": "النادلـة: على الرحب والسعة. إلى اللقاء!",
+            "fr": "Serveuse : Avec plaisir. Au revoir !"
+          },
+          {
+            "de": "Gast: Ich komme gern wieder. Schönen Tag noch!",
+            "ar": "الضيف: سأعود بكل سرور. أتمنى لكم يوماً سعيداً!",
+            "fr": "Client : Je reviendrai volontiers. Bonne journée !"
+          },
+          {
+            "de": "Kellnerin: Danke, Ihnen auch! Bis bald.",
+            "ar": "النادلـة: شكراً، ولكم أيضاً! إلى قريب.",
+            "fr": "Serveuse : Merci, à vous aussi ! À bientôt."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1d_02",
+    "level": "A1",
+    "kind": "lesson",
+    "title": {
+      "darija": "حوار في محطة القطار: كنقطع التيكي",
+      "arabic": "حوار في محطة القطار: شراء التذكرة",
+      "french": "Dialogue à la gare : acheter un billet",
+      "german": "Dialog am Bahnhof: Eine Fahrkarte kaufen"
+    },
+    "summary": {
+      "darija": "حوار طويل في محطة القطار: كتسول على القطار لمدينة أخرى، الثمن، الوقت، الرصيف، التأخير والتبديل، وكتقطع التيكي وكتركب في الوقت.",
+      "arabic": "حوار طويل في محطة القطار: السؤال عن قطار إلى مدينة أخرى، الثمن، الوقت، الرصيف، التأخير والتبديل، وشراء التذكرة والركوب في الوقت.",
+      "french": "Long dialogue à la gare : demander un train pour une autre ville, le prix, l'heure, le quai, le retard et la correspondance, acheter le billet et monter à temps.",
+      "german": "Ein langer Dialog am Bahnhof: Sie fragen nach einem Zug, dem Preis, der Zeit, dem Gleis, einer Verspätung und dem Umsteigen und kaufen eine Fahrkarte."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "في المحطة، سير لشباك المعلومات ولا التيكي وسلّم بأدب. Entschuldigung كتنفع باش تبدا أي سؤال مع واحد ما كتعرفوش.",
+          "arabic": "في المحطة اذهب إلى شباك المعلومات أو التذاكر وحيِّ بأدب. Entschuldigung تنفع لبدء أي سؤال مع شخص لا تعرفه.",
+          "french": "À la gare, allez au guichet d'information ou de billets et saluez poliment. Entschuldigung sert à commencer une question à un inconnu.",
+          "german": "Am Bahnhof gehen Sie zum Informationsschalter und grüßen höflich. Entschuldigung beginnt eine Frage an eine fremde Person."
+        },
+        "examples": [
+          {
+            "de": "Reisender: Entschuldigung, guten Tag. Können Sie mir helfen?",
+            "ar": "المسافر: عفواً، مرحباً. هل يمكنكم مساعدتي؟",
+            "fr": "Voyageur : Pardon, bonjour. Pouvez-vous m'aider ?"
+          },
+          {
+            "de": "Mitarbeiterin: Guten Tag! Natürlich, gern.",
+            "ar": "الموظفة: مرحباً! طبعاً، بكل سرور.",
+            "fr": "Employée : Bonjour ! Bien sûr, volontiers."
+          },
+          {
+            "de": "Reisender: Wo ist der Fahrkartenschalter?",
+            "ar": "المسافر: أين شباك التذاكر؟",
+            "fr": "Voyageur : Où est le guichet des billets ?"
+          },
+          {
+            "de": "Mitarbeiterin: Geradeaus und dann links.",
+            "ar": "الموظفة: إلى الأمام مباشرة ثم يساراً.",
+            "fr": "Employée : Tout droit puis à gauche."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "قول المدينة اللي بغيتي تمشي ليها بـ nach: Ich möchte nach Berlin fahren. Nach كتستعمل مع المدن والبلدان بلا أداة تعريف.",
+          "arabic": "اذكر المدينة التي تريد الذهاب إليها بـ nach: Ich möchte nach Berlin fahren. تُستعمل nach مع المدن والبلدان دون أداة تعريف.",
+          "french": "Dites la ville de destination avec nach : Ich möchte nach Berlin fahren. Nach s'utilise avec les villes et pays sans article.",
+          "german": "Sagen Sie die Stadt mit nach: Ich möchte nach Berlin fahren. Nach steht vor Städten und Ländern ohne Artikel."
+        },
+        "examples": [
+          {
+            "de": "Reisender: Ich möchte nach Berlin fahren.",
+            "ar": "المسافر: أريد السفر إلى برلين.",
+            "fr": "Voyageur : Je voudrais aller à Berlin."
+          },
+          {
+            "de": "Mitarbeiterin: Heute oder morgen?",
+            "ar": "الموظفة: اليوم أم غداً؟",
+            "fr": "Employée : Aujourd'hui ou demain ?"
+          },
+          {
+            "de": "Reisender: Heute, am Nachmittag, bitte.",
+            "ar": "المسافر: اليوم بعد الظهر من فضلك.",
+            "fr": "Voyageur : Aujourd'hui, dans l'après-midi, s'il vous plaît."
+          },
+          {
+            "de": "Mitarbeiterin: Der nächste Zug fährt um 15 Uhr.",
+            "ar": "الموظفة: القطار التالي ينطلق في الساعة الثالثة.",
+            "fr": "Employée : Le prochain train part à 15 heures."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الموظف غادي يسولك واش التيكي غير ذهاب ولا ذهاب وإياب. Einfach كتعني ذهاب فقط، hin und zurück كتعني ذهاب وإياب.",
+          "arabic": "سيسألك الموظف إن كانت التذكرة ذهاباً فقط أم ذهاباً وإياباً. Einfach تعني ذهاباً فقط، وhin und zurück تعني ذهاباً وإياباً.",
+          "french": "L'employé demandera si le billet est un aller simple ou un aller-retour. Einfach signifie aller simple, hin und zurück aller-retour.",
+          "german": "Der Mitarbeiter fragt: einfach oder hin und zurück? Einfach ist nur eine Fahrt, hin und zurück sind zwei Fahrten."
+        },
+        "examples": [
+          {
+            "de": "Mitarbeiterin: Einfach oder hin und zurück?",
+            "ar": "الموظفة: ذهاب فقط أم ذهاب وإياب؟",
+            "fr": "Employée : Aller simple ou aller-retour ?"
+          },
+          {
+            "de": "Reisender: Nur einfach, bitte.",
+            "ar": "المسافر: ذهاب فقط من فضلك.",
+            "fr": "Voyageur : Aller simple seulement, s'il vous plaît."
+          },
+          {
+            "de": "Reisender: Hin und zurück. Ich komme am Sonntag zurück.",
+            "ar": "المسافر: ذهاب وإياب. سأعود يوم الأحد.",
+            "fr": "Voyageur : Aller-retour. Je reviens dimanche."
+          },
+          {
+            "de": "Mitarbeiterin: Erste oder zweite Klasse?",
+            "ar": "الموظفة: الدرجة الأولى أم الثانية؟",
+            "fr": "Employée : Première ou deuxième classe ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "سول على وقت الانطلاق والوصول والرصيف. Wann fährt der Zug ab؟ كتعني إمتى غادي يمشي القطار؟ و Gleis هو الرصيف.",
+          "arabic": "اسأل عن وقت الانطلاق والوصول والرصيف. Wann fährt der Zug ab؟ تعني متى ينطلق القطار؟ وGleis هو الرصيف.",
+          "french": "Demandez l'heure de départ, d'arrivée et le quai. Wann fährt der Zug ab ? signifie quand part le train ?, Gleis est le quai.",
+          "german": "Fragen Sie nach Abfahrt, Ankunft und Gleis. Wann fährt der Zug ab? fragt nach der Abfahrtszeit."
+        },
+        "examples": [
+          {
+            "de": "Reisender: Wann fährt der Zug ab?",
+            "ar": "المسافر: متى ينطلق القطار؟",
+            "fr": "Voyageur : Quand part le train ?"
+          },
+          {
+            "de": "Mitarbeiterin: Um 15:10 Uhr von Gleis 7.",
+            "ar": "الموظفة: في الساعة 15:10 من الرصيف 7.",
+            "fr": "Employée : À 15 h 10, quai 7."
+          },
+          {
+            "de": "Reisender: Und wann komme ich in Berlin an?",
+            "ar": "المسافر: ومتى أصل إلى برلين؟",
+            "fr": "Voyageur : Et quand est-ce que j'arrive à Berlin ?"
+          },
+          {
+            "de": "Mitarbeiterin: Um 19:45 Uhr, wenn alles pünktlich ist.",
+            "ar": "الموظفة: في الساعة 19:45 إذا كان كل شيء في وقته.",
+            "fr": "Employée : À 19 h 45, si tout est à l'heure."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "باش تعرف الثمن، قول Was kostet die Fahrkarte؟ وإلا عندك تخفيض ديال الطلبة ولا BahnCard، قولها قبل ما تخلص.",
+          "arabic": "لمعرفة الثمن قل Was kostet die Fahrkarte؟ وإذا كان لديك تخفيض طالب أو BahnCard فاذكره قبل الدفع.",
+          "french": "Pour connaître le prix, dites Was kostet die Fahrkarte ? Si vous avez une réduction étudiant ou une BahnCard, dites-le avant de payer.",
+          "german": "Für den Preis fragen Sie: Was kostet die Fahrkarte? Eine Ermäßigung sagen Sie vor dem Bezahlen."
+        },
+        "examples": [
+          {
+            "de": "Reisender: Was kostet die Fahrkarte?",
+            "ar": "المسافر: كم ثمن التذكرة؟",
+            "fr": "Voyageur : Combien coûte le billet ?"
+          },
+          {
+            "de": "Mitarbeiterin: 49 Euro in der zweiten Klasse.",
+            "ar": "الموظفة: 49 يورو في الدرجة الثانية.",
+            "fr": "Employée : 49 euros en deuxième classe."
+          },
+          {
+            "de": "Reisender: Ich habe eine BahnCard 25.",
+            "ar": "المسافر: لدي بطاقة BahnCard 25.",
+            "fr": "Voyageur : J'ai une BahnCard 25."
+          },
+          {
+            "de": "Mitarbeiterin: Dann kostet es nur 36 Euro.",
+            "ar": "الموظفة: إذن الثمن 36 يورو فقط.",
+            "fr": "Employée : Alors cela coûte seulement 36 euros."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "إلا كان القطار معطّل، غادي تسمع Verspätung. سول شحال ديال التعطال وواش كاين قطار آخر أسرع.",
+          "arabic": "إذا تأخر القطار ستسمع كلمة Verspätung. اسأل عن مدة التأخير وإن كان هناك قطار آخر أسرع.",
+          "french": "Si le train est en retard, vous entendrez Verspätung. Demandez combien de retard et s'il y a un autre train plus rapide.",
+          "german": "Bei Verspätung fragen Sie: Wie viel Verspätung hat der Zug? Und gibt es einen anderen Zug?"
+        },
+        "examples": [
+          {
+            "de": "Reisender: Hat der Zug Verspätung?",
+            "ar": "المسافر: هل القطار متأخر؟",
+            "fr": "Voyageur : Le train a-t-il du retard ?"
+          },
+          {
+            "de": "Mitarbeiterin: Ja, leider 20 Minuten.",
+            "ar": "الموظفة: نعم، للأسف 20 دقيقة.",
+            "fr": "Employée : Oui, malheureusement 20 minutes."
+          },
+          {
+            "de": "Reisender: Gibt es einen anderen Zug?",
+            "ar": "المسافر: هل يوجد قطار آخر؟",
+            "fr": "Voyageur : Y a-t-il un autre train ?"
+          },
+          {
+            "de": "Mitarbeiterin: Ja, um 15:30 Uhr, aber mit Umsteigen.",
+            "ar": "الموظفة: نعم، في 15:30 لكن مع تبديل.",
+            "fr": "Employée : Oui, à 15 h 30, mais avec correspondance."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "Umsteigen كتعني تبدّل القطار في مدينة أخرى. سول فين غادي تبدل وشحال عندك ديال الوقت بين القطارين.",
+          "arabic": "Umsteigen تعني تبديل القطار في مدينة أخرى. اسأل أين ستبدّل وكم لديك من الوقت بين القطارين.",
+          "french": "Umsteigen signifie changer de train dans une autre ville. Demandez où changer et combien de temps vous avez entre les trains.",
+          "german": "Umsteigen heißt: Sie steigen aus und in einen anderen Zug ein. Fragen Sie nach Ort und Zeit."
+        },
+        "examples": [
+          {
+            "de": "Reisender: Muss ich umsteigen?",
+            "ar": "المسافر: هل يجب أن أبدّل القطار؟",
+            "fr": "Voyageur : Dois-je changer de train ?"
+          },
+          {
+            "de": "Mitarbeiterin: Ja, in Hannover. Sie haben 10 Minuten Zeit.",
+            "ar": "الموظفة: نعم، في هانوفر. لديك 10 دقائق.",
+            "fr": "Employée : Oui, à Hanovre. Vous avez 10 minutes."
+          },
+          {
+            "de": "Reisender: Von welchem Gleis fährt der zweite Zug?",
+            "ar": "المسافر: من أي رصيف ينطلق القطار الثاني؟",
+            "fr": "Voyageur : De quel quai part le deuxième train ?"
+          },
+          {
+            "de": "Mitarbeiterin: Von Gleis 4, direkt gegenüber.",
+            "ar": "الموظفة: من الرصيف 4، مقابل مباشرة.",
+            "fr": "Employée : Du quai 4, juste en face."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "إلا بغيتي بلاصة مضمونة، طلب حجز مقعد: eine Sitzplatzreservierung. وسول واش كاين بلاصة حدا الشرجم ولا للباكاج الكبير.",
+          "arabic": "إذا أردت مكاناً مضموناً اطلب حجز مقعد: eine Sitzplatzreservierung. واسأل عن مكان قرب النافذة أو للأمتعة الكبيرة.",
+          "french": "Pour une place garantie, demandez une réservation de siège : eine Sitzplatzreservierung. Demandez aussi une place fenêtre ou pour les gros bagages.",
+          "german": "Für einen sicheren Platz möchten Sie eine Sitzplatzreservierung, zum Beispiel am Fenster."
+        },
+        "examples": [
+          {
+            "de": "Reisender: Kann ich einen Sitzplatz reservieren?",
+            "ar": "المسافر: هل يمكنني حجز مقعد؟",
+            "fr": "Voyageur : Puis-je réserver un siège ?"
+          },
+          {
+            "de": "Mitarbeiterin: Ja. Am Fenster oder am Gang?",
+            "ar": "الموظفة: نعم. قرب النافذة أم قرب الممر؟",
+            "fr": "Employée : Oui. Côté fenêtre ou côté couloir ?"
+          },
+          {
+            "de": "Reisender: Am Fenster, bitte. Ich habe einen großen Koffer.",
+            "ar": "المسافر: قرب النافذة من فضلك. لدي حقيبة كبيرة.",
+            "fr": "Voyageur : Côté fenêtre, s'il vous plaît. J'ai une grande valise."
+          },
+          {
+            "de": "Mitarbeiterin: Wagen 5, Platz 42. Ihr Koffer kommt ans Ende vom Wagen.",
+            "ar": "الموظفة: العربة 5، المقعد 42. حقيبتك في آخر العربة.",
+            "fr": "Employée : Voiture 5, place 42. Votre valise va au bout de la voiture."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "منين تخلص، خود التيكي وتأكد من التاريخ والوقت والرصيف. تقدر تخلص بالكارطة ولا بالكاش، وخلي التيكي عندك حتى توصل.",
+          "arabic": "عند الدفع خذ التذكرة وتأكد من التاريخ والوقت والرصيف. يمكنك الدفع بالبطاقة أو نقداً، واحتفظ بالتذكرة حتى تصل.",
+          "french": "En payant, prenez le billet et vérifiez la date, l'heure et le quai. Vous pouvez payer par carte ou en espèces ; gardez le billet jusqu'à l'arrivée.",
+          "german": "Beim Bezahlen prüfen Sie Datum, Zeit und Gleis auf der Fahrkarte. Behalten Sie die Karte bis zur Ankunft."
+        },
+        "examples": [
+          {
+            "de": "Mitarbeiterin: Das macht 36 Euro. Mit Karte oder bar?",
+            "ar": "الموظفة: المجموع 36 يورو. بالبطاقة أم نقداً؟",
+            "fr": "Employée : Cela fait 36 euros. Par carte ou en espèces ?"
+          },
+          {
+            "de": "Reisender: Mit Karte, bitte. Hier, bitte schön.",
+            "ar": "المسافر: بالبطاقة من فضلك. تفضلوا.",
+            "fr": "Voyageur : Par carte, s'il vous plaît. Voici."
+          },
+          {
+            "de": "Mitarbeiterin: Hier ist Ihre Fahrkarte und Ihr Sitzplatz ist reserviert.",
+            "ar": "الموظفة: هذه تذكرتك ومقعدك محجوز.",
+            "fr": "Employée : Voici votre billet et votre siège est réservé."
+          },
+          {
+            "de": "Reisender: Danke. Gleis 7, um 15:10 Uhr, richtig?",
+            "ar": "المسافر: شكراً. الرصيف 7 في 15:10، صحيح؟",
+            "fr": "Voyageur : Merci. Quai 7, à 15 h 10, c'est bien ça ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "في الأخير شكر وتمنى رحلة سعيدة: Gute Reise! وإلا ما فهمتيش الإعلان في المحطة، سول واحد حداك بأدب.",
+          "arabic": "في النهاية اشكر وتمنَّ رحلة سعيدة: Gute Reise! وإذا لم تفهم إعلان المحطة، اسأل شخصاً قربك بأدب.",
+          "french": "À la fin, remerciez et souhaitez un bon voyage : Gute Reise ! Si vous ne comprenez pas l'annonce, demandez poliment à côté de vous.",
+          "german": "Am Ende bedanken Sie sich. Gute Reise! wünscht man einem Reisenden."
+        },
+        "examples": [
+          {
+            "de": "Reisender: Vielen Dank für Ihre Hilfe.",
+            "ar": "المسافر: شكراً جزيلاً على مساعدتكم.",
+            "fr": "Voyageur : Merci beaucoup pour votre aide."
+          },
+          {
+            "de": "Mitarbeiterin: Gern geschehen. Gute Reise!",
+            "ar": "الموظفة: على الرحب والسعة. رحلة سعيدة!",
+            "fr": "Employée : Avec plaisir. Bon voyage !"
+          },
+          {
+            "de": "Reisender: Entschuldigung, was sagt die Durchsage?",
+            "ar": "المسافر: عفواً، ماذا يقول الإعلان؟",
+            "fr": "Voyageur : Pardon, que dit l'annonce ?"
+          },
+          {
+            "de": "Frau: Der Zug kommt jetzt auf Gleis 7 an.",
+            "ar": "السيدة: القطار يصل الآن إلى الرصيف 7.",
+            "fr": "Femme : Le train arrive maintenant au quai 7."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1d_03",
+    "level": "A1",
+    "kind": "lesson",
+    "title": {
+      "darija": "حوار عند الطبيب: كنشرح الألم",
+      "arabic": "حوار عند الطبيب: شرح الألم",
+      "french": "Dialogue chez le médecin : expliquer la douleur",
+      "german": "Dialog beim Arzt: Schmerzen erklären"
+    },
+    "summary": {
+      "darija": "حوار طويل عند الطبيب: كتاخد موعد، كتورّي كارطة التأمين، كتشرح الأعراض والألم، الطبيب كيقلبك وكيعطيك الدوا وورقة المرض.",
+      "arabic": "حوار طويل عند الطبيب: أخذ موعد، إظهار بطاقة التأمين، شرح الأعراض والألم، الفحص، ووصف الدواء وورقة المرض.",
+      "french": "Long dialogue chez le médecin : prendre rendez-vous, montrer la carte d'assurance, expliquer les symptômes et la douleur, l'examen, le médicament et l'arrêt maladie.",
+      "german": "Ein langer Dialog beim Arzt: Termin, Versicherungskarte, Symptome und Schmerzen erklären, Untersuchung, Medizin und Krankschreibung."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "باش تاخد موعد، عيّط للعيادة وقول Ich brauche einen Termin. إلا كان الألم قوي، قول Es ist dringend باش يعطيوك موعد قريب.",
+          "arabic": "لأخذ موعد اتصل بالعيادة وقل Ich brauche einen Termin. وإذا كان الألم قوياً قل Es ist dringend ليعطوك موعداً قريباً.",
+          "french": "Pour prendre rendez-vous, appelez le cabinet et dites Ich brauche einen Termin. Si la douleur est forte, dites Es ist dringend.",
+          "german": "Für einen Termin rufen Sie in der Praxis an: Ich brauche einen Termin. Es ist dringend heißt: Es muss schnell sein."
+        },
+        "examples": [
+          {
+            "de": "Patient: Guten Tag, ich brauche einen Termin, bitte.",
+            "ar": "المريض: مرحباً، أحتاج إلى موعد من فضلك.",
+            "fr": "Patient : Bonjour, j'ai besoin d'un rendez-vous, s'il vous plaît."
+          },
+          {
+            "de": "Sprechstundenhilfe: Guten Tag. Haben Sie Schmerzen?",
+            "ar": "مساعدة العيادة: مرحباً. هل لديكم آلام؟",
+            "fr": "Assistante : Bonjour. Avez-vous des douleurs ?"
+          },
+          {
+            "de": "Patient: Ja, es ist dringend. Mein Bauch tut sehr weh.",
+            "ar": "المريض: نعم، الأمر عاجل. بطني يؤلمني كثيراً.",
+            "fr": "Patient : Oui, c'est urgent. J'ai très mal au ventre."
+          },
+          {
+            "de": "Sprechstundenhilfe: Sie können heute um 11 Uhr kommen.",
+            "ar": "مساعدة العيادة: يمكنكم المجيء اليوم في الساعة 11.",
+            "fr": "Assistante : Vous pouvez venir aujourd'hui à 11 heures."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "في الاستقبال غادي يطلبو ليك كارطة التأمين الصحي. Versicherungskarte هي الكارطة، و Wartezimmer هي قاعة الانتظار.",
+          "arabic": "في الاستقبال سيطلبون بطاقة التأمين الصحي. Versicherungskarte هي البطاقة، وWartezimmer هي قاعة الانتظار.",
+          "french": "À l'accueil, on demandera votre carte d'assurance maladie. Versicherungskarte est la carte, Wartezimmer la salle d'attente.",
+          "german": "Am Empfang zeigen Sie Ihre Versicherungskarte. Das Wartezimmer ist der Raum zum Warten."
+        },
+        "examples": [
+          {
+            "de": "Sprechstundenhilfe: Haben Sie Ihre Versicherungskarte dabei?",
+            "ar": "مساعدة العيادة: هل معكم بطاقة التأمين؟",
+            "fr": "Assistante : Avez-vous votre carte d'assurance avec vous ?"
+          },
+          {
+            "de": "Patient: Ja, hier ist sie. Und mein Ausweis auch.",
+            "ar": "المريض: نعم، هذه هي. وبطاقة هويتي أيضاً.",
+            "fr": "Patient : Oui, la voici. Et ma pièce d'identité aussi."
+          },
+          {
+            "de": "Sprechstundenhilfe: Danke. Nehmen Sie bitte im Wartezimmer Platz.",
+            "ar": "مساعدة العيادة: شكراً. اجلسوا في قاعة الانتظار من فضلكم.",
+            "fr": "Assistante : Merci. Asseyez-vous dans la salle d'attente, s'il vous plaît."
+          },
+          {
+            "de": "Patient: Wie lange muss ich ungefähr warten?",
+            "ar": "المريض: كم يجب أن أنتظر تقريباً؟",
+            "fr": "Patient : Combien de temps dois-je attendre environ ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الطبيب غادي يسولك Was fehlt Ihnen؟ ولا Wo haben Sie Schmerzen؟ جاوب بـ Ich habe ...schmerzen بحال Kopfschmerzen ولا Bauchschmerzen.",
+          "arabic": "سيسألك الطبيب Was fehlt Ihnen؟ أو Wo haben Sie Schmerzen؟ أجب بـ Ich habe ...schmerzen مثل Kopfschmerzen أو Bauchschmerzen.",
+          "french": "Le médecin demandera Was fehlt Ihnen ? ou Wo haben Sie Schmerzen ? Répondez Ich habe ...schmerzen, comme Kopfschmerzen ou Bauchschmerzen.",
+          "german": "Der Arzt fragt: Was fehlt Ihnen? Sie antworten: Ich habe Kopfschmerzen oder Bauchschmerzen."
+        },
+        "examples": [
+          {
+            "de": "Arzt: Guten Tag. Was fehlt Ihnen?",
+            "ar": "الطبيب: مرحباً. ما بكم؟",
+            "fr": "Médecin : Bonjour. Qu'est-ce qui ne va pas ?"
+          },
+          {
+            "de": "Patient: Ich habe starke Bauchschmerzen und Kopfschmerzen.",
+            "ar": "المريض: لدي آلام قوية في البطن والرأس.",
+            "fr": "Patient : J'ai de fortes douleurs au ventre et à la tête."
+          },
+          {
+            "de": "Arzt: Wo genau tut es weh? Hier oder dort?",
+            "ar": "الطبيب: أين يؤلم بالضبط؟ هنا أم هناك؟",
+            "fr": "Médecin : Où exactement avez-vous mal ? Ici ou là ?"
+          },
+          {
+            "de": "Patient: Hier unten rechts tut es am meisten weh.",
+            "ar": "المريض: هنا في الأسفل على اليمين يؤلم أكثر.",
+            "fr": "Patient : Ici en bas à droite, c'est là que ça fait le plus mal."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "قول من إمتى بدا المرض وواش عندك سخونية ولا كحة. Seit gestern كتعني من البارح، و Fieber هي السخونية، Husten هي الكحة.",
+          "arabic": "قل منذ متى بدأ المرض وإن كانت لديك حمى أو سعال. Seit gestern تعني منذ أمس، وFieber هي الحمى، وHusten هو السعال.",
+          "french": "Dites depuis quand vous êtes malade et si vous avez de la fièvre ou de la toux. Seit gestern signifie depuis hier, Fieber la fièvre, Husten la toux.",
+          "german": "Sagen Sie, seit wann Sie krank sind. Seit gestern, Fieber und Husten sind wichtige Wörter."
+        },
+        "examples": [
+          {
+            "de": "Arzt: Seit wann haben Sie die Schmerzen?",
+            "ar": "الطبيب: منذ متى لديكم هذه الآلام؟",
+            "fr": "Médecin : Depuis quand avez-vous ces douleurs ?"
+          },
+          {
+            "de": "Patient: Seit gestern Abend. Ich habe auch Fieber.",
+            "ar": "المريض: منذ مساء أمس. لدي أيضاً حمى.",
+            "fr": "Patient : Depuis hier soir. J'ai aussi de la fièvre."
+          },
+          {
+            "de": "Arzt: Haben Sie Husten oder Schnupfen?",
+            "ar": "الطبيب: هل لديكم سعال أو زكام؟",
+            "fr": "Médecin : Avez-vous de la toux ou un rhume ?"
+          },
+          {
+            "de": "Patient: Ein bisschen Husten, aber keinen Schnupfen.",
+            "ar": "المريض: قليل من السعال، لكن لا زكام.",
+            "fr": "Patient : Un peu de toux, mais pas de rhume."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الطبيب غادي يقلبك: غادي يسمع صدرك ويقيس الحرارة والضغط. Atmen Sie tief ein كتعني تنفس بعمق، و Machen Sie den Mund auf حل فمك.",
+          "arabic": "سيفحصك الطبيب: سيسمع صدرك ويقيس الحرارة والضغط. Atmen Sie tief ein تعني تنفس بعمق، وMachen Sie den Mund auf افتح فمك.",
+          "french": "Le médecin vous examinera : écouter la poitrine, mesurer température et tension. Atmen Sie tief ein signifie respirez profondément.",
+          "german": "Der Arzt untersucht Sie: Er hört die Brust ab und misst Fieber und Blutdruck."
+        },
+        "examples": [
+          {
+            "de": "Arzt: Machen Sie bitte den Mund auf und sagen Sie Aaa.",
+            "ar": "الطبيب: افتحوا فمكم وقولوا آآآ من فضلكم.",
+            "fr": "Médecin : Ouvrez la bouche et dites aaa, s'il vous plaît."
+          },
+          {
+            "de": "Patient: Aaa. Mein Hals tut ein bisschen weh.",
+            "ar": "المريض: آآآ. الحلق على ما يرام.",
+            "fr": "Patient : Aaa. La gorge va bien."
+          },
+          {
+            "de": "Arzt: Atmen Sie tief ein und langsam aus.",
+            "ar": "الطبيب: تنفسوا بعمق ثم أخرجوا النفس ببطء.",
+            "fr": "Médecin : Inspirez profondément et expirez lentement."
+          },
+          {
+            "de": "Arzt: Ich messe jetzt Ihr Fieber und Ihren Blutdruck.",
+            "ar": "الطبيب: سأقيس الآن حرارتكم وضغط دمكم.",
+            "fr": "Médecin : Je mesure maintenant votre température et votre tension."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "من بعد الفحص، الطبيب غادي يقول ليك شنو عندك. Sie haben eine Grippe كتعني عندك إنفلونزا، و es ist nicht gefährlich كتعني ماشي خطير.",
+          "arabic": "بعد الفحص سيخبرك الطبيب بما لديك. Sie haben eine Grippe تعني لديك إنفلونزا، وes ist nicht gefährlich تعني ليس خطيراً.",
+          "french": "Après l'examen, le médecin dira ce que vous avez. Sie haben eine Grippe signifie vous avez une grippe, es ist nicht gefährlich ce n'est pas dangereux.",
+          "german": "Nach der Untersuchung sagt der Arzt die Diagnose: Sie haben eine Grippe. Es ist nicht gefährlich."
+        },
+        "examples": [
+          {
+            "de": "Arzt: Sie haben eine Grippe, aber es ist nicht gefährlich.",
+            "ar": "الطبيب: لديكم إنفلونزا، لكنها ليست خطيرة.",
+            "fr": "Médecin : Vous avez une grippe, mais ce n'est pas dangereux."
+          },
+          {
+            "de": "Patient: Brauche ich ein Antibiotikum?",
+            "ar": "المريض: هل أحتاج إلى مضاد حيوي؟",
+            "fr": "Patient : Ai-je besoin d'un antibiotique ?"
+          },
+          {
+            "de": "Arzt: Nein. Ruhe, viel Wasser und Medizin gegen Fieber helfen.",
+            "ar": "الطبيب: لا. الراحة والماء الكثير ودواء الحمى يساعدون.",
+            "fr": "Médecin : Non. Le repos, beaucoup d'eau et un médicament contre la fièvre aident."
+          },
+          {
+            "de": "Patient: Gut, das beruhigt mich. Ich hatte Angst.",
+            "ar": "المريض: جيد، هذا يطمئنني. كنت خائفاً.",
+            "fr": "Patient : Bien, cela me rassure. J'avais peur."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الطبيب غادي يكتب ليك الدوا ويشرح ليك شحال من مرة في النهار. Dreimal am Tag كتعني ثلاث مرات في النهار، nach dem Essen من بعد الماكلة.",
+          "arabic": "سيكتب لك الطبيب الدواء ويشرح كم مرة في اليوم. Dreimal am Tag تعني ثلاث مرات في اليوم، وnach dem Essen بعد الأكل.",
+          "french": "Le médecin prescrira le médicament et expliquera combien de fois par jour. Dreimal am Tag signifie trois fois par jour, nach dem Essen après le repas.",
+          "german": "Der Arzt erklärt die Medizin: dreimal am Tag, nach dem Essen, mit viel Wasser."
+        },
+        "examples": [
+          {
+            "de": "Arzt: Nehmen Sie diese Tabletten dreimal am Tag.",
+            "ar": "الطبيب: خذوا هذه الأقراص ثلاث مرات في اليوم.",
+            "fr": "Médecin : Prenez ces comprimés trois fois par jour."
+          },
+          {
+            "de": "Patient: Vor dem Essen oder nach dem Essen?",
+            "ar": "المريض: قبل الأكل أم بعده؟",
+            "fr": "Patient : Avant le repas ou après le repas ?"
+          },
+          {
+            "de": "Arzt: Nach dem Essen, mit einem Glas Wasser.",
+            "ar": "الطبيب: بعد الأكل، مع كوب ماء.",
+            "fr": "Médecin : Après le repas, avec un verre d'eau."
+          },
+          {
+            "de": "Patient: Und wie lange soll ich sie nehmen?",
+            "ar": "المريض: وكم من الوقت يجب أن آخذها؟",
+            "fr": "Patient : Et pendant combien de temps dois-je les prendre ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "إلا كنتي خدام ولا كتقرا، طلب ورقة المرض Krankschreibung. الطبيب غادي يقول ليك ارتاح في الدار وما تخدمش شحال من يوم.",
+          "arabic": "إذا كنت تعمل أو تدرس اطلب ورقة المرض Krankschreibung. سيقول لك الطبيب أن ترتاح في البيت ولا تعمل عدة أيام.",
+          "french": "Si vous travaillez ou étudiez, demandez l'arrêt maladie, Krankschreibung. Le médecin dira de vous reposer à la maison quelques jours.",
+          "german": "Für Arbeit oder Schule brauchen Sie eine Krankschreibung. Sie sollen zu Hause bleiben und sich ausruhen."
+        },
+        "examples": [
+          {
+            "de": "Patient: Ich arbeite. Brauche ich eine Krankschreibung?",
+            "ar": "المريض: أنا أعمل. هل أحتاج إلى ورقة مرض؟",
+            "fr": "Patient : Je travaille. Ai-je besoin d'un arrêt maladie ?"
+          },
+          {
+            "de": "Arzt: Ja, ich schreibe Sie drei Tage krank.",
+            "ar": "الطبيب: نعم، سأكتب لكم ثلاثة أيام مرضية.",
+            "fr": "Médecin : Oui, je vous mets en arrêt trois jours."
+          },
+          {
+            "de": "Arzt: Bleiben Sie zu Hause und ruhen Sie sich aus.",
+            "ar": "الطبيب: ابقوا في البيت واستريحوا.",
+            "fr": "Médecin : Restez à la maison et reposez-vous."
+          },
+          {
+            "de": "Patient: Darf ich Sport machen oder spazieren gehen?",
+            "ar": "المريض: هل يمكنني ممارسة الرياضة أو المشي؟",
+            "fr": "Patient : Puis-je faire du sport ou me promener ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الوصفة Rezept غادي تديها للصيدلية Apotheke باش تاخد الدوا. سول فين كاينة أقرب صيدلية وإمتى ترجع عند الطبيب.",
+          "arabic": "الوصفة Rezept ستأخذها إلى الصيدلية Apotheke لأخذ الدواء. اسأل أين أقرب صيدلية ومتى تعود إلى الطبيب.",
+          "french": "Vous porterez l'ordonnance, Rezept, à la pharmacie, Apotheke. Demandez la pharmacie la plus proche et quand revenir.",
+          "german": "Mit dem Rezept gehen Sie in die Apotheke. Fragen Sie nach der nächsten Apotheke und dem nächsten Termin."
+        },
+        "examples": [
+          {
+            "de": "Arzt: Hier ist Ihr Rezept für die Apotheke.",
+            "ar": "الطبيب: هذه وصفتكم للصيدلية.",
+            "fr": "Médecin : Voici votre ordonnance pour la pharmacie."
+          },
+          {
+            "de": "Patient: Wo ist die nächste Apotheke?",
+            "ar": "المريض: أين أقرب صيدلية؟",
+            "fr": "Patient : Où est la pharmacie la plus proche ?"
+          },
+          {
+            "de": "Arzt: Direkt gegenüber, neben dem Supermarkt.",
+            "ar": "الطبيب: مقابل مباشرة، بجانب السوبرماركت.",
+            "fr": "Médecin : Juste en face, à côté du supermarché."
+          },
+          {
+            "de": "Patient: Wann soll ich wiederkommen, wenn es nicht besser wird?",
+            "ar": "المريض: متى أعود إذا لم أتحسن؟",
+            "fr": "Patient : Quand dois-je revenir si ça ne va pas mieux ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "في الأخير شكر الطبيب وتمنى ليه نهار زوين. Gute Besserung هي اللي كيقولها الطبيب للمريض: بالشفاء العاجل.",
+          "arabic": "في النهاية اشكر الطبيب وتمنَّ له يوماً سعيداً. Gute Besserung هي ما يقوله الطبيب للمريض: بالشفاء العاجل.",
+          "french": "À la fin, remerciez le médecin et souhaitez-lui une bonne journée. Gute Besserung signifie bon rétablissement.",
+          "german": "Am Ende bedanken Sie sich. Der Arzt sagt: Gute Besserung! Das wünscht man kranken Menschen."
+        },
+        "examples": [
+          {
+            "de": "Patient: Vielen Dank, Herr Doktor. Auf Wiedersehen.",
+            "ar": "المريض: شكراً جزيلاً يا دكتور. إلى اللقاء.",
+            "fr": "Patient : Merci beaucoup, docteur. Au revoir."
+          },
+          {
+            "de": "Arzt: Gern geschehen. Gute Besserung!",
+            "ar": "الطبيب: على الرحب والسعة. بالشفاء العاجل!",
+            "fr": "Médecin : Avec plaisir. Bon rétablissement !"
+          },
+          {
+            "de": "Patient: Danke. Hoffentlich bin ich bald wieder gesund.",
+            "ar": "المريض: شكراً. آمل أن أشفى قريباً.",
+            "fr": "Patient : Merci. J'espère être bientôt guéri."
+          },
+          {
+            "de": "Arzt: Trinken Sie viel Tee und schlafen Sie gut.",
+            "ar": "الطبيب: اشربوا شاياً كثيراً وناموا جيداً.",
+            "fr": "Médecin : Buvez beaucoup de thé et dormez bien."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1d_04",
+    "level": "A1",
+    "kind": "lesson",
+    "title": {
+      "darija": "حوار في محل الملابس: كنقلب على جاكيطة",
+      "arabic": "حوار في محل الملابس: البحث عن سترة",
+      "french": "Dialogue au magasin de vêtements : chercher une veste",
+      "german": "Dialog im Kleidungsgeschäft: Eine Jacke suchen"
+    },
+    "summary": {
+      "darija": "حوار طويل في محل الملابس: كتقلب على جاكيطة، كتسول على القياس واللون، كتجرب في غرفة القياس، كتقارن الثمن وكتخلص وكتسول على التبديل.",
+      "arabic": "حوار طويل في محل الملابس: البحث عن سترة، السؤال عن المقاس واللون، التجربة في غرفة القياس، مقارنة الثمن، الدفع والسؤال عن الاستبدال.",
+      "french": "Long dialogue au magasin de vêtements : chercher une veste, demander taille et couleur, essayer en cabine, comparer le prix, payer et demander l'échange.",
+      "german": "Ein langer Dialog im Kleidungsgeschäft: Jacke suchen, Größe und Farbe fragen, in der Kabine anprobieren, Preis vergleichen, bezahlen und Umtausch fragen."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "منين كتدخل للمحل، البائع غادي يسولك Kann ich Ihnen helfen؟ إلا كنتي غير كتشوف، قول Ich schaue nur, danke. وإلا بغيتي مساعدة، قول شنو كتقلب عليه.",
+          "arabic": "عند دخول المحل سيسألك البائع Kann ich Ihnen helfen؟ إذا كنت تنظر فقط قل Ich schaue nur, danke، وإذا أردت مساعدة قل ما تبحث عنه.",
+          "french": "En entrant, le vendeur demandera Kann ich Ihnen helfen ? Si vous regardez seulement, dites Ich schaue nur, danke.",
+          "german": "Im Geschäft fragt der Verkäufer: Kann ich Ihnen helfen? Sie sagen, was Sie suchen, oder: Ich schaue nur, danke."
+        },
+        "examples": [
+          {
+            "de": "Verkäuferin: Guten Tag! Kann ich Ihnen helfen?",
+            "ar": "البائعة: مرحباً! هل يمكنني مساعدتكم؟",
+            "fr": "Vendeuse : Bonjour ! Puis-je vous aider ?"
+          },
+          {
+            "de": "Kunde: Ja, gern. Ich suche eine Jacke für den Winter.",
+            "ar": "الزبون: نعم، بكل سرور. أبحث عن سترة للشتاء.",
+            "fr": "Client : Oui, volontiers. Je cherche une veste pour l'hiver."
+          },
+          {
+            "de": "Verkäuferin: Für Sie selbst oder ein Geschenk?",
+            "ar": "البائعة: لكم أنتم أم هدية؟",
+            "fr": "Vendeuse : Pour vous ou comme cadeau ?"
+          },
+          {
+            "de": "Kunde: Für mich selbst. Sie soll warm sein.",
+            "ar": "الزبون: لي أنا. يجب أن تكون دافئة.",
+            "fr": "Client : Pour moi. Elle doit être chaude."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "قول القياس واللون اللي بغيتي. Größe هي القياس، بحال M ولا L، و Farbe هي اللون. Schwarz أسود، blau أزرق، rot أحمر.",
+          "arabic": "اذكر المقاس واللون اللذين تريدهما. Größe هي المقاس مثل M أو L، وFarbe هي اللون. Schwarz أسود، blau أزرق، rot أحمر.",
+          "french": "Dites la taille et la couleur voulues. Größe est la taille, comme M ou L, Farbe la couleur. Schwarz noir, blau bleu, rot rouge.",
+          "german": "Sagen Sie Größe und Farbe. Größe ist zum Beispiel M oder L. Schwarz, blau und rot sind Farben."
+        },
+        "examples": [
+          {
+            "de": "Verkäuferin: Welche Größe haben Sie?",
+            "ar": "البائعة: ما مقاسكم؟",
+            "fr": "Vendeuse : Quelle taille faites-vous ?"
+          },
+          {
+            "de": "Kunde: Normalerweise Größe L, manchmal M.",
+            "ar": "الزبون: عادة مقاس L، وأحياناً M.",
+            "fr": "Client : Normalement taille L, parfois M."
+          },
+          {
+            "de": "Kunde: Haben Sie die Jacke in Schwarz oder Dunkelblau?",
+            "ar": "الزبون: هل لديكم السترة بالأسود أو الأزرق الداكن؟",
+            "fr": "Client : Avez-vous la veste en noir ou bleu foncé ?"
+          },
+          {
+            "de": "Verkäuferin: Ja, hier sind beide Farben. Schauen Sie.",
+            "ar": "البائعة: نعم، ها هما اللونان. انظروا.",
+            "fr": "Vendeuse : Oui, voici les deux couleurs. Regardez."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "باش تجرب الملابس، سول على غرفة القياس Umkleidekabine. قول Kann ich das anprobieren؟ كتعني واش نقدر نجرب هادي؟",
+          "arabic": "لتجربة الملابس اسأل عن غرفة القياس Umkleidekabine. قل Kann ich das anprobieren؟ أي هل يمكنني تجربة هذا؟",
+          "french": "Pour essayer, demandez la cabine d'essayage, Umkleidekabine. Dites Kann ich das anprobieren ?",
+          "german": "Zum Anprobieren fragen Sie nach der Umkleidekabine: Kann ich das anprobieren?"
+        },
+        "examples": [
+          {
+            "de": "Kunde: Kann ich die schwarze Jacke anprobieren?",
+            "ar": "الزبون: هل يمكنني تجربة السترة السوداء؟",
+            "fr": "Client : Puis-je essayer la veste noire ?"
+          },
+          {
+            "de": "Verkäuferin: Natürlich. Die Umkleidekabinen sind hinten links.",
+            "ar": "البائعة: طبعاً. غرف القياس في الخلف على اليسار.",
+            "fr": "Vendeuse : Bien sûr. Les cabines sont au fond à gauche."
+          },
+          {
+            "de": "Kunde: Danke. Ich nehme beide Größen mit.",
+            "ar": "الزبون: شكراً. سآخذ المقاسين معي.",
+            "fr": "Client : Merci. Je prends les deux tailles."
+          },
+          {
+            "de": "Verkäuferin: Gute Idee. Rufen Sie mich, wenn Sie Hilfe brauchen.",
+            "ar": "البائعة: فكرة جيدة. نادوني إذا احتجتم مساعدة.",
+            "fr": "Vendeuse : Bonne idée. Appelez-moi si vous avez besoin d'aide."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "إلا كانت الجاكيطة كبيرة ولا صغيرة، قولها بوضوح: Sie ist zu groß ولا zu eng. Zu كتعني بزاف، وكتستعملها مع الصفات.",
+          "arabic": "إذا كانت السترة كبيرة أو ضيقة قل ذلك بوضوح: Sie ist zu groß أو zu eng. Zu تعني أكثر من اللازم وتستعمل مع الصفات.",
+          "french": "Si la veste est trop grande ou trop serrée, dites Sie ist zu groß ou zu eng. Zu signifie trop, avec les adjectifs.",
+          "german": "Wenn die Jacke nicht passt, sagen Sie: Sie ist zu groß oder zu eng. Zu heißt zu viel."
+        },
+        "examples": [
+          {
+            "de": "Kunde: Die Jacke in L ist leider zu groß.",
+            "ar": "الزبون: السترة بمقاس L كبيرة للأسف.",
+            "fr": "Client : La veste en L est malheureusement trop grande."
+          },
+          {
+            "de": "Verkäuferin: Und die in M? Passt sie besser?",
+            "ar": "البائعة: والتي بمقاس M؟ هل تناسب أكثر؟",
+            "fr": "Vendeuse : Et celle en M ? Elle va mieux ?"
+          },
+          {
+            "de": "Kunde: M ist an den Schultern ein bisschen zu eng.",
+            "ar": "الزبون: مقاس M ضيق قليلاً عند الكتفين.",
+            "fr": "Client : Le M est un peu trop serré aux épaules."
+          },
+          {
+            "de": "Verkäuferin: Dann probieren Sie dieses andere Modell.",
+            "ar": "البائعة: إذن جربوا هذا الموديل الآخر.",
+            "fr": "Vendeuse : Alors essayez cet autre modèle."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "إلا عجباتك الجاكيطة ولكن بغيتي لون آخر، سول Haben Sie das auch in...؟ هاد الصيغة كتنفع مع أي حاجة في المحلات.",
+          "arabic": "إذا أعجبتك السترة لكن أردت لوناً آخر اسأل Haben Sie das auch in...؟ هذه الصيغة تنفع مع أي شيء في المحلات.",
+          "french": "Si la veste vous plaît mais dans une autre couleur, demandez Haben Sie das auch in... ? Cette formule sert pour tout en magasin.",
+          "german": "Für eine andere Farbe fragen Sie: Haben Sie das auch in Blau? Das geht in jedem Geschäft."
+        },
+        "examples": [
+          {
+            "de": "Kunde: Diese Jacke passt gut. Haben Sie sie auch in Grau?",
+            "ar": "الزبون: هذه السترة مناسبة. هل لديكم إياها بالرمادي أيضاً؟",
+            "fr": "Client : Cette veste va bien. L'avez-vous aussi en gris ?"
+          },
+          {
+            "de": "Verkäuferin: In Grau leider nicht, aber in Grün.",
+            "ar": "البائعة: بالرمادي للأسف لا، لكن بالأخضر نعم.",
+            "fr": "Vendeuse : En gris malheureusement non, mais en vert oui."
+          },
+          {
+            "de": "Kunde: Grün ist auch schön. Kann ich sie sehen?",
+            "ar": "الزبون: الأخضر جميل أيضاً. هل يمكنني رؤيتها؟",
+            "fr": "Client : Le vert est joli aussi. Puis-je la voir ?"
+          },
+          {
+            "de": "Verkäuferin: Hier, bitte. Die Farbe steht Ihnen gut.",
+            "ar": "البائعة: تفضلوا. اللون يناسبكم جيداً.",
+            "fr": "Vendeuse : Voici. La couleur vous va bien."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "سول على الثمن قبل ما تقرر: Was kostet die Jacke؟ وإلا كان تخفيض، غادي تلقى كلمة Angebot ولا reduziert على التيكيطة.",
+          "arabic": "اسأل عن الثمن قبل أن تقرر: Was kostet die Jacke؟ وإذا كان هناك تخفيض ستجد كلمة Angebot أو reduziert على البطاقة.",
+          "french": "Demandez le prix avant de décider : Was kostet die Jacke ? En promotion, vous verrez Angebot ou reduziert sur l'étiquette.",
+          "german": "Fragen Sie nach dem Preis: Was kostet die Jacke? Angebot oder reduziert heißt: billiger als normal."
+        },
+        "examples": [
+          {
+            "de": "Kunde: Was kostet die grüne Jacke?",
+            "ar": "الزبون: كم ثمن السترة الخضراء؟",
+            "fr": "Client : Combien coûte la veste verte ?"
+          },
+          {
+            "de": "Verkäuferin: Normal 89 Euro, heute im Angebot 59 Euro.",
+            "ar": "البائعة: عادة 89 يورو، واليوم في العرض 59 يورو.",
+            "fr": "Vendeuse : Normalement 89 euros, aujourd'hui en promotion 59 euros."
+          },
+          {
+            "de": "Kunde: Das ist ein guter Preis. Bis wann gilt das Angebot?",
+            "ar": "الزبون: هذا ثمن جيد. إلى متى يسري العرض؟",
+            "fr": "Client : C'est un bon prix. Jusqu'à quand dure la promotion ?"
+          },
+          {
+            "de": "Verkäuferin: Nur bis Samstag. Danach ist sie wieder teurer.",
+            "ar": "البائعة: حتى السبت فقط. بعد ذلك تعود أغلى.",
+            "fr": "Vendeuse : Seulement jusqu'à samedi. Après, elle sera de nouveau plus chère."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "سول على الثوب وكيفاش كتتغسل الجاكيطة، خصوصاً إلا كانت ضد الما. Wasserdicht كتعني ما كيدخلش ليها الما، و Wolle هي الصوف.",
+          "arabic": "اسأل عن القماش وكيف تُغسل السترة، خاصة إذا كانت ضد الماء. Wasserdicht تعني لا يدخلها الماء، وWolle هي الصوف.",
+          "french": "Demandez la matière et le lavage, surtout si elle est imperméable. Wasserdicht signifie imperméable, Wolle la laine.",
+          "german": "Fragen Sie nach Material und Waschen. Wasserdicht heißt: Wasser kommt nicht durch. Wolle ist ein warmes Material."
+        },
+        "examples": [
+          {
+            "de": "Kunde: Ist die Jacke wasserdicht?",
+            "ar": "الزبون: هل السترة ضد الماء؟",
+            "fr": "Client : La veste est-elle imperméable ?"
+          },
+          {
+            "de": "Verkäuferin: Ja, und innen ist sie aus warmer Wolle.",
+            "ar": "البائعة: نعم، ومن الداخل من صوف دافئ.",
+            "fr": "Vendeuse : Oui, et à l'intérieur elle est en laine chaude."
+          },
+          {
+            "de": "Kunde: Kann ich sie in der Maschine waschen?",
+            "ar": "الزبون: هل يمكنني غسلها في الغسالة؟",
+            "fr": "Client : Puis-je la laver en machine ?"
+          },
+          {
+            "de": "Verkäuferin: Ja, bei 30 Grad, aber ohne Weichspüler.",
+            "ar": "البائعة: نعم، في 30 درجة، لكن بلا منعم أقمشة.",
+            "fr": "Vendeuse : Oui, à 30 degrés, mais sans adoucissant."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "منين تقرر تشري، قول Ich nehme sie. هاد الجملة قصيرة وواضحة وكتستعملها في أي محل منين تعجبك شي حاجة.",
+          "arabic": "عندما تقرر الشراء قل Ich nehme sie. هذه جملة قصيرة وواضحة تستعملها في أي محل عندما يعجبك شيء.",
+          "french": "Quand vous décidez d'acheter, dites Ich nehme sie. Phrase courte et claire, utile dans tout magasin.",
+          "german": "Wenn Sie kaufen möchten, sagen Sie: Ich nehme sie. Das ist kurz und klar."
+        },
+        "examples": [
+          {
+            "de": "Kunde: Gut, ich nehme die grüne Jacke in M.",
+            "ar": "الزبون: حسناً، سآخذ السترة الخضراء بمقاس M.",
+            "fr": "Client : Bien, je prends la veste verte en M."
+          },
+          {
+            "de": "Verkäuferin: Sehr gern. Brauchen Sie noch etwas?",
+            "ar": "البائعة: بكل سرور. هل تحتاجون شيئاً آخر؟",
+            "fr": "Vendeuse : Très volontiers. Avez-vous besoin d'autre chose ?"
+          },
+          {
+            "de": "Kunde: Nein, danke. Das ist alles für heute.",
+            "ar": "الزبون: لا، شكراً. هذا كل شيء لليوم.",
+            "fr": "Client : Non, merci. C'est tout pour aujourd'hui."
+          },
+          {
+            "de": "Verkäuferin: Dann kommen Sie bitte mit zur Kasse.",
+            "ar": "البائعة: إذن تعالوا معي إلى صندوق الدفع من فضلكم.",
+            "fr": "Vendeuse : Alors venez avec moi à la caisse, s'il vous plaît."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "في الكيسة، سول على التبديل والرجوع: Kann ich sie umtauschen؟ وخلي التيكي ديال الخلاص Kassenbon عندك، بلا بيه التبديل صعيب.",
+          "arabic": "عند صندوق الدفع اسأل عن الاستبدال والإرجاع: Kann ich sie umtauschen؟ واحتفظ بوصل الدفع Kassenbon، فبدونه الاستبدال صعب.",
+          "french": "À la caisse, demandez l'échange et le retour : Kann ich sie umtauschen ? Gardez le ticket, Kassenbon, sans lui l'échange est difficile.",
+          "german": "An der Kasse fragen Sie nach Umtausch. Den Kassenbon behalten Sie gut, ohne ihn ist Umtausch schwer."
+        },
+        "examples": [
+          {
+            "de": "Kunde: Kann ich die Jacke umtauschen, wenn sie nicht passt?",
+            "ar": "الزبون: هل يمكنني استبدال السترة إذا لم تناسبني؟",
+            "fr": "Client : Puis-je échanger la veste si elle ne va pas ?"
+          },
+          {
+            "de": "Verkäuferin: Ja, innerhalb von 30 Tagen mit Kassenbon.",
+            "ar": "البائعة: نعم، خلال 30 يوماً مع وصل الدفع.",
+            "fr": "Vendeuse : Oui, sous 30 jours avec le ticket de caisse."
+          },
+          {
+            "de": "Kunde: Ich zahle mit Karte, bitte.",
+            "ar": "الزبون: سأدفع بالبطاقة من فضلك.",
+            "fr": "Client : Je paie par carte, s'il vous plaît."
+          },
+          {
+            "de": "Verkäuferin: Bitte hier Ihre Karte und der Kassenbon.",
+            "ar": "البائعة: تفضلوا بطاقتكم ووصل الدفع.",
+            "fr": "Vendeuse : Voici votre carte et le ticket de caisse."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "في الأخير، البائع غادي يسولك واش بغيتي صاك. Tüte هي الصاك ديال المحل، وتقدر تقول Nein, danke إلا عندك صاكك.",
+          "arabic": "في النهاية سيسألك البائع إن كنت تريد كيساً. Tüte هي كيس المحل، ويمكنك قول Nein, danke إذا كان لديك كيسك.",
+          "french": "À la fin, le vendeur demandera si vous voulez un sac. Tüte est le sac du magasin ; dites Nein, danke si vous avez le vôtre.",
+          "german": "Am Ende fragt der Verkäufer nach einer Tüte. Sie können Nein, danke sagen, wenn Sie eine eigene Tasche haben."
+        },
+        "examples": [
+          {
+            "de": "Verkäuferin: Brauchen Sie eine Tüte?",
+            "ar": "البائعة: هل تحتاجون كيساً؟",
+            "fr": "Vendeuse : Avez-vous besoin d'un sac ?"
+          },
+          {
+            "de": "Kunde: Nein, danke. Ich habe meine eigene Tasche.",
+            "ar": "الزبون: لا، شكراً. لدي حقيبتي الخاصة.",
+            "fr": "Client : Non, merci. J'ai mon propre sac."
+          },
+          {
+            "de": "Kunde: Vielen Dank für Ihre Hilfe. Auf Wiedersehen!",
+            "ar": "الزبون: شكراً جزيلاً على مساعدتكم. إلى اللقاء!",
+            "fr": "Client : Merci beaucoup pour votre aide. Au revoir !"
+          },
+          {
+            "de": "Verkäuferin: Gern geschehen. Viel Freude mit der Jacke!",
+            "ar": "البائعة: على الرحب والسعة. استمتعوا بالسترة!",
+            "fr": "Vendeuse : Avec plaisir. Profitez bien de la veste !"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1d_05",
+    "level": "A1",
+    "kind": "lesson",
+    "title": {
+      "darija": "حوار في الفندق: كنوصل وكنخرج",
+      "arabic": "حوار في الفندق: الوصول والمغادرة",
+      "french": "Dialogue à l'hôtel : arrivée et départ",
+      "german": "Dialog im Hotel: Ankommen und Abreisen"
+    },
+    "summary": {
+      "darija": "حوار طويل في فندق: كتوصل وعندك حجز، كتورّي الباسبور، كتاخد الكارطة ديال البيت، كتسول على الفطور والواي فاي، وكتخلص وكتخرج.",
+      "arabic": "حوار طويل في فندق: الوصول مع حجز، إظهار جواز السفر، أخذ بطاقة الغرفة، السؤال عن الفطور والواي فاي، الدفع والمغادرة.",
+      "french": "Long dialogue à l'hôtel : arriver avec une réservation, montrer le passeport, prendre la carte de la chambre, demander petit-déjeuner et wifi, payer et partir.",
+      "german": "Ein langer Dialog im Hotel: Ankommen mit Reservierung, Pass zeigen, Zimmerkarte nehmen, Frühstück und WLAN fragen, bezahlen und abreisen."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "منين كتوصل للفندق، سير للاستقبال Rezeption وقول عندك حجز. Ich habe eine Reservierung هي الجملة الأساسية، وزيد الاسم ديالك.",
+          "arabic": "عند الوصول إلى الفندق اذهب إلى الاستقبال Rezeption وقل إن لديك حجزاً. Ich habe eine Reservierung هي الجملة الأساسية، وأضف اسمك.",
+          "french": "En arrivant à l'hôtel, allez à la réception, Rezeption, et dites que vous avez une réservation : Ich habe eine Reservierung, plus votre nom.",
+          "german": "Im Hotel gehen Sie zur Rezeption und sagen: Ich habe eine Reservierung. Sagen Sie auch Ihren Namen."
+        },
+        "examples": [
+          {
+            "de": "Gast: Guten Abend. Ich habe eine Reservierung. Mein Name steht hier auf dem Handy.",
+            "ar": "الضيف: مساء الخير. لدي حجز واسمي مكتوب هنا في الهاتف.",
+            "fr": "Client : Bonsoir. J'ai une réservation et mon nom est ici sur le téléphone."
+          },
+          {
+            "de": "Rezeptionistin: Guten Abend! Herzlich willkommen in unserem Hotel.",
+            "ar": "موظفة الاستقبال: مساء الخير! أهلاً بكم في فندقنا.",
+            "fr": "Réceptionniste : Bonsoir ! Bienvenue dans notre hôtel."
+          },
+          {
+            "de": "Rezeptionistin: Einen Moment, ich schaue im Computer nach.",
+            "ar": "موظفة الاستقبال: لحظة، سأبحث في الحاسوب.",
+            "fr": "Réceptionniste : Un moment, je regarde dans l'ordinateur."
+          },
+          {
+            "de": "Gast: Kein Problem. Ich habe online gebucht.",
+            "ar": "الضيف: لا مشكلة. حجزت عبر الإنترنت.",
+            "fr": "Client : Pas de problème. J'ai réservé en ligne."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الموظفة غادي تطلب ليك الباسبور ولا بطاقة الهوية باش تسجلك. Ausweis هي بطاقة الهوية، و unterschreiben كتعني توقّع.",
+          "arabic": "ستطلب منك الموظفة جواز السفر أو بطاقة الهوية لتسجيلك. Ausweis هي بطاقة الهوية، وunterschreiben تعني التوقيع.",
+          "french": "La réceptionniste demandera passeport ou pièce d'identité pour vous enregistrer. Ausweis est la pièce d'identité, unterschreiben signer.",
+          "german": "Die Rezeptionistin braucht Ihren Pass oder Ausweis. Unterschreiben heißt: Ihren Namen auf das Papier schreiben."
+        },
+        "examples": [
+          {
+            "de": "Rezeptionistin: Darf ich bitte Ihren Ausweis sehen?",
+            "ar": "موظفة الاستقبال: هل يمكنني رؤية بطاقة هويتك من فضلك؟",
+            "fr": "Réceptionniste : Puis-je voir votre pièce d'identité, s'il vous plaît ?"
+          },
+          {
+            "de": "Gast: Ja, hier ist mein Reisepass.",
+            "ar": "الضيف: نعم، هذا جواز سفري.",
+            "fr": "Client : Oui, voici mon passeport."
+          },
+          {
+            "de": "Rezeptionistin: Danke. Unterschreiben Sie bitte hier.",
+            "ar": "موظفة الاستقبال: شكراً. وقّعوا هنا من فضلكم.",
+            "fr": "Réceptionniste : Merci. Signez ici, s'il vous plaît."
+          },
+          {
+            "de": "Gast: So, fertig. Brauchen Sie noch etwas?",
+            "ar": "الضيف: انتهيت. هل تحتاجون شيئاً آخر؟",
+            "fr": "Client : Voilà, c'est fait. Avez-vous besoin d'autre chose ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "تأكد من نوع البيت وشحال من ليلة وواش الفطور داخل في الثمن. Einzelzimmer بيت لواحد، Doppelzimmer بيت لجوج، و Frühstück هو الفطور.",
+          "arabic": "تأكد من نوع الغرفة وعدد الليالي وإن كان الفطور داخلاً في الثمن. Einzelzimmer غرفة لشخص، Doppelzimmer لشخصين، وFrühstück هو الفطور.",
+          "french": "Vérifiez le type de chambre, le nombre de nuits et si le petit-déjeuner est inclus. Einzelzimmer chambre simple, Doppelzimmer double, Frühstück petit-déjeuner.",
+          "german": "Prüfen Sie Zimmer, Nächte und Frühstück. Einzelzimmer ist für eine Person, Doppelzimmer für zwei."
+        },
+        "examples": [
+          {
+            "de": "Rezeptionistin: Sie haben ein Einzelzimmer für drei Nächte gebucht.",
+            "ar": "موظفة الاستقبال: حجزتم غرفة فردية لثلاث ليالٍ.",
+            "fr": "Réceptionniste : Vous avez réservé une chambre simple pour trois nuits."
+          },
+          {
+            "de": "Gast: Richtig. Ist das Frühstück im Preis dabei?",
+            "ar": "الضيف: صحيح. هل الفطور داخل في الثمن؟",
+            "fr": "Client : Exact. Le petit-déjeuner est-il inclus dans le prix ?"
+          },
+          {
+            "de": "Rezeptionistin: Ja, das Frühstück ist inklusive.",
+            "ar": "موظفة الاستقبال: نعم، الفطور مشمول.",
+            "fr": "Réceptionniste : Oui, le petit-déjeuner est inclus."
+          },
+          {
+            "de": "Gast: Sehr gut. Und gibt es einen Parkplatz?",
+            "ar": "الضيف: جيد جداً. وهل يوجد موقف سيارات؟",
+            "fr": "Client : Très bien. Et y a-t-il un parking ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الموظفة غادي تقول ليك رقم البيت والطابق وفين كاين المصعد. Stock هو الطابق، Aufzug هو المصعد، و Zimmernummer هي رقم البيت.",
+          "arabic": "ستخبرك الموظفة برقم الغرفة والطابق وأين المصعد. Stock هو الطابق، Aufzug هو المصعد، وZimmernummer هي رقم الغرفة.",
+          "french": "La réceptionniste dira le numéro de chambre, l'étage et l'ascenseur. Stock est l'étage, Aufzug l'ascenseur, Zimmernummer le numéro de chambre.",
+          "german": "Sie hören Zimmernummer und Stock. Der Aufzug bringt Sie nach oben."
+        },
+        "examples": [
+          {
+            "de": "Rezeptionistin: Ihr Zimmer ist Nummer 305 im dritten Stock.",
+            "ar": "موظفة الاستقبال: غرفتكم رقم 305 في الطابق الثالث.",
+            "fr": "Réceptionniste : Votre chambre est la 305, au troisième étage."
+          },
+          {
+            "de": "Gast: Wo ist der Aufzug? Ich habe einen schweren Koffer.",
+            "ar": "الضيف: أين المصعد؟ لدي حقيبة ثقيلة.",
+            "fr": "Client : Où est l'ascenseur ? J'ai une valise lourde."
+          },
+          {
+            "de": "Rezeptionistin: Der Aufzug ist rechts, neben der Treppe.",
+            "ar": "موظفة الاستقبال: المصعد على اليمين، بجانب الدرج.",
+            "fr": "Réceptionniste : L'ascenseur est à droite, à côté de l'escalier."
+          },
+          {
+            "de": "Gast: Danke. Ist das Zimmer ruhig, nicht an der Straße?",
+            "ar": "الضيف: شكراً. هل الغرفة هادئة، ليست على الشارع؟",
+            "fr": "Client : Merci. La chambre est-elle calme, pas sur la rue ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "غادي تاخد كارطة البيت Zimmerkarte، وغادي تشرح ليك الموظفة الأوقات: الفطور من إمتى لإمتى، والخروج قبل أي ساعة.",
+          "arabic": "ستأخذ بطاقة الغرفة Zimmerkarte، وستشرح لك الموظفة الأوقات: الفطور من متى إلى متى، والمغادرة قبل أي ساعة.",
+          "french": "Vous prendrez la carte de chambre, Zimmerkarte, et la réceptionniste expliquera les horaires : petit-déjeuner et heure de départ.",
+          "german": "Sie bekommen die Zimmerkarte. Die Rezeptionistin erklärt Frühstückszeit und Abreisezeit."
+        },
+        "examples": [
+          {
+            "de": "Rezeptionistin: Hier ist Ihre Zimmerkarte. Bitte nicht verlieren.",
+            "ar": "موظفة الاستقبال: هذه بطاقة غرفتكم. لا تضيعوها من فضلكم.",
+            "fr": "Réceptionniste : Voici votre carte de chambre. Ne la perdez pas, s'il vous plaît."
+          },
+          {
+            "de": "Gast: Wann gibt es Frühstück?",
+            "ar": "الضيف: متى يُقدَّم الفطور؟",
+            "fr": "Client : Quand est servi le petit-déjeuner ?"
+          },
+          {
+            "de": "Rezeptionistin: Von 7 bis 10 Uhr im Restaurant unten.",
+            "ar": "موظفة الاستقبال: من 7 إلى 10 في المطعم بالأسفل.",
+            "fr": "Réceptionniste : De 7 h à 10 h au restaurant en bas."
+          },
+          {
+            "de": "Gast: Und bis wann muss ich am letzten Tag auschecken?",
+            "ar": "الضيف: وإلى متى يجب أن أغادر في اليوم الأخير؟",
+            "fr": "Client : Et jusqu'à quand dois-je partir le dernier jour ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "إلا كان شي مشكل في البيت، عيّط للاستقبال وقولو بأدب. Die Dusche funktioniert nicht كتعني الدوش ما خدامش، و Handtücher هي الفوطات.",
+          "arabic": "إذا كانت هناك مشكلة في الغرفة اتصل بالاستقبال وقلها بأدب. Die Dusche funktioniert nicht تعني الدش لا يعمل، وHandtücher هي المناشف.",
+          "french": "S'il y a un problème dans la chambre, appelez la réception poliment. Die Dusche funktioniert nicht signifie la douche ne marche pas, Handtücher les serviettes.",
+          "german": "Bei einem Problem im Zimmer rufen Sie die Rezeption an: Die Dusche funktioniert nicht."
+        },
+        "examples": [
+          {
+            "de": "Gast: Entschuldigung, die Dusche in meinem Zimmer funktioniert nicht.",
+            "ar": "الضيف: عفواً، دش غرفتي لا يعمل.",
+            "fr": "Client : Pardon, la douche de ma chambre ne fonctionne pas."
+          },
+          {
+            "de": "Rezeptionistin: Oh, das tut mir leid. Ich schicke sofort jemanden.",
+            "ar": "موظفة الاستقبال: أوه، آسفة. سأرسل شخصاً فوراً.",
+            "fr": "Réceptionniste : Oh, désolée. J'envoie quelqu'un tout de suite."
+          },
+          {
+            "de": "Gast: Und kann ich bitte noch zwei Handtücher bekommen?",
+            "ar": "الضيف: وهل يمكنني الحصول على منشفتين إضافيتين؟",
+            "fr": "Client : Et puis-je avoir encore deux serviettes ?"
+          },
+          {
+            "de": "Rezeptionistin: Natürlich. In zehn Minuten ist alles bei Ihnen.",
+            "ar": "موظفة الاستقبال: طبعاً. خلال عشر دقائق سيكون كل شيء عندكم.",
+            "fr": "Réceptionniste : Bien sûr. Dans dix minutes, tout sera chez vous."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "سول على الواي فاي وكلمة السر، وعلى المطعم ديال الفندق إلا بغيتي تعشى. Passwort هي كلمة السر، و Abendessen هو العشاء.",
+          "arabic": "اسأل عن الواي فاي وكلمة السر، وعن مطعم الفندق إذا أردت العشاء. Passwort هي كلمة السر، وAbendessen هو العشاء.",
+          "french": "Demandez le wifi et le mot de passe, et le restaurant de l'hôtel pour dîner. Passwort est le mot de passe, Abendessen le dîner.",
+          "german": "Fragen Sie nach WLAN und Passwort und nach dem Abendessen im Hotelrestaurant."
+        },
+        "examples": [
+          {
+            "de": "Gast: Wie ist das WLAN-Passwort, bitte?",
+            "ar": "الضيف: ما كلمة سر الواي فاي من فضلك؟",
+            "fr": "Client : Quel est le mot de passe du wifi, s'il vous plaît ?"
+          },
+          {
+            "de": "Rezeptionistin: Es steht auf dieser Karte: Hotel2027.",
+            "ar": "موظفة الاستقبال: إنها مكتوبة على هذه البطاقة: Hotel2027.",
+            "fr": "Réceptionniste : Il est sur cette carte : Hotel2027."
+          },
+          {
+            "de": "Gast: Gibt es heute Abendessen im Hotel?",
+            "ar": "الضيف: هل يوجد عشاء الليلة في الفندق؟",
+            "fr": "Client : Y a-t-il un dîner ce soir à l'hôtel ?"
+          },
+          {
+            "de": "Rezeptionistin: Ja, das Restaurant ist bis 22 Uhr geöffnet.",
+            "ar": "موظفة الاستقبال: نعم، المطعم مفتوح حتى الساعة 22.",
+            "fr": "Réceptionniste : Oui, le restaurant est ouvert jusqu'à 22 heures."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "إلا بغيتي تبقى شوية زايدة في النهار الأخير، سول على الخروج المتأخر ولا على بلاصة تخلي فيها الباكاج. Gepäck هو الباكاج.",
+          "arabic": "إذا أردت البقاء قليلاً في اليوم الأخير اسأل عن المغادرة المتأخرة أو مكان ترك الأمتعة. Gepäck هي الأمتعة.",
+          "french": "Si vous voulez rester un peu le dernier jour, demandez un départ tardif ou où laisser les bagages. Gepäck signifie les bagages.",
+          "german": "Für eine spätere Abreise fragen Sie freundlich. Gepäck können Sie oft an der Rezeption lassen."
+        },
+        "examples": [
+          {
+            "de": "Gast: Mein Zug fährt erst um 16 Uhr. Kann ich später auschecken?",
+            "ar": "الضيف: قطاري ينطلق في 16 فقط. هل يمكنني المغادرة متأخراً؟",
+            "fr": "Client : Mon train part seulement à 16 h. Puis-je partir plus tard ?"
+          },
+          {
+            "de": "Rezeptionistin: Bis 13 Uhr ist es kostenlos möglich.",
+            "ar": "موظفة الاستقبال: حتى الساعة 13 ممكن مجاناً.",
+            "fr": "Réceptionniste : Jusqu'à 13 h, c'est possible gratuitement."
+          },
+          {
+            "de": "Gast: Und mein Gepäck? Kann es hier bleiben?",
+            "ar": "الضيف: وأمتعتي؟ هل يمكن أن تبقى هنا؟",
+            "fr": "Client : Et mes bagages ? Peuvent-ils rester ici ?"
+          },
+          {
+            "de": "Rezeptionistin: Ja, wir stellen es in den Gepäckraum.",
+            "ar": "موظفة الاستقبال: نعم، سنضعها في غرفة الأمتعة.",
+            "fr": "Réceptionniste : Oui, nous les mettrons dans la bagagerie."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "في الخروج، رجّع الكارطة وخلّص الحساب. Die Rechnung هي الفاتورة، وتقدر تطلبها مطبوعة ولا بالإيميل.",
+          "arabic": "عند المغادرة أعد البطاقة وادفع الحساب. Die Rechnung هي الفاتورة، ويمكنك طلبها مطبوعة أو بالإيميل.",
+          "french": "Au départ, rendez la carte et payez. Die Rechnung est la facture ; demandez-la imprimée ou par e-mail.",
+          "german": "Bei der Abreise geben Sie die Zimmerkarte zurück und bezahlen die Rechnung."
+        },
+        "examples": [
+          {
+            "de": "Gast: Guten Morgen, ich möchte auschecken. Zimmer 305.",
+            "ar": "الضيف: صباح الخير، أريد المغادرة. الغرفة 305.",
+            "fr": "Client : Bonjour, je voudrais partir. Chambre 305."
+          },
+          {
+            "de": "Rezeptionistin: Gern. Hier ist Ihre Rechnung über 210 Euro.",
+            "ar": "موظفة الاستقبال: بكل سرور. هذه فاتورتكم بمبلغ 210 يورو.",
+            "fr": "Réceptionniste : Volontiers. Voici votre facture de 210 euros."
+          },
+          {
+            "de": "Gast: Ich zahle mit Karte. Können Sie die Rechnung per E-Mail schicken?",
+            "ar": "الضيف: سأدفع بالبطاقة. هل يمكنكم إرسال الفاتورة بالإيميل؟",
+            "fr": "Client : Je paie par carte. Pouvez-vous envoyer la facture par e-mail ?"
+          },
+          {
+            "de": "Rezeptionistin: Natürlich. War alles gut bei uns?",
+            "ar": "موظفة الاستقبال: طبعاً. هل كان كل شيء جيداً عندنا؟",
+            "fr": "Réceptionniste : Bien sûr. Tout s'est bien passé chez nous ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "في الأخير، شكر وقول البيت كان مزيان والخدمة زوينة. إلا بغيتي طاكسي للمحطة، طلبو من الاستقبال قبل ما تخرج.",
+          "arabic": "في النهاية اشكر وقل إن الغرفة كانت جيدة والخدمة لطيفة. وإذا أردت سيارة أجرة للمحطة اطلبها من الاستقبال قبل الخروج.",
+          "french": "À la fin, remerciez et dites que la chambre et le service étaient bons. Pour un taxi vers la gare, demandez à la réception.",
+          "german": "Am Ende bedanken Sie sich für Zimmer und Service. Ein Taxi zum Bahnhof bestellt die Rezeption gern."
+        },
+        "examples": [
+          {
+            "de": "Gast: Alles war sehr gut, danke. Das Zimmer war sauber und ruhig.",
+            "ar": "الضيف: كل شيء كان جيداً جداً، شكراً. الغرفة كانت نظيفة وهادئة.",
+            "fr": "Client : Tout était très bien, merci. La chambre était propre et calme."
+          },
+          {
+            "de": "Rezeptionistin: Das freut uns sehr. Kommen Sie gern wieder!",
+            "ar": "موظفة الاستقبال: يسعدنا ذلك كثيراً. عودوا إلينا بكل سرور!",
+            "fr": "Réceptionniste : Cela nous fait très plaisir. Revenez volontiers !"
+          },
+          {
+            "de": "Gast: Können Sie mir bitte ein Taxi zum Bahnhof rufen?",
+            "ar": "الضيف: هل يمكنكم طلب سيارة أجرة لي إلى المحطة؟",
+            "fr": "Client : Pouvez-vous m'appeler un taxi pour la gare, s'il vous plaît ?"
+          },
+          {
+            "de": "Rezeptionistin: Ja, in fünf Minuten ist es vor der Tür. Gute Reise!",
+            "ar": "موظفة الاستقبال: نعم، خلال خمس دقائق ستكون أمام الباب. رحلة سعيدة!",
+            "fr": "Réceptionniste : Oui, dans cinq minutes il sera devant la porte. Bon voyage !"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1d_06",
+    "level": "A1",
+    "kind": "lesson",
+    "title": {
+      "darija": "حوار في الطريق: كنسول على الاتجاهات",
+      "arabic": "حوار في الطريق: السؤال عن الاتجاهات",
+      "french": "Dialogue dans la rue : demander son chemin",
+      "german": "Dialog auf der Straße: Nach dem Weg fragen"
+    },
+    "summary": {
+      "darija": "حوار طويل في مدينة جديدة: كتوقف واحد بأدب، كتسول على المحطة والبوسطة، كتفهم يمين ويسار ونيشان، وكتأكد من الطريق وكتشكر.",
+      "arabic": "حوار طويل في مدينة جديدة: إيقاف شخص بأدب، السؤال عن المحطة ومكتب البريد، فهم يمين ويسار ومباشرة، والتأكد من الطريق والشكر.",
+      "french": "Long dialogue dans une ville nouvelle : arrêter quelqu'un poliment, demander la gare et la poste, comprendre droite, gauche, tout droit, vérifier et remercier.",
+      "german": "Ein langer Dialog in einer neuen Stadt: höflich fragen, Bahnhof und Post suchen, rechts, links und geradeaus verstehen, den Weg prüfen und sich bedanken."
+    },
+    "points": [
+      {
+        "text": {
+          "darija": "باش توقف واحد في الطريق، قول Entschuldigung بأدب وابتسم. ما تبداش السؤال نيشان بلا تحية، حيت غادي تبان ما مؤدبش.",
+          "arabic": "لإيقاف شخص في الطريق قل Entschuldigung بأدب وابتسم. لا تبدأ السؤال مباشرة دون تحية حتى لا تبدو غير مؤدب.",
+          "french": "Pour arrêter quelqu'un dans la rue, dites Entschuldigung poliment et souriez. Ne commencez pas sans saluer.",
+          "german": "Auf der Straße sagen Sie höflich Entschuldigung und lächeln. Beginnen Sie nicht ohne Gruß."
+        },
+        "examples": [
+          {
+            "de": "Tourist: Entschuldigung, guten Tag. Darf ich Sie etwas fragen?",
+            "ar": "السائح: عفواً، مرحباً. هل يمكنني سؤالكم شيئاً؟",
+            "fr": "Touriste : Pardon, bonjour. Puis-je vous demander quelque chose ?"
+          },
+          {
+            "de": "Frau: Guten Tag! Ja, natürlich. Wie kann ich helfen?",
+            "ar": "السيدة: مرحباً! نعم، طبعاً. كيف يمكنني المساعدة؟",
+            "fr": "Femme : Bonjour ! Oui, bien sûr. Comment puis-je aider ?"
+          },
+          {
+            "de": "Tourist: Ich bin neu hier und kenne die Stadt nicht.",
+            "ar": "السائح: أنا جديد هنا ولا أعرف المدينة.",
+            "fr": "Touriste : Je suis nouveau ici et je ne connais pas la ville."
+          },
+          {
+            "de": "Frau: Kein Problem. Was suchen Sie denn?",
+            "ar": "السيدة: لا مشكلة. ما الذي تبحثون عنه؟",
+            "fr": "Femme : Pas de problème. Que cherchez-vous ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "السؤال الأساسي هو Wo ist...؟ زيد البلاصة اللي بغيتي: der Bahnhof المحطة، die Post البوسطة، das Museum المتحف. رد بالك لأداة التعريف.",
+          "arabic": "السؤال الأساسي هو Wo ist...؟ أضف المكان الذي تريده: der Bahnhof المحطة، die Post مكتب البريد، das Museum المتحف. انتبه لأداة التعريف.",
+          "french": "La question de base est Wo ist... ? Ajoutez le lieu : der Bahnhof la gare, die Post la poste, das Museum le musée. Attention à l'article.",
+          "german": "Die wichtige Frage ist: Wo ist ...? Zum Beispiel der Bahnhof, die Post, das Museum."
+        },
+        "examples": [
+          {
+            "de": "Tourist: Wo ist der Bahnhof, bitte?",
+            "ar": "السائح: أين المحطة من فضلك؟",
+            "fr": "Touriste : Où est la gare, s'il vous plaît ?"
+          },
+          {
+            "de": "Frau: Der Bahnhof ist nicht weit von hier.",
+            "ar": "السيدة: المحطة ليست بعيدة من هنا.",
+            "fr": "Femme : La gare n'est pas loin d'ici."
+          },
+          {
+            "de": "Tourist: Und wo ist die Post? Ich muss ein Paket schicken.",
+            "ar": "السائح: وأين مكتب البريد؟ يجب أن أرسل طرداً.",
+            "fr": "Touriste : Et où est la poste ? Je dois envoyer un colis."
+          },
+          {
+            "de": "Frau: Die Post ist direkt neben dem Bahnhof.",
+            "ar": "السيدة: مكتب البريد بجانب المحطة مباشرة.",
+            "fr": "Femme : La poste est juste à côté de la gare."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "الاتجاهات الثلاثة المهمة: geradeaus نيشان، links يسار، rechts يمين. Gehen Sie كتعني امشي، بصيغة الاحترام.",
+          "arabic": "الاتجاهات الثلاثة المهمة: geradeaus مباشرة، links يساراً، rechts يميناً. Gehen Sie تعني اذهب بصيغة الاحترام.",
+          "french": "Les trois directions importantes : geradeaus tout droit, links à gauche, rechts à droite. Gehen Sie signifie allez, forme de politesse.",
+          "german": "Drei wichtige Wörter: geradeaus, links und rechts. Gehen Sie ist die höfliche Form."
+        },
+        "examples": [
+          {
+            "de": "Frau: Gehen Sie zuerst geradeaus bis zur Ampel.",
+            "ar": "السيدة: اذهبوا أولاً مباشرة حتى إشارة المرور.",
+            "fr": "Femme : Allez d'abord tout droit jusqu'au feu."
+          },
+          {
+            "de": "Tourist: Geradeaus bis zur Ampel, gut. Und dann?",
+            "ar": "السائح: مباشرة حتى الإشارة، حسناً. ثم ماذا؟",
+            "fr": "Touriste : Tout droit jusqu'au feu, d'accord. Et ensuite ?"
+          },
+          {
+            "de": "Frau: Dann gehen Sie links in die Bahnhofstraße.",
+            "ar": "السيدة: ثم اذهبوا يساراً إلى شارع المحطة.",
+            "fr": "Femme : Puis allez à gauche dans la rue de la gare."
+          },
+          {
+            "de": "Tourist: Links, nicht rechts. Ich schreibe es auf.",
+            "ar": "السائح: يساراً، لا يميناً. سأكتبه.",
+            "fr": "Touriste : À gauche, pas à droite. Je le note."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "العلامات في الطريق كتعاونك: Ampel ضو المرور، Brücke قنطرة، Kreuzung تقاطع. منين توصل للعلامة، بدّل الاتجاه.",
+          "arabic": "العلامات في الطريق تساعدك: Ampel إشارة المرور، Brücke جسر، Kreuzung تقاطع. عند الوصول إلى العلامة غيّر الاتجاه.",
+          "french": "Les repères aident : Ampel le feu, Brücke le pont, Kreuzung le carrefour. Au repère, changez de direction.",
+          "german": "Ampel, Brücke und Kreuzung sind Punkte auf dem Weg. Dort ändern Sie die Richtung."
+        },
+        "examples": [
+          {
+            "de": "Frau: An der Kreuzung sehen Sie eine große Brücke.",
+            "ar": "السيدة: عند التقاطع سترون جسراً كبيراً.",
+            "fr": "Femme : Au carrefour, vous verrez un grand pont."
+          },
+          {
+            "de": "Tourist: Muss ich über die Brücke gehen?",
+            "ar": "السائح: هل يجب أن أعبر الجسر؟",
+            "fr": "Touriste : Dois-je traverser le pont ?"
+          },
+          {
+            "de": "Frau: Nein, gehen Sie vor der Brücke rechts.",
+            "ar": "السيدة: لا، اذهبوا يميناً قبل الجسر.",
+            "fr": "Femme : Non, allez à droite avant le pont."
+          },
+          {
+            "de": "Tourist: Vor der Brücke rechts. Verstanden, danke.",
+            "ar": "السائح: يميناً قبل الجسر. فهمت، شكراً.",
+            "fr": "Touriste : À droite avant le pont. Compris, merci."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "سول شحال بعيدة البلاصة وواش تقدر تمشي على رجليك ولا خاصك الباص. Zu Fuß كتعني على الرجلين، و Minuten هي الدقائق.",
+          "arabic": "اسأل كم يبعد المكان وإن كنت تستطيع المشي أو تحتاج الحافلة. Zu Fuß تعني مشياً، وMinuten هي الدقائق.",
+          "french": "Demandez la distance et si vous pouvez marcher ou s'il faut le bus. Zu Fuß signifie à pied, Minuten les minutes.",
+          "german": "Fragen Sie nach Entfernung und Zeit. Zu Fuß heißt: Sie laufen, kein Bus und kein Auto."
+        },
+        "examples": [
+          {
+            "de": "Tourist: Wie weit ist es zu Fuß?",
+            "ar": "السائح: كم المسافة مشياً؟",
+            "fr": "Touriste : Quelle est la distance à pied ?"
+          },
+          {
+            "de": "Frau: Ungefähr zehn Minuten, ganz einfach.",
+            "ar": "السيدة: حوالي عشر دقائق، بكل بساطة.",
+            "fr": "Femme : Environ dix minutes, très simple."
+          },
+          {
+            "de": "Tourist: Oder fährt ein Bus dorthin?",
+            "ar": "السائح: أم توجد حافلة تذهب إلى هناك؟",
+            "fr": "Touriste : Ou y a-t-il un bus pour y aller ?"
+          },
+          {
+            "de": "Frau: Ja, Bus Nummer 5, aber laufen ist schneller.",
+            "ar": "السيدة: نعم، الحافلة رقم 5، لكن المشي أسرع.",
+            "fr": "Femme : Oui, le bus numéro 5, mais marcher est plus rapide."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "البلايص المعروفة كتعاونك تعرف راسك فين: Apotheke صيدلية، Supermarkt سوبرماركت، Kirche كنيسة. إلا شفتيهم، راك في الطريق الصحيحة.",
+          "arabic": "الأماكن المعروفة تساعدك على معرفة موقعك: Apotheke صيدلية، Supermarkt سوبرماركت، Kirche كنيسة. إذا رأيتها فأنت في الطريق الصحيح.",
+          "french": "Les lieux connus aident à se repérer : Apotheke pharmacie, Supermarkt supermarché, Kirche église. Si vous les voyez, vous êtes sur le bon chemin.",
+          "german": "Apotheke, Supermarkt und Kirche helfen Ihnen: Sehen Sie sie, sind Sie richtig."
+        },
+        "examples": [
+          {
+            "de": "Frau: Sie kommen an einer Apotheke und einem Supermarkt vorbei.",
+            "ar": "السيدة: ستمرون بصيدلية وسوبرماركت.",
+            "fr": "Femme : Vous passerez devant une pharmacie et un supermarché."
+          },
+          {
+            "de": "Tourist: Nach dem Supermarkt weiter geradeaus?",
+            "ar": "السائح: بعد السوبرماركت أكمل مباشرة؟",
+            "fr": "Touriste : Après le supermarché, toujours tout droit ?"
+          },
+          {
+            "de": "Frau: Ja, und dann sehen Sie schon den Bahnhof.",
+            "ar": "السيدة: نعم، ثم سترون المحطة مباشرة.",
+            "fr": "Femme : Oui, et ensuite vous verrez déjà la gare."
+          },
+          {
+            "de": "Tourist: Gibt es dort auch eine Kirche als Zeichen?",
+            "ar": "السائح: هل توجد كنيسة هناك كعلامة أيضاً؟",
+            "fr": "Touriste : Y a-t-il aussi une église comme repère ?"
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "إلا ما فهمتيش، ما تحشمش: قول Können Sie das bitte langsam wiederholen؟ وتقدر تورّي الخريطة في التيليفون وتسول واش هادي هي البلاصة.",
+          "arabic": "إذا لم تفهم لا تخجل: قل Können Sie das bitte langsam wiederholen؟ ويمكنك إظهار الخريطة في الهاتف والسؤال إن كان هذا هو المكان.",
+          "french": "Si vous ne comprenez pas, n'ayez pas honte : dites Können Sie das bitte langsam wiederholen ? Montrez aussi la carte sur le téléphone.",
+          "german": "Wenn Sie nicht verstehen, sagen Sie: Können Sie das bitte langsam wiederholen? Zeigen Sie die Karte auf dem Handy."
+        },
+        "examples": [
+          {
+            "de": "Tourist: Entschuldigung, können Sie das bitte langsam wiederholen?",
+            "ar": "السائح: عفواً، هل يمكنكم تكرار ذلك ببطء من فضلكم؟",
+            "fr": "Touriste : Pardon, pouvez-vous répéter lentement, s'il vous plaît ?"
+          },
+          {
+            "de": "Frau: Natürlich. Geradeaus, links, dann rechts vor der Brücke.",
+            "ar": "السيدة: طبعاً. مباشرة، يساراً، ثم يميناً قبل الجسر.",
+            "fr": "Femme : Bien sûr. Tout droit, à gauche, puis à droite avant le pont."
+          },
+          {
+            "de": "Tourist: Ist das hier auf der Karte richtig?",
+            "ar": "السائح: هل هذا صحيح هنا على الخريطة؟",
+            "fr": "Touriste : Est-ce correct ici sur la carte ?"
+          },
+          {
+            "de": "Frau: Ja, genau hier sind wir. Sie gehen in diese Richtung.",
+            "ar": "السيدة: نعم، نحن هنا بالضبط. اذهبوا في هذا الاتجاه.",
+            "fr": "Femme : Oui, nous sommes exactement ici. Allez dans cette direction."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "إلا ضعتي في الطريق، سول واحد آخر وقول Ich habe mich verlaufen كتعني تلفت. الناس غالباً غادي يعاونوك ويرجعوك للطريق.",
+          "arabic": "إذا ضللت الطريق اسأل شخصاً آخر وقل Ich habe mich verlaufen أي لقد ضعت. الناس غالباً سيساعدونك ويعيدونك إلى الطريق.",
+          "french": "Si vous êtes perdu, demandez à quelqu'un d'autre et dites Ich habe mich verlaufen, je me suis perdu. On vous aidera volontiers.",
+          "german": "Wenn Sie den Weg verlieren, sagen Sie: Ich habe mich verlaufen. Menschen helfen Ihnen gern zurück."
+        },
+        "examples": [
+          {
+            "de": "Tourist: Entschuldigung, ich habe mich verlaufen. Wo ist der Bahnhof?",
+            "ar": "السائح: عفواً، لقد ضعت. أين المحطة؟",
+            "fr": "Touriste : Pardon, je me suis perdu. Où est la gare ?"
+          },
+          {
+            "de": "Mann: Sie sind zu weit gegangen. Gehen Sie zurück bis zur Ampel.",
+            "ar": "الرجل: لقد ذهبتم بعيداً جداً. عودوا حتى إشارة المرور.",
+            "fr": "Homme : Vous êtes allé trop loin. Revenez jusqu'au feu."
+          },
+          {
+            "de": "Tourist: Zurück zur Ampel und dann links?",
+            "ar": "السائح: العودة إلى الإشارة ثم يساراً؟",
+            "fr": "Touriste : Retour au feu puis à gauche ?"
+          },
+          {
+            "de": "Mann: Genau. Dann sehen Sie die Post und den Bahnhof.",
+            "ar": "الرجل: بالضبط. ثم سترون البريد والمحطة.",
+            "fr": "Homme : Exactement. Puis vous verrez la poste et la gare."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "قبل ما تمشي، عاود الطريق بصوت عالي باش تأكد: Also zuerst... dann... هاد الطريقة كتخلي اللي قدامك يصحح ليك إلا غلطتي.",
+          "arabic": "قبل أن تمشي أعد الطريق بصوت عالٍ للتأكد: Also zuerst... dann... هذه الطريقة تجعل من أمامك يصحح لك إن أخطأت.",
+          "french": "Avant de partir, répétez le chemin à voix haute : Also zuerst... dann... La personne pourra vous corriger si besoin.",
+          "german": "Wiederholen Sie den Weg laut: Also zuerst ..., dann ... So kann die Person Fehler korrigieren."
+        },
+        "examples": [
+          {
+            "de": "Tourist: Also zuerst geradeaus, dann links, dann rechts vor der Brücke.",
+            "ar": "السائح: إذن أولاً مباشرة، ثم يساراً، ثم يميناً قبل الجسر.",
+            "fr": "Touriste : Donc d'abord tout droit, puis à gauche, puis à droite avant le pont."
+          },
+          {
+            "de": "Frau: Genau richtig. Sie haben alles verstanden.",
+            "ar": "السيدة: صحيح تماماً. لقد فهمتم كل شيء.",
+            "fr": "Femme : Exactement. Vous avez tout compris."
+          },
+          {
+            "de": "Tourist: Und der Bahnhof ist nach dem Supermarkt.",
+            "ar": "السائح: والمحطة بعد السوبرماركت.",
+            "fr": "Touriste : Et la gare est après le supermarché."
+          },
+          {
+            "de": "Frau: Ja. In zehn Minuten sind Sie dort.",
+            "ar": "السيدة: نعم. خلال عشر دقائق ستكونون هناك.",
+            "fr": "Femme : Oui. Dans dix minutes, vous y serez."
+          }
+        ]
+      },
+      {
+        "text": {
+          "darija": "في الأخير شكر بزاف وقول نهار سعيد. Vielen Dank für Ihre Hilfe هي صيغة مهذبة وكتنفع في أي موقف مع الناس اللي عاونوك.",
+          "arabic": "في النهاية اشكر كثيراً وقل يوماً سعيداً. Vielen Dank für Ihre Hilfe صيغة مهذبة تنفع في أي موقف مع من ساعدك.",
+          "french": "À la fin, remerciez beaucoup et souhaitez une bonne journée. Vielen Dank für Ihre Hilfe est une formule polie utile partout.",
+          "german": "Am Ende sagen Sie: Vielen Dank für Ihre Hilfe. Das ist höflich und passt immer."
+        },
+        "examples": [
+          {
+            "de": "Tourist: Vielen Dank für Ihre Hilfe! Sie sind sehr nett.",
+            "ar": "السائح: شكراً جزيلاً على مساعدتكم! أنتم لطفاء جداً.",
+            "fr": "Touriste : Merci beaucoup pour votre aide ! Vous êtes très gentille."
+          },
+          {
+            "de": "Frau: Gern geschehen. Schönen Tag noch und gute Reise!",
+            "ar": "السيدة: على الرحب والسعة. يوم سعيد ورحلة سعيدة!",
+            "fr": "Femme : Avec plaisir. Bonne journée et bon voyage !"
+          },
+          {
+            "de": "Tourist: Danke, Ihnen auch. Auf Wiedersehen!",
+            "ar": "السائح: شكراً، ولكم أيضاً. إلى اللقاء!",
+            "fr": "Touriste : Merci, à vous aussi. Au revoir !"
+          },
+          {
+            "de": "Frau: Auf Wiedersehen! Passen Sie gut auf sich auf.",
+            "ar": "السيدة: إلى اللقاء! اعتنوا بأنفسكم جيداً.",
+            "fr": "Femme : Au revoir ! Prenez bien soin de vous."
+          }
+        ]
+      }
+    ]
+  }
+]

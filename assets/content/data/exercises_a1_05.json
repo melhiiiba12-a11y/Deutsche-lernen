@@ -1,0 +1,584 @@
+[
+  {
+    "id": "exam2_goethe_a1_lesen",
+    "level": "A1",
+    "title": {
+      "darija": "غوته A1 – القراءة: امتحان تدريبي أصلي 2",
+      "arabic": "غوته A1 – القراءة: اختبار تدريبي أصلي 2",
+      "french": "Goethe A1 – Lecture : examen d'entraînement original 2",
+      "german": "Goethe A1 – Lesen: Original-Übungsprüfung 2"
+    },
+    "summary": {
+      "darija": "امتحان تدريبي أصلي فمستوى A1 على طراز غوته فـالقراءة، فيه 8 أسئلة على موضوع: Alltag und Mitteilungen.",
+      "arabic": "اختبار تدريبي أصلي في مستوى A1 على طراز غوته في القراءة، يضم 8 أسئلة حول: Alltag und Mitteilungen.",
+      "french": "Examen d'entraînement original de niveau A1, dans le style Goethe, en lecture : 8 questions sur le thème « Alltag und Mitteilungen ».",
+      "german": "Originale Übungsprüfung auf Niveau A1 im Stil von Goethe (Lesen) mit 8 Fragen zum Thema: Alltag und Mitteilungen."
+    },
+    "note": {
+      "darija": "هادا امتحان تدريبي أصلي للتمرين فقط، ماشي امتحان رسمي وماشي من عند غوته.",
+      "arabic": "هذا اختبار تدريبي أصلي للتمرين فقط، وليس اختبارًا رسميًا ولا صادرًا عن غوته.",
+      "french": "Ceci est un examen d'entraînement original, uniquement pour s'exercer ; ce n'est pas un examen officiel de Goethe.",
+      "german": "Dies ist eine originale Übungsprüfung nur zum Üben und keine offizielle Prüfung von Goethe."
+    },
+    "questions": [
+      {
+        "q": "Text: «Anna wohnt in Berlin. Sie arbeitet in einem Krankenhaus und fährt jeden Tag mit dem Bus zur Arbeit.» Wo arbeitet Anna?",
+        "o": [
+          "In einer Schule",
+          "In einem Krankenhaus",
+          "In einem Supermarkt"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Schild: «Supermarkt geöffnet: Montag bis Samstag, 8–20 Uhr. Sonntag geschlossen.» Wann ist der Supermarkt geschlossen?",
+        "o": [
+          "Am Sonntag",
+          "Am Samstag",
+          "Am Montag"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Text: «Der Zug nach München fährt um 9.15 Uhr von Gleis 4 ab.» Von welchem Gleis fährt der Zug?",
+        "o": [
+          "Gleis 9",
+          "Gleis 15",
+          "Gleis 4"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Nachricht: «Lieber Herr Klein, Ihr Termin beim Arzt ist am Dienstag um 10 Uhr. Bitte bringen Sie Ihre Karte mit.» Was soll Herr Klein mitbringen?",
+        "o": [
+          "Ein Buch",
+          "Seine Karte",
+          "Sein Auto"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Text: «Der Deutschkurs ist am Montag und Mittwoch von 18 bis 20 Uhr in Raum 12.» An welchen Tagen ist der Kurs?",
+        "o": [
+          "Dienstag und Donnerstag",
+          "Freitag und Samstag",
+          "Montag und Mittwoch"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Wetterbericht: «Morgen ist es kalt und es regnet. Die Temperatur ist 7 Grad.» Wie ist das Wetter morgen?",
+        "o": [
+          "Kalt, mit Regen",
+          "Warm und sonnig",
+          "Heiß und trocken"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Angebot: «Jacke: früher 60 Euro, jetzt 45 Euro.» Wie viel kostet die Jacke jetzt?",
+        "o": [
+          "60 Euro",
+          "15 Euro",
+          "45 Euro"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Einladung: «Ich habe am Samstag Geburtstag. Die Party beginnt um 19 Uhr bei mir zu Hause. – Sara» Wann beginnt die Party?",
+        "o": [
+          "Um 9 Uhr",
+          "Um 19 Uhr",
+          "Am Sonntag"
+        ],
+        "a": 1
+      }
+    ],
+    "exam": true
+  },
+  {
+    "id": "exam2_goethe_a1_schreiben_hoeren",
+    "level": "A1",
+    "title": {
+      "darija": "غوته A1 – الكتابة والسماع (بالنص): امتحان تدريبي أصلي 2",
+      "arabic": "غوته A1 – الكتابة والاستماع (نصي): اختبار تدريبي أصلي 2",
+      "french": "Goethe A1 – Écrit et compréhension orale (texte) : examen d'entraînement original 2",
+      "german": "Goethe A1 – Schreiben und Hören (Text): Original-Übungsprüfung 2"
+    },
+    "summary": {
+      "darija": "امتحان تدريبي أصلي فمستوى A1 على طراز غوته فـالكتابة والسماع (بالنص)، فيه 8 أسئلة على موضوع: Dialoge, Formulare und kurze E-Mails.",
+      "arabic": "اختبار تدريبي أصلي في مستوى A1 على طراز غوته في الكتابة والاستماع (نصي)، يضم 8 أسئلة حول: Dialoge, Formulare und kurze E-Mails.",
+      "french": "Examen d'entraînement original de niveau A1, dans le style Goethe, en écrit et compréhension orale (texte) : 8 questions sur le thème « Dialoge, Formulare und kurze E-Mails ».",
+      "german": "Originale Übungsprüfung auf Niveau A1 im Stil von Goethe (Schreiben und Hören (Text)) mit 8 Fragen zum Thema: Dialoge, Formulare und kurze E-Mails."
+    },
+    "note": {
+      "darija": "هادا امتحان تدريبي أصلي للتمرين فقط، ماشي امتحان رسمي وماشي من عند غوته.",
+      "arabic": "هذا اختبار تدريبي أصلي للتمرين فقط، وليس اختبارًا رسميًا ولا صادرًا عن غوته.",
+      "french": "Ceci est un examen d'entraînement original, uniquement pour s'exercer ; ce n'est pas un examen officiel de Goethe.",
+      "german": "Dies ist eine originale Übungsprüfung nur zum Üben und keine offizielle Prüfung von Goethe."
+    },
+    "questions": [
+      {
+        "q": "Hören (Text): «– Guten Morgen, Frau Weber. Wie geht es Ihnen? – Danke, gut. Und Ihnen?» Was antwortet Frau Weber?",
+        "o": [
+          "Es geht ihr gut.",
+          "Sie ist müde.",
+          "Sie geht nach Hause."
+        ],
+        "a": 0
+      },
+      {
+        "q": "Dialog: «– Woher kommen Sie? – Ich komme aus Marokko.» Was fragt die erste Person?",
+        "o": [
+          "Nach dem Beruf",
+          "Nach der Adresse",
+          "Nach dem Land / der Herkunft"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Formular: «Familienname: ____ Vorname: Youssef» Was schreibt Youssef bei «Familienname»?",
+        "o": [
+          "Seine Stadt",
+          "Seinen Nachnamen",
+          "Sein Alter"
+        ],
+        "a": 1
+      },
+      {
+        "q": "E-Mail: «Sehr geehrte Frau Müller, …» Wie endet man diese E-Mail höflich?",
+        "o": [
+          "Bis bald, dein Tom",
+          "Hallo und tschüss",
+          "Mit freundlichen Grüßen"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Hören (Text): «Im Café: – Was möchten Sie trinken? – Ein Glas Wasser, bitte.» Was bestellt der Gast?",
+        "o": [
+          "Ein Glas Wasser",
+          "Einen Kaffee",
+          "Einen Tee"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Dialog: «– Entschuldigung, wo ist der Bahnhof? – Gehen Sie geradeaus, dann links.» Wie geht man zum Bahnhof?",
+        "o": [
+          "Rechts, dann geradeaus",
+          "Mit dem Bus",
+          "Geradeaus, dann links"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Schreiben: Welcher Satz ist richtig?",
+        "o": [
+          "Ich wohnt in Casablanca.",
+          "Ich wohne in Casablanca.",
+          "Ich wohnen in Casablanca."
+        ],
+        "a": 1
+      },
+      {
+        "q": "Sie können nicht zum Termin kommen. Was schreiben Sie höflich?",
+        "o": [
+          "Ich komme nicht. Tschüss.",
+          "Leider kann ich am Dienstag nicht kommen. Geht es am Mittwoch?",
+          "Der Termin ist schlecht."
+        ],
+        "a": 1
+      }
+    ],
+    "exam": true
+  },
+  {
+    "id": "exam2_telc_a1_lesen",
+    "level": "A1",
+    "title": {
+      "darija": "تيلك A1 – القراءة: امتحان تدريبي أصلي 2",
+      "arabic": "تيلك A1 – القراءة: اختبار تدريبي أصلي 2",
+      "french": "telc A1 – Lecture : examen d'entraînement original 2",
+      "german": "telc A1 – Lesen: Original-Übungsprüfung 2"
+    },
+    "summary": {
+      "darija": "امتحان تدريبي أصلي فمستوى A1 على طراز تيلك فـالقراءة، فيه 8 أسئلة على موضوع: Wohnen, Arbeit und Freizeit.",
+      "arabic": "اختبار تدريبي أصلي في مستوى A1 على طراز تيلك في القراءة، يضم 8 أسئلة حول: Wohnen, Arbeit und Freizeit.",
+      "french": "Examen d'entraînement original de niveau A1, dans le style telc, en lecture : 8 questions sur le thème « Wohnen, Arbeit und Freizeit ».",
+      "german": "Originale Übungsprüfung auf Niveau A1 im Stil von telc (Lesen) mit 8 Fragen zum Thema: Wohnen, Arbeit und Freizeit."
+    },
+    "note": {
+      "darija": "هادا امتحان تدريبي أصلي للتمرين فقط، ماشي امتحان رسمي وماشي من عند تيلك.",
+      "arabic": "هذا اختبار تدريبي أصلي للتمرين فقط، وليس اختبارًا رسميًا ولا صادرًا عن تيلك.",
+      "french": "Ceci est un examen d'entraînement original, uniquement pour s'exercer ; ce n'est pas un examen officiel de telc.",
+      "german": "Dies ist eine originale Übungsprüfung nur zum Üben und keine offizielle Prüfung von telc."
+    },
+    "questions": [
+      {
+        "q": "Anzeige: «Schöne Wohnung, 2 Zimmer, Küche und Bad, 650 Euro im Monat, ab 1. Mai frei.» Wie viele Zimmer hat die Wohnung?",
+        "o": [
+          "Ein Zimmer",
+          "Drei Zimmer",
+          "Zwei Zimmer"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Text: «Karim ist Koch. Er arbeitet von Dienstag bis Sonntag in einem Restaurant. Am Montag hat er frei.» Wann hat Karim frei?",
+        "o": [
+          "Am Sonntag",
+          "Am Montag",
+          "Am Dienstag"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Schild in der Bibliothek: «Bitte leise sein! Essen und Trinken sind hier nicht erlaubt.» Was darf man hier nicht?",
+        "o": [
+          "Lesen",
+          "Lernen",
+          "Essen und Trinken"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Nachricht: «Hallo Lena, ich bin heute krank und kann nicht zur Arbeit kommen. – Paul» Warum kommt Paul nicht?",
+        "o": [
+          "Er ist krank.",
+          "Er ist im Urlaub.",
+          "Er hat keinen Bus."
+        ],
+        "a": 0
+      },
+      {
+        "q": "Text: «Familie Braun fährt im Sommer ans Meer. Die Kinder möchten schwimmen und spielen.» Wohin fährt die Familie?",
+        "o": [
+          "In die Berge",
+          "In eine große Stadt",
+          "Ans Meer"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Aushang: «Fußballtraining für Kinder: jeden Freitag um 16 Uhr auf dem Sportplatz.» Wann ist das Training?",
+        "o": [
+          "Samstags um 16 Uhr",
+          "Freitags um 16 Uhr",
+          "Freitags um 6 Uhr"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Text: «Das Handy kostet 199 Euro. Mit Vertrag kostet es nur 49 Euro.» Wie viel kostet das Handy mit Vertrag?",
+        "o": [
+          "199 Euro",
+          "49 Euro",
+          "149 Euro"
+        ],
+        "a": 1
+      },
+      {
+        "q": "E-Mail: «Lieber Omar, kommst du am Sonntag zum Essen? Wir essen um 13 Uhr. – Mama» Wann ist das Essen?",
+        "o": [
+          "Am Sonntag um 13 Uhr",
+          "Am Samstag um 13 Uhr",
+          "Am Sonntag um 3 Uhr"
+        ],
+        "a": 0
+      }
+    ],
+    "exam": true
+  },
+  {
+    "id": "exam2_telc_a1_schreiben_hoeren",
+    "level": "A1",
+    "title": {
+      "darija": "تيلك A1 – الكتابة والسماع (بالنص): امتحان تدريبي أصلي 2",
+      "arabic": "تيلك A1 – الكتابة والاستماع (نصي): اختبار تدريبي أصلي 2",
+      "french": "telc A1 – Écrit et compréhension orale (texte) : examen d'entraînement original 2",
+      "german": "telc A1 – Schreiben und Hören (Text): Original-Übungsprüfung 2"
+    },
+    "summary": {
+      "darija": "امتحان تدريبي أصلي فمستوى A1 على طراز تيلك فـالكتابة والسماع (بالنص)، فيه 8 أسئلة على موضوع: Nachrichten, Termine und Gespräche.",
+      "arabic": "اختبار تدريبي أصلي في مستوى A1 على طراز تيلك في الكتابة والاستماع (نصي)، يضم 8 أسئلة حول: Nachrichten, Termine und Gespräche.",
+      "french": "Examen d'entraînement original de niveau A1, dans le style telc, en écrit et compréhension orale (texte) : 8 questions sur le thème « Nachrichten, Termine und Gespräche ».",
+      "german": "Originale Übungsprüfung auf Niveau A1 im Stil von telc (Schreiben und Hören (Text)) mit 8 Fragen zum Thema: Nachrichten, Termine und Gespräche."
+    },
+    "note": {
+      "darija": "هادا امتحان تدريبي أصلي للتمرين فقط، ماشي امتحان رسمي وماشي من عند تيلك.",
+      "arabic": "هذا اختبار تدريبي أصلي للتمرين فقط، وليس اختبارًا رسميًا ولا صادرًا عن تيلك.",
+      "french": "Ceci est un examen d'entraînement original, uniquement pour s'exercer ; ce n'est pas un examen officiel de telc.",
+      "german": "Dies ist eine originale Übungsprüfung nur zum Üben und keine offizielle Prüfung von telc."
+    },
+    "questions": [
+      {
+        "q": "Hören (Text): «– Hast du am Samstag Zeit? – Ja, am Nachmittag habe ich Zeit.» Wann hat die Person Zeit?",
+        "o": [
+          "Am Samstagvormittag",
+          "Am Samstagnachmittag",
+          "Am Sonntag"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Nachricht: «Der Kurs beginnt heute nicht um 9 Uhr, sondern um 10 Uhr.» Wann beginnt der Kurs heute?",
+        "o": [
+          "Um 9 Uhr",
+          "Um 19 Uhr",
+          "Um 10 Uhr"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Schreiben: Sie möchten einen Termin beim Friseur. Was schreiben Sie?",
+        "o": [
+          "Ich hätte gern einen Termin am Freitag, bitte.",
+          "Ich bin ein Friseur.",
+          "Meine Haare sind lang."
+        ],
+        "a": 0
+      },
+      {
+        "q": "Hören (Text): «– Wie viel kostet das Brot? – Zwei Euro fünfzig.» Wie viel kostet das Brot?",
+        "o": [
+          "2,15 Euro",
+          "5,20 Euro",
+          "2,50 Euro"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Dialog: «– Sprichst du Deutsch? – Ja, ein bisschen. Ich lerne jeden Tag.» Wie gut spricht die Person Deutsch?",
+        "o": [
+          "Sehr gut",
+          "Ein bisschen",
+          "Gar nicht"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Formular: «Geburtsdatum: ____» Was schreiben Sie hier?",
+        "o": [
+          "Ihre Telefonnummer",
+          "Ihren Geburtstag mit Jahr",
+          "Ihre Straße"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Schreiben: Welcher Satz ist richtig?",
+        "o": [
+          "Gestern bin ich ins Kino gegangen.",
+          "Gestern ich gehe ins Kino.",
+          "Gestern gegangen ich ins Kino."
+        ],
+        "a": 0
+      },
+      {
+        "q": "Hören (Text): «Ansage: Der Bus Nummer 12 kommt heute zehn Minuten später.» Was ist richtig?",
+        "o": [
+          "Der Bus kommt früher.",
+          "Der Bus kommt gar nicht.",
+          "Der Bus kommt zehn Minuten später."
+        ],
+        "a": 2
+      }
+    ],
+    "exam": true
+  },
+  {
+    "id": "exam2_osd_a1_lesen",
+    "level": "A1",
+    "title": {
+      "darija": "ÖSD النمساوية A1 – القراءة: امتحان تدريبي أصلي 2",
+      "arabic": "ÖSD النمساوية A1 – القراءة: اختبار تدريبي أصلي 2",
+      "french": "ÖSD A1 – Lecture : examen d'entraînement original 2",
+      "german": "ÖSD A1 – Lesen: Original-Übungsprüfung 2"
+    },
+    "summary": {
+      "darija": "امتحان تدريبي أصلي فمستوى A1 على طراز ÖSD النمساوية فـالقراءة، فيه 8 أسئلة على موضوع: Österreich: Stadt, Verkehr und Alltag.",
+      "arabic": "اختبار تدريبي أصلي في مستوى A1 على طراز ÖSD النمساوية في القراءة، يضم 8 أسئلة حول: Österreich: Stadt, Verkehr und Alltag.",
+      "french": "Examen d'entraînement original de niveau A1, dans le style ÖSD, en lecture : 8 questions sur le thème « Österreich: Stadt, Verkehr und Alltag ».",
+      "german": "Originale Übungsprüfung auf Niveau A1 im Stil von ÖSD (Lesen) mit 8 Fragen zum Thema: Österreich: Stadt, Verkehr und Alltag."
+    },
+    "note": {
+      "darija": "هادا امتحان تدريبي أصلي للتمرين فقط، ماشي امتحان رسمي وماشي من عند ÖSD النمساوية.",
+      "arabic": "هذا اختبار تدريبي أصلي للتمرين فقط، وليس اختبارًا رسميًا ولا صادرًا عن ÖSD النمساوية.",
+      "french": "Ceci est un examen d'entraînement original, uniquement pour s'exercer ; ce n'est pas un examen officiel de ÖSD.",
+      "german": "Dies ist eine originale Übungsprüfung nur zum Üben und keine offizielle Prüfung von ÖSD."
+    },
+    "questions": [
+      {
+        "q": "Text: «Wien ist die Hauptstadt von Österreich. Viele Touristen besuchen dort den Stephansdom.» Was ist Wien?",
+        "o": [
+          "Eine Stadt in Deutschland",
+          "Ein Fluss",
+          "Die Hauptstadt von Österreich"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Schild: «U-Bahn: Linie U1 Richtung Leopoldau. Nächste Station: Stephansplatz.» Was ist die nächste Station?",
+        "o": [
+          "Stephansplatz",
+          "Leopoldau",
+          "Karlsplatz"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Text: «Im Kaffeehaus trinkt Herr Huber einen Kaffee und liest die Zeitung. Er sitzt am Fenster.» Wo sitzt Herr Huber?",
+        "o": [
+          "An der Tür",
+          "Draußen auf der Straße",
+          "Am Fenster"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Anzeige: «Zimmer in Graz zu vermieten: 380 Euro, mit Internet, ab sofort.» Was ist im Preis dabei?",
+        "o": [
+          "Ein Auto",
+          "Das Internet",
+          "Das Frühstück"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Text: «Die Schule beginnt um 8 Uhr. Die Kinder müssen um 7.30 Uhr dort sein.» Wann müssen die Kinder in der Schule sein?",
+        "o": [
+          "Um 8 Uhr",
+          "Um 7.30 Uhr",
+          "Um 7 Uhr"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Nachricht: «Liebe Frau Novak, Ihr Paket liegt bei der Post in der Hauptstraße 5.» Wo ist das Paket?",
+        "o": [
+          "Bei der Post",
+          "Bei Frau Novak zu Hause",
+          "Im Supermarkt"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Text: «Salzburg ist bekannt für Musik. Mozart wurde dort geboren.» Wofür ist Salzburg bekannt?",
+        "o": [
+          "Für das Meer",
+          "Für Autos",
+          "Für Musik"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Schild: «Achtung! Hier dürfen keine Hunde hinein.» Was ist hier verboten?",
+        "o": [
+          "Kinder",
+          "Hunde",
+          "Fahrräder"
+        ],
+        "a": 1
+      }
+    ],
+    "exam": true
+  },
+  {
+    "id": "exam2_osd_a1_schreiben_hoeren",
+    "level": "A1",
+    "title": {
+      "darija": "ÖSD النمساوية A1 – الكتابة والسماع (بالنص): امتحان تدريبي أصلي 2",
+      "arabic": "ÖSD النمساوية A1 – الكتابة والاستماع (نصي): اختبار تدريبي أصلي 2",
+      "french": "ÖSD A1 – Écrit et compréhension orale (texte) : examen d'entraînement original 2",
+      "german": "ÖSD A1 – Schreiben und Hören (Text): Original-Übungsprüfung 2"
+    },
+    "summary": {
+      "darija": "امتحان تدريبي أصلي فمستوى A1 على طراز ÖSD النمساوية فـالكتابة والسماع (بالنص)، فيه 8 أسئلة على موضوع: Gespräche in Österreich und kurze Texte.",
+      "arabic": "اختبار تدريبي أصلي في مستوى A1 على طراز ÖSD النمساوية في الكتابة والاستماع (نصي)، يضم 8 أسئلة حول: Gespräche in Österreich und kurze Texte.",
+      "french": "Examen d'entraînement original de niveau A1, dans le style ÖSD, en écrit et compréhension orale (texte) : 8 questions sur le thème « Gespräche in Österreich und kurze Texte ».",
+      "german": "Originale Übungsprüfung auf Niveau A1 im Stil von ÖSD (Schreiben und Hören (Text)) mit 8 Fragen zum Thema: Gespräche in Österreich und kurze Texte."
+    },
+    "note": {
+      "darija": "هادا امتحان تدريبي أصلي للتمرين فقط، ماشي امتحان رسمي وماشي من عند ÖSD النمساوية.",
+      "arabic": "هذا اختبار تدريبي أصلي للتمرين فقط، وليس اختبارًا رسميًا ولا صادرًا عن ÖSD النمساوية.",
+      "french": "Ceci est un examen d'entraînement original, uniquement pour s'exercer ; ce n'est pas un examen officiel de ÖSD.",
+      "german": "Dies ist eine originale Übungsprüfung nur zum Üben und keine offizielle Prüfung von ÖSD."
+    },
+    "questions": [
+      {
+        "q": "Hören (Text): «– Grüß Gott! Was darf es sein? – Ein Kilo Äpfel, bitte.» Was möchte die Kundin?",
+        "o": [
+          "Ein Kilo Äpfel",
+          "Ein Brot",
+          "Einen Kaffee"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Dialog: «– Fährt dieser Bus zum Hauptbahnhof? – Nein, nehmen Sie die Linie 13.» Welchen Bus soll die Person nehmen?",
+        "o": [
+          "Diesen Bus",
+          "Die Linie 30",
+          "Die Linie 13"
+        ],
+        "a": 2
+      },
+      {
+        "q": "Schreiben: Sie sind krank und schreiben an Ihre Lehrerin. Was ist höflich?",
+        "o": [
+          "Ich bin krank, keine Schule heute.",
+          "Sehr geehrte Frau Lehrerin, ich bin heute krank und kann nicht kommen.",
+          "Hallo, ich schlafe."
+        ],
+        "a": 1
+      },
+      {
+        "q": "Hören (Text): «– Wie spät ist es? – Es ist Viertel nach drei.» Wie spät ist es?",
+        "o": [
+          "3.45 Uhr",
+          "3.15 Uhr",
+          "2.15 Uhr"
+        ],
+        "a": 1
+      },
+      {
+        "q": "Dialog: «– Haben Sie Kinder? – Ja, einen Sohn und eine Tochter.» Wie viele Kinder hat die Person?",
+        "o": [
+          "Zwei Kinder",
+          "Ein Kind",
+          "Drei Kinder"
+        ],
+        "a": 0
+      },
+      {
+        "q": "Schreiben: Welcher Satz ist richtig?",
+        "o": [
+          "Meine Schwester heiße Sara und bin 20 Jahre alt.",
+          "Meine Schwester heißen Sara und sind 20 Jahre alt.",
+          "Meine Schwester heißt Sara und ist 20 Jahre alt."
+        ],
+        "a": 2
+      },
+      {
+        "q": "Hören (Text): «Ansage im Bahnhof: Der Zug nach Linz hat 20 Minuten Verspätung.» Was ist richtig?",
+        "o": [
+          "Der Zug fährt früher.",
+          "Der Zug kommt 20 Minuten später.",
+          "Der Zug fährt nicht nach Linz."
+        ],
+        "a": 1
+      },
+      {
+        "q": "E-Mail an einen Freund: Wie beginnen Sie freundlich?",
+        "o": [
+          "Sehr geehrter Herr Freund,",
+          "An den Freund:",
+          "Lieber Karim,"
+        ],
+        "a": 2
+      }
+    ],
+    "exam": true
+  }
+]
