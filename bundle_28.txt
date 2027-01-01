@@ -1,0 +1,108 @@
+=== FILE: test/phase6_test.dart ===
+import 'dart:convert';
+import 'dart:io';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:deutsch_lernen/data/models/lesson.dart';
+import 'package:deutsch_lernen/data/models/reading.dart';
+
+const _langs = ['darija', 'arabic', 'french', 'german'];
+
+bool _ok(Map<String, String> m, String k) => m[k]?.trim().isNotEmpty ?? false;
+
+String _name(File f) => f.path.split(Platform.pathSeparator).last;
+
+List<File> _files(String dir, String prefix) {
+  final d = Directory(dir);
+  if (!d.existsSync()) return [];
+  return d
+      .listSync()
+      .whereType<File>()
+      .where((f) => _name(f).startsWith(prefix) && _name(f).endsWith('.json'))
+      .toList()
+    ..sort((a, b) => a.path.compareTo(b.path));
+}
+
+List<dynamic> _read(File f) =>
+    json.decode(f.readAsStringSync()) as List<dynamic>;
+
+void main() {
+  test('كل الدروس (كل المستويات) صحيحة وids ماشي مكررة', () {
+    final files = [
+      ..._files('assets/content/a1', 'lessons'),
+      ..._files('assets/content/data', 'lessons_'),
+    ];
+    final ids = <String>{};
+    for (final f in files) {
+      final fromData = f.path.contains('data');
+      final lvl = fromData ? _name(f).split('_')[1].toUpperCase() : 'A1';
+      for (final e in _read(f)) {
+        final l = Lesson.fromJson(e as Map<String, dynamic>);
+        expect(ids.add(l.id), true, reason: 'id مكرر ${l.id}');
+        expect(l.level, lvl, reason: '${l.id} level != ${_name(f)}');
+        expect(l.kind == 'lesson' || l.kind == 'grammar' || l.kind == 'library', true,
+            reason: '${l.id} kind');
+        for (final lang in _langs) {
+          expect(_ok(l.title, lang), true, reason: '${l.id} title $lang');
+          expect(_ok(l.summary, lang), true, reason: '${l.id} summary $lang');
+        }
+        expect(l.points.isNotEmpty, true, reason: '${l.id} points');
+        for (final pt in l.points) {
+          expect(pt.examples.isNotEmpty, true, reason: '${l.id} examples');
+          for (final lang in _langs) {
+            expect(_ok(pt.text, lang), true, reason: '${l.id} text $lang');
+          }
+        }
+      }
+    }
+    expect(ids.length >= 23, true);
+  });
+
+  test('كل النصوص والتمارين (كل المستويات) صحيحة', () {
+    final textIds = <String>{};
+    final setIds = <String>{};
+
+    void checkQs(List<QuizQuestion> qs, String where) {
+      expect(qs.isNotEmpty, true, reason: where);
+      for (final q in qs) {
+        expect(q.options.length >= 2, true, reason: '$where ${q.q}');
+        expect(q.answer >= 0 && q.answer < q.options.length, true,
+            reason: '$where answer index: ${q.q}');
+      }
+    }
+
+    for (final f in [
+      ..._files('assets/content/reading', 'texts'),
+      ..._files('assets/content/data', 'texts_'),
+    ]) {
+      for (final e in _read(f)) {
+        final t = ReadingText.fromJson(e as Map<String, dynamic>);
+        expect(textIds.add(t.id), true, reason: 'text id مكرر ${t.id}');
+        for (final lang in _langs) {
+          expect(_ok(t.title, lang), true, reason: '${t.id} title $lang');
+        }
+        expect(t.de.trim().isNotEmpty && t.ar.trim().isNotEmpty, true);
+        expect(t.fr.trim().isNotEmpty, true);
+        expect(t.vocab.isNotEmpty, true, reason: '${t.id} vocab');
+        checkQs(t.questions, t.id);
+      }
+    }
+
+    for (final f in [
+      ..._files('assets/content/exercises', 'exercises'),
+      ..._files('assets/content/data', 'exercises_'),
+    ]) {
+      for (final e in _read(f)) {
+        final x = ExerciseSet.fromJson(e as Map<String, dynamic>);
+        expect(setIds.add(x.id), true, reason: 'exercise id مكرر ${x.id}');
+        for (final lang in _langs) {
+          expect(_ok(x.title, lang), true, reason: '${x.id} title $lang');
+          expect(_ok(x.summary, lang), true, reason: '${x.id} summary $lang');
+          expect(_ok(x.note, lang), true, reason: '${x.id} note $lang');
+        }
+        checkQs(x.questions, x.id);
+      }
+    }
+    expect(textIds.length >= 8, true);
+    expect(setIds.length >= 14, true);
+  });
+}
